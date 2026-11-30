@@ -6,13 +6,21 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ba1cyVnQtRDFHdjNTNzNfeUItQ0xKUUk0T2xCeFJMdHp6MURmb2VtaHIwU1JYTFRUOFFCV0htaXJwU1FXb0I2SExCeTV2ZnZUeTBvUmRybE1BYmZXTDJrRUZmcDhlLTltX2h0cA?oc=5",
     "sources": [],
     "products": [],
-    "cves": [],
-    "severity": "",
+    "cves": [
+      "CVE-2026-119452"
+    ],
+    "severity": "CVSS 6.7",
     "status": "패치 나옴",
-    "fixed": [],
+    "fixed": [
+      "19.4.11",
+      "19.5.9",
+      "19.6.2"
+    ],
     "auto": true,
-    "name": "다른 사람",
-    "slug": "2026-11-28-vulnerability"
+    "name": "깃랩",
+    "slug": "2026-11-28-vulnerability",
+    "youtube": "mCRt16UIxrw",
+    "youtubeDate": "2026-11-30"
   },
   {
     "date": "2026-11-28",
@@ -26,8 +34,10 @@
     "status": "패치 나옴",
     "fixed": [],
     "auto": true,
-    "name": "기업 웹사이트 관리하는",
-    "slug": "2026-11-28-vulnerability-2"
+    "name": "어도비 AEM",
+    "slug": "2026-11-28-vulnerability-2",
+    "youtube": "kOfhuTzjSZ8",
+    "youtubeDate": "2026-11-30"
   },
   {
     "date": "2026-11-28",
