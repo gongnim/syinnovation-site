@@ -6,14 +6,20 @@
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44NDJOVWphUVV0MTNvV0Zya0VYZ0FySk5Ld2NKYUNXQzdaRHY1c2hiZDNiTU1Cb2xxNkRCenNFVllWc1lIYWFMc2piemJHZThGQWtlREh3?oc=5",
     "sources": [],
     "products": [],
-    "cves": [],
-    "severity": "",
+    "cves": [
+      "CVE-2026-82322"
+    ],
+    "severity": "CVSS 9.1",
     "status": "패치 나옴",
-    "fixed": [],
+    "fixed": [
+      "2026.4"
+    ],
     "auto": true,
-    "name": "KISA",
-    "nameEn": "KISA",
-    "slug": "2026-11-30-kisa-vulnerability"
+    "name": "솔라윈즈 서브유",
+    "nameEn": "SolarWinds Serv-U",
+    "slug": "2026-11-30-kisa-vulnerability",
+    "youtube": "4lYzEDs9aCc",
+    "youtubeDate": "2026-12-01"
   },
   {
     "date": "2026-11-28",
