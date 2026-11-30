@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-11-30",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "미국 SAT 운영기관 해킹…AI 활용 공격에 개인정보 유출",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBidFJWMmxLYzZVVTRhWkVqYVpTOFVic0NielJQZXRkMUZFQkU2YzhvUGFHNVpyT1FNTjMzdlEtWFJ1ZUhKYTdZRy1vSTZzZw?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZEdyLURheld6TUhVY01MMVIzekh4aVl6X1dFS3gySkx2aVdOTk1aSjhFT2x6WEFGNTVSMUVPZ0hOVklXUDAzenpVWXJ4R19ZdFd6TjM5RmRTNVnSAWBBVV95cUxOMGF0N1BIRm01NHIwQ2pOaEVUVHlSMmJFVVc5Zll6azAzYXpodFk1OFFXZ2x0enlQWW10cG5lUldFUTAtOWUyZFVCQ0FUVGFfU1p6WUJvOE5adkNxZWZWYjU?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-30",
+    "region": "국내",
+    "type": "해킹",
+    "title": "금융투자협회도 해킹 공격 표적…금감원 신고·피해 여부 조사",
+    "source": "브릿지경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMkhJeE02WEJ5bkdhZW90T1R2LXdWUkI1MnlkVTdWZHdFV0RkcFpvT25SVFhfeGFWVkxhNmF2SC1hSWtObFk3anI2c0ktM282aV9jb2NCS1NGZw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-11-30-81a2f7c9.jpg",
+    "credit": {
+      "name": "Rômulo Queiroz",
+      "url": "https://www.pexels.com/photo/sound-program-on-a-screen-16594725/",
+      "id": 16594725
+    }
+  },
+  {
     "date": "2026-11-29",
     "region": "국내",
     "type": "해킹",
