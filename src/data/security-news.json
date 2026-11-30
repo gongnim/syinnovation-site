@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-11-29",
+    "region": "국내",
+    "type": "해킹",
+    "title": "더 쉽게 더 끈질기게 공격…AI 해킹 해법은",
+    "source": "연합뉴스TV",
+    "url": "https://www.youtube.com/watch?v=h_pQo85qdCk",
+    "youtube": "h_pQo85qdCk",
+    "auto": true
+  },
+  {
+    "date": "2026-11-28",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "우체국 해킹에 11만 명 정보 유출 공공기관 사이버보안 강화 시급",
+    "source": "OBS뉴스",
+    "url": "https://www.youtube.com/watch?v=neL5n6t2MBg",
+    "youtube": "neL5n6t2MBg",
+    "auto": true
+  },
+  {
+    "date": "2026-11-29",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VNIBYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VA?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-28",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "‘개인정보 유출’ 로또 운영사 동행복권, 5억원 과징금 소송 1심 패소",
+    "source": "강원도민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KNF9VM0xVUzJYZGJYNTRzQnVVZjRCa296NFJDdTBPMXZYMVRqOVhUWmp2dmFTQ2hkSzk5aS1rQkZlQm5FUFYxbDZXQmpSazJzQnBVRXlGUUtFR3Q3WTd5Zy1SMEpXMXM?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-27",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
+    "source": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YWnNCLWt5bDRjSEdZeTV0MElSRFlIVnZtUmRFaTI5ZXlueElxUnBsd3RpbXpfV29tSjQ5SThBdUJ6NWJrZVdFaHozbUN2SUdadTFRUlI4ckJkWnFIM3dqWm1FcUxYQ1E?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-11-27",
     "region": "국내",
     "type": "개인정보 유출",

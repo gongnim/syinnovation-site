@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-11-28",
+    "title": "다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ba1cyVnQtRDFHdjNTNzNfeUItQ0xKUUk0T2xCeFJMdHp6MURmb2VtaHIwU1JYTFRUOFFCV0htaXJwU1FXb0I2SExCeTV2ZnZUeTBvUmRybE1BYmZXTDJrRUZmcDhlLTltX2h0cA?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "다른 사람",
+    "slug": "2026-11-28-vulnerability"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "기업 웹사이트 관리하는 어도비 AEM 보안 패치",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82V1dDY1VESy1PSjVNSURhUHgwcWZLMUdhOV9IUFBicTNkdDFzSmw1Zjd6SG1hSEtoVFI3WkttOEZONmJxRC1uY2F6QXRyWklod0xLQW5fM05UTGRQX2JDY0pSdTdhclZtSU9zaA?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "기업 웹사이트 관리하는",
+    "slug": "2026-11-28-vulnerability-2"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "에버스핀, 자바 치명적 취약점 ‘Java4Shell’, 에버세이프 웹으로 차단 검증",
+    "source": "뉴스에이",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jckxEZ0tpVWdCRlJEeXE3dzZ6S29rQm5lNlNoanJtVDFnMW8wVWxsRE1iUXdNSURjdXJWYnBqRFlnMXVZZ3UzVWZPVzFoZ21yaFZKOGVFc1lKRk4zYVlvcElrdkRpaFQwa0E?oc=5",
+    "sources": [
+      {
+        "source": "서울Pn",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SXFjakV1TTYtZzg5N3hnbnN0WXQ3X3RGR3lxc2lxSFJYRlNkZnN6WEJPTGNwb19sbkpoWHh3am5mSGxKSHc5MzM4b1dMaG9JNWQ4MVJwODRyUVhMQ3d5cktR?oc=5"
+      }
+    ],
+    "products": [
+      "java"
+    ],
+    "cves": [],
+    "severity": "치명적",
+    "status": "조치 권고",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-11-28-java-vulnerability"
+  },
+  {
     "date": "2026-11-26",
     "title": "보안 취약점 찾자마자 패치…은행 전산망 곳곳서 과부하 : 국제",
     "source": "재경일보",
