@@ -23,10 +23,22 @@
     "date": "2026-11-29",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
+    "title": "순창군립도서관 해킹으로 이용자 개인정보 유출, 도서관리시스템 운영 중단",
     "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VNIBYEFVX3lxTFBOd0t1MDJZckdtWk1LdGZkT1ByNmFaSUxzWVlMZUF1RjZEM2piakVQRGtyRHB0ZjkzX3FvTV9JeFdPeDF1QmdUcXZTU0FoWFRlaElaWl9kZEFkQjZPdDV4VA?oc=5",
-    "auto": true
+    "url": "https://news.nate.com/view/20261129n02147",
+    "slug": "sunchang-library-2026-11",
+    "org": "순창군립도서관",
+    "aka": [
+      "순창군",
+      "순창군 도서관"
+    ],
+    "summary": "순창군립도서관의 도서관리시스템이 해킹돼 이용자 개인정보가 유출됐고, 순창군은 시스템 운영을 일시 중단했습니다(연합뉴스 보도 기준).",
+    "image": "/images/security/auto/2026-11-29-sunchang-library.jpg",
+    "credit": {
+      "name": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/brown-wooden-table-with-chairs-6333735/",
+      "id": 6333735
+    }
   },
   {
     "date": "2026-11-28",
@@ -35,16 +47,30 @@
     "title": "‘개인정보 유출’ 로또 운영사 동행복권, 5억원 과징금 소송 1심 패소",
     "source": "강원도민일보",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KNF9VM0xVUzJYZGJYNTRzQnVVZjRCa296NFJDdTBPMXZYMVRqOVhUWmp2dmFTQ2hkSzk5aS1rQkZlQm5FUFYxbDZXQmpSazJzQnBVRXlGUUtFR3Q3WTd5Zy1SMEpXMXM?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
-    "source": "연합뉴스TV",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YWnNCLWt5bDRjSEdZeTV0MElSRFlIVnZtUmRFaTI5ZXlueElxUnBsd3RpbXpfV29tSjQ5SThBdUJ6NWJrZVdFaHozbUN2SUdadTFRUlI4ckJkWnFIM3dqWm1FcUxYQ1E?oc=5",
-    "auto": true
+    "title": "인터넷우체국 해킹으로 등기우편 고객 정보 유출, 하루치만 약 11만 명",
+    "source": "전자신문",
+    "url": "https://www.etnews.com/20261128000047",
+    "slug": "koreapost-2026-11",
+    "org": "우정사업본부",
+    "aka": [
+      "인터넷우체국",
+      "우체국",
+      "우본"
+    ],
+    "summary": "모바일 인터넷우체국이 해킹돼 배달 중이던 등기우편 고객의 이름, 주소, 전화번호가 유출됐습니다. 하루치 분석에서만 11만 3,855명이 확인됐습니다(우정사업본부 발표 기준).",
+    "image": "/images/security/auto/2026-11-28-koreapost.jpg",
+    "credit": {
+      "name": "Ayrat",
+      "url": "https://www.pexels.com/photo/photograph-of-brown-cardboard-boxes-12354555/",
+      "id": 12354555
+    }
   },
   {
     "date": "2026-11-27",

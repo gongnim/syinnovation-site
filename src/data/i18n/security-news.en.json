@@ -403,5 +403,15 @@
     "title": "Science and Technology Mutual Aid Association hacked, about 210,000 member records leaked",
     "summary": "An attacker exploited a security flaw in the Science and Technology Mutual Aid Association's server, leaking about 210,000 records of current and former members (according to the association).",
     "org": "Science and Technology Mutual Aid Association (SEMA)"
+  },
+  "https://www.etnews.com/20261128000047": {
+    "title": "Korea Post online service hacked: data on about 110,000 registered-mail customers found in one day of records",
+    "summary": "An attacker got into the mobile Internet Post Office and looked up names, addresses and phone numbers of registered-mail recipients; one day of data alone covers 113,855 (according to Korea Post).",
+    "org": "Korea Post"
+  },
+  "https://news.nate.com/view/20261129n02147": {
+    "title": "Sunchang County Library hacked, user data leaked and library system suspended",
+    "summary": "Hackers broke into Sunchang County Library's management system and user data was leaked; the county suspended the system (according to Yonhap News).",
+    "org": "Sunchang County Library"
   }
 }

@@ -3481,5 +3481,111 @@
         "url": "https://m.sedaily.com/article/20119766"
       }
     ]
+  },
+  "koreapost-2026-11": {
+    "overview": [
+      "An outside attacker accessed the mobile Internet Post Office's service for changing a recipient's delivery location and looked up data on registered-mail customers (according to Korea Post). Overseas IP addresses were used.",
+      "Analysis of one day's data found 113,855 people, a figure that includes corporations (according to Korea Post). The full scale is still being analysed and may grow."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-17",
+        "event": "From this day to the 24th, data on customers with registered mail then in delivery was looked up (according to Korea Post)."
+      },
+      {
+        "date": "2026-11-25",
+        "event": "At around 10:30 a.m., Korea Post first found signs of the leak. It later reported it to the Personal Information Protection Commission and asked the police to investigate."
+      },
+      {
+        "date": "2026-11-28",
+        "event": "Korea Post announced the leak and apologised."
+      }
+    ],
+    "impact": [
+      "Analysis of one day's data found 113,855 people, including corporations (according to Korea Post).",
+      "The leaked fields are recipients' names, addresses and phone numbers.",
+      "The total scale of the leak has not been determined."
+    ],
+    "cause": [
+      "The attacker accessed the delivery-location change service from overseas IP addresses. Reports did not say which flaw or method was used."
+    ],
+    "response": [
+      "Korea Post suspended the delivery-location change service and the non-member login service. It also blocked access to the post office mobile website from overseas IP addresses.",
+      "Korea Post said it is still confirming who was affected and how widely. It warned of texts and calls posing as the post office that ask for an address change or an extra delivery fee."
+    ],
+    "sources": [
+      {
+        "outlet": "전자신문",
+        "date": "2026-11-28",
+        "url": "https://www.etnews.com/20261128000047"
+      },
+      {
+        "outlet": "이비엔(EBN)뉴스센터",
+        "date": "2026-11-28",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733300"
+      },
+      {
+        "outlet": "시대",
+        "date": "2026-11-28",
+        "url": "https://www.sidae.com/article/2026112815502782223"
+      },
+      {
+        "outlet": "인사이트",
+        "date": "2026-11-28",
+        "url": "https://www.insight.co.kr/news/583935"
+      }
+    ]
+  },
+  "sunchang-library-2026-11": {
+    "overview": [
+      "Sunchang County Library's management system was hacked from outside and users' personal data was leaked (according to Yonhap News).",
+      "The leak was reported at about 7,000 records (according to Dailysecu). The county is still investigating what happened and how far the leak went."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "event": "The county noticed the attack (according to Yonhap News). It then began an emergency check of the library management system (according to Gukje News)."
+      },
+      {
+        "date": "2026-11-29",
+        "event": "It was reported that the county had notified members of the leak and reported it to the Personal Information Protection Commission (according to Yonhap News)."
+      }
+    ],
+    "impact": [
+      "The leaked fields were reported as names, dates of birth, contact numbers, email addresses and home addresses (according to Dailysecu).",
+      "The leak was reported at about 7,000 records (according to Dailysecu).",
+      "The library website and the self-service loan and return machines were suspended.",
+      "Loans and returns are being handled by hand at the information desk."
+    ],
+    "cause": [
+      "How the attacker got in has not been disclosed.",
+      "Dailysecu reported that the website was defaced with a hacking message and the address of a Telegram channel. The same report added that the screen alone cannot establish the attacker's identity."
+    ],
+    "response": [
+      "The county said it blocked the access route and is working to recover and delete the leaked data. It is also investigating how the incident happened and how far the leak went.",
+      "The county asked users to watch for calls, texts and emails posing as the library or public bodies. It also asked them to change the password if they use the same one elsewhere."
+    ],
+    "sources": [
+      {
+        "outlet": "연합뉴스",
+        "date": "2026-11-29",
+        "url": "https://news.nate.com/view/20261129n02147"
+      },
+      {
+        "outlet": "국제뉴스",
+        "date": "2026-11-29",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766310"
+      },
+      {
+        "outlet": "데일리시큐",
+        "date": "2026-11-29",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209831"
+      },
+      {
+        "outlet": "재경일보",
+        "date": "2026-11-29",
+        "url": "https://news.jkn.co.kr/post/1130506"
+      }
+    ]
   }
 }
