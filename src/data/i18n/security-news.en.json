@@ -413,5 +413,25 @@
     "title": "Sunchang County Library hacked, user data leaked and library system suspended",
     "summary": "Hackers broke into Sunchang County Library's management system and user data was leaked; the county suspended the system (according to Yonhap News).",
     "org": "Sunchang County Library"
+  },
+  "https://www.etnews.com/20261130000006": {
+    "title": "SAT operator College Board hacked, names and emails of some users exposed",
+    "summary": "An outsider got into the account creation and financial aid application systems of the College Board, which runs the SAT, exposing the names and emails of some users and resetting the passwords of some accounts (according to the College Board). The College Board said it believes AI tools were used.",
+    "org": "College Board"
+  },
+  "https://www.nocutnews.co.kr/news/6614668": {
+    "title": "Keimyung University: personal data of members leaked after its mobile academic server was hacked",
+    "summary": "An outside party gained abnormal access to the mobile academic server of Keimyung University in Daegu, leaking members' student and staff ID numbers and dates of birth, and for some, encrypted resident registration numbers (according to the university's notice and Nocut News).",
+    "org": "Keimyung University"
+  },
+  "https://www.hankyung.com/article/2026113001031": {
+    "title": "Korea Financial Investment Association hacked, personal data of 16 member-firm staff leaked",
+    "summary": "The Korea Financial Investment Association was hacked between Nov 27 and the weekend, and the names and contact details of 16 member-firm staff were leaked from the work management system members use to submit statistics (according to industry sources cited by The Korea Economic Daily and Newspim).",
+    "org": "Korea Financial Investment Association (KOFIA)"
+  },
+  "https://www.yna.co.kr/view/AKR20261130045652008": {
+    "title": "Malware on Korea Exchange's listing disclosure system leaks data of 138 people, mostly disclosure officers",
+    "summary": "Malware was planted on the Korea Exchange's listing disclosure system, and the names and office phone numbers of 138 people registered on it, including disclosure officers, were leaked (according to the Korea Exchange's notice).",
+    "org": "Korea Exchange (KRX)"
   }
 }

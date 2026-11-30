@@ -12,7 +12,8 @@
       "name": "Rafael Minguet Delgado",
       "url": "https://www.pexels.com/photo/digital-stock-market-charts-on-multiple-screens-38412413/",
       "id": 38412413
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-11-30",
@@ -21,7 +22,8 @@
     "title": "거래소에 이어 금투협도 해킹…16명 개인정보 유출 확인",
     "source": "전자신문",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84LXViaHA0LV80djl2OWZucVBkYjN4Z3hPeHFWbFFDb0xDaENyaE5qSnRGWi1FYXZsd1A1MmluMlpOZ3d1eVNuZkpHcnE0QQ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-11-30",
@@ -36,16 +38,29 @@
       "name": "János Csatlós",
       "url": "https://www.pexels.com/photo/elegant-facade-of-the-royal-palace-of-brussels-36376007/",
       "id": 36376007
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-11-30",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "잇따르는 대학 해킹 공격…계명대도 서버 해킹에 개인정보 유출",
+    "title": "계명대, 학사 모바일 서버 해킹으로 구성원 개인정보 유출",
     "source": "노컷뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96RzZFazdTUjFiUjlLa2F2eGhxSjdGMllTMnhsZkRMWm1nQWt2ZTA5ZFQyNm82elIyVlJEUTZlVWFFX3NBWHREYmxxclVoWER6U3c?oc=5",
-    "auto": true
+    "url": "https://www.nocutnews.co.kr/news/6614668",
+    "slug": "keimyung-univ-2026-11",
+    "org": "계명대학교",
+    "aka": [
+      "계명대",
+      "Keimyung University"
+    ],
+    "summary": "대구 계명대학교의 학사 모바일 서버에 외부의 비정상 접근이 있어 학번·사번, 생년월일 등 구성원 개인정보가 유출됐고, 일부는 암호화된 주민등록번호도 포함됐습니다(대학 공지, 노컷뉴스 보도 기준).",
+    "image": "/images/security/auto/2026-11-30-keimyung-univ.jpg",
+    "credit": {
+      "name": "DOAN THANH BINH",
+      "url": "https://www.pexels.com/photo/modern-empty-lecture-hall-with-blue-seats-36834057/",
+      "id": 36834057
+    }
   },
   {
     "date": "2026-11-30",
@@ -54,7 +69,8 @@
     "title": "[단독]해킹부대서도 기술 유출… 사이버 공격 무기, 이스라엘 업체에 넘어가",
     "source": "부산파이낸셜뉴스",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jcl93UnpsYVVqRGhiOXgyTkZzMm45TDQ2S2NfcUpxWnQ1THZ4OXR3bXZFR1NjWi1rZm9mbTRzX19kQ3B2Zjg5ODlURzNKOUFiYzByU0tVc0NQQXNs?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-11-28",
@@ -75,34 +91,69 @@
     "date": "2026-11-30",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "미국 SAT 운영기관 해킹…AI 활용 공격에 개인정보 유출",
+    "title": "미국 SAT 운영기관 칼리지보드 해킹, 일부 이용자 이름·이메일 노출",
     "source": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBidFJWMmxLYzZVVTRhWkVqYVpTOFVic0NielJQZXRkMUZFQkU2YzhvUGFHNVpyT1FNTjMzdlEtWFJ1ZUhKYTdZRy1vSTZzZw?oc=5",
-    "auto": true
+    "url": "https://www.etnews.com/20261130000006",
+    "slug": "collegeboard-2026-11",
+    "org": "칼리지보드",
+    "aka": [
+      "College Board",
+      "칼리지 보드",
+      "SAT 운영기관",
+      "CSS Profile"
+    ],
+    "summary": "SAT를 운영하는 미국 칼리지보드의 계정 생성·학자금 신청 시스템에 외부인이 접근해 일부 이용자의 이름과 이메일이 노출되고 일부 계정의 비밀번호가 재설정됐습니다(칼리지보드 발표 기준). 칼리지보드는 AI 도구가 쓰인 것으로 보고 있다고 밝혔습니다.",
+    "image": "/images/security/auto/2026-11-30-collegeboard.jpg",
+    "credit": {
+      "name": "MESSALA CIULLA",
+      "url": "https://www.pexels.com/photo/blank-notebook-on-a-table-10396320/",
+      "id": 10396320
+    }
   },
   {
     "date": "2026-11-30",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
+    "title": "한국거래소 상장공시시스템에 악성코드, 공시담당자 등 138명 개인정보 유출",
     "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZEdyLURheld6TUhVY01MMVIzekh4aVl6X1dFS3gySkx2aVdOTk1aSjhFT2x6WEFGNTVSMUVPZ0hOVklXUDAzenpVWXJ4R19ZdFd6TjM5RmRTNVnSAWBBVV95cUxOMGF0N1BIRm01NHIwQ2pOaEVUVHlSMmJFVVc5Zll6azAzYXpodFk1OFFXZ2x0enlQWW10cG5lUldFUTAtOWUyZFVCQ0FUVGFfU1p6WUJvOE5adkNxZWZWYjU?oc=5",
-    "auto": true
+    "url": "https://www.yna.co.kr/view/AKR20261130045652008",
+    "slug": "krx-2026-11",
+    "org": "한국거래소",
+    "aka": [
+      "거래소",
+      "KRX",
+      "Korea Exchange",
+      "상장공시시스템"
+    ],
+    "summary": "한국거래소 상장공시시스템에 악성코드가 심어져, 시스템에 등록된 공시담당자 등 138명의 이름과 회사 전화번호가 유출됐습니다(한국거래소 공지 기준).",
+    "image": "/images/security/auto/2026-11-30-krx.jpg",
+    "credit": {
+      "name": "Magda Ehlers",
+      "url": "https://www.pexels.com/photo/nighttime-office-building-with-illuminated-floors-40431415/",
+      "id": 40431415
+    }
   },
   {
     "date": "2026-11-30",
     "region": "국내",
-    "type": "해킹",
-    "title": "금융투자협회도 해킹 공격 표적…금감원 신고·피해 여부 조사",
-    "source": "브릿지경제",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IMkhJeE02WEJ5bkdhZW90T1R2LXdWUkI1MnlkVTdWZHdFV0RkcFpvT25SVFhfeGFWVkxhNmF2SC1hSWtObFk3anI2c0ktM282aV9jb2NCS1NGZw?oc=5",
-    "auto": true,
+    "type": "개인정보 유출",
+    "title": "금융투자협회 업무관리시스템 해킹…회원사 담당자 16명 개인정보 유출",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/2026113001031",
     "image": "/images/security/auto/2026-11-30-81a2f7c9.jpg",
     "credit": {
       "name": "Rômulo Queiroz",
       "url": "https://www.pexels.com/photo/sound-program-on-a-screen-16594725/",
       "id": 16594725
-    }
+    },
+    "slug": "kofia-2026-11",
+    "org": "금융투자협회",
+    "aka": [
+      "금투협",
+      "KOFIA",
+      "Korea Financial Investment Association"
+    ],
+    "summary": "금융투자협회가 11월 27일부터 주말 사이 해킹 공격을 받아, 회원사가 통계자료를 제출하는 업무관리시스템에서 회원사 업무 담당자 16명의 이름과 연락처가 유출됐습니다(금융투자업계 전언, 한국경제·뉴스핌 보도 기준)."
   },
   {
     "date": "2026-11-29",

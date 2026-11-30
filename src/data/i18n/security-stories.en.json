@@ -3587,5 +3587,253 @@
         "url": "https://news.jkn.co.kr/post/1130506"
       }
     ]
+  },
+  "collegeboard-2026-11": {
+    "overview": [
+      "The College Board is a US nonprofit that runs the SAT and AP exams and CSS Profile, a financial aid application service. The College Board said it identified unauthorized activity affecting some user accounts and services. The outsider got into the system used to create new accounts and the system used to submit CSS Profile applications (according to the College Board).",
+      "This access exposed basic account information for some users. For some accounts, the outsider also reset the password. The College Board said it has no evidence so far of access to its repository of test scores and exam content (according to the College Board).",
+      "The College Board said its preliminary assessment is that sophisticated AI tools, recently used against major institutions around the world, were involved. A spokesperson told NPR the incident shows signs of having been carried out with ARTEX, an open-source AI tool (according to NPR). The attacker has not been identified, and the investigation is ongoing."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-26",
+        "event": "On US Thanksgiving, students received emails about password changes they had not requested (according to BleepingComputer)."
+      },
+      {
+        "date": "2026-11-27",
+        "event": "The College Board issued a statement saying an outsider had accessed its account creation and CSS Profile systems."
+      },
+      {
+        "date": "2026-11-28",
+        "event": "The College Board told BleepingComputer the attackers used AI tools to find a flaw in the sign-up page for professional accounts and broke in through it."
+      },
+      {
+        "date": "2026-11-29",
+        "event": "The College Board updated its security incident page. As of that morning, CSS Profile was still offline (according to NPR)."
+      }
+    ],
+    "impact": [
+      "The names and email addresses of some users were exposed (according to NPR and BleepingComputer).",
+      "For some accounts, the outsider reset the password (according to the College Board).",
+      "The number of affected accounts has not been disclosed. The College Board says only that a subset of users was affected.",
+      "Citing Reuters, Electronic Times reported that a very small share of millions of accounts was affected.",
+      "A third-party vendor that stores financial aid application data suffered a separate breach at the same time, and what was accessed is under investigation (according to BleepingComputer).",
+      "There is no evidence so far of access to the repository of test scores and exam content (according to the College Board).",
+      "New account creation and CSS Profile were suspended."
+    ],
+    "cause": [
+      "The College Board told BleepingComputer that the attackers used AI tools to find a flaw in the sign-up page for professional accounts and got into its systems. That AI tools were used is the College Board's preliminary assessment, and the investigation is ongoing.",
+      "A College Board spokesperson told NPR that the incident shows signs of having been carried out with ARTEX, an open-source AI tool. NPR reported that the FBI warned earlier this month that ARTEX had been used since August in attacks on several companies and government agencies.",
+      "Electronic Times described ARTEX as a Chinese-language open-source AI tool and reported that it has been linked to a series of hacks on Korean financial firms. No group has claimed the attack (according to BleepingComputer)."
+    ],
+    "response": [
+      "The College Board said it acted immediately once it detected the activity and strengthened its existing security measures. It notified federal law enforcement and is working with outside security experts to determine the scope (according to the College Board and BleepingComputer).",
+      "Accounts where the outsider's activity was detected were disabled in advance. Active sessions were signed out, and users must change their password before signing in again. From now on, every sign-in requires a one-time code sent by email or text in addition to the password (according to the College Board's guidance).",
+      "New account creation and CSS Profile will stay offline until they can be restored safely. The College Board said it is asking colleges that use CSS Profile to be flexible with application deadlines.",
+      "Ahead of the December 5 SAT, it plans to reset the passwords of proctors and other test staff as well (according to BleepingComputer)."
+    ],
+    "sources": [
+      {
+        "outlet": "Electronic Times",
+        "date": "2026-11-30",
+        "url": "https://www.etnews.com/20261130000006"
+      },
+      {
+        "outlet": "College Board",
+        "date": "2026-11-29",
+        "url": "https://newsroom.collegeboard.org/securityupdate"
+      },
+      {
+        "outlet": "BleepingComputer",
+        "date": "2026-11-28",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      {
+        "outlet": "NPR",
+        "date": "2026-11-29",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+      }
+    ]
+  },
+  "keimyung-univ-2026-11": {
+    "overview": [
+      "At Keimyung University in Daegu, the mobile academic server was accessed abnormally from outside. Personal information of members, including students, graduates and staff, was taken through this server (according to the university's notice and Nocut News). The university posted an apology and a notice on its website on Nov 30.",
+      "The items confirmed as leaked so far are IDs (student and staff ID numbers) and dates of birth. For some people, names, gender and encrypted resident registration numbers were also leaked (according to Nocut News and Maeil Shinmun). The university said the encryption key needed to decrypt the resident registration numbers was not leaked (according to Kyongbuk Domin Ilbo).",
+      "The scale was reported as about 20,000 people or about 24,900 records (according to Kyungbuk Maeil and Kyongbuk Domin Ilbo). This month, Kyungil University, Daegu Haany University, Kumoh National Institute of Technology and Yeungnam University in the Daegu-Gyeongbuk region were also hacked. No link between the Keimyung incident and these incidents has been confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "event": "Around 5:30 p.m., during an internal security check, the university found abnormal outside access to the mobile academic server and signs of a personal data leak (according to Nocut News)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "The university posted an apology and a notice on its website and informed affected people by text message (according to Maeil Shinmun and Kyungbuk Maeil)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Nocut News, Maeil Shinmun, Kyungbuk Maeil, KBS and others reported the incident."
+      }
+    ],
+    "impact": [
+      "About 24,900 records out of about 800,000 held by the university were found to have been leaked (according to Kyongbuk Domin Ilbo).",
+      "The number of people affected was reported as about 20,000 (according to Kyungbuk Maeil).",
+      "IDs (student and staff ID numbers) and dates of birth were leaked (according to Nocut News).",
+      "For some people, names, gender and encrypted resident registration numbers were also leaked (according to Nocut News).",
+      "Graduates were also among those notified of the leak (according to Kyungbuk Maeil).",
+      "No sign that phone numbers or addresses were leaked has been found so far (according to Kyongbuk Domin Ilbo).",
+      "No reports of follow-on harm, such as impersonation texts or account misuse, have been received yet (according to Kyongbuk Domin Ilbo)."
+    ],
+    "cause": [
+      "Only the fact of abnormal outside access to the mobile academic server has been disclosed. The intrusion path, attack method and attacker have not been revealed. The university is investigating which further items may have been leaked and whether they actually were (according to Nocut News).",
+      "A university official said the server was shut right away, but it took less than a minute for the data to be taken. Pointing to the large amount of data taken in a short time, the university also raised the possibility that artificial intelligence (AI) was used in the attack. This is the university's guess, not a confirmed fact (according to Kyongbuk Domin Ilbo)."
+    ],
+    "response": [
+      "Right after learning of the incident, the university activated its internal emergency response system. It isolated the two affected systems from the external network and blocked access from overseas IP addresses. It is also checking all of its main information systems (according to Nocut News and Kyungbuk Maeil).",
+      "The university reported the incident to the Personal Information Protection Commission (PIPC), the Korea Internet & Security Agency (KISA) and the Ministry of Education's cyber safety center, and asked them to investigate. It informed affected people by text message. Members can check whether their data was leaked with the \"check my leak status\" function in the notice on its website (according to Maeil Shinmun and Kyongbuk Domin Ilbo).",
+      "The university apologized for failing to protect its members' personal information. It asked members to change their campus system passwords and not to click links in texts and emails of unknown origin that claim to be from the university or other institutions (according to Nocut News and Kyungbuk Maeil)."
+    ],
+    "sources": [
+      {
+        "outlet": "Nocut News",
+        "date": "2026-11-30",
+        "url": "https://www.nocutnews.co.kr/news/6614668"
+      },
+      {
+        "outlet": "Maeil Shinmun",
+        "date": "2026-11-30",
+        "url": "https://www.imaeil.com/page/view/2026113021375562846"
+      },
+      {
+        "outlet": "Kyongbuk Domin Ilbo",
+        "date": "2026-11-30",
+        "url": "https://www.hidomin.com/news/articleView.html?idxno=731715"
+      },
+      {
+        "outlet": "Kyungbuk Maeil",
+        "date": "2026-11-30",
+        "url": "https://www.kbmaeil.com/article/20261130500451"
+      }
+    ]
+  },
+  "kofia-2026-11": {
+    "overview": [
+      "The Korea Financial Investment Association (KOFIA), whose members include securities firms and asset managers, was hacked and personal data was leaked. According to industry sources, the association found that outside hacking attacks had taken place between Nov 27, 2026 and the weekend. It reported the incident to the Financial Supervisory Service (FSS) on Nov 30.",
+      "The association checked its systems as a whole to find out how far the damage went. In doing so, it found that data on 16 member-firm staff registered in its work management system had been taken (according to Sisa Journal and IT Chosun). No official notice or press release from the association has been found."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "event": "From this day through the weekend, outside hacking attacks hit KOFIA's systems (according to industry sources)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "The association confirmed in a system check that personal data of 16 people had leaked and reported the incident to the FSS (according to Newspim and Sisa Journal)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Leaks at the Korea Exchange and the financial data provider FnGuide were reported on the same day."
+      }
+    ],
+    "impact": [
+      "Personal data of 16 member-firm staff was leaked (according to The Korea Economic Daily and Newspim).",
+      "The leaked items include names, mobile phone numbers, email addresses and office phone numbers (according to The Korea Economic Daily and Newspim).",
+      "Resident registration numbers and passwords were reportedly not among the leaked items (according to The Korea Economic Daily and Newspim).",
+      "The leak came from the work management system member firms use to submit statistics and other data (according to The Korea Economic Daily).",
+      "There are no reports that data on individual investors was leaked."
+    ],
+    "cause": [
+      "According to reports, the attack used artificial intelligence (AI) (according to The Korea Economic Daily and Sisa Journal). BusinessPost described the use of AI as presumed. The way in and the attacker's identity have not been disclosed.",
+      "The Korea Economic Daily and Hankook Ilbo reported that the attack looked similar in target and method to an attack on the Korea Exchange at around the same time. In both cases, user data registered in a business system was exposed. Whether the same attacker was behind both has not been confirmed (according to The Korea Economic Daily and Newsian)."
+    ],
+    "response": [
+      "The association blocked the attack within 10 minutes of being alerted to unusual activity by the Financial Security Institute (according to The Korea Economic Daily and Newspim). It is taking further security measures to prevent more damage. It reported the incident to the FSS on Nov 30.",
+      "The Financial Services Commission began an on-site inspection of the Korea Exchange together with the FSS and the Financial Security Institute. Regulators have reportedly not yet carried out an on-site inspection of KOFIA (according to Sisa Journal and Global E)."
+    ],
+    "sources": [
+      {
+        "outlet": "The Korea Economic Daily",
+        "date": "2026-11-30",
+        "url": "https://www.hankyung.com/article/2026113001031"
+      },
+      {
+        "outlet": "Bridge Economy",
+        "date": "2026-11-30",
+        "url": "https://www.viva100.com/article/20261130500499"
+      },
+      {
+        "outlet": "Newspim",
+        "date": "2026-11-30",
+        "url": "https://www.newspim.com/news/view/20261130001349"
+      },
+      {
+        "outlet": "Sisa Journal",
+        "date": "2026-11-30",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=395751"
+      }
+    ]
+  },
+  "krx-2026-11": {
+    "overview": [
+      "Malware was planted on the listing disclosure system of the Korea Exchange (KRX), which runs Korea's stock market. Listed companies log in to this system to enter and submit their disclosures. KRX said it confirmed that some personal information had been taken from the system around Nov 27, 2026.",
+      "KRX announced the leak in a notice on its website on Nov 30. According to the notice, two items were leaked, names and office phone numbers, and 138 people were affected. The system held the details of disclosure officers at listed companies, according to reports.",
+      "The financial authorities and the Financial Security Institute (FSI) began an on-site inspection of KRX. The intrusion path and the attacker have not been disclosed, and the exact course of events is still under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "event": "Malware planted on the listing disclosure system leaked some of the personal information registered on it (according to the KRX notice)."
+      },
+      {
+        "date": "2026-11-28",
+        "event": "The financial authorities and the FSI began an on-site inspection of KRX (according to Yonhap)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "KRX posted a notice about the leak on its website and began notifying the people affected one by one."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "The inspection entered its third day; no further intrusion inside KRX had been found, according to reports."
+      }
+    ],
+    "impact": [
+      "The personal information of 138 people was leaked (according to the KRX notice).",
+      "The leaked items were names and office phone numbers.",
+      "Those affected were mainly disclosure officers at listed companies, according to reports.",
+      "A person familiar with the matter said no files were taken; traces showed the malware was used to view registered users' names and phone numbers (according to Yonhap).",
+      "KRX said no actual damage to trading or disclosure work had been found so far.",
+      "KRX said the listing disclosure system is separated from the trade matching system, so the hack cannot lead to market disruption such as price manipulation (according to Newsis)."
+    ],
+    "cause": [
+      "KRX said the cause was malware planted on the listing disclosure system. How the malware got in and which weakness was used have not been disclosed. The attacker's identity and motive are also unknown. The exact cause is being examined through the authorities' inspection and KRX's own investigation."
+    ],
+    "response": [
+      "KRX blocked the access path right after detecting the abnormal activity. It preserved the related logs and checked and fixed weaknesses in the system. It stepped up 24-hour monitoring through its intrusion detection and prevention system and is watching for further damage.",
+      "KRX is notifying the people affected individually by email and other means. It warned them about follow-on harm such as identity misuse, voice phishing and pharming. It advised them not to respond to calls, texts or emails from unknown sources and to change their passwords. A KRX official apologized and said the exchange would review its entire security setup.",
+      "The Financial Services Commission (FSC), the Financial Supervisory Service (FSS) and the FSI are inspecting KRX together. If the inspection finds rule violations, it could lead to a formal examination or fines, according to Newsis."
+    ],
+    "sources": [
+      {
+        "outlet": "Yonhap News",
+        "date": "2026-11-30",
+        "url": "https://www.yna.co.kr/view/AKR20261130045652008"
+      },
+      {
+        "outlet": "Yonhap News",
+        "date": "2026-11-30",
+        "url": "https://www.yna.co.kr/view/AKR20261130045653008"
+      },
+      {
+        "outlet": "Newsis",
+        "date": "2026-11-30",
+        "url": "https://www.newsis.com/view/NISX20261130_0003888479"
+      },
+      {
+        "outlet": "Hankook Ilbo",
+        "date": "2026-11-30",
+        "url": "https://www.hankookilbo.com/news/article/A2026113009380001563"
+      }
+    ]
   }
 }
