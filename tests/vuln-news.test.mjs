@@ -152,6 +152,11 @@ test('our title: product, flaw words, CVE and status, never the headline', () =>
   assert.deepEqual([...two.values()], ['크롬 제로데이(CVE-2026-125350) 악용 중, 업데이트 방법 (2026년 11월)', '크롬 제로데이(CVE-2026-125350) 악용 중, 업데이트 방법 (2026년 6월)']);
 });
 
+test('two rows with the same title on the same day still differ', () => {
+  const same = uniqueTitles([{ ...chrome, slug: 'new' }, { ...chrome, slug: 'old' }], 'en', howto, howtoEn);
+  assert.deepEqual([...same.values()], ['Chrome zero-day (CVE-2026-125350) exploited: how to update (November 12, 2026) #2', 'Chrome zero-day (CVE-2026-125350) exploited: how to update (November 12, 2026)']);
+});
+
 test('a product we have no steps for is named from the headline, in English where known', () => {
   assert.equal(nameFromTitle('시스코 브로드웍스 취약점, 패치 공개 약 석 달 만에 실제 공격에 악용'), '시스코 브로드웍스');
   assert.equal(nameFromTitle('[긴급] 레디스서 원격코드실행 취약점 5건 발견'), '레디스');

@@ -93,7 +93,8 @@ export function titleFor(v, lang, howtoKo, howtoEn) {
 
 /**
  * Titles for a set of rows, each one different: a title shared by several rows gets the month, or the day when the
- * month is shared too ("윈도우 제로데이 악용 중, 업데이트 방법 (2026년 8월)"). Returns a Map from slug to title.
+ * month is shared too ("윈도우 제로데이 악용 중, 업데이트 방법 (2026년 8월)"), and a number when even the day is shared (the
+ * oldest row, last in the list, keeps the plain one). Returns a Map from slug to title.
  */
 export function uniqueTitles(rows, lang, howtoKo, howtoEn) {
   const when = (d, day) => { const [y, m, dd] = d.split('-').map(Number); return lang === 'en' ? (day ? dayEn(d) : `${MONTHS[m - 1]} ${y}`) : (day ? `${y}년 ${m}월 ${dd}일` : `${y}년 ${m}월`); };
@@ -102,7 +103,14 @@ export function uniqueTitles(rows, lang, howtoKo, howtoEn) {
   const c1 = count(base);
   const month = base.map((t, i) => (c1.get(t) > 1 ? `${t} (${when(rows[i].date, false)})` : t));
   const c2 = count(month);
-  return new Map(rows.map((v, i) => [v.slug, c2.get(month[i]) > 1 ? `${base[i]} (${when(v.date, true)})` : month[i]]));
+  const dated = rows.map((v, i) => (c2.get(month[i]) > 1 ? `${base[i]} (${when(v.date, true)})` : month[i]));
+  const seen = new Map();
+  for (let i = dated.length - 1; i >= 0; i--) {
+    const n = (seen.get(dated[i]) ?? 0) + 1;
+    seen.set(dated[i], n);
+    if (n > 1) dated[i] = `${dated[i]} #${n}`;
+  }
+  return new Map(rows.map((v, i) => [v.slug, dated[i]]));
 }
 
 // Korean particles after a word: 을/를, 이라면/라면 (a closing parenthesis is skipped: "취약점(CVE-…)을")
