@@ -58,7 +58,8 @@
     "status": "조치 권고",
     "fixed": [],
     "auto": true,
-    "slug": "2026-11-28-java-vulnerability"
+    "slug": "2026-11-28-java-vulnerability",
+    "hidden": true
   },
   {
     "date": "2026-11-26",
@@ -77,7 +78,8 @@
     "status": "패치 나옴",
     "fixed": [],
     "auto": true,
-    "slug": "2026-11-26-vulnerability-2"
+    "slug": "2026-11-26-vulnerability-2",
+    "hidden": true
   },
   {
     "date": "2026-11-26",
@@ -92,7 +94,8 @@
     "fixed": [],
     "auto": true,
     "name": "이파피루스",
-    "slug": "2026-11-26-vulnerability"
+    "slug": "2026-11-26-vulnerability",
+    "hidden": true
   },
   {
     "date": "2026-11-25",
@@ -126,7 +129,8 @@
     "auto": true,
     "name": "시스코",
     "nameEn": "Cisco",
-    "slug": "2026-11-25-cisco-vulnerability"
+    "slug": "2026-11-25-cisco-vulnerability",
+    "hidden": true
   },
   {
     "date": "2026-11-25",
