@@ -1,6 +1,78 @@
 [
   {
     "date": "2026-11-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "금융투자협회도 해킹 공격 받아…16명 개인정보 유출",
+    "source": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tTXBYWUh6R0FzZEc0NHdSbUdUVUFyOW1Wc1NsNW1ObG9ic3QyNmlQZUZVNS1IT1BQOHpWZWo2QUVWcHRjZUVHLUUtZG85Z0w5V2RIMHB3b1UtWlJGT3NWOUJ0amZWY2RmS3hQeWtCcU5WZ0k?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-11-30-9b5afcf0.jpg",
+    "credit": {
+      "name": "Rafael Minguet Delgado",
+      "url": "https://www.pexels.com/photo/digital-stock-market-charts-on-multiple-screens-38412413/",
+      "id": 38412413
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "거래소에 이어 금투협도 해킹…16명 개인정보 유출 확인",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84LXViaHA0LV80djl2OWZucVBkYjN4Z3hPeHFWbFFDb0xDaENyaE5qSnRGWi1FYXZsd1A1MmluMlpOZ3d1eVNuZkpHcnE0QQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "쿠팡 대규모 유출사태 1년 지났지만…공공·민간 구분없이 개인정보 ‘줄줄’",
+    "source": "에너지경제신문",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yUTVkN1dKSWFDY0JBeGhXODJqcjQ1eDNkaXFBdFZxR0RUTHdBRE1paUVDMnZkSjg3ZklLV1FubUFqV2R0Zkd0Wl9DNGFoemVmQWVfazVzeXNRQk0?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-11-30-8ece3a39.jpg",
+    "credit": {
+      "name": "János Csatlós",
+      "url": "https://www.pexels.com/photo/elegant-facade-of-the-royal-palace-of-brussels-36376007/",
+      "id": 36376007
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "잇따르는 대학 해킹 공격…계명대도 서버 해킹에 개인정보 유출",
+    "source": "노컷뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96RzZFazdTUjFiUjlLa2F2eGhxSjdGMllTMnhsZkRMWm1nQWt2ZTA5ZFQyNm82elIyVlJEUTZlVWFFX3NBWHREYmxxclVoWER6U3c?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-30",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "[단독]해킹부대서도 기술 유출… 사이버 공격 무기, 이스라엘 업체에 넘어가",
+    "source": "부산파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jcl93UnpsYVVqRGhiOXgyTkZzMm45TDQ2S2NfcUpxWnQ1THZ4OXR3bXZFR1NjWi1rZm9mbTRzX19kQ3B2Zjg5ODlURzNKOUFiYzByU0tVc0NQQXNs?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-11-28",
+    "region": "국내",
+    "type": "해킹",
+    "title": "북한은 어떻게 가상자산 해킹 강국이 됐나 [e가상자산]",
+    "source": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EX2tKMk9waGFUam1ScWpBSzFGNktESzVrcjJCdDZaanpLdWxkb2l0Y2hkNVF2d1Q0Unk1OFRGRGpPLUxRVTVaU0Z4M2RKblI3WlpEWg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-11-28-142ebe1b.jpg",
+    "credit": {
+      "name": "Pixabay",
+      "url": "https://www.pexels.com/photo/close-up-of-text-on-black-background-256502/",
+      "id": 256502
+    }
+  },
+  {
+    "date": "2026-11-30",
     "region": "해외",
     "type": "개인정보 유출",
     "title": "미국 SAT 운영기관 해킹…AI 활용 공격에 개인정보 유출",

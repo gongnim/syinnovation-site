@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "KISA, '솔라윈즈 서브유' 보안 취약점 11건 업데이트 권고",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44NDJOVWphUVV0MTNvV0Zya0VYZ0FySk5Ld2NKYUNXQzdaRHY1c2hiZDNiTU1Cb2xxNkRCenNFVllWc1lIYWFMc2piemJHZThGQWtlREh3?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-11-30-kisa-vulnerability"
+  },
+  {
     "date": "2026-11-28",
     "title": "다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치",
     "source": "데일리시큐",
