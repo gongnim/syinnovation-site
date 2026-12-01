@@ -5,15 +5,23 @@
     "source": "디일렉",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CRnBKejlKaWhuU29YeXNnUG1iSHZLZll2VUtNTjlnMzNhclVqUFhQc0ZuTEJJYnhwLUxsVnhPdlpYaWphS1E0czNFSVBNNEgzdWtSdzUwUmFzY0RhVExVck0zQTJJUQ?oc=5",
     "sources": [],
-    "products": [
-      "router"
+    "products": [],
+    "cves": [
+      "CVE-2026-103406"
     ],
-    "cves": [],
-    "severity": "",
+    "severity": "CVSS 9.8",
     "status": "악용 중",
-    "fixed": [],
+    "fixed": [
+      "7.0.5",
+      "7.1.7",
+      "7.2.3"
+    ],
     "auto": true,
-    "slug": "2026-12-01-router-vulnerability"
+    "slug": "2026-12-01-router-vulnerability",
+    "name": "주니퍼 세션 스마트 라우터",
+    "nameEn": "Juniper Session Smart Router",
+    "youtube": "Qlos1-mFhj4",
+    "youtubeDate": "2026-12-02"
   },
   {
     "date": "2026-11-30",
