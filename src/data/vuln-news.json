@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "HPE 주니퍼 라우터 취약점, 실제 공격에 악용",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CRnBKejlKaWhuU29YeXNnUG1iSHZLZll2VUtNTjlnMzNhclVqUFhQc0ZuTEJJYnhwLUxsVnhPdlpYaWphS1E0czNFSVBNNEgzdWtSdzUwUmFzY0RhVExVck0zQTJJUQ?oc=5",
+    "sources": [],
+    "products": [
+      "router"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-01-router-vulnerability"
+  },
+  {
     "date": "2026-11-30",
     "title": "KISA, '솔라윈즈 서브유' 보안 취약점 11건 업데이트 권고",
     "source": "지디넷코리아",
