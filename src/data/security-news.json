@@ -85,7 +85,8 @@
       "name": "Pixabay",
       "url": "https://www.pexels.com/photo/close-up-of-text-on-black-background-256502/",
       "id": 256502
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-11-30",
