@@ -167,7 +167,8 @@
     "fixed": [],
     "auto": true,
     "name": "한전 해킹 뒤",
-    "slug": "2026-11-25-vulnerability"
+    "slug": "2026-11-25-vulnerability",
+    "hidden": true
   },
   {
     "date": "2026-11-24",
