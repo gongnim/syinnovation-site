@@ -3,16 +3,22 @@
     "date": "2026-12-01",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "NH투자증권도 사이버 공격 받아…5042명 고객 정보 유출",
+    "title": "NH투자증권, 외부 해킹으로 임직원·협력사 직원 5042명과 고객 60명 정보 유출",
     "source": "더나은미래",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaDNMb1VvMEZGVUlzZFRjeVFPaTFaa1MyQnJqcWU1TlM4NWhDcDlUQ0xKVHVMQXEyUVAxOXdJYS1GNkNUWjBaOEh3dXZZVUlSY1E?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-01-a5c53d59.jpg",
+    "url": "https://futurechosun.com/archives/168293",
+    "image": "/images/security/auto/2026-12-01-nh-securities-2026-12.jpg",
     "credit": {
-      "name": "StockRadars Co.,",
-      "url": "https://www.pexels.com/photo/stock-market-trading-app-displaying-financial-data-28682358/",
-      "id": 28682358
-    }
+      "name": "AlphaTradeZone",
+      "url": "https://www.pexels.com/photo/man-in-white-shirt-wearing-in-front-of-the-computer-and-holding-a-digital-tablet-5831269/",
+      "id": 5831269
+    },
+    "slug": "nh-securities-2026-12",
+    "org": "NH투자증권",
+    "aka": [
+      "NH Investment & Securities",
+      "NH증권"
+    ],
+    "summary": "NH투자증권이 외부의 비정상적인 접근을 받아 임직원·협력사 직원 5042명과 고객 60명의 정보가 유출됐습니다(회사 발표 기준)."
   },
   {
     "date": "2026-12-01",
@@ -27,16 +33,30 @@
       "name": "StockRadars Co.,",
       "url": "https://www.pexels.com/photo/smartphone-displaying-stock-market-data-28682351/",
       "id": 28682351
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-01",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "보람상조리더스, 개인정보 유출 사고 발생…과징금 제재 반년 만",
-    "source": "상조매거진",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4wRzVINDFtUHV5S0tGbXc2NTRRZk1rekdOb3RKcm9XSTRUdDkwYTFPcTg2LW11UmltUkVtbHp1TUxncHFf?oc=5",
-    "auto": true
+    "title": "보람상조리더스, 업무시스템 해킹으로 사원 계좌정보 등 유출",
+    "source": "데일리시큐",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209884",
+    "slug": "boram-2026-12",
+    "org": "보람상조리더스",
+    "aka": [
+      "보람상조",
+      "보람그룹",
+      "Boram Sangjo Leaders"
+    ],
+    "summary": "보람상조리더스의 업무시스템이 외부 해킹을 당해 사원번호, 이름, 휴대전화 번호, 계좌번호 등 사원 개인정보가 유출됐습니다(회사 통지문 기준).",
+    "image": "/images/security/auto/2026-12-01-boram-2026-12.jpg",
+    "credit": {
+      "name": "Aimbere Elorza",
+      "url": "https://www.pexels.com/photo/office-after-hours-in-black-and-white-23355036/",
+      "id": 23355036
+    }
   },
   {
     "date": "2026-12-01",
@@ -62,10 +82,22 @@
     "date": "2026-12-01",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "한화생명, 해킹 공격에 288명 개인정보 유출",
-    "source": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BaEZIOW9ZcU9OeERERC1uS1JyMUlldnp1NDlBek5haDRCTDU4dFQzLUV6YWt6SERHZEwzSmdEZXpPdGdUb2hTejFoN2NhS2t2dlY3SXFfSi1JSGNUaklKVjRHWFowdnl0YVI3cUUwNmHSAXRBVV95cUxPSmh3VThhdWU2SVVRU3JvNXlsYWxzbzlQVnV5djExRUZNSndISS1CQ1RrbUxHRTdPVVRpRVIwS0hpU3hHc24zUkJwVGpZV01ZM2t2SURVNmc4a0pNMkxwVnlNM2pxWk92M25uUFREODhzWjE3bg?oc=5",
-    "auto": true
+    "title": "한화생명, 다이렉트 홈페이지 해킹으로 고객·설계사 288명 개인정보 유출",
+    "source": "아이뉴스24",
+    "url": "https://m.inews24.com/v/2032620",
+    "slug": "hanwhalife-2026-12",
+    "org": "한화생명",
+    "aka": [
+      "Hanwha Life",
+      "한화생명 다이렉트"
+    ],
+    "summary": "한화생명의 다이렉트 홈페이지가 외부 해킹 공격을 받아 고객 169명과 보험설계사 119명, 모두 288명의 개인정보가 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-01-hanwhalife-2026-12.jpg",
+    "credit": {
+      "name": "Artem Podrez",
+      "url": "https://www.pexels.com/photo/photo-of-a-person-typing-on-a-laptop-6279113/",
+      "id": 6279113
+    }
   },
   {
     "date": "2026-12-01",
@@ -80,22 +112,31 @@
       "name": "AlphaTradeZone",
       "url": "https://www.pexels.com/photo/graphs-and-charts-on-the-monitors-5833747/",
       "id": 5833747
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-01",
     "region": "해외",
     "type": "해킹",
-    "title": "캐나다도 정부기관 해킹 비상…\"AI 활용 사이버공격 탐지\"",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aRkhmUU1majFEbldNakdKbUdUMGVoNGZEVW5obGtmTDROUjFoaTZDb3pDYXZzUmpVM21kSXc5U185VDBOUGQ3UllXTjdvSV9vbmtLWDg1NGItbUnSAWBBVV95cUxPZlBlejFnU1lHLVJDUjNLanBfR2FZMkxRa1lxaUNBc3RHbzBDMjk2MDJJUkthU0lVUE1ET2VkNjdBTlRjeVZ5aVJhbG5TQ18zbFY4S1UtOERWNXhjUTlLRXY?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-01-8505fb04.jpg",
+    "title": "캐나다 정부망에 AI 활용 추정 침입…수출허가 시스템 뚫려",
+    "source": "뉴스1",
+    "url": "https://www.news1.kr/world/usa-canada/6372097",
+    "image": "/images/security/auto/2026-12-01-canada-gov-2026-12.jpg",
     "credit": {
-      "name": "Ramaz Bluashvili",
-      "url": "https://www.pexels.com/photo/iconic-us-capitol-building-in-washington-dc-32386662/",
-      "id": 32386662
-    }
+      "name": "Alex Ohan",
+      "url": "https://www.pexels.com/photo/scenic-view-of-ottawa-s-parliament-and-riverside-39011648/",
+      "id": 39011648
+    },
+    "slug": "canada-gov-2026-12",
+    "org": "캐나다 정부",
+    "aka": [
+      "Government of Canada",
+      "캐나다 외무부",
+      "Global Affairs Canada",
+      "NEXCOL"
+    ],
+    "summary": "캐나다 정부가 몇 주 동안 AI 도구를 쓴 것으로 보이는 공격자의 무단 접근을 탐지했고, 외무부의 수출허가 시스템 NEXCOL에서 약 4,600명·기관과 문서 약 12만 5천 건이 영향을 받았습니다(캐나다 정부·외무장관 발표 기준)."
   },
   {
     "date": "2026-11-29",
@@ -110,7 +151,8 @@
       "name": "Drishan Dey",
       "url": "https://www.pexels.com/photo/colorful-code-snippet-on-computer-screen-38440159/",
       "id": 38440159
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-11-30",

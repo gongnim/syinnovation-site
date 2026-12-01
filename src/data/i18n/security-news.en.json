@@ -433,5 +433,25 @@
     "title": "Malware on Korea Exchange's listing disclosure system leaks data of 138 people, mostly disclosure officers",
     "summary": "Malware was planted on the Korea Exchange's listing disclosure system, and the names and office phone numbers of 138 people registered on it, including disclosure officers, were leaked (according to the Korea Exchange's notice).",
     "org": "Korea Exchange (KRX)"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209884": {
+    "title": "Boram Sangjo Leaders: business system hacked, staff bank account details leaked",
+    "summary": "Hackers broke into a business system at Boram Sangjo Leaders and leaked staff personal information, including employee numbers, names, mobile phone numbers and bank account numbers (according to the company's notice).",
+    "org": "Boram Sangjo Leaders"
+  },
+  "https://www.news1.kr/world/usa-canada/6372097": {
+    "title": "Suspected AI-assisted intrusion on Canadian government networks breaches export permit system",
+    "summary": "The Government of Canada detected weeks of unauthorized activity by attackers apparently using AI tools, and Global Affairs Canada's NEXCOL export permit system was breached, affecting about 4,600 people and organizations and some 125,000 documents (according to the Government of Canada and the foreign minister).",
+    "org": "Government of Canada"
+  },
+  "https://m.inews24.com/v/2032620": {
+    "title": "Hanwha Life direct-sales website hack exposes data on 288 customers and agents",
+    "summary": "Hanwha Life's direct-sales website was hacked from outside, and personal data on 288 people, 169 customers and 119 insurance agents, was leaked (according to the company).",
+    "org": "Hanwha Life"
+  },
+  "https://futurechosun.com/archives/168293": {
+    "title": "NH Investment & Securities hack exposes data on 5,042 employees and partner staff and 60 customers",
+    "summary": "NH Investment & Securities was hit by abnormal outside access, and data on 5,042 employees and partner-company staff and 60 customers was leaked (according to the company).",
+    "org": "NH Investment & Securities"
   }
 }

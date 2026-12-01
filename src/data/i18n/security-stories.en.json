@@ -3835,5 +3835,251 @@
         "url": "https://www.hankookilbo.com/news/article/A2026113009380001563"
       }
     ]
+  },
+  "boram-2026-12": {
+    "overview": [
+      "The business system of Boram Sangjo Leaders, a funeral services company, was hit by an outside hacking attack. The attack leaked personal information of its staff (according to the company's notice). The company issued a breach notice at the end of November and posted it on its website.",
+      "The leaked information includes bank account numbers. The company has not said how many people were affected. The attack path and the scope of the compromised system have not been disclosed either (according to Dailysecu).",
+      "Boram Sangjo affiliates were also sanctioned by the Personal Information Protection Commission in May 2026. That sanction concerned a 2024 hack of an affiliate's customer consultation database and is separate from this incident (according to NBN TV)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-05-13",
+        "event": "The Personal Information Protection Commission fined seven Boram Sangjo businesses over a 2024 customer data leak. Boram Sangjo Leaders was one of them."
+      },
+      {
+        "date": "2026-11-26",
+        "event": "In the early morning, the company's business system was hit by an outside hacking attack (according to the company's notice)."
+      },
+      {
+        "date": "2026-11-29",
+        "event": "The company sent a breach notice to the people affected (according to Dailysecu)."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "The media reported the incident."
+      }
+    ],
+    "impact": [
+      "Employee numbers and staff names were leaked (according to the company's notice).",
+      "Dates of birth and mobile phone numbers were leaked.",
+      "Paying bank, account holder name and account number were leaked.",
+      "The company said the leaked items may differ from person to person.",
+      "The number of people affected has not been disclosed."
+    ],
+    "cause": [
+      "The company said the cause was an outside hacking attack on its business system. The specific attack path has not been disclosed.",
+      "How long the attacker had access to internal systems has not been disclosed either (according to Dailysecu). The relevant authorities are investigating."
+    ],
+    "response": [
+      "The company said it reported the incident to the relevant government agencies and is cooperating with the investigation. It said it blocked the intrusion path and outside access and took steps to prevent further leaks.",
+      "The company warned those affected to watch out for impersonation calls and text messages that use their phone and account numbers. It asked them not to open links from unknown sources or give out verification codes or financial information.",
+      "The company said people can check whether they were affected through individual notices or its lookup service. It said it would strengthen security to prevent a repeat."
+    ],
+    "sources": [
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209884"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-01",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028268"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-05-14",
+        "url": "https://www.news1.kr/amp/politics/pm-bai-comm/6166643"
+      }
+    ]
+  },
+  "canada-gov-2026-12": {
+    "overview": [
+      "The Government of Canada said it detected unauthorized activity on its networks over the past several weeks. It said the attackers appear to have used AI-enabled tools (according to the statement from the Office of the Chief Information Officer).",
+      "The confirmed breach is in NEXCOL, the export controls online system run by Global Affairs Canada. The system handles import and export permits for controlled goods such as firearms and military goods. About 4,600 individuals and organizations and some 125,000 documents were affected (according to Foreign Affairs Minister Anita Anand).",
+      "The government has not said what information was taken. The attackers and the AI tools used have not been named. The investigation is ongoing (according to The Register)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "event": "Global Affairs Canada discovered a security incident in NEXCOL (according to Minister Anand). The system was taken offline temporarily for protective measures."
+      },
+      {
+        "date": "2026-11-28",
+        "event": "NEXCOL services were restored."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "The Office of the Chief Information Officer issued a statement on unauthorized activity that appears to involve AI-enabled tools. It said some public-facing web pages and services may be taken offline while patches are applied."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "Minister Anand said about 4,600 individuals and organizations and some 125,000 documents were affected (according to The Canadian Press)."
+      }
+    ],
+    "impact": [
+      "About 4,600 individuals and organizations were affected in NEXCOL (according to the foreign minister).",
+      "Some 125,000 documents were affected (according to the foreign minister).",
+      "NEXCOL was offline after the Nov 25 discovery and was restored on Nov 28.",
+      "A Department of National Defence recruitment website was also taken down temporarily (according to The Canadian Press).",
+      "Whether Canadians' personal information was involved has not been confirmed (according to The Canadian Press)."
+    ],
+    "cause": [
+      "The government said malicious actors appear to have used AI-enabled tools. The specific intrusion path and the vulnerabilities exploited have not been disclosed (according to the government statement).",
+      "The Canadian Centre for Cyber Security says attackers increasingly use automated AI tools to chain attack steps and repeat them across many targets. This lets known vulnerabilities be exploited faster and leaves defenders less time to respond (according to the government statement)."
+    ],
+    "response": [
+      "The Office of the Chief Information Officer said some public-facing web pages and services may be taken offline as a precaution while security patches are applied. It said the responsible department will notify affected individuals and organizations as quickly as possible if their information is found to be compromised.",
+      "Global Affairs Canada said it contacted affected individuals and organizations directly. It is working with the Canadian Centre for Cyber Security (according to The Canadian Press).",
+      "Prime Minister Mark Carney said AI-driven cyberattacks are likely to increase. Minister Anand said she would raise a joint response at the NATO foreign ministers' meeting (according to The Canadian Press)."
+    ],
+    "sources": [
+      {
+        "outlet": "News1",
+        "date": "2026-12-01",
+        "url": "https://www.news1.kr/world/usa-canada/6372097"
+      },
+      {
+        "outlet": "Treasury Board of Canada Secretariat (OCIO statement)",
+        "date": "2026-11-30",
+        "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+      },
+      {
+        "outlet": "The Canadian Press (via Lethbridge Herald)",
+        "date": "2026-12-01",
+        "url": "https://lethbridgeherald.com/news/national-news/2026/12/01/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/"
+      },
+      {
+        "outlet": "BetaKit",
+        "date": "2026-12-01",
+        "url": "https://betakit.com/ai-assisted-cyberattack-appears-to-have-breached-canadas-military-export-system-government-says/"
+      },
+      {
+        "outlet": "The Register",
+        "date": "2026-12-01",
+        "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+      }
+    ]
+  },
+  "hanwhalife-2026-12": {
+    "overview": [
+      "Hanwha Life's Direct website, its online channel for buying insurance, was hit by an outside hacking attack. The company detected an unauthorized access attempt on November 30 and confirmed a data leak the same day (according to Hankooki.com).",
+      "Those affected are 169 customers and 119 insurance agents, 288 people in total (according to the company). The leaked items are name, date of birth, address and gender. Whether any other items were leaked has not been reported.",
+      "The company said it is investigating the exact circumstances and whether there is further harm. It was reported as the second confirmed personal data leak from hacking in the insurance industry, after Mirae Asset Life in October (according to iNews24)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "event": "Around 11 a.m., the company detected an unauthorized outside access attempt on the Direct website (according to Hankooki.com)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Around 5 p.m., the company confirmed that information had been leaked."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "From 7 p.m., access to the Direct website was suspended."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "Hanwha Life disclosed the leak of personal data on 288 people. Website maintenance, first planned to end at noon, was extended to 7 p.m."
+      }
+    ],
+    "impact": [
+      "Personal data on 288 people in total was leaked (according to the company).",
+      "Those affected are 169 customers and 119 insurance agents.",
+      "The leaked items are name, date of birth, address and gender (according to iNews24 and Hankooki.com).",
+      "The Direct website service was down for close to a day.",
+      "Whether there is further harm has not yet been confirmed."
+    ],
+    "cause": [
+      "Only the fact that there was unauthorized outside access to the Direct website is known. The intrusion method and any vulnerability used have not been disclosed. The attacker and whether AI was used have not been reported either. The company is investigating the exact circumstances."
+    ],
+    "response": [
+      "Hanwha Life blocked the IP addresses used in the attack right after becoming aware of the incident. It took emergency steps to prevent further harm, including suspending the Direct website service. It reported the incident to the Korea Internet & Security Agency (KISA) and the financial authorities (according to Hankooki.com and iNews24).",
+      "The company said it will work with the relevant agencies on recovery, customer protection and preventing a recurrence."
+    ],
+    "sources": [
+      {
+        "outlet": "iNews24",
+        "date": "2026-12-01",
+        "url": "https://m.inews24.com/v/2032620"
+      },
+      {
+        "outlet": "Hankooki.com",
+        "date": "2026-12-01",
+        "url": "https://www.hankooki.com/news/articleView.html?idxno=349843"
+      },
+      {
+        "outlet": "Segye Ilbo",
+        "date": "2026-12-02",
+        "url": "https://segye.com/newsView/20261201519703"
+      }
+    ]
+  },
+  "nh-securities-2026-12": {
+    "overview": [
+      "NH Investment & Securities said on December 1 that information was leaked after abnormal access from outside. Those affected are 5,042 employees and partner-company staff and 60 customers (according to the company). Some outlets reported the two figures together as 5,102.",
+      "For employees and partner staff, internal work information such as names, employee numbers and department names was leaked. For customers, names and customer management numbers that the company assigns for internal use were leaked. The company said resident registration numbers, account numbers and contact details were not leaked.",
+      "The company said its core business systems were not breached. It said no financial loss or secondary harm has been confirmed so far (according to the company). The entry path and exact circumstances are under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-28",
+        "event": "The first abnormal access attempt from outside took place (according to Business Post and The Financial News)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "A second abnormal access attempt took place. The company detected the anomaly and blocked outside access (according to Business Post)."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "NH Investment & Securities disclosed that data on 5,042 employees and partner staff and 60 customers was leaked."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "A personal data leak at Hanwha Life was reported on the same day."
+      }
+    ],
+    "impact": [
+      "Data on 5,042 employees and partner-company staff was leaked (according to the company).",
+      "Data on 60 customers was leaked (according to the company).",
+      "For employees and partner staff, the leaked items include names, employee numbers and department names.",
+      "For customers, the leaked items are names and internal customer management numbers.",
+      "The company said resident registration numbers, account numbers and contact details were not leaked.",
+      "No financial loss or secondary harm has been confirmed so far (according to the company).",
+      "The company said some service inquiries may be briefly restricted while security measures are strengthened."
+    ],
+    "cause": [
+      "The company only said the cause was abnormal access from outside. Which system was breached and by what path has not been disclosed. The attacker has not been identified.",
+      "It has not been confirmed whether artificial intelligence (AI) was used in the attack (according to Safetimes). Other securities firms, the Korea Exchange and the Korea Financial Investment Association were also hacked around the same time, but no link to this incident has been reported."
+    ],
+    "response": [
+      "The company blocked outside access and began an emergency response right after detecting the anomaly. It reported the incident to the Financial Services Commission (FSC) and the Financial Supervisory Service (FSS) (according to The Financial News and Business Post).",
+      "The company is checking security across its externally connected systems. It said it is strengthening access control and the detection and blocking of anomalies. Affected customers will receive individual notices and protective measures."
+    ],
+    "sources": [
+      {
+        "outlet": "The Better Future",
+        "date": "2026-12-01",
+        "url": "https://futurechosun.com/archives/168293"
+      },
+      {
+        "outlet": "The Financial News",
+        "date": "2026-12-01",
+        "url": "https://www.fnnews.com/news/202612011401409701"
+      },
+      {
+        "outlet": "Business Post",
+        "date": "2026-12-01",
+        "url": "https://businesspost.co.kr/BP?command=article_view&num=453423"
+      },
+      {
+        "outlet": "Safetimes",
+        "date": "2026-12-01",
+        "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248112"
+      }
+    ]
   }
 }
