@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-01",
+    "region": "해외",
+    "type": "해킹",
+    "title": "중국·북한 해커들, AI 해킹 도구 ‘아르텍스’로 전 세계 공격…한국 금융기관도 표적",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mS0F2cDJCcmFlZW1rSERIQnVwbXpTMkJIb3h3Z0hTR0lmYjRET3hmQ3FWdXBSZEhQb0g2QlJoR0N1WUc4M0tfQmJpU1VkNUVnZnlNVXUtbElZSXNuQlJBcHpyMGVkZ0VFbFFzLQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-01-00d8dc5c.jpg",
+    "credit": {
+      "name": "Nemuel Sereti",
+      "url": "https://www.pexels.com/photo/programming-code-on-screen-6424584/",
+      "id": 6424584
+    }
+  },
+  {
     "date": "2026-12-02",
     "region": "국내",
     "type": "개인정보 유출",
