@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-03",
+    "region": "국내",
+    "type": "해킹",
+    "title": "대전 대학가 잇단 해킹 피해…AI 악용 공격에 ‘개인정보 대란’",
+    "source": "충청투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nb195b1d4Y2NETk8xSEsxQ2M2Zk5ES05PWGVXY01BMGpGWm40MmFNaGNodEdOYTZWbU5zRWxqZTBzaEZyNnREWUc1VjVyTzhfVE5Ja3R4al8zTEFVX2owRm9sZTFrUW9OYy12cG1n?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-03",
+    "region": "국내",
+    "type": "해킹",
+    "title": "李대통령 \"해킹 공격에 철통같은 사이버 보안장성 구축할 때\"",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzLVlSUmU1M3lHd0h1Szg4aWlnU0lkczNUaHFGb2Z4VWV2aFJiTnhzaGVfZVl4LTlXaWxYNUd1NEFwWHhBTmJka1RYSVptaDBaWW1KVHI2N0ZrNy1ISzV3YtIBYEFVX3lxTFAzLVlSUmU1M3lHd0h1Szg4aWlnU0lkczNUaHFGb2Z4VWV2aFJiTnhzaGVfZVl4LTlXaWxYNUd1NEFwWHhBTmJka1RYSVptaDBaWW1KVHI2N0ZrNy1ISzV3Yg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-03-98ca1e13.jpg",
+    "credit": {
+      "name": "Markus Spiske",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-computer-monitor-9858906/",
+      "id": 9858906
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "region": "국내",
+    "type": "해킹",
+    "title": "李대통령 \"AI 악용 해킹, 국가안보까지 위협…'사이버 보안 차르' 속도 내야\"",
+    "source": "뉴스웍스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tRlJjbE1xemh5TnhKNlBRUExYY1BMLW9CbEdGWUtfdFJlRVZaWDBMNXFzbTFDcWRvUVZoWE9WSGFrYk8wWUpmR2ZSRDdpTWQxTm9EbFRkSVhMZmRzT1BqNE9Hdy1ET05hYTJZUTB6WdIBc0FVX3lxTE9SaVdPN0ZMVEI3UkhpcmZ2TlM5OF9MdFNWaWctR0hETVNIaEVCYnJhaUxwWktPOEYzSW4xVzljLXdBcmN5UUNxem9ZWE9TTnhkYWVqV1lreTF4RUlEX2kxYVBhNWFvVlNKRThDSVU1UXp6Y0E?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-03-e3e90767.jpg",
+    "credit": {
+      "name": "Nemuel Sereti",
+      "url": "https://www.pexels.com/photo/blurry-photo-of-lines-of-code-on-screen-6424591/",
+      "id": 6424591
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "일본 사이버 공격 급증, 1인당 유출 피해 미국 추월",
+    "source": "캐어유 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GbmQ3TUVDVm1tNDhNbl9MMWw2Ynp6Sk1LaGJnYUhtLUlfc0VPTXBtQ0phSXBOYm8xZ29rb0xFWHJDRGdjUHZSSnVsa1Q5YnZrRnpUNnMxSkxQcDlhT0dFYW9mWV9vVkN2S2pDSUlB?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-01",
     "region": "해외",
     "type": "해킹",

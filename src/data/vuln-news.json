@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "오픈SSL 취약점 11건 공개, 최신 버전 업데이트 서둘러야",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xNlE1cTgxVUpUZzdJSG5YMkRxVnAxeEFhenl2RmxGcEdhM2NVamI2dE40cUJsUk96WUxXekV1d09RYkJma28xUjE3cW5FTEltMTBsT2J3?oc=5",
+    "sources": [],
+    "products": [
+      "openssl"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "notice": {
+      "title": "OpenSSL 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+      "date": "2026-12-02"
+    },
+    "auto": true,
+    "slug": "2026-12-03-openssl-vulnerability"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "HPE 네트워크 관리 장비에 고정 자격증명…CVSS 10점 취약점 2건 패치",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZFNRVmpsb2RVdFpnUHlnUXh5TFh2Mkpnb0YxeWxEUkthaW1fRTU5ZVdxYUszazZFRW1RY2E3T0xHR2stUVBOcldBUk5ObVFxaWlka3lNWFJ0ZnhOWFp5a01ZTEdISDRiNEZpRQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "notice": {
+      "title": "HPE 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
+      "date": "2026-12-02"
+    },
+    "auto": true,
+    "name": "HPE 네트워크 관리",
+    "nameEn": "HPE",
+    "slug": "2026-12-03-hpe-vulnerability"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "KISA, AI 에이전트 활용 모의 침투 훈련서 취약점 발견 2.1배 늘어",
+    "source": "테크월드",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjc19ySE9tQnZ3MzREbjk3VlNTM0VJVnhFZHhWdko5SkpzaW1vbVRzeEQ2S3BLQUdSQ1BVTnRxcTFaQ2N0VmI3QUFXQ1Q5cjlyRnRMQmdLSUVNZXkzN2xZeXpaU0ZpTzB1?oc=5",
+    "sources": [
+      {
+        "source": "이코노미사이언스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnRWxmSTAtbk1tTWlqdmVTUEpkUEE3bVppaGxnVWNDbWZOZklfWEdaZDEwTUhUREV4dmFRa0RZbXNpZjYwU2NEWUJ6M1NpMVZERWp3VlVVcEJOOUM4ZUw2a0ZLUUZDSm1WLXYzdjlVOA?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-03-kisa-vulnerability"
+  },
+  {
     "date": "2026-12-02",
     "title": "[취약점 쇼크②] ‘사후 패치’만으론 역부족…보안 전략 재편 시급",
     "source": "아이티데일리",
@@ -23,6 +86,10 @@
       {
         "source": "유스연합",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2R0o2b3g5WlJxWU9MY0dKbVl5Wm1kQVVUODJ0WlRwVkYyUEQ5Vzh6Z2xyN0h4dlE1UUVMM2tUWW9VZnVRUW5pblJPMjBDVm5ZRC13?oc=5"
+      },
+      {
+        "source": "개미신문",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VMXBMRC1qRjZtWFpuNVhmU29sNHZ4d3NYMWRjOTZpR29WTU9vWkRNVDlWMmZRVll0SzBQZmUwU1FaN0E1Y1hwN3hRWQ?oc=5"
       }
     ],
     "products": [
