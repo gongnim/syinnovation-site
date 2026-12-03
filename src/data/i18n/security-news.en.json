@@ -453,5 +453,25 @@
     "title": "NH Investment & Securities hack exposes data on 5,042 employees and partner staff and 60 customers",
     "summary": "NH Investment & Securities was hit by abnormal outside access, and data on 5,042 employees and partner-company staff and 60 customers was leaked (according to the company).",
     "org": "NH Investment & Securities"
+  },
+  "https://www.ddaily.co.kr/page/view/2026120209404313360": {
+    "title": "Dating app Amanda hacked, leaking member data including anonymous posts and location activity records",
+    "summary": "An outside attack that exploited a vulnerability in an admin function of dating app Amanda leaked members' contact details, encrypted passwords, anonymous board posts with author information and location-based activity records (according to operator LinkHub).",
+    "org": "Amanda"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147703": {
+    "title": "Hospital booking platform Goodoc: API authentication flaw leaks personal data of about 93,000 booking customers",
+    "summary": "Unauthorized access through an API authentication vulnerability in the reservation system of hospital booking platform Goodoc leaked the names, contact details, addresses and registration records of 93,332 customers who booked hospital visits through Goodoc (according to Boan News).",
+    "org": "Goodoc"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209911": {
+    "title": "OpsNow: attacker posing as an administrator steals customer data and cloud integration credentials",
+    "summary": "An outside attacker posing as an administrator accessed the systems of cloud management platform company OpsNow, and some customers' names, email addresses and company names leaked along with AWS, Azure and GCP integration credentials (according to the company's notice, as reported by Dailysecu).",
+    "org": "OpsNow"
+  },
+  "https://www.fnnews.com/news/202612021546134897": {
+    "title": "Samsung Fire: hack at call-centre vendor Metaem leaks 18 customers' mobile numbers",
+    "summary": "The call system of Metaem, the vendor that handles Samsung Fire's customer consultations, was hacked and the mobile phone numbers of 18 customers were leaked (according to the company, as reported by Financial News and Asia Economy).",
+    "org": "Samsung Fire & Marine Insurance"
   }
 }

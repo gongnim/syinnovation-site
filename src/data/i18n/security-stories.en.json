@@ -4081,5 +4081,246 @@
         "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248112"
       }
     ]
+  },
+  "amanda-2026-12": {
+    "overview": [
+      "An outside attacker gained unauthorized access to the dating app Amanda. The attacker exploited a security vulnerability in an admin function (according to operator LinkHub). Member account information, profiles and post information were leaked.",
+      "The leaked items include posts and comments from the private timeline and the anonymous board. Information that can identify the members who wrote them and location-based activity records were also included. Data of members who had left the service and of people awaiting sign-up review was also leaked.",
+      "Amanda has more than 7 million cumulative members (according to the company's own count as of August 2026). The actual number of people affected has not been disclosed. The company said the leaked items differ by member and that it will notify members individually once they are confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "event": "An outside attacker began accessing member data by exploiting an admin function vulnerability (according to LinkHub)."
+      },
+      {
+        "date": "2026-11-29",
+        "event": "The unauthorized access, which lasted five days, continued until this day."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "LinkHub confirmed the unauthorized access."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "LinkHub notified members of the leak and apologized (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-02",
+        "event": "Digital Daily first reported the incident, and other outlets followed."
+      }
+    ],
+    "impact": [
+      "The number of people affected has not been disclosed.",
+      "Mobile phone numbers, emails, dates of birth and encrypted passwords were leaked (according to LinkHub).",
+      "Login records, login authentication values and device identifiers were leaked.",
+      "Profile information such as gender, region, occupation and education, and profile photo addresses were leaked.",
+      "Posts and comments from the private timeline and the anonymous board, and information that can identify their authors, were leaked.",
+      "Location-based activity records were leaked.",
+      "Former members' emails, mobile phone numbers, nicknames and sign-up and withdrawal dates were leaked.",
+      "Mobile phone numbers, emails and dates of birth of people awaiting sign-up review were leaked.",
+      "Whether photo files, identity verification photos, matching history and contacts saved by members were leaked is under investigation.",
+      "The company said resident registration numbers and bank account and card numbers are not affected because it does not collect them."
+    ],
+    "cause": [
+      "The company said an outside attacker exploited a security vulnerability in an admin function. The details of the vulnerability and the attacker have not been disclosed. The police and the Korea Internet & Security Agency (KISA) are jointly investigating whether more data was leaked."
+    ],
+    "response": [
+      "LinkHub closed the attack path and fixed the vulnerability. It replaced the login authentication values of all members. It blocked outside access to the photo storage and changed all admin account and system passwords (according to Digital Daily).",
+      "The company reported the incident to KISA and asked the police to investigate. Its report to the Personal Information Protection Commission is in progress. For members it cannot reach and for former members, it is posting a notice for at least 30 days from December 1 (according to NBN TV).",
+      "The company advised members to change their password, and also the password of any other service where they use the same one. It also warned them to watch out for phishing texts and emails that claim to offer leak checks or compensation."
+    ],
+    "sources": [
+      {
+        "outlet": "Digital Daily",
+        "date": "2026-12-02",
+        "url": "https://www.ddaily.co.kr/page/view/2026120209404313360"
+      },
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209899"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-02",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028340"
+      }
+    ]
+  },
+  "goodoc-2026-12": {
+    "overview": [
+      "Unauthorized access occurred on the reservation management system of Goodoc, a hospital booking platform. The attacker reportedly used an API authentication vulnerability (according to Goodoc's notice). Personal information of some customers who booked or registered hospital visits through Goodoc was leaked.",
+      "The number of people affected is 93,332 (according to Boan News and NewsSpace). One outlet reported 53,552, so the figures differ (according to DailySecu). Goodoc is investigating the cause and whether more data was leaked.",
+      "Patients who registered on site at a hospital on a Goodoc tablet, without using the app, may also be included (according to Mega Economy). Whether on-site patients were actually affected, and how many, has not been confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "event": "Around 11:17 a.m., unauthorized access to the reservation management system occurred through an API authentication vulnerability (according to Goodoc's notice)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "At 11:20 a.m., Goodoc reported the leak to the Personal Information Protection Commission (according to NewsSpace)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Goodoc posted a notice about the leak on its website and apologized."
+      },
+      {
+        "date": "2026-12-02",
+        "event": "Boan News and other outlets reported the scale of the leak as 93,332 people."
+      }
+    ],
+    "impact": [
+      "93,332 people were affected (according to Boan News).",
+      "DailySecu reported the number of people affected as 53,552.",
+      "The leaked items are name, mobile phone number, address, gender, date of birth and hospital registration records (according to Goodoc's notice).",
+      "The name and mobile phone number of legal guardians were also leaked.",
+      "Resident registration numbers and passwords are not among the disclosed leaked items (according to NewsSpace and Mega Economy).",
+      "Whether the registration records include medical department or illness information has not been confirmed."
+    ],
+    "cause": [
+      "Goodoc said an API authentication vulnerability in its reservation management system was the path of the unauthorized access. When the vulnerability appeared and how long the access lasted have not been disclosed. The attacker has not been identified, and the investigation is ongoing."
+    ],
+    "response": [
+      "Goodoc said it blocked the abnormal access path and completed security measures such as configuring a web application firewall. It strengthened security monitoring and applied protective measures to the vulnerability and the affected accounts (according to Boan News).",
+      "Goodoc reported the incident to the Personal Information Protection Commission and other relevant agencies. It notified users whose data was confirmed leaked by text message (according to Mega Economy). It said it will announce any further findings separately."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-02",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147703"
+      },
+      {
+        "outlet": "NewsSpace",
+        "date": "2026-12-02",
+        "url": "https://www.newsspace.kr/news/article.html?no=17010"
+      },
+      {
+        "outlet": "Mega Economy",
+        "date": "2026-12-02",
+        "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065600293805891"
+      },
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209886"
+      }
+    ]
+  },
+  "opsnow-2026-12": {
+    "overview": [
+      "An outside attacker accessed the systems of OpsNow, which runs a cloud cost and operations management platform. The attacker reportedly posed as an administrator (according to the company's notice, as reported by Dailysecu).",
+      "Some customers' names, email addresses and company names leaked. Part of the Amazon Web Services (AWS), Microsoft Azure and Google Cloud (GCP) integration credentials that customers had connected to OpsNow also leaked (according to Dailysecu and Daily Environment).",
+      "The company said the intrusion was limited to some white-label partner sites (according to News S). The number of affected customers and the volume of leaked credentials have not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "event": "An outside attacker posing as an administrator accessed OpsNow's systems. The company noticed the activity the same day and began an investigation (according to the company's notice)."
+      },
+      {
+        "date": "2026-11-26",
+        "event": "OpsNow reported the incident to the Korea Internet & Security Agency (KISA)."
+      },
+      {
+        "date": "2026-11-27",
+        "event": "OpsNow posted an apology notice on its website (according to News S)."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "Press reports made the incident widely known."
+      }
+    ],
+    "impact": [
+      "Some customers' names, email addresses and company names leaked (according to the company's notice).",
+      "Part of the AWS, Azure and GCP integration credentials leaked.",
+      "Which integration data leaked, and whether API keys or access tokens were included, has not been disclosed (according to Dailysecu).",
+      "The number of affected customers and the scale of the leak have not been disclosed.",
+      "It is not known whether customers' cloud environments suffered further damage."
+    ],
+    "cause": [
+      "All that is known is that an outside attacker accessed the systems by posing as an administrator (according to the company's notice). The exact intrusion path and the attacker's identity have not been disclosed. How long the attacker had access, and whether the credentials were stored encrypted, have not been made public (according to Dailysecu and Daily Environment)."
+    ],
+    "response": [
+      "OpsNow blocked the IP address used in the attack. It cleaned up the compromised administrator accounts and permissions. It reported the incident to KISA on November 26 (according to the company's notice, as reported by Dailysecu).",
+      "The company set up a dedicated channel for damage relief. It asked customers to report impersonation contacts or anything unusual. Whether customers were told to reissue their cloud keys was not reported (according to News S)."
+    ],
+    "sources": [
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209911"
+      },
+      {
+        "outlet": "News S",
+        "date": "2026-12-01",
+        "url": "https://news-s.kr/articles/L2612011338357154"
+      },
+      {
+        "outlet": "Daily Environment",
+        "date": "2026-12-02",
+        "url": "https://www.dailyt.co.kr/newsView/dlt202612020021"
+      }
+    ]
+  },
+  "samsung-fire-2026-12": {
+    "overview": [
+      "Metaem, the vendor that handles Samsung Fire's customer consultations, had its consultation call system hacked. The mobile phone numbers of 18 Samsung Fire customers were leaked in the process (according to Financial News and Asia Economy).",
+      "Metaem first told Samsung Fire that none of its customers' data had leaked. Its own forensic investigation later found that some customer data had leaked, and it informed Samsung Fire again (according to Dailian and Asia Economy).",
+      "Samsung Fire said no customer data other than the mobile numbers has been found to have leaked so far. It is still checking for further damage."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-12",
+        "event": "Metaem became aware of a hacking attack on its consultation call system (according to Financial News)."
+      },
+      {
+        "date": "2026-11-13",
+        "event": "Metaem reported the incident to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission."
+      },
+      {
+        "date": "2026-12-02",
+        "event": "After receiving the results of Metaem's forensic investigation, Samsung Fire confirmed that 18 customers' mobile numbers had leaked and reported it to KISA (according to Asia Economy)."
+      }
+    ],
+    "impact": [
+      "The mobile phone numbers of 18 Samsung Fire customers were leaked (according to the company).",
+      "No other customer data has been found to have leaked so far.",
+      "No report said Samsung Fire's own systems were breached.",
+      "Whether there is further damage is still under investigation."
+    ],
+    "cause": [
+      "The consultation call system of the vendor Metaem was hacked (according to Financial News and Dailian). The attacker and the method of intrusion have not been disclosed.",
+      "Metaem handles customer consultations for several companies. Coinone and Mega MGC Coffee had earlier said customer data leaked in an intrusion into Metaem's servers on November 12 (according to each company). The Samsung Fire reports did not address any link to those incidents."
+    ],
+    "response": [
+      "Samsung Fire reported the leak to KISA on the day it confirmed it. It plans to notify the 18 affected customers individually (according to Financial News and Asia Economy).",
+      "The company said it will check carefully for further damage. It said it will tighten information-security oversight of its vendors to prevent a recurrence."
+    ],
+    "sources": [
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-02",
+        "url": "https://www.fnnews.com/news/202612021546134897"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-02",
+        "url": "https://view.asiae.co.kr/article/2026120215322215566"
+      },
+      {
+        "outlet": "Dailian",
+        "date": "2026-12-02",
+        "url": "https://www.dailian.co.kr/news/view/1722596/%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC-%EC%9C%84%ED%83%81%EC%97%85%EC%B2%B4-%ED%95%B4%ED%82%B9-%EA%B3%A0%EA%B0%9D-18%EB%AA%85-2026"
+      },
+      {
+        "outlet": "Hankook Ilbo",
+        "date": "2026-11-15",
+        "url": "https://www.hankookilbo.com/news/article/A2026111510320003231"
+      }
+    ]
   }
 }
