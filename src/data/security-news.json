@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-04",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "미국 배달앱 도어대시, AI 활용 해킹 당해 고객정보 유출",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xOVBMdDZ0Q3ZhOHdTMFR3X2ZISWVvbWloRU1OWDlPUDBGMHNOeWt2Yko0WmJ1anpVa283YzgzUHJpU3RoQmVSdEZ3WjVtYk85cHYtQmxn?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-02",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "전문가들은 수백만 명의 홍콩 주민들에게 영향을 미칠 수 있는 데이터 유출 위험에 대해 경고하고 있습니다.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHFzWnRIdkh5OW4yUGV0WUlDMlVNRmpwclp5aWVsTGFqMm1yRU14RDJJZ2JKUmpNWmQxWGdycV94dy1HalpfeGVwWTgxU2V3eGlxa01KXzhlY2pKWjZJMUhpdUhndGpkWWJlS3dBaWppRW5Bc2hxdE4yU2d2VXVmUXFSbXZZOGk1NmV1WGRPVHF6RE5NMk85SE5lTmJFM2EwOFkxRA?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-03",
     "region": "국내",
     "type": "해킹",
