@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "KISA, 리눅스 커널 취약점 6건 업데이트 권고",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tOWd2clRjOG9VVFpieEVTTVNyRFF4OTFaRFE5NjI5eHI3al9mb195QWNFWE9CMXRlM2lxZVlpbjdMXzAtY1BoZ2RyUEh5ek14OUtVSnVR?oc=5",
+    "sources": [],
+    "products": [
+      "linux"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "notice": {
+      "title": "Linux 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
+      "date": "2026-12-02"
+    },
+    "auto": true,
+    "slug": "2026-12-04-linux-vulnerability"
+  },
+  {
     "date": "2026-12-03",
     "title": "구글, 12월 안드로이드 업데이트에서 제로클릭 RCE 취약점 2건 패치",
     "source": "Cryptopolitan",
@@ -75,6 +96,10 @@
       {
         "source": "이코노미사이언스",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnRWxmSTAtbk1tTWlqdmVTUEpkUEE3bVppaGxnVWNDbWZOZklfWEdaZDEwTUhUREV4dmFRa0RZbXNpZjYwU2NEWUJ6M1NpMVZERWp3VlVVcEJOOUM4ZUw2a0ZLUUZDSm1WLXYzdjlVOA?oc=5"
+      },
+      {
+        "source": "데이터넷",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oMkJrNlRoNEVpbVowd3RsS0tUTncxZ1B2ZjZYR2piXzNiS3ZabHczYlhsdS1OS2xhU05tMTlXNDVJcHl3SmJUSjBSeWZoRDJWd3lRWExRamk1Q1VudGJoZ0cxVHlCaEIyN0c1aQ?oc=5"
       }
     ],
     "products": [],

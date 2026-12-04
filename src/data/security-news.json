@@ -1,6 +1,21 @@
 [
   {
     "date": "2026-12-04",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "산업은행에 해킹 공격… 퇴직연금 가입정보 유출",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVVUSDBESTFDVzlMa3lXR3lnN2FXMm5YNjhBNXpRWlpkM1ZoOGc5RDI1NHRscXhPRGJwbVM5b0I4YkdoLXZKZ0NLbWFpWnoxMlFLbEJSbHV3MGRXSkdZdUh4anJMc3VIWW5UcjFwNWJRaFNLd1pyRnItVVAycnF5ZtIBlAFBVV95cUxQNFh1YXVfUGttMUZhUGdlWkVVX3lEMnRmNVBGNEQ0UV80NHNjWE9HcGFUdWhwd2RBVDJCTTMzbklvYXZWRHBqQW5td1BHVy1zcjBrWk02cktPSEpncGRIbW9ucVlDMDZtTm5mLUJSRHVjYlk3NUJURGlIRHNpRVN0RWloNzNEM3JhcC02SXdSOXhTMmRN?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-04-10712a46.jpg",
+    "credit": {
+      "name": "Uriel Pacheco",
+      "url": "https://www.pexels.com/photo/modern-santander-building-in-puebla-mexico-37869150/",
+      "id": 37869150
+    }
+  },
+  {
+    "date": "2026-12-04",
     "region": "해외",
     "type": "개인정보 유출",
     "title": "미국 배달앱 도어대시, AI 활용 해킹 당해 고객정보 유출",
