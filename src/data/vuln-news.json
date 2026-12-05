@@ -4,7 +4,12 @@
     "title": "KISA, 리눅스 커널 취약점 6건 업데이트 권고",
     "source": "지디넷코리아",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tOWd2clRjOG9VVFpieEVTTVNyRFF4OTFaRFE5NjI5eHI3al9mb195QWNFWE9CMXRlM2lxZVlpbjdMXzAtY1BoZ2RyUEh5ek14OUtVSnVR?oc=5",
-    "sources": [],
+    "sources": [
+      {
+        "source": "디지털포커스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZlZpQ2JGVlVkNG5Hck8xcGFDMTZvRk9BS0p6WVpzeUJNcmhiOFlHOElFUFY5R0JkM2xWaE8yUWpuNmJUdlVlUTB2TzRDeEY4eXF6WDJ2M1ozaUZRdWJlRnJ5WWVzWWhNU3Q1NmU0Vlo?oc=5"
+      }
+    ],
     "products": [
       "linux"
     ],
