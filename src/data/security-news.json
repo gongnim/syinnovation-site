@@ -3,6 +3,58 @@
     "date": "2026-12-05",
     "region": "국내",
     "type": "개인정보 유출",
+    "title": "화순전남대병원 전산망 해킹...개인정보 유출 확인 중(뉴스데스크 2026.12.05 광주MBC)",
+    "source": "광주MBC뉴스",
+    "url": "https://www.youtube.com/watch?v=mXcDvGMvhc8",
+    "youtube": "mXcDvGMvhc8",
+    "auto": true
+  },
+  {
+    "date": "2026-12-05",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "웅진씽크빅, 해킹 공격에 고객·교사 등 개인정보 212건 유출",
+    "source": "KBC광주방송",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BTU9qZDZFcVpkV0c0aFNSeTREWFJyUDJlZkp0VTdDd0VpNERKd1o2MTh2YXhyRmppdkVJbXlEemQxNHpZUlpMb0pUdDJ0VG9sXzdaZkZENmlFbVVoRE1sOA?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-05",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "다날엔터 '오로라', 로그인 취약점 악용 해킹에 2,625명 개인정보 유출",
+    "source": "글로벌E",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83aThFVVRWMHZ6c0pKVUloRHBHR21zbDVXZTdoTXBSY2dyTmZJTllhWVc2SVlzNmFYLTBiT0w2Y0JCSXJzbzJWZnBqNVg5Y0luYUR0V3dYZTZCNElSd01yWFU1X0thN09RVDdV0gFvQVVfeXFMTjhNd2x1MHhOTHhRc1lqQkFYcURuRVRrbEJJTk8teHEyUVR6SjdweDY0NnVFZ3dQSlFNd2tYdU5fRFZfVks2dFJ0X2hZbm1kZDdhaTMyaFdNVmtoRGZBOXFNUHVvQkJ4OTdsWXZFcXNJ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-04",
+    "region": "국내",
+    "type": "해킹",
+    "title": "산업은행도 해킹 정황...금융사 보안 비상",
+    "source": "포쓰저널",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5taWFDMDlUdzZQeTVGdlJRa1J6NUE3YjFOYndZVjhNcXBac1RNT01UNkE1LW9QcUo1V2hQWFVYQTRFZGFULXlESE55NkdyZnhEZ0R3eERMRVRWTWFFZkRfQUR4OEw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-04-d3020d01.jpg",
+    "credit": {
+      "name": "Jakub Zerdzicki",
+      "url": "https://www.pexels.com/photo/polish-currency-and-financial-documents-flat-lay-35230315/",
+      "id": 35230315
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UblhoS0NSZHlTdnJDVW9tVUZ4Uy1rRHloelJNSUVKUDNPakxCMFBoa2NiYWFRYVdJT09KUVRJZVByQkRibkxpVkNJeG43aVd4TXNobTVkRjZrX0d4NGpkT29qTEl2aHhTSDl4UQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-05",
+    "region": "국내",
+    "type": "개인정보 유출",
     "title": "알뜰폰, 결제도 피해, 프리텔레콤·큰사람커넥트·효성에프엠에스 개인정보 유출",
     "source": "글로벌E",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zVVFKUFJKTllCbEVVUng1a2I3bmM1dXhJeDQtSnFXY3kxbmpNUGd0ZnRqVjJDZ0Y3cVdaYXNaci1pOXdOM1NEYWFVVEhfOWdxVThMNGJHSkxQUWNQbHlNbEt6bGUtQjlRYXY0MFdSc9IBb0FVX3lxTE1zVVFKUFJKTllCbEVVUng1a2I3bmM1dXhJeDQtSnFXY3kxbmpNUGd0ZnRqVjJDZ0Y3cVdaYXNaci1pOXdOM1NEYWFVVEhfOWdxVThMNGJHSkxQUWNQbHlNbEt6bGUtQjlRYXY0MFdScw?oc=5",

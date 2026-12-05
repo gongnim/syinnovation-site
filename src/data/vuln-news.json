@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmTG50SFRfc0xmWDdybUUzMjB2UjU2U29zRW9OQ05ETlEwbXNKQkJ3VFJYSkhBaWRJSzVQRDU1dmdETHNWa0JTaGgzbnp3Wk5hTmYxNEItdTFhQk9nUWRhVzNyUVl5N2tBa3VqWQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "패치 나옴",
+    "fixed": [],
+    "notice": {
+      "title": "IBM 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
+      "date": "2026-12-04"
+    },
+    "auto": true,
+    "name": "IBM·빔·팀뷰어·장고",
+    "slug": "2026-12-05-vulnerability"
+  },
+  {
     "date": "2026-12-04",
     "title": "KISA, 리눅스 커널 취약점 6건 업데이트 권고",
     "source": "지디넷코리아",
