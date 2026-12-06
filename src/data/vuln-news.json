@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Veeam 서비스 제공자 콘솔 취약점 2건, 실제 공격에 악용",
+    "source": "디지털포커스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFdXBVYng5NU9jTkdVNWNNZERoTWJDUVJEcWhmd1ZKbWhVV2tIN1RBSUxWaUl5Y3FPc1RjeXJSZFo5Sy1FRGppQ3hmWEx0RVdCQlg4ZHo2YUpfQ3RSNXY3cDV1ajhuYnFCN1RzcGZOSms?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "notice": {
+      "title": "Veeam 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
+      "date": "2026-12-04"
+    },
+    "auto": true,
+    "name": "Veeam 서비스 제공자",
+    "nameEn": "Veeam",
+    "slug": "2026-12-06-veeam-vulnerability"
+  },
+  {
     "date": "2026-12-05",
     "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
     "source": "데일리시큐",

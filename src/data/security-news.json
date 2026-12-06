@@ -2,6 +2,26 @@
   {
     "date": "2026-12-05",
     "region": "국내",
+    "type": "랜섬웨어",
+    "title": "화순전남대병원 랜섬웨어 침해…개인정보 유출 여부 조사",
+    "source": "광주MBC뉴스",
+    "url": "https://www.youtube.com/watch?v=QACDimHMkio",
+    "youtube": "QACDimHMkio",
+    "auto": true
+  },
+  {
+    "date": "2026-12-05",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "화순전남대병원 랜섬웨어 침해…개인정보 유출 여부 조사",
+    "source": "광주MBC",
+    "url": "https://www.youtube.com/watch?v=j7BcowN6cKU",
+    "youtube": "j7BcowN6cKU",
+    "auto": true
+  },
+  {
+    "date": "2026-12-05",
+    "region": "국내",
     "type": "개인정보 유출",
     "title": "화순전남대병원 전산망 해킹...개인정보 유출 확인 중(뉴스데스크 2026.12.05 광주MBC)",
     "source": "광주MBC뉴스",
