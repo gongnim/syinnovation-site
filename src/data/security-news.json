@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-06",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hcllGcEwwYnBDbWRHVlJKNmtDNVRwVW1GclRPUlBVT0pKd201RlVQZXhjN010R2RYaWxjRzV4cGpBSEhJQjV6RFY0ZkRINlpjc3V3WjdlRVRWaXV0c09EU2k0c2NuT1kxZlhrRQ?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-05",
     "region": "국내",
     "type": "랜섬웨어",
