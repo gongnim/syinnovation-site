@@ -160,7 +160,8 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-03-kisa-vulnerability"
+    "slug": "2026-12-03-kisa-vulnerability",
+    "hidden": true
   },
   {
     "date": "2026-12-02",
@@ -175,7 +176,8 @@
     "fixed": [],
     "auto": true,
     "name": "만으론 역부족",
-    "slug": "2026-12-02-vulnerability"
+    "slug": "2026-12-02-vulnerability",
+    "hidden": true
   },
   {
     "date": "2026-12-02",
