@@ -4729,5 +4729,62 @@
         "url": "https://www.kado.net/news/articleView.html?idxno=2089337"
       }
     ]
+  },
+  "nhn-cloud-2026-12": {
+    "overview": [
+      "NHN Cloud announced a security breach at its Gwangju data center, caused by unauthorized access by an outsider and the installation of malware. The data center is a national AI data center promoted by the government and Gwangju city, and NHN Cloud built and runs it (according to Global Economic News).",
+      "NHN Cloud announced the incident in a notice on its website on Dec 6, and the details came out in news reports on Dec 7. According to the reports, the attacker used a vulnerability in an NVIDIA GPU driver to reach the container environment inside the data center. The company said no personal-data leak has been confirmed so far.",
+      "Traces of communication with the outside were found on some customer virtual servers that ran on the compromised hypervisor. A hypervisor is software that divides one server into several virtual servers. The number and scope of the affected customers have not been disclosed, and the company is investigating."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-29",
+        "event": "The first intrusion attempt took place at about 5:25 a.m. (according to Seoul Economic Daily and Global Economic News)."
+      },
+      {
+        "date": "2026-12-06",
+        "event": "NHN Cloud announced in a notice on its website that a security breach, caused by unauthorized access by an outsider and the installation of malware, had been confirmed."
+      },
+      {
+        "date": "2026-12-07",
+        "event": "The press reported the incident. The company said no personal-data leak has been confirmed so far and that it had reported the breach to the Korea Internet & Security Agency (KISA) (according to Global Economic News and Gwangnam Shinmun)."
+      }
+    ],
+    "impact": [
+      "No personal-data leak has been confirmed so far (according to NHN Cloud).",
+      "Traces of communication with the outside were found on some customer virtual servers that ran on the compromised hypervisor (according to Seoul Economic Daily).",
+      "It has not been confirmed whether customer data was actually sent outside (according to Seoul Economic Daily).",
+      "The number of affected customers and the scope of the damage have not been disclosed."
+    ],
+    "cause": [
+      "According to the reports, the attacker used a vulnerability in an NVIDIA GPU driver to reach the container environment inside the Gwangju data center (according to Seoul Economic Daily and Gwangnam Shinmun). The specific vulnerability number or name, the route by which the malware was installed, and the attacker's identity and motive have not been disclosed. The company is investigating the cause and the scope of the damage."
+    ],
+    "response": [
+      "NHN Cloud blocked the intrusion path and isolated the server used as the attack relay. It was reported to have blocked the external server IP used in the attack, stopped the API of the operations tool where the breach was confirmed, and deleted access rights believed to have been leaked (according to Seoul Economic Daily and Gwangnam Shinmun).",
+      "The company said it had reported the breach to KISA and was notifying the affected customers separately (according to Global Economic News and Gwangnam Shinmun). It said it would support further checks and analysis for customers that had communicated with the two external IP addresses used in the attack (according to Seoul Economic Daily).",
+      "The company apologized for the worry and inconvenience caused to its customers and said it would thoroughly investigate the cause and the scope of the damage and strengthen its security. It said it would individually guide follow-up measures and relief for reported damage once the facts and the scope of impact are confirmed (according to Smartbiz and Seoul Economic Daily)."
+    ],
+    "sources": [
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-07",
+        "url": "https://m.sedaily.com/article/20123433"
+      },
+      {
+        "outlet": "Global Economic News",
+        "date": "2026-12-07",
+        "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889736"
+      },
+      {
+        "outlet": "Gwangnam Shinmun",
+        "date": "2026-12-07",
+        "url": "http://www.gjdream.com/news/articleView.html?idxno=674929"
+      },
+      {
+        "outlet": "Smartbiz",
+        "date": "2026-12-07",
+        "url": "https://www.smartbizn.com/news/articleView.html?idxno=161647"
+      }
+    ]
   }
 }

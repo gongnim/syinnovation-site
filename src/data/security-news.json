@@ -2,17 +2,25 @@
   {
     "date": "2026-12-07",
     "region": "국내",
-    "type": "개인정보 유출",
-    "title": "[속보] NHN클라우드 광주 데이터센터 해킹공격 받아…“개인정보 유출 확인 안돼”",
-    "source": "강원도민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00WEd5eHNpSUVZc0tjSjN6c0tWUFEyUDgxLWxUZ3R3Z2VLQlFJNGJIZ0U3aWNuSkpENGpJUHBqOVIzOGY4TmpUZHJJSWg5bTV2c1NCdDJqZ24yMFA0TVVjZVRBNVg3aFU?oc=5",
-    "auto": true,
+    "type": "해킹",
+    "title": "NHN클라우드 광주 데이터센터 해킹, GPU 드라이버 취약점 악용…개인정보 유출은 확인 안 돼",
+    "source": "서울경제",
+    "url": "https://m.sedaily.com/article/20123433",
     "image": "/images/security/auto/2026-12-07-56d46a73.jpg",
     "credit": {
       "name": "panumas nikhomkhai",
       "url": "https://www.pexels.com/photo/computer-server-in-data-center-room-17489163/",
       "id": 17489163
-    }
+    },
+    "slug": "nhn-cloud-2026-12",
+    "org": "NHN클라우드",
+    "aka": [
+      "NHN Cloud",
+      "엔에이치엔클라우드",
+      "광주 국가AI데이터센터",
+      "광주 데이터센터"
+    ],
+    "summary": "NHN클라우드 광주 데이터센터에서 외부인이 엔비디아 GPU 드라이버 취약점을 이용해 컨테이너 환경에 접근하고 악성코드를 설치한 침해사고가 확인됐습니다. 회사는 현재까지 개인정보 유출은 확인되지 않았다고 밝혔습니다(NHN클라우드 설명 기준)."
   },
   {
     "date": "2026-12-07",

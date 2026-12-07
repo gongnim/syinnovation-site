@@ -508,5 +508,10 @@
     "title": "Woongjin Thinkbig leaks 212 records of customer, teacher and staff data after unauthorized API queries on its DKT math assessment",
     "summary": "An outside attacker queried Woongjin Thinkbig's DKT math diagnostic assessment history through an API, leaking 212 personal data records: 90 customers, 85 teachers and 37 staff (according to the company).",
     "org": "Woongjin Thinkbig"
+  },
+  "https://m.sedaily.com/article/20123433": {
+    "title": "NHN Cloud Gwangju data center hacked through a GPU driver flaw; no personal-data leak confirmed",
+    "summary": "A security breach was confirmed at NHN Cloud's Gwangju data center, where an outsider used a vulnerability in an NVIDIA GPU driver to reach the container environment and install malware. The company said no personal-data leak has been confirmed so far (according to NHN Cloud).",
+    "org": "NHN Cloud"
   }
 }
