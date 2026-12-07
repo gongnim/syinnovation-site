@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-07",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "[속보] NHN클라우드 광주 데이터센터 해킹공격 받아…“개인정보 유출 확인 안돼”",
+    "source": "강원도민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00WEd5eHNpSUVZc0tjSjN6c0tWUFEyUDgxLWxUZ3R3Z2VLQlFJNGJIZ0U3aWNuSkpENGpJUHBqOVIzOGY4TmpUZHJJSWg5bTV2c1NCdDJqZ24yMFA0TVVjZVRBNVg3aFU?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-07-56d46a73.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/computer-server-in-data-center-room-17489163/",
+      "id": 17489163
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "region": "국내",
+    "type": "해킹",
+    "title": "잇따른 해킹 사고에 보안주 강세…인스피언 장 초반 '상한가'",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1US3dCaTJmSmdnVXBENDJNVWNRTG83Q0h1Z3FIT1Q5Y2FTXzlrUmhpVUxnRHVvQ3pwMWNrVUFNakVXWFVlZUlReWE1Mms0ZDNfX1lXSjBlc29wdw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-07-f3fbdba5.jpg",
+    "credit": {
+      "name": "Bibek ghosh",
+      "url": "https://www.pexels.com/photo/code-on-computer-screen-14553730/",
+      "id": 14553730
+    }
+  },
+  {
     "date": "2026-12-06",
     "region": "국내",
     "type": "개인정보 유출",

@@ -49,13 +49,17 @@
       {
         "source": "디지털포커스",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZlZpQ2JGVlVkNG5Hck8xcGFDMTZvRk9BS0p6WVpzeUJNcmhiOFlHOElFUFY5R0JkM2xWaE8yUWpuNmJUdlVlUTB2TzRDeEY4eXF6WDJ2M1ozaUZRdWJlRnJ5WWVzWWhNU3Q1NmU0Vlo?oc=5"
+      },
+      {
+        "source": "디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01T2V2akdvdktVNGdkZU9UUk9XblVfMDBRYUpnOTlLNDMtYTFBdFJPN01zbXkweDVaUTJfMlF6ajlBYWRYZUd4bEhKX29oWk16SGU3V1RBM0x0d2FGaU1WM3FzcUtqQQ?oc=5"
       }
     ],
     "products": [
       "linux"
     ],
     "cves": [],
-    "severity": "",
+    "severity": "치명적",
     "status": "패치 나옴",
     "fixed": [],
     "notice": {
