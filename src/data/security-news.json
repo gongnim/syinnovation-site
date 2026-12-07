@@ -2,6 +2,31 @@
   {
     "date": "2026-12-07",
     "region": "국내",
+    "type": "랜섬웨어",
+    "title": "LG엔솔 전 공장 중단 사이버 공격에 비상 #LG에너지솔루션 #해킹 #랜섬웨어  (20261207)",
+    "source": "이데일리TV",
+    "url": "https://www.youtube.com/watch?v=kb1O6vnxeqU",
+    "youtube": "kb1O6vnxeqU",
+    "auto": true
+  },
+  {
+    "date": "2026-12-07",
+    "region": "국내",
+    "type": "해킹",
+    "title": "[핫스탁] 해킹이 배터리 공장을 멈춰 세웠다 … 보안주 테마 8% 급등",
+    "source": "뉴데일리 경제",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoX09rbUt3ZGdGVVRQYzlRS0FVQldfeTlCdGVfMHdxZFgwSWhtVmlkbWNfTzljejh5ZlROZ2tDdkRQNDZQTExpMkFqYi1ZcFVjUzIwZ1VWMktfRVVWSTJFa0VVOUJHNG92dXB4ZWk4YWxBQUFlYXB1QXZJd9IBgAFBVV95cUxOcW51dERDa19lNzhSOG12WXAtOUhVQmI3Q2Zkd1RySEZOMjExUTRfdTg4NVFfdUVYNnc5bE9CWXVOVnBrNW55ZDhoNFVTc2xVQ3Q3Zm5TeWVSQXRzLWw4Tm1SdkhRbDlxVUxDTFMxV1l5VE5FemZkVElYVG5rcnUxcA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-07-a30490c4.jpg",
+    "credit": {
+      "name": "Marek Prášil",
+      "url": "https://www.pexels.com/photo/close-up-of-color-palette-code-on-screen-37227160/",
+      "id": 37227160
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "region": "국내",
     "type": "해킹",
     "title": "NHN클라우드 광주 데이터센터 해킹, GPU 드라이버 취약점 악용…개인정보 유출은 확인 안 돼",
     "source": "서울경제",
