@@ -18,7 +18,9 @@
     "auto": true,
     "name": "Veeam 서비스 제공자",
     "nameEn": "Veeam",
-    "slug": "2026-12-06-veeam-vulnerability"
+    "slug": "2026-12-06-veeam-vulnerability",
+    "youtube": "KJ92K74P6uU",
+    "youtubeDate": "2026-12-07"
   },
   {
     "date": "2026-12-05",
@@ -68,7 +70,9 @@
       "date": "2026-12-02"
     },
     "auto": true,
-    "slug": "2026-12-04-linux-vulnerability"
+    "slug": "2026-12-04-linux-vulnerability",
+    "youtube": "G81BvVpnIbU",
+    "youtubeDate": "2026-12-07"
   },
   {
     "date": "2026-12-03",
@@ -114,7 +118,9 @@
       "date": "2026-12-02"
     },
     "auto": true,
-    "slug": "2026-12-03-openssl-vulnerability"
+    "slug": "2026-12-03-openssl-vulnerability",
+    "youtube": "fzyIQBT7YwE",
+    "youtubeDate": "2026-12-07"
   },
   {
     "date": "2026-12-03",
@@ -135,7 +141,9 @@
     "auto": true,
     "name": "HPE 네트워크 관리",
     "nameEn": "HPE",
-    "slug": "2026-12-03-hpe-vulnerability"
+    "slug": "2026-12-03-hpe-vulnerability",
+    "youtube": "UPVupLKS1KA",
+    "youtubeDate": "2026-12-07"
   },
   {
     "date": "2026-12-03",
