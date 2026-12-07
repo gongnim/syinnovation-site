@@ -13,16 +13,24 @@
     "date": "2026-12-07",
     "region": "국내",
     "type": "해킹",
-    "title": "[핫스탁] 해킹이 배터리 공장을 멈춰 세웠다 … 보안주 테마 8% 급등",
-    "source": "뉴데일리 경제",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoX09rbUt3ZGdGVVRQYzlRS0FVQldfeTlCdGVfMHdxZFgwSWhtVmlkbWNfTzljejh5ZlROZ2tDdkRQNDZQTExpMkFqYi1ZcFVjUzIwZ1VWMktfRVVWSTJFa0VVOUJHNG92dXB4ZWk4YWxBQUFlYXB1QXZJd9IBgAFBVV95cUxOcW51dERDa19lNzhSOG12WXAtOUhVQmI3Q2Zkd1RySEZOMjExUTRfdTg4NVFfdUVYNnc5bE9CWXVOVnBrNW55ZDhoNFVTc2xVQ3Q3Zm5TeWVSQXRzLWw4Tm1SdkhRbDlxVUxDTFMxV1l5VE5FemZkVElYVG5rcnUxcA?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-07-a30490c4.jpg",
+    "title": "LG에너지솔루션, 사이버 공격에 전산망 차단…오창 공장 등 국내외 배터리 생산 중단",
+    "source": "데일리시큐",
+    "url": "https://dailysecu.com/news/articleView.html?idxno=210018",
+    "image": "/images/security/auto/2026-12-07-lgensol.jpg",
     "credit": {
-      "name": "Marek Prášil",
-      "url": "https://www.pexels.com/photo/close-up-of-color-palette-code-on-screen-37227160/",
-      "id": 37227160
-    }
+      "name": "Pixabay",
+      "url": "https://www.pexels.com/photo/gray-concrete-building-interior-236709/",
+      "id": 236709
+    },
+    "slug": "lgensol-2026-12",
+    "org": "LG에너지솔루션",
+    "aka": [
+      "LG엔솔",
+      "LG Energy Solution",
+      "LGES",
+      "오창 에너지플랜트"
+    ],
+    "summary": "LG에너지솔루션이 외부 사이버 공격을 확인한 뒤 전산망을 차단하면서 오창 공장을 포함한 국내외 배터리 생산 사업장 가동이 멈췄습니다. 공격 주체와 침입 경로, 재가동 시점은 공개되지 않았습니다(회사 공시·데일리시큐 보도 기준)."
   },
   {
     "date": "2026-12-07",
@@ -60,7 +68,8 @@
       "name": "Bibek ghosh",
       "url": "https://www.pexels.com/photo/code-on-computer-screen-14553730/",
       "id": 14553730
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-06",
@@ -295,10 +304,24 @@
     "date": "2026-12-04",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "미국 배달앱 도어대시, AI 활용 해킹 당해 고객정보 유출",
+    "title": "미국 배달앱 도어대시, AI 도구 활용한 공격으로 이용자 이름·연락처·배달 주소 유출",
     "source": "지디넷코리아",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xOVBMdDZ0Q3ZhOHdTMFR3X2ZISWVvbWloRU1OWDlPUDBGMHNOeWt2Yko0WmJ1anpVa283YzgzUHJpU3RoQmVSdEZ3WjVtYk85cHYtQmxn?oc=5",
-    "auto": true
+    "url": "https://zdnet.co.kr/view/?no=20261204085138",
+    "slug": "doordash-2026-12",
+    "org": "도어대시",
+    "aka": [
+      "DoorDash",
+      "도어대시(DoorDash)",
+      "대셔",
+      "Dasher"
+    ],
+    "summary": "미국 배달앱 도어대시가 외부 공격자가 자동화된 AI 도구로 시스템에 침입해 이용자 이름·이메일·전화번호·배달 주소를 가져갔다고 밝혔으며, 비밀번호와 결제 정보는 유출되지 않았다고 했습니다(도어대시 발표 기준).",
+    "image": "/images/security/auto/2026-12-04-doordash.jpg",
+    "credit": {
+      "name": "MART  PRODUCTION",
+      "url": "https://www.pexels.com/photo/man-on-a-bicycle-crossing-the-road-7706489/",
+      "id": 7706489
+    }
   },
   {
     "date": "2026-12-02",
@@ -307,7 +330,8 @@
     "title": "전문가들은 수백만 명의 홍콩 주민들에게 영향을 미칠 수 있는 데이터 유출 위험에 대해 경고하고 있습니다.",
     "source": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHFzWnRIdkh5OW4yUGV0WUlDMlVNRmpwclp5aWVsTGFqMm1yRU14RDJJZ2JKUmpNWmQxWGdycV94dy1HalpfeGVwWTgxU2V3eGlxa01KXzhlY2pKWjZJMUhpdUhndGpkWWJlS3dBaWppRW5Bc2hxdE4yU2d2VXVmUXFSbXZZOGk1NmV1WGRPVHF6RE5NMk85SE5lTmJFM2EwOFkxRA?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-03",
@@ -316,7 +340,8 @@
     "title": "대전 대학가 잇단 해킹 피해…AI 악용 공격에 ‘개인정보 대란’",
     "source": "충청투데이",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nb195b1d4Y2NETk8xSEsxQ2M2Zk5ES05PWGVXY01BMGpGWm40MmFNaGNodEdOYTZWbU5zRWxqZTBzaEZyNnREWUc1VjVyTzhfVE5Ja3R4al8zTEFVX2owRm9sZTFrUW9OYy12cG1n?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-03",
@@ -331,7 +356,8 @@
       "name": "Markus Spiske",
       "url": "https://www.pexels.com/photo/close-up-shot-of-computer-monitor-9858906/",
       "id": 9858906
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-03",
@@ -346,7 +372,8 @@
       "name": "Nemuel Sereti",
       "url": "https://www.pexels.com/photo/blurry-photo-of-lines-of-code-on-screen-6424591/",
       "id": 6424591
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-02",
@@ -355,7 +382,8 @@
     "title": "일본 사이버 공격 급증, 1인당 유출 피해 미국 추월",
     "source": "캐어유 뉴스",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GbmQ3TUVDVm1tNDhNbl9MMWw2Ynp6Sk1LaGJnYUhtLUlfc0VPTXBtQ0phSXBOYm8xZ29rb0xFWHJDRGdjUHZSSnVsa1Q5YnZrRnpUNnMxSkxQcDlhT0dFYW9mWV9vVkN2S2pDSUlB?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-01",

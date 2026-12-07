@@ -513,5 +513,15 @@
     "title": "NHN Cloud Gwangju data center hacked through a GPU driver flaw; no personal-data leak confirmed",
     "summary": "A security breach was confirmed at NHN Cloud's Gwangju data center, where an outsider used a vulnerability in an NVIDIA GPU driver to reach the container environment and install malware. The company said no personal-data leak has been confirmed so far (according to NHN Cloud).",
     "org": "NHN Cloud"
+  },
+  "https://dailysecu.com/news/articleView.html?idxno=210018": {
+    "title": "LG Energy Solution cuts off its networks after a cyberattack, halting battery production at Ochang and other plants in Korea and abroad",
+    "summary": "LG Energy Solution cut off its networks after confirming an outside cyberattack, halting battery production at its domestic and overseas sites, including the Ochang plants. The attacker, intrusion route and restart date have not been disclosed (according to the company's disclosure and DailySecu).",
+    "org": "LG Energy Solution"
+  },
+  "https://zdnet.co.kr/view/?no=20261204085138": {
+    "title": "US delivery app DoorDash says attackers using AI tools took users' names, contact details and delivery addresses",
+    "summary": "US delivery app DoorDash said outside attackers used automated AI tools to get into its systems and took users' names, email addresses, phone numbers and delivery addresses, and that passwords and payment details were not exposed (according to DoorDash).",
+    "org": "DoorDash"
   }
 }

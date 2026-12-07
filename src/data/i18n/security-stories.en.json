@@ -4786,5 +4786,129 @@
         "url": "https://www.smartbizn.com/news/articleView.html?idxno=161647"
       }
     ]
+  },
+  "lgensol-2026-12": {
+    "overview": [
+      "LG Energy Solution confirmed a cyberattack from outside in the early hours of Dec 6. To stop the damage from spreading, the company cut off its networks in Korea and abroad at once. This halted production at its domestic and overseas sites, including Ochang Plants 1 and 2 in Cheongju, North Chungcheong Province (according to Coxnews and Open News Agency).",
+      "The company disclosed the production halt on Dec 7. The halt was reportedly not caused by direct damage to equipment but by the company cutting off its networks first. Cutting the networks broke the link to the production management systems (according to Global Economic).",
+      "The attacker, the intrusion route, and whether data was encrypted or taken have not been disclosed. Some reports suspect ransomware, but the company has not confirmed this (according to DailySecu). No restart date has been set."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "event": "Unauthorized outside access to the customer account management system (VARS) reportedly exposed employees' names, departments, company email addresses, and extension numbers. Any link to the later attack has not been confirmed (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-06",
+        "event": "An outside cyberattack was confirmed in the early morning. About 2 hours 30 minutes later the company cut off its networks in Korea and abroad, and production at its domestic and overseas sites stopped (according to Open News Agency and DailySecu)."
+      },
+      {
+        "date": "2026-12-07",
+        "event": "The company disclosed the production halt at its domestic and overseas sites. No restart date has been set, and the company said it would announce one in a follow-up disclosure (according to Coxnews)."
+      }
+    ],
+    "impact": [
+      "Production stopped at domestic and overseas sites, including Ochang Plants 1 and 2 (according to the company's disclosure and Open News Agency).",
+      "The disclosed revenue of the halted business is 7.6616 trillion won, 32.4% of 2025 consolidated revenue (according to the company's disclosure and DailySecu).",
+      "This figure covers domestic entities only and excludes overseas plant revenue (according to Coxnews).",
+      "The company is still reviewing the actual losses and the effect on earnings.",
+      "No sign was reported that the attacker reached production equipment or industrial control systems (according to DailySecu).",
+      "Whether data was encrypted or sent outside has not been confirmed (according to DailySecu)."
+    ],
+    "cause": [
+      "The type of attack, the intrusion route, and the attacker have not been disclosed. Some reports suspect ransomware, but the company has not confirmed this (according to DailySecu). The company is analyzing the intrusion route and the actual scale of the damage (according to Open News Agency).",
+      "Nine days earlier, on Nov 27, unauthorized access to the customer account management system, apparently by manipulating API call information, reportedly exposed employee information. Whether the two incidents are linked has not been confirmed (according to DailySecu)."
+    ],
+    "response": [
+      "After confirming the attack, the company cut off its networks in Korea and abroad and reported the incident to the authorities (according to Open News Agency and Coxnews). The Korea Internet & Security Agency (KISA) was reportedly among the agencies notified (according to DailySecu).",
+      "The company said it has applied a cyberattack response solution to all of its systems. It plans to restart production entity by entity after checking network integrity and the safety of each site (according to Open News Agency and Coxnews).",
+      "The company said it is running a 24-hour emergency response system. It said it would keep the impact on customers and partners as small as possible (according to Open News Agency and Coxnews)."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-07",
+        "url": "https://dailysecu.com/news/articleView.html?idxno=210018"
+      },
+      {
+        "outlet": "Coxnews",
+        "date": "2026-12-07",
+        "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7219"
+      },
+      {
+        "outlet": "Open News Agency",
+        "date": "2026-12-07",
+        "url": "https://www.onews.tv/news/articleView.html?idxno=293354"
+      },
+      {
+        "outlet": "Global Economic",
+        "date": "2026-12-07",
+        "url": "https://www.g-enews.com/article/World/2026/12/202612071315219668fbbec65dfb_1"
+      }
+    ]
+  },
+  "doordash-2026-12": {
+    "overview": [
+      "US delivery app DoorDash said on 2026-12-03 that user information was exposed through unauthorized access by outside attackers. The company said the attackers used automated AI tools to exploit a vulnerability in its systems (according to DoorDash).",
+      "Most of the exposed information is contact details. It includes names, email addresses, phone numbers, and delivery addresses and drop-off locations. For some delivery drivers (Dashers), the number of deliveries, the date of their first delivery and certain referral bonus amounts were also exposed (according to DoorDash).",
+      "The number of people affected has not been disclosed. The attackers' identity and motive have not been determined (according to DoorDash)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-22",
+        "event": "The attackers began probing DoorDash's systems for vulnerabilities. The probing continued until November 25 (according to BleepingComputer)."
+      },
+      {
+        "date": "2026-11-25",
+        "event": "The attackers' probing period ran until this date (according to BleepingComputer). DoorDash said it discovered the unauthorized activity in November."
+      },
+      {
+        "date": "2026-12-03",
+        "event": "DoorDash disclosed that user information was exposed in an attack using AI tools. It said it had notified affected users."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "Korean media also reported the incident, citing Reuters (according to ZDNet Korea)."
+      }
+    ],
+    "impact": [
+      "Users' names, email addresses, phone numbers, and delivery addresses and drop-off locations were exposed (according to DoorDash).",
+      "For some Dashers, the number of deliveries, the date of their first delivery and certain referral bonus amounts were exposed (according to DoorDash).",
+      "Passwords, payment card information and full bank account information were not accessed (according to DoorDash).",
+      "Dashers' government-issued ID numbers and driver's license information were not accessed either (according to DoorDash).",
+      "The number of people affected has not been disclosed.",
+      "Users in the US, Canada, Australia and New Zealand were affected (according to CNN)."
+    ],
+    "cause": [
+      "DoorDash said the attackers got into its systems by using automated AI tools to exploit a vulnerability. Neither the vulnerability nor the AI tools used have been disclosed (according to BleepingComputer).",
+      "When the attackers first gained access and how long they kept it have not been disclosed. There is no evidence so far linking the attack to a specific hacking group (according to TechRadar)."
+    ],
+    "response": [
+      "DoorDash said it shut off the unauthorized access and patched the affected systems. It launched an investigation and notified affected users (according to DoorDash).",
+      "The company contacted law enforcement and is working with an independent cybersecurity firm. It said it has no evidence that the exposed information has been used to harm users (according to DoorDash).",
+      "A DoorDash spokesperson said AI is changing both how attacks happen and how companies defend against them. The company said it is expanding its use of AI to find and fix vulnerabilities (according to CNN)."
+    ],
+    "sources": [
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-04",
+        "url": "https://zdnet.co.kr/view/?no=20261204085138"
+      },
+      {
+        "outlet": "BleepingComputer",
+        "date": "2026-12-03",
+        "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+      },
+      {
+        "outlet": "CNN (via ABC7)",
+        "date": "2026-12-04",
+        "url": "https://abc7news.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/"
+      },
+      {
+        "outlet": "TechRadar",
+        "date": "2026-12-04",
+        "url": "https://techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit"
+      }
+    ]
   }
 }
