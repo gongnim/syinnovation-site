@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-05",
+    "region": "국내",
+    "type": "해킹",
+    "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZRDUtbWp1bnlNSTI1ellXeTUxaHNoV2ZOZlVwYkR3dU4ta1MzaGRfWU5xRy1mdHNDc1JKRmQ0RWZ4V2FCdGdTM0lzWUxDcEVsbWJxSFp5cldvemdfNXpIa1R0U1o4TTJqQUtDMw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-05-bac143cb.jpg",
+    "credit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-black-pen-7734574/",
+      "id": 7734574
+    }
+  },
+  {
     "date": "2026-12-07",
     "region": "국내",
     "type": "랜섬웨어",
