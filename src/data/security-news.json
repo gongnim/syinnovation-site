@@ -3,10 +3,23 @@
     "date": "2026-12-06",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출",
+    "title": "공소청 직원 전용 복지 사이트 '복지징검다리' 해킹, 전·현직 직원 1만3927명 개인정보 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hcllGcEwwYnBDbWRHVlJKNmtDNVRwVW1GclRPUlBVT0pKd201RlVQZXhjN010R2RYaWxjRzV4cGpBSEhJQjV6RFY0ZkRINlpjc3V3WjdlRVRWaXV0c09EU2k0c2NuT1kxZlhrRQ?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+    "slug": "gongsocheong-2026-12",
+    "org": "공소청",
+    "aka": [
+      "복지징검다리",
+      "Public Prosecution Service",
+      "공소청 복지사이트"
+    ],
+    "summary": "공소청 직원 전용 복지 사이트 '복지징검다리'에 외부의 비정상적인 접근이 일어나, 검사를 포함한 전·현직 직원 1만3927명의 이름, 소속, 직급이 유출됐습니다(공소청 발표 기준).",
+    "image": "/images/security/auto/2026-12-06-6307df9f.jpg",
+    "credit": {
+      "name": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/computers-on-the-wooden-desk-7658310/",
+      "id": 7658310
+    }
   },
   {
     "date": "2026-12-05",
@@ -42,19 +55,46 @@
     "date": "2026-12-05",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "웅진씽크빅, 해킹 공격에 고객·교사 등 개인정보 212건 유출",
-    "source": "KBC광주방송",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BTU9qZDZFcVpkV0c0aFNSeTREWFJyUDJlZkp0VTdDd0VpNERKd1o2MTh2YXhyRmppdkVJbXlEemQxNHpZUlpMb0pUdDJ0VG9sXzdaZkZENmlFbVVoRE1sOA?oc=5",
-    "auto": true
+    "title": "웅진씽크빅, DKT수학 진단평가 API 무단 조회로 고객·교사·직원 개인정보 212건 유출",
+    "source": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026120520064671026",
+    "slug": "woongjin-thinkbig-2026-12",
+    "org": "웅진씽크빅",
+    "aka": [
+      "Woongjin Thinkbig",
+      "웅진",
+      "DKT수학 진단평가"
+    ],
+    "summary": "외부 공격자가 웅진씽크빅의 API로 DKT수학 진단평가 응시 이력을 조회해, 고객 90건, 교사 85건, 직원 37건 등 개인정보 212건이 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-05-09062d23.jpg",
+    "credit": {
+      "name": "Kampus Production",
+      "url": "https://www.pexels.com/photo/boy-in-striped-long-sleeves-watching-a-video-7414075/",
+      "id": 7414075
+    }
   },
   {
     "date": "2026-12-05",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "다날엔터 '오로라', 로그인 취약점 악용 해킹에 2,625명 개인정보 유출",
-    "source": "글로벌E",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83aThFVVRWMHZ6c0pKVUloRHBHR21zbDVXZTdoTXBSY2dyTmZJTllhWVc2SVlzNmFYLTBiT0w2Y0JCSXJzbzJWZnBqNVg5Y0luYUR0V3dYZTZCNElSd01yWFU1X0thN09RVDdV0gFvQVVfeXFMTjhNd2x1MHhOTHhRc1lqQkFYcURuRVRrbEJJTk8teHEyUVR6SjdweDY0NnVFZ3dQSlFNd2tYdU5fRFZfVks2dFJ0X2hZbm1kZDdhaTMyaFdNVmtoRGZBOXFNUHVvQkJ4OTdsWXZFcXNJ?oc=5",
-    "auto": true
+    "title": "다날엔터 음원 유통 플랫폼 '오로라', 로그인 취약점 악용 해킹으로 회원 2625명 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
+    "slug": "danal-aurora-2026-12",
+    "org": "다날엔터테인먼트",
+    "aka": [
+      "오로라",
+      "AURORA",
+      "다날엔터",
+      "Danal Entertainment"
+    ],
+    "summary": "다날엔터테인먼트의 음원 유통 플랫폼 오로라에서 회원 로그인 과정의 취약점을 노린 외부 접근이 일어나, 회원 2625명의 이름, 주민등록번호, 계좌번호 등이 유출됐습니다(회사 공지·데일리시큐 보도 기준).",
+    "image": "/images/security/auto/2026-12-05-287461a3.jpg",
+    "credit": {
+      "name": "Miguel Á. Padriñán",
+      "url": "https://www.pexels.com/photo/photo-of-playing-vinyl-record-5764288/",
+      "id": 5764288
+    }
   },
   {
     "date": "2026-12-04",
@@ -69,7 +109,8 @@
       "name": "Jakub Zerdzicki",
       "url": "https://www.pexels.com/photo/polish-currency-and-financial-documents-flat-lay-35230315/",
       "id": 35230315
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-03",
@@ -78,46 +119,75 @@
     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UblhoS0NSZHlTdnJDVW9tVUZ4Uy1rRHloelJNSUVKUDNPakxCMFBoa2NiYWFRYVdJT09KUVRJZVByQkRibkxpVkNJeG43aVd4TXNobTVkRjZrX0d4NGpkT29qTEl2aHhTSDl4UQ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-05",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "알뜰폰, 결제도 피해, 프리텔레콤·큰사람커넥트·효성에프엠에스 개인정보 유출",
-    "source": "글로벌E",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zVVFKUFJKTllCbEVVUng1a2I3bmM1dXhJeDQtSnFXY3kxbmpNUGd0ZnRqVjJDZ0Y3cVdaYXNaci1pOXdOM1NEYWFVVEhfOWdxVThMNGJHSkxQUWNQbHlNbEt6bGUtQjlRYXY0MFdSc9IBb0FVX3lxTE1zVVFKUFJKTllCbEVVUng1a2I3bmM1dXhJeDQtSnFXY3kxbmpNUGd0ZnRqVjJDZ0Y3cVdaYXNaci1pOXdOM1NEYWFVVEhfOWdxVThMNGJHSkxQUWNQbHlNbEt6bGUtQjlRYXY0MFdScw?oc=5",
-    "auto": true,
+    "title": "알뜰폰 '프리티' 운영사 프리텔레콤 해킹으로 고객 5만7731명 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
     "image": "/images/security/auto/2026-12-05-7c77d4d6.jpg",
     "credit": {
       "name": "Aaditya Hirachan",
       "url": "https://www.pexels.com/photo/microwave-antennas-hanging-on-a-communication-tower-10259517/",
       "id": 10259517
-    }
+    },
+    "slug": "freet-2026-12",
+    "org": "프리텔레콤",
+    "aka": [
+      "프리티",
+      "프리티 모바일",
+      "freeT",
+      "Freetelecom"
+    ],
+    "summary": "알뜰폰 브랜드 프리티를 운영하는 프리텔레콤의 업무시스템을 거쳐 외부인이 데이터베이스에 접근해, 고객 5만7731명의 이름, 연락처, 주소, CI 등 개인정보가 유출됐습니다(회사 공지·데일리시큐 보도 기준)."
   },
   {
     "date": "2026-12-04",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
+    "title": "캐시워크, 관리자 계정 무차별 로그인 공격으로 회원 17명 정보와 인증 토큰 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZ3RTT1A4RzVRclA0R3JIcmk3Z056alNWWVJFb0x1VTI2emg1bWYyNEFHY0w0Qkk0eUFNUWpUS2Mwd0FadlFLbGFCVlQ1ekJPN1Nzd2h2M2daVkpvNGtJUndRS09lNElSLXU0Vg?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
+    "slug": "cashwalk-2026-12",
+    "org": "캐시워크",
+    "aka": [
+      "Cashwalk",
+      "넛지헬스케어",
+      "Nudge Healthcare"
+    ],
+    "summary": "건강관리 앱 캐시워크의 관리자 계정이 무차별 로그인 공격에 뚫려 회원 17명의 개인정보와 로그인 인증 토큰이 조회됐습니다(캐시워크 안내문, 데일리시큐 보도 기준).",
+    "image": "/images/security/auto/2026-12-04-c53aa430.jpg",
+    "credit": {
+      "name": "YK NG",
+      "url": "https://www.pexels.com/photo/woman-with-a-phone-walking-next-to-a-white-wall-26728299/",
+      "id": 26728299
+    }
   },
   {
     "date": "2026-12-04",
     "region": "국내",
     "type": "랜섬웨어",
-    "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
-    "source": "경향신문",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YzNJMk9RYWpwd2lIZEtHMm9SekRpbndhSk1IVVVBOXozRHg0VlNFbkxqV3hIbWNkd3c2LVpWam9tcF9zX1MyMG5uaEJTZEhMdHR5eHcxVUpDd9IBX0FVX3lxTE9xQUFVTVdvN1loRkRoUzZzMkpwb1htVjdtVTBTTWM4aVFnVzBiTUV6c1NSQkpOR2lXTnY4TkdxQ1dxbE1YRWNRdUctM3J4VC1LcGxLbENKenl4WlAwa0ZZ?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-04-df7a454c.jpg",
+    "title": "화순전남대병원 랜섬웨어 공격 정황…전산 장애에도 진료는 정상",
+    "source": "뉴스1",
+    "url": "https://www.news1.kr/local/gwangju-jeonnam/6377039",
+    "image": "/images/security/auto/2026-12-04-720168bf.jpg",
     "credit": {
-      "name": "RDNE Stock project",
-      "url": "https://www.pexels.com/photo/nurse-assisting-a-patient-on-a-wheelchair-6129870/",
-      "id": 6129870
-    }
+      "name": "Negative Space",
+      "url": "https://www.pexels.com/photo/computer-desk-laptop-stethoscope-48604/",
+      "id": 48604
+    },
+    "slug": "hwasun-cnuh-2026-12",
+    "org": "화순전남대학교병원",
+    "aka": [
+      "화순전남대병원",
+      "Hwasun Chonnam National University Hospital",
+      "전남대병원 화순"
+    ],
+    "summary": "화순전남대학교병원 내부 전산망에 장애가 생겨 환자 정보를 조회할 수 없었고, 병원은 랜섬웨어 공격 정황을 확인해 관계기관에 신고했습니다. 진료와 수술은 정상적으로 진행되고 있습니다(연합뉴스·남도일보 보도 기준)."
   },
   {
     "date": "2026-12-04",
@@ -132,22 +202,31 @@
       "name": "StockRadars Co.,",
       "url": "https://www.pexels.com/photo/stock-market-trading-app-displaying-financial-data-28682358/",
       "id": 28682358
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-04",
     "region": "국내",
-    "type": "개인정보 유출",
-    "title": "산업은행에 해킹 공격… 퇴직연금 가입정보 유출",
-    "source": "Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVVUSDBESTFDVzlMa3lXR3lnN2FXMm5YNjhBNXpRWlpkM1ZoOGc5RDI1NHRscXhPRGJwbVM5b0I4YkdoLXZKZ0NLbWFpWnoxMlFLbEJSbHV3MGRXSkdZdUh4anJMc3VIWW5UcjFwNWJRaFNLd1pyRnItVVAycnF5ZtIBlAFBVV95cUxQNFh1YXVfUGttMUZhUGdlWkVVX3lEMnRmNVBGNEQ0UV80NHNjWE9HcGFUdWhwd2RBVDJCTTMzbklvYXZWRHBqQW5td1BHVy1zcjBrWk02cktPSEpncGRIbW9ucVlDMDZtTm5mLUJSRHVjYlk3NUJURGlIRHNpRVN0RWloNzNEM3JhcC02SXdSOXhTMmRN?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-04-10712a46.jpg",
+    "type": "해킹",
+    "title": "산업은행, 퇴직연금·뱅킹 시스템 외부 접근 정황…가입정보 유출 가능성 조사",
+    "source": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026120418214802495",
+    "image": "/images/security/auto/2026-12-04-e65db0ff.jpg",
     "credit": {
-      "name": "Uriel Pacheco",
-      "url": "https://www.pexels.com/photo/modern-santander-building-in-puebla-mexico-37869150/",
-      "id": 37869150
-    }
+      "name": "Atlantic Ambience",
+      "url": "https://www.pexels.com/photo/gold-and-silver-coins-scattered-near-gold-coin-bank-12955822/",
+      "id": 12955822
+    },
+    "slug": "kdb-2026-12",
+    "org": "한국산업은행",
+    "aka": [
+      "산업은행",
+      "산은",
+      "KDB",
+      "Korea Development Bank"
+    ],
+    "summary": "한국산업은행이 퇴직연금·뱅킹 시스템에서 비정상적인 외부 접근 정황을 발견하고, 일부 고객의 퇴직연금 가입정보 등이 유출됐을 가능성을 조사하고 있습니다(산업은행 발표 기준)."
   },
   {
     "date": "2026-12-04",

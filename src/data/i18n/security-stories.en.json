@@ -4322,5 +4322,412 @@
         "url": "https://www.hankookilbo.com/news/article/A2026111510320003231"
       }
     ]
+  },
+  "danal-aurora-2026-12": {
+    "overview": [
+      "Member data leaked from AURORA, a music distribution platform run by Danal Entertainment. An outside attacker reportedly got in by exploiting a security flaw in the member login process (according to the company's notice). Danal Entertainment is an affiliate of the payment company Danal.",
+      "Artists use AURORA to release music on Korean and overseas streaming platforms and to check their settlements (according to Dailysecu). Member records therefore held bank accounts for payouts and business details.",
+      "2,625 members were affected (according to the company's notice). The leaked items may differ from member to member. The company is investigating the exact scope with the authorities."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-29",
+        "event": "An outside attacker exploited a flaw in the login process and accessed member data (according to the company's notice)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Danal Entertainment confirmed the personal data leak."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "The leak was announced in a notice on the AURORA website (according to ZDNet Korea)."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "Dailysecu, ZDNet Korea and other outlets reported the leak."
+      }
+    ],
+    "impact": [
+      "2,625 members were affected (according to the company's notice).",
+      "Leaked items include name, resident registration number, email, address, detailed address and phone number (according to the company's notice).",
+      "Account holder names and bank account numbers were also among the leaked items.",
+      "Business names, business registration numbers and representative names were also among the leaked items.",
+      "The number of members whose resident registration or account numbers leaked has not been disclosed.",
+      "The notice does not say whether resident registration and account numbers were encrypted (according to NBN TV)."
+    ],
+    "cause": [
+      "The company said outside access exploiting a security flaw in the member login process was the cause. The exact intrusion path is under investigation (according to Dailysecu). The attacker has not been identified."
+    ],
+    "response": [
+      "After confirming the leak, Danal Entertainment blocked all external access to the system. It said it had also completed emergency security measures, including fixing the flaw (according to ZDNet Korea).",
+      "The company reported the incident to the authorities under the Personal Information Protection Act. The notice does not say which agency it reported to or when (according to NBN TV). It said it would share new findings without delay.",
+      "The company advised members to change their password on other sites where they use the same one. It asked them not to respond to unknown contacts or to requests for verification codes or money (according to Dailysecu). It also gave a channel for damage inquiries and how to apply for personal data dispute mediation."
+    ],
+    "sources": [
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-05",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209979"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-05",
+        "url": "https://zdnet.co.kr/view/?no=20261205185723"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-05",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028499"
+      }
+    ]
+  },
+  "cashwalk-2026-12": {
+    "overview": [
+      "An outside attacker got into the admin page of Cashwalk, a health and rewards app run by Nudge Healthcare. The attacker reportedly got in by trying logins against an admin account by brute force (according to Cashwalk's notice as reported by Daily Secu).",
+      "The attacker used the admin page's member search to look up member information. Of the 18 records viewed, one was an internal test account, so 17 members were affected.",
+      "The company found the breach 29 days after the intrusion, while reviewing access logs (according to Seoul Ilbo)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-01",
+        "event": "At about 21:37 the attacker accessed the admin page. The attacker looked up member information until about 22:40 (according to Daily Secu)."
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Cashwalk found the breach while reviewing access logs and blocked outside access to the admin system."
+      },
+      {
+        "date": "2026-12-03",
+        "event": "Cashwalk posted a data breach notice and an apology."
+      }
+    ],
+    "impact": [
+      "Personal data of 17 members was leaked (according to Cashwalk's notice as reported by Daily Secu).",
+      "For all 17, the user ID, member code, nickname, gender, date of birth, height and weight, profile image address and service usage information were exposed.",
+      "For some members, email address, area of residence, Kakao and Facebook account IDs, advertising ID, device serial number and shopping mall member number were also exposed.",
+      "Login authentication tokens of 16 members were exposed, as were push tokens and app installation IDs of 14 members each.",
+      "Passwords, resident registration numbers and financial information are not among the disclosed items."
+    ],
+    "cause": [
+      "The attacker reportedly reached the admin page by brute-forcing logins to an admin account. Whether the admin account used multi-factor authentication, or whether repeated login attempts were blocked, has not been disclosed (according to Daily Secu)."
+    ],
+    "response": [
+      "Cashwalk blocked the abnormal access path and examined its systems and access logs. It tightened access controls on admin accounts and systems (according to Daily Secu).",
+      "It invalidated the leaked login session tokens. Affected members whose contact details were confirmed were notified individually by email and app push.",
+      "Whether the incident was reported to the authorities has not been disclosed."
+    ],
+    "sources": [
+      {
+        "outlet": "Daily Secu",
+        "date": "2026-12-04",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209966"
+      },
+      {
+        "outlet": "Seoul Ilbo",
+        "date": "2026-12-06",
+        "url": "https://www.seoulilbo.co.kr/news/articleView.html?idxno=22666"
+      }
+    ]
+  },
+  "gongsocheong-2026-12": {
+    "overview": [
+      "Abnormal outside access occurred on Bokji Jinggeomdari, an internet site used only by Public Prosecution Service staff. Employees use the welfare site to book training facilities and wedding halls. The Public Prosecution Service said it confirmed that personal information was leaked through this access (according to the Public Prosecution Service).",
+      "The leak affects 13,927 current and former employees, including prosecutors (according to the Public Prosecution Service). The leaked items are names, affiliations, ranks and whether each person is a current or former employee. The intrusion path and the attacker have not been disclosed.",
+      "The Public Prosecution Service said the site is separated from internal systems such as the Korea Information System of Criminal Justice Services (KICS). It therefore said case processing was not affected (according to the Public Prosecution Service)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "event": "The Public Prosecution Service confirmed abnormal outside access to Bokji Jinggeomdari and a leak of personal information (according to the Public Prosecution Service). When the first intrusion took place has not been disclosed."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "The Public Prosecution Service blocked outside access to the site and reported the incident to the relevant authorities (according to the Public Prosecution Service)."
+      },
+      {
+        "date": "2026-12-06",
+        "event": "The Public Prosecution Service announced the leak in a press release and apologized."
+      }
+    ],
+    "impact": [
+      "13,927 current and former employees were affected (according to the Public Prosecution Service).",
+      "Prosecutors are among those affected (according to Lawtimes).",
+      "The leaked items are names, affiliations, ranks and current or former employee status (according to the Public Prosecution Service).",
+      "The Public Prosecution Service said case processing was not affected because the site is separate from the criminal justice information system.",
+      "Whether the leaked data has been posted or traded elsewhere has not been confirmed."
+    ],
+    "cause": [
+      "The Public Prosecution Service said abnormal outside access to the site caused the leak. Which vulnerability or method was used has not been disclosed. The attacker has not been identified, and the Public Prosecution Service plans to investigate the intrusion path."
+    ],
+    "response": [
+      "After confirming the abnormal access, the Public Prosecution Service immediately blocked outside access to the site. It reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA), among others (according to Lawtimes). It plans to notify affected people through a website notice or individual messages.",
+      "The Public Prosecution Service said it will trace the intrusion path and improve the system. It is also considering requesting a criminal investigation in consultation with the relevant agencies (according to the Public Prosecution Service).",
+      "The Public Prosecution Service warned people to be careful with calls and texts that impersonate its staff and ask for money transfers or visits to particular websites. It said suspicious contacts can be checked with its 24-hour anti-voice-phishing center at 010-3570-8242 (according to Segye Ilbo)."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-06",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210009"
+      },
+      {
+        "outlet": "Lawtimes",
+        "date": "2026-12-06",
+        "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230674"
+      },
+      {
+        "outlet": "Segye Ilbo",
+        "date": "2026-12-07",
+        "url": "https://www.segye.com/newsView/20261206509942"
+      },
+      {
+        "outlet": "SBS",
+        "date": "2026-12-06",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879873"
+      }
+    ]
+  },
+  "hwasun-cnuh-2026-12": {
+    "overview": [
+      "Hwasun Chonnam National University Hospital, in Hwasun, South Jeolla Province, had an outage on its internal network. Staff could not look up patients' treatment records and details. While checking the cause, the hospital found signs of a ransomware attack by an outside hacker (according to Yonhap).",
+      "Ransomware is malware that encrypts a system's data and demands money to unlock it. That this attack was ransomware is still a suspicion. Whether any payment was demanded has not been disclosed.",
+      "The hospital said no harm had been found so far. Tests, treatment, prescriptions and surgery are continuing as normal (according to News1 and Namdo Ilbo). Whether patients' personal data was leaked is under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "event": "Around 2 p.m., an outage on the hospital's internal network stopped patient records from loading (according to Namdo Ilbo)."
+      },
+      {
+        "date": "2026-12-02",
+        "event": "While checking its systems, the hospital found signs of a ransomware attack and reported it to the National Intelligence Service and the Ministry of Health and Welfare. The exact time of the report has not been disclosed."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "The incident became public through press reports (according to Yonhap)."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "Reports said the hospital had posted a notice on its website and apologised to patients and their families (according to Namdo Ilbo). The exact date the notice went up has not been disclosed."
+      }
+    ],
+    "impact": [
+      "Patient treatment records and details could not be looked up on the hospital's internal network.",
+      "No harm has been found so far (according to the hospital).",
+      "Tests, treatment, prescriptions and surgery are continuing as normal (according to Yonhap and News1).",
+      "Whether patients' personal data was leaked has not been confirmed and is under investigation."
+    ],
+    "cause": [
+      "The hospital said it found signs of a ransomware attack by an outside hacker. Who the attacker is and how they got in have not been disclosed.",
+      "The National Intelligence Service and other authorities are investigating how the intruder got in and whether personal data was leaked (according to News1)."
+    ],
+    "response": [
+      "After finding the attack, the hospital reported it to the National Intelligence Service and the Ministry of Health and Welfare (according to Yonhap and Medical Daily).",
+      "The hospital posted a notice on its website and apologised to patients and their families. It said it would analyse the cause with the government and specialist agencies and keep up its protective measures (according to Namdo Ilbo).",
+      "The hospital said it would notify affected patients individually if a leak is confirmed or suspected (according to Namdo Ilbo and News1)."
+    ],
+    "sources": [
+      {
+        "outlet": "News1",
+        "date": "2026-12-05",
+        "url": "https://www.news1.kr/local/gwangju-jeonnam/6377039"
+      },
+      {
+        "outlet": "Yonhap (republished by Newstong)",
+        "date": "2026-12-04",
+        "url": "https://www.newstong.co.kr/view3.aspx?seq=14862294"
+      },
+      {
+        "outlet": "Namdo Ilbo",
+        "date": "2026-12-05",
+        "url": "https://www.namdonews.com/news/articleView.html?idxno=931363"
+      },
+      {
+        "outlet": "Medical Daily",
+        "date": "2026-12-05",
+        "url": "https://www.medicaldaily.co.kr/post/126042"
+      }
+    ]
+  },
+  "kdb-2026-12": {
+    "overview": [
+      "Korea Development Bank (KDB), a state-run policy bank, found signs of abnormal outside access to its internal retirement pension and banking systems. The bank said it blocked the IP address involved and took emergency security measures (according to the bank).",
+      "A closer internal analysis then found traces showing that some information could have been accessed abnormally. KDB is investigating whether personal and credit information, such as some customers' retirement pension enrolment details, left its systems.",
+      "Whether data was actually leaked, and how much, has not yet been confirmed (according to MTN and Asia Economy)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "event": "KDB found signs of abnormal outside access to its retirement pension and banking systems and blocked the IP address involved."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "KDB disclosed the incident and apologised to customers."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "The Financial Services Commission, the Financial Supervisory Service and the Financial Security Institute were reported to be starting an on-site inspection of KDB (according to MTN)."
+      }
+    ],
+    "impact": [
+      "The information that may have been leaked is personal and credit information, such as some customers' retirement pension enrolment details (according to the bank).",
+      "Whether a leak occurred, and its scope, is under investigation.",
+      "The number of affected customers has not been disclosed."
+    ],
+    "cause": [
+      "Only the fact that the retirement pension and banking systems were accessed abnormally from outside has been made public. The attacker and the method of intrusion have not been disclosed."
+    ],
+    "response": [
+      "KDB blocked the IP address involved and took emergency security measures. It said it is reporting the incident to the relevant authorities and following the required procedures (according to Asia Economy).",
+      "KDB apologised to customers. It said it will promptly inform customers of confirmed findings and work to prevent further harm and recurrence.",
+      "The Financial Services Commission was reported to be starting an on-site inspection on 5 December together with the Financial Supervisory Service and the Financial Security Institute (according to MTN)."
+    ],
+    "sources": [
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-04",
+        "url": "https://view.asiae.co.kr/article/2026120418214802495"
+      },
+      {
+        "outlet": "MTN",
+        "date": "2026-12-04",
+        "url": "https://news.mtn.co.kr/article/2026120418475174760"
+      },
+      {
+        "outlet": "Hankooki.com",
+        "date": "2026-12-07",
+        "url": "https://www.hankooki.com/news/articleView.html?idxno=350226"
+      }
+    ]
+  },
+  "freet-2026-12": {
+    "overview": [
+      "Customer data leaked from Freetelecom, which runs the budget mobile (MVNO) brand freeT. An unauthorized outsider reached the database through the company's business system (according to the company's notice). The outsider reportedly viewed and took personal data.",
+      "57,731 people were affected in total (according to the company's notice). Most of the records are website member data. Some billing and self-activation order data was also included.",
+      "The first notice and the text messages to customers gave no total (according to NBN TV). The number was added later the same day as a new paragraph in the notice. Another MVNO, Keunsaram Connect, announced a member data leak the same day, but no link between the two incidents has been confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "event": "An outsider reached the database through the business system and took personal data (according to the company's notice)."
+      },
+      {
+        "date": "2026-12-01",
+        "event": "Freetelecom found the leak while analyzing server logs."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "In the morning, Freetelecom announced the leak on its website and apologized (according to NBN TV). The first notice gave no number of affected people."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "The total of 57,731 people and a breakdown were added to the notice (according to NBN TV)."
+      }
+    ],
+    "impact": [
+      "57,731 people were affected in total (according to the company's notice).",
+      "Website member data of 57,665 people leaked.",
+      "Billing data of 37 people and self-activation order data of 29 people leaked.",
+      "36 customers had account or card numbers in the leaked data (according to Dailysecu).",
+      "19 customers had resident registration numbers in the leaked data.",
+      "The 14 leaked items include ID, password, name, email, CI, DI, date of birth, gender, address and phone number (according to the company's notice).",
+      "The company said passwords, resident registration numbers, account numbers, card numbers and driver's license numbers were encrypted.",
+      "The company said mobile subscription data and passwords of customers who joined through social login did not leak."
+    ],
+    "cause": [
+      "The company said an outsider reached the database through its business system. How the outsider got into the business system has not been disclosed (according to Dailysecu). The company also did not say how the data was encrypted or whether encryption keys were exposed.",
+      "Freetelecom received ISMS certification from the Korea Internet & Security Agency (KISA) in August 2025 (according to NBN TV). It is not confirmed whether the breached business system was within the certified scope."
+    ],
+    "response": [
+      "Freetelecom blocked the attacking IP and the unauthorized access path. It said it also ran security checks and fixes on related systems (according to IT Daily).",
+      "The company reported the incident to KISA and the Personal Information Protection Commission and is cooperating with the investigation. It opened a page on its website where customers can check what leaked. Its dedicated customer center also stayed open over the weekend (according to Cox News).",
+      "The company advised customers to change their password on other services where they use the same or a similar one. It warned of texts and calls impersonating telecom or financial companies. No compensation plan has been announced yet (according to Cox News)."
+    ],
+    "sources": [
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-05",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971"
+      },
+      {
+        "outlet": "IT Daily",
+        "date": "2026-12-04",
+        "url": "https://www.itdaily.kr/news/articleView.html?idxno=243486"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-04",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028488"
+      },
+      {
+        "outlet": "Cox News",
+        "date": "2026-12-06",
+        "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7212"
+      }
+    ]
+  },
+  "woongjin-thinkbig-2026-12": {
+    "overview": [
+      "Education company Woongjin Thinkbig suffered an outside attack that leaked personal information. The attacker reportedly queried 'DKT math diagnostic assessment' history through an application programming interface (API) (according to DailySecu). The unauthorized queries ran for about seven hours, from early morning to late morning on December 3, 2026.",
+      "The leak covers 212 records in total: 90 customers, 85 teachers and 37 staff (according to the company). Customer data includes guardians' names and IDs, children's names and dates of birth, and assessment history. Because children's learning records were included, there are concerns about follow-on harm.",
+      "Which vulnerability was used has not been disclosed in detail. Woongjin Thinkbig said it is cooperating with the authorities' investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "event": "From about 4:01 a.m. to 11:03 a.m., an outside attacker queried assessment history through an API (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-03",
+        "event": "At about 4:45 p.m., Woongjin Thinkbig confirmed the leak (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "Woongjin Thinkbig posted an apology on its website (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "Woongjin Thinkbig said in a website notice that 212 records were leaked (according to Asia Economy and Etoday)."
+      }
+    ],
+    "impact": [
+      "212 records were leaked in total (according to the company).",
+      "They comprise 90 customers, 85 teachers and 37 staff (according to Asia Economy and Etoday).",
+      "Customer data includes guardians' names and IDs, children's names and dates of birth, assessment history and internal member codes.",
+      "The grade and semester of each assessment and the evaluator's name were also among the leaked items (according to DailySecu).",
+      "Teacher data includes names, teacher numbers, center names and team names (according to Asia Economy).",
+      "Staff data includes names, IDs and passwords (according to Asia Economy and Etoday).",
+      "Edaily reported that passwords were not among the leaked items, so reports differ.",
+      "The company said email addresses, mobile phone numbers, resident registration numbers and payment information were not leaked (according to DailySecu)."
+    ],
+    "cause": [
+      "The leak reportedly happened when an outside attacker queried assessment history through an API (according to DailySecu). The company described it only as an outside attack. The specific vulnerability and the attacker have not been disclosed."
+    ],
+    "response": [
+      "Woongjin Thinkbig said it blocked the attacker's access, took emergency security measures and patched the vulnerability. It reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA) (according to Asia Economy). It also said it would review its entire information protection system.",
+      "The company is notifying affected customers individually by text message. Some customers could not be notified because the company has no contact details for them (according to DailySecu). Customers can check whether they were affected through a notice in the customer center on its website."
+    ],
+    "sources": [
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-05",
+        "url": "https://view.asiae.co.kr/article/2026120520064671026"
+      },
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-05",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209981"
+      },
+      {
+        "outlet": "Etoday",
+        "date": "2026-12-05",
+        "url": "https://www.etoday.co.kr/news/view/2657247"
+      },
+      {
+        "outlet": "Kangwon Domin Ilbo",
+        "date": "2026-12-05",
+        "url": "https://www.kado.net/news/articleView.html?idxno=2089337"
+      }
+    ]
   }
 }

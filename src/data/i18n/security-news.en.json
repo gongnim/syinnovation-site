@@ -473,5 +473,40 @@
     "title": "Samsung Fire: hack at call-centre vendor Metaem leaks 18 customers' mobile numbers",
     "summary": "The call system of Metaem, the vendor that handles Samsung Fire's customer consultations, was hacked and the mobile phone numbers of 18 customers were leaked (according to the company, as reported by Financial News and Asia Economy).",
     "org": "Samsung Fire & Marine Insurance"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209979": {
+    "title": "Danal Entertainment's music distribution platform AURORA hacked through login flaw, data of 2,625 members leaked",
+    "summary": "Attackers exploited a flaw in the member login process of AURORA, Danal Entertainment's music distribution platform, and leaked the names, resident registration numbers, bank account numbers and other data of 2,625 members (according to the company's notice and Dailysecu).",
+    "org": "Danal Entertainment"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209966": {
+    "title": "Cashwalk admin account broken by brute-force login, data and login tokens of 17 members exposed",
+    "summary": "An attacker broke into an admin account of the health app Cashwalk with brute-force login attempts and looked up the personal data and login tokens of 17 members (according to Cashwalk's notice as reported by Daily Secu).",
+    "org": "Cashwalk"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210009": {
+    "title": "Public Prosecution Service staff welfare site hacked, personal data of 13,927 current and former employees leaked",
+    "summary": "Unauthorized outside access to Bokji Jinggeomdari, a welfare site used only by Public Prosecution Service staff, leaked the names, affiliations and ranks of 13,927 current and former employees, including prosecutors (according to the Public Prosecution Service).",
+    "org": "Public Prosecution Service"
+  },
+  "https://www.news1.kr/local/gwangju-jeonnam/6377039": {
+    "title": "Hwasun Chonnam National University Hospital hit by suspected ransomware; care continues",
+    "summary": "An outage on Hwasun Chonnam National University Hospital's internal network stopped staff from looking up patient records, and the hospital reported signs of a ransomware attack to the authorities. Treatment and surgery are continuing as normal (according to Yonhap and Namdo Ilbo).",
+    "org": "Hwasun Chonnam National University Hospital"
+  },
+  "https://view.asiae.co.kr/article/2026120418214802495": {
+    "title": "KDB finds outside access to its retirement pension and banking systems, checks for leak of enrolment data",
+    "summary": "Korea Development Bank found signs of abnormal outside access to its retirement pension and banking systems and is investigating whether some customers' pension enrolment data was leaked (according to the bank).",
+    "org": "Korea Development Bank"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209971": {
+    "title": "Freetelecom, operator of budget mobile brand freeT, hacked: data of 57,731 customers leaked",
+    "summary": "An outsider reached the database of Freetelecom, which runs the budget mobile (MVNO) brand freeT, through its business system and leaked the names, contact details, addresses, CI and other personal data of 57,731 customers (according to the company's notice and Dailysecu).",
+    "org": "Freetelecom"
+  },
+  "https://view.asiae.co.kr/article/2026120520064671026": {
+    "title": "Woongjin Thinkbig leaks 212 records of customer, teacher and staff data after unauthorized API queries on its DKT math assessment",
+    "summary": "An outside attacker queried Woongjin Thinkbig's DKT math diagnostic assessment history through an API, leaking 212 personal data records: 90 customers, 85 teachers and 37 staff (according to the company).",
+    "org": "Woongjin Thinkbig"
   }
 }
