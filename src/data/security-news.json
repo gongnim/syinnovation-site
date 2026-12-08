@@ -2,6 +2,56 @@
   {
     "date": "2026-12-08",
     "region": "국내",
+    "type": "개인정보 유출",
+    "title": "NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
+    "source": "연합뉴스TV",
+    "url": "https://www.youtube.com/watch?v=oRiKipuQ2J0",
+    "youtube": "oRiKipuQ2J0",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "예탁원 해킹 피해, 고객 정보 유출 (20261208)",
+    "source": "이데일리TV",
+    "url": "https://www.youtube.com/watch?v=Aa9F1SpX9b0",
+    "youtube": "Aa9F1SpX9b0",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "한국예탁결제원, 해킹 공격 받아…“정보유출 여부 확인 중”",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LcFJabHRFRVpoRk9sQ0JxZW9zMVByVTc0YkVYMDhXcmJ4VUZCOUtNM1hjM2hNdnVLNmtoakx4YnUyMGxZamU4b2ZDS01wUQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-08-d20943e6.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/secure-login-screen-with-developer-credentials-41507192/",
+      "id": 41507192
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "해킹",
+    "title": "미 국무부 해외 결제망 해킹으로 2주째 폐쇄…연방기관 연쇄 침해",
+    "source": "OBC 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0T29ZUjJwTzVLS0xjTnJsWFdzNmIyc0VaZXlsX1R4eS1uTVBXTThTNGxNQ1Z2bmZEWEhMeU4wRFA2WGpEbEVSQnNNaGkwZGlzWG82MFZlLU9NR1F3eEZEMWNHMjc4ZXk1TGc?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-08-00630afd.jpg",
+    "credit": {
+      "name": "Marek Prášil",
+      "url": "https://www.pexels.com/photo/close-up-of-color-palette-code-on-screen-37227160/",
+      "id": 37227160
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
     "type": "랜섬웨어",
     "title": "\"전세계는 해킹 3차 대전중\"...제조는 랜섬웨어·유통은 API가 빈틈",
     "source": "뉴스핌",
