@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SdVJVRzdQbGNzbjBMb2owMDB4RDlCcUVwUUlGSjdyX0ZIVGQ1R0dPY0dvTmswYWNOVkQ1clZfeHpDMkZYOEd1UUozaVIzeWcwbUo4V3I5SWlyZEFXeTJlS1dGUDVLZUpCSEdCLQ?oc=5",
+    "sources": [
+      {
+        "source": "전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Y3NwNDlRV3JOSFN0eXM4NnBiMFVUa1VEMUs2TU14dDhhc2JtUDUzLXN0enlkNGlJcU82d3VMM2FENWR4bHBobXMtMGFvUQ?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "NHN클라우드 해킹에 악용된",
+    "slug": "2026-12-07-vulnerability",
+    "hidden": true
+  },
+  {
     "date": "2026-12-06",
     "title": "Veeam 서비스 제공자 콘솔 취약점 2건, 실제 공격에 악용",
     "source": "디지털포커스",

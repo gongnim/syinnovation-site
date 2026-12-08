@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "\"전세계는 해킹 3차 대전중\"...제조는 랜섬웨어·유통은 API가 빈틈",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FOVhxazFiVEQ5QmxnNjdEUUVsWWZlSDBNOGZWWVYyY0JyYzRmZ0NBYXFNajl5WDN3REE0SEpDWkpfUzlYeUtPaHpMa2dLeEJUVHRKY0pHSml0NHV2?oc=5",
+    "auto": true,
+    "hidden": true
+  },
+  {
     "date": "2026-12-05",
     "region": "국내",
     "type": "해킹",
