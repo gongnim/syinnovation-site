@@ -2,6 +2,62 @@
   {
     "date": "2026-12-08",
     "region": "국내",
+    "type": "해킹",
+    "title": "'기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상",
+    "source": " YTN",
+    "url": "https://www.youtube.com/watch?v=Ed2pISSTCUw",
+    "youtube": "Ed2pISSTCUw",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "해킹",
+    "title": "사이버 공격 표적 된 제조업…AI 해킹 막을 수 있나 [9시 뉴스] / KBS 2026.12.08.",
+    "source": "KBS News",
+    "url": "https://www.youtube.com/watch?v=ggUlels3Au8",
+    "youtube": "ggUlels3Au8",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "예탁결제원도 해킹 공격 받아…일부 개인정보 유출 정황",
+    "source": "뉴스토마토",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jM1VTSnN1VkY4SU9NdEowaEFLTld5N0NvVEhrSXBZcDdLTHNDbm1xRWluSkxyUF91MFZqRHI2WjRBN01vZ05jN0pZLTFOai1DckFDRndMVlp4QThDbW1HYQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "NHN페이코 606만명 정보 유출…주소·계좌번호·연락처 포함",
+    "source": "한겨레",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XRjJyR21qRmtkRkVoM1B0ZllFRXNNWnB4ZC1vR2NSWGxuSXZXc18zNWJUSFRxUXllMEhweWhBX2QxTXdQb0ZXSEl0STEwMkVwbm5EMXFjNUlObUl3YlpXcDdWTFFsMXM?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "한국예탁결제원도 해킹 공격당해…개인주주 정보 유출",
+    "source": "news.sbs.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xZkpmcUdQa3Y4Q0EzWlpIcHFLRGM4WVNUemxhc3FPSjUyeXE0VHhVS1V5ZWoxQS1MLUJ4dFVoWi1NX3YyTGFhc0pjMlI5b2RuNG1rMnUyazh5UGhnRWVOcTFZWlZnUQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
     "type": "개인정보 유출",
     "title": "NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
     "source": "연합뉴스TV",
