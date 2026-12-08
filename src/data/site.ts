@@ -31,7 +31,7 @@ export const launched = true;
 // site ownership codes from Google Search Console, Naver Search Advisor and Bing Webmaster Tools (the content="" part of
 // the meta tag each one gives you); empty ones are left out of the page. Naver gives one code per registered address
 // (http://www… and https://syinnovation.net), so its entry is a list
-export const verify = { google: '', naver: ['7f1353f2b94d7c7858b2b75e6ab77d08261132b9', 'f56d5d6751d4b01ac02d165047f7214189f90b6c'], bing: '88FB13426BC38D96C4AF81260206B771' };
+export const verify = { google: 'nzBzYdJxNbcA-G82JKTZHqVS8ULy_GZKAyvkrSwuZLg', naver: ['7f1353f2b94d7c7858b2b75e6ab77d08261132b9', 'f56d5d6751d4b01ac02d165047f7214189f90b6c'], bing: '88FB13426BC38D96C4AF81260206B771' };
 // meta keywords: Google and Naver mostly ignore them, but they cost nothing; only words the site itself uses
 export const keywords = {
   ko: '신영이노베이션, SYINNOVATION, 제로트러스트, Zero Trust, ZTNA, Trust Gateway, 트러스트 게이트웨이, 다중 신호 교차 검증, 접근 제어, 보안 솔루션, 결제 이상거래 탐지, FDS, AI 프로세스 혁신, PI 컨설팅, 공정 자동화, 업무 지원 프로그램',
