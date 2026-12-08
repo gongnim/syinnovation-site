@@ -83,7 +83,7 @@ const graph = [
     <meta name="twitter:image" content={ogImage} />
     {graph.length > 0 && <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })} />}
     {verify.google && <meta name="google-site-verification" content={verify.google} />}
-    {verify.naver && <meta name="naver-site-verification" content={verify.naver} />}
+    {verify.naver.map((c) => <meta name="naver-site-verification" content={c} />)}
     {verify.bing && <meta name="msvalidate.01" content={verify.bing} />}
     <meta name="theme-color" content="#0e1a2b" />
     <!-- the brand symbol as the tab icon (user, 2026-11-16: the tab showed a blank globe) -->
