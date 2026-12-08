@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>클라우드메시 | 푸시하면 배포되고, 단계별 로그가 남습니다</title>
+<meta name="description" content="클라우드메시는 서울·도쿄 리전의 서버, 컨테이너 레지스트리, 배포 파이프라인을 한 콘솔에서 다루는 클라우드 플랫폼입니다. 터미널 한 줄로 배포하고 문제가 생기면 이전 버전으로 되돌립니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'D2Coding';font-weight:400;font-style:normal;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/joungkyun/font-d2coding@1.3.2/D2Coding.woff2) format('woff2'),url(https://cdn.jsdelivr.net/gh/joungkyun/font-d2coding@1.3.2/D2Coding.woff) format('woff')}
+@font-face{font-family:'D2Coding';font-weight:700;font-style:normal;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/joungkyun/font-d2coding@1.3.2/D2CodingBold.woff2) format('woff2'),url(https://cdn.jsdelivr.net/gh/joungkyun/font-d2coding@1.3.2/D2CodingBold.woff) format('woff')}
+:root{
+  --bg:#0b1220; --bg2:#0e1729; --panel:#111c31; --term:#080e1a; --line:#223049; --line2:#2f4160;
+  --ink:#dbe6f5; --mut:#93a5c0; --ac:#38d0ff; --ac-d:#7fe0ff; --on-ac:#04202b;
+  --ok:#38d0ff; --warn:#f2b84b; --err:#ff7a7a;
+  --r:6px;
+  --mono:'D2Coding','D2 coding',ui-monospace,'Cascadia Mono',Consolas,'Malgun Gothic',monospace;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-size:16px;line-height:1.75;color:var(--ink);background:var(--bg);word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.3;color:#f1f6ff}
+h1{font-size:clamp(28px,2.9vw,40px);line-height:1.25}
+h2{font-size:clamp(25px,2.4vw,34px)}
+h3{font-size:17px;letter-spacing:-.01em}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:var(--r);border:1px solid transparent;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s,transform .1s}
+.btn:active{transform:translateY(1px)}
+.btn-ac{background:var(--ac);color:var(--on-ac)}.btn-ac:hover{background:var(--ac-d)}
+.btn-line{border-color:var(--line2);background:transparent;color:var(--ink)}.btn-line:hover{border-color:var(--ac);color:#fff}
+.btn-sm{min-height:36px;padding:0 14px;font-size:13.5px}
+section{padding:96px 0}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(11,18,32,.97);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;height:64px;gap:36px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--mono);font-weight:700;font-size:20px;color:#fff;letter-spacing:-.01em}
+.logo svg{width:26px;height:26px}
+.nav{display:flex;gap:28px;flex:1}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink);padding:6px 0;background:linear-gradient(var(--ac),var(--ac)) 0 100%/0 1.5px no-repeat;transition:background-size .2s,color .15s}
+.nav a:hover{background-size:100% 1.5px;color:#fff}
+.lang{font-family:var(--mono);font-size:12.5px;color:var(--mut)}.lang b{color:var(--ink);font-weight:400}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line2);border-radius:var(--r);background:transparent;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.hero-l{padding-top:20px}
+.hero-l p{margin-top:18px;color:#b9c8de;max-width:460px;font-size:16.5px}
+.hero-l .acts{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.hero-l .now{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:13px;color:var(--mut);line-height:1.9}
+.hero-l .now b{color:var(--ink);font-weight:400}
+.enter{animation:enter .7s cubic-bezier(.2,.7,.2,1) both}
+.enter.d2{animation-delay:.12s}
+@keyframes enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.stack{perspective:1400px}
+.tilt{transform-style:preserve-3d;transition:transform .25s ease-out;will-change:transform}
+.term{border:1px solid var(--line2);border-radius:var(--r);background:var(--term);box-shadow:0 30px 50px -30px rgba(0,0,0,.8)}
+.term-h{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12.5px;color:var(--mut)}
+.term-h b{font-weight:400;color:var(--ink)}
+.out{height:312px;overflow:auto;padding:12px 16px 4px;font-family:var(--mono);font-size:13.5px;line-height:1.65;white-space:pre-wrap;word-break:break-all}
+.ln.cmd{color:#fff}
+.ln.ok{color:var(--ok)}.ln.err{color:var(--err)}.ln.warn{color:var(--warn)}.ln.dim{color:var(--mut)}
+.ln{min-height:1.65em}
+.prompt{display:flex;align-items:center;gap:8px;padding:6px 16px 12px;font-family:var(--mono);font-size:13.5px}
+.prompt span{color:var(--ac)}
+.prompt input{flex:1;min-width:0;background:transparent;border:0;outline:0;font-family:var(--mono);font-size:13.5px;color:#fff;caret-color:var(--ac);padding:6px 0}
+.prompt:focus-within{background:rgba(56,208,255,.05)}
+.cmds{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px 12px;border-top:1px solid var(--line)}
+.cmds button{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line2);background:transparent;border-radius:var(--r);padding:5px 10px;cursor:pointer;color:var(--ink);transition:border-color .15s,color .15s,background-color .15s}
+.cmds button:hover{border-color:var(--ac);color:#fff;background:rgba(56,208,255,.08)}
+.pipe{margin:-8px 22px 0;position:relative;z-index:2;border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);padding:16px 18px 14px;box-shadow:0 22px 34px -22px rgba(0,0,0,.9)}
+.pipe-h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px;color:var(--mut);margin-bottom:14px}
+.pipe-h b{color:var(--ink);font-weight:400}
+.pipe ol{list-style:none;display:grid;grid-template-columns:repeat(6,1fr)}
+.pipe li{position:relative;padding-top:30px;text-align:center;font-size:13px;line-height:1.4}
+.pipe li:before{content:"";position:absolute;left:50%;top:6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--line2);background:var(--panel);z-index:1;transition:border-color .2s,background-color .2s}
+.pipe li:after{content:"";position:absolute;left:calc(50% + 14px);right:calc(-50% + 14px);top:13px;height:2px;background:var(--line2);transition:background-color .3s}
+.pipe li:last-child:after{display:none}
+.pipe li b{display:block;font-weight:500;color:var(--ink)}
+.pipe li small{display:block;font-family:var(--mono);font-size:12px;color:var(--mut);min-height:1.4em}
+.pipe li[data-s=run]:before{border-color:var(--ac);background:var(--ac);box-shadow:0 0 0 4px rgba(56,208,255,.2)}
+.pipe li[data-s=ok]:before{border-color:var(--ac);background:var(--ac)}
+.pipe li[data-s=ok]:after{background:var(--ac)}
+.pipe li[data-s=ok] small{color:var(--ac)}
+.pipe li[data-s=fail]:before{border-color:var(--err);background:var(--err)}
+.pipe li[data-s=fail] small,.pipe li[data-s=fail] b{color:var(--err)}
+
+/* infra */
+.infra{background:var(--bg2);border-block:1px solid var(--line);overflow:hidden}
+.infra .wrap{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+.infra h2{margin-bottom:14px}
+.infra p{color:#b9c8de;max-width:440px}
+.reg{width:100%;border-collapse:collapse;margin-top:26px;font-size:14px}
+.reg th{text-align:left;font-weight:500;font-size:12.5px;color:var(--mut);padding:0 12px 8px 0;border-bottom:1px solid var(--line2)}
+.reg td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.reg td:first-child{font-weight:700;color:#fff}
+.reg .mono{color:var(--ac)}
+.shots{position:relative;padding-bottom:70px}
+.shots img{display:block;border-radius:var(--r)}
+.shots .big{width:100%;height:420px;object-fit:cover;border:1px solid var(--line2)}
+.shots .small{position:absolute;left:-48px;bottom:0;width:46%;height:200px;object-fit:cover;border:5px solid var(--bg2);box-shadow:0 24px 40px -18px rgba(0,0,0,.8)}
+
+/* pricing */
+.price .head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:32px}
+.price .head p{color:#b9c8de;max-width:420px}
+.calc{display:grid;grid-template-columns:7fr 5fr;gap:0;border:1px solid var(--line2);border-radius:var(--r);background:var(--panel)}
+.calc-in{padding:28px 30px;display:grid;gap:26px}
+.cf label.l,.cf .l{display:flex;justify-content:space-between;align-items:baseline;font-weight:500;font-size:14.5px;margin-bottom:8px}
+.cf .l b{font-family:var(--mono);font-weight:400;color:var(--ac);font-size:15px}
+.step{display:flex;align-items:center;gap:10px}
+.step button{width:40px;height:40px;border:1px solid var(--line2);border-radius:var(--r);background:transparent;font-size:18px;cursor:pointer;line-height:1;transition:border-color .15s}
+.step button:hover{border-color:var(--ac)}
+.step input[type=number]{width:72px;height:40px;text-align:center;background:var(--term);border:1px solid var(--line2);border-radius:var(--r);font-family:var(--mono);font-size:16px;-moz-appearance:textfield}
+.step input::-webkit-outer-spin-button,.step input::-webkit-inner-spin-button{-webkit-appearance:none}
+.step input[type=range]{flex:1;min-width:0}
+input[type=range]{accent-color:var(--ac);height:28px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.seg button{border:1px solid var(--line2);background:transparent;border-radius:var(--r);padding:10px 12px;text-align:left;cursor:pointer;line-height:1.45;transition:border-color .15s,background-color .15s}
+.seg button:hover{border-color:var(--ac)}
+.seg button[aria-checked=true]{border-color:var(--ac);background:rgba(56,208,255,.1)}
+.seg b{display:block;font-size:14.5px}
+.seg small{display:block;font-family:var(--mono);font-size:12px;color:var(--mut)}
+.tog{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:14.5px}
+.tog input{position:absolute;opacity:0;width:1px;height:1px}
+.tog i{width:36px;height:20px;border-radius:10px;background:var(--line2);position:relative;transition:background-color .15s;flex:none}
+.tog i:after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}
+.tog input:checked+i{background:var(--ac)}
+.tog input:checked+i:after{transform:translateX(16px);background:var(--on-ac)}
+.tog input:focus-visible+i{outline:2px solid var(--ac);outline-offset:3px}
+.rcpt{border-left:1px solid var(--line2);padding:28px 30px;background:var(--term);border-radius:0 var(--r) var(--r) 0;font-family:var(--mono);font-size:13.5px;display:flex;flex-direction:column}
+.rcpt .tt{color:var(--mut);margin-bottom:12px}
+.rcpt dl{display:grid;grid-template-columns:1fr auto;gap:6px 14px}
+.rcpt dt{color:#b9c8de}
+.rcpt dd{text-align:right;color:var(--ink)}
+.rcpt dt small{display:block;color:var(--mut);font-size:12px}
+.rcpt hr{border:0;border-top:1px dashed var(--line2);margin:16px 0}
+.sum{margin-top:auto;padding-top:14px}
+.sum span{display:block;color:var(--mut)}
+.sum b{display:block;font-size:34px;font-weight:700;color:var(--ac);letter-spacing:-.02em;line-height:1.3}
+.sum small{color:var(--mut);font-size:12px}
+.plist{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);gap:0 36px;font-size:14px}
+.plist div{padding:10px 0;border-top:1px solid var(--line)}
+.plist b{display:block;font-weight:500}
+.plist span{font-family:var(--mono);color:var(--mut);font-size:13px}
+
+/* status */
+.status{background:var(--bg2);border-block:1px solid var(--line)}
+.status .wrap{display:grid;grid-template-columns:8fr 4fr;gap:56px;align-items:start}
+.st-h{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:6px;flex-wrap:wrap}
+.allok{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:#fff}
+.allok:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--ac)}
+.chk{font-family:var(--mono);font-size:12.5px;color:var(--mut)}
+.rows{list-style:none;margin-top:16px;border-top:1px solid var(--line2)}
+.rows li{border-bottom:1px solid var(--line)}
+.rows button.row{width:100%;display:grid;grid-template-columns:150px 1fr 96px;gap:16px;align-items:center;background:transparent;border:0;padding:14px 4px;cursor:pointer;text-align:left;transition:background-color .15s}
+.rows button.row:hover{background:rgba(56,208,255,.04)}
+.rows .nm{font-weight:500;font-size:15px}
+.rows .nm small{display:block;font-family:var(--mono);font-size:12px;color:var(--mut)}
+.bar{display:grid;grid-template-columns:repeat(30,1fr);gap:2px;height:26px}
+.bar i{background:var(--ac);opacity:.85;border-radius:1px}
+.bar i.w{background:var(--warn);opacity:1}
+.bar i.x{background:var(--err);opacity:1}
+.stt{font-family:var(--mono);font-size:13px;text-align:right}
+.stt.ok{color:var(--ac)}.stt.w{color:var(--warn)}
+.det{display:none;padding:0 4px 16px;color:#b9c8de;font-size:14px;line-height:1.7}
+.det.on{display:block}
+.inc{list-style:none}
+.inc li{padding:14px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.65}
+.inc li:first-child{border-top:1.5px solid var(--line2)}
+.inc time{display:block;font-family:var(--mono);font-size:12.5px;color:var(--mut)}
+.inc b{font-weight:700;color:#fff}
+.legend{display:flex;gap:16px;margin-top:12px;font-size:12.5px;color:var(--mut)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:start}
+.contact p{color:#b9c8de;margin-top:14px;max-width:460px}
+.checks{list-style:none;margin-top:22px;font-size:15px}
+.checks li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.checks li span{font-family:var(--mono);color:var(--ac);flex:none;width:28px}
+form{border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);padding:24px}
+.fld{display:block;margin-bottom:14px}
+.fld span{display:block;font-size:13.5px;font-weight:500;margin-bottom:5px}
+.fld input,.fld select,.fld textarea{width:100%;padding:10px 12px;font-size:15px;background:var(--term);border:1px solid var(--line2);border-radius:var(--r)}
+.fld input:hover,.fld select:hover,.fld textarea:hover{border-color:var(--ac)}
+form .btn{width:100%}
+.sent{display:none;margin-top:12px;font-size:14px;color:var(--ac);font-weight:700}
+.sent.on{display:block}
+
+footer{border-top:1px solid var(--line);padding:44px 0 90px;font-size:13.5px;line-height:1.85;color:#a9b9d1}
+footer .wrap{display:grid;grid-template-columns:5fr 4fr 3fr;gap:40px}
+footer b{color:#fff;font-weight:500}
+footer a{text-underline-offset:3px}
+footer .logo{margin-bottom:10px}
+footer small{display:block;margin-top:24px;color:var(--mut);font-size:12.5px}
+.quick{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;flex-direction:column;gap:8px}
+.quick a{display:flex;align-items:center;justify-content:center;min-width:56px;min-height:44px;padding:0 14px;background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);font-size:13px;font-weight:700;text-decoration:none;transition:border-color .15s,color .15s}
+.quick a:first-child{background:var(--ac);border-color:var(--ac);color:var(--on-ac)}
+.quick a:hover{border-color:var(--ac)}
+
+@media(max-width:1100px){
+  .hero .wrap{gap:36px}
+  .shots .small{left:-24px}
+}
+@media(max-width:900px){
+  section{padding:64px 0}
+  .nav,.hdr .btn,.lang{display:none}
+  .burger{display:block}
+  .nav.open{display:flex;position:absolute;left:0;right:0;top:64px;background:var(--bg);flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid var(--line)}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .hero .wrap,.infra .wrap,.status .wrap,.contact .wrap,footer .wrap{grid-template-columns:1fr;gap:32px}
+  .hero{padding-top:32px}.hero-l{padding-top:0}
+  .tilt{transform:none!important}
+  .out{height:280px}
+  .pipe{margin:-8px 10px 0;padding:14px}
+  .pipe ol{grid-template-columns:1fr;gap:0}
+  .pipe li{text-align:left;padding:6px 0 6px 34px;min-height:44px}
+  .pipe li:before{left:0;top:9px;margin-left:0}
+  .pipe li:after{left:7px;right:auto;top:26px;width:2px;height:calc(100% - 12px)}
+  .pipe li small{display:inline;margin-left:8px}
+  .pipe li b{display:inline}
+  .shots{padding-bottom:50px}.shots .big{height:260px}.shots .small{left:12px;height:130px;width:55%}
+  .calc{grid-template-columns:1fr}
+  .rcpt{border-left:0;border-top:1px solid var(--line2);border-radius:0 0 var(--r) var(--r)}
+  .calc-in{padding:22px 18px}.rcpt{padding:22px 18px}
+  .seg{grid-template-columns:1fr}
+  .plist{grid-template-columns:1fr 1fr;gap:0 24px}
+  .rows button.row{grid-template-columns:1fr auto;gap:8px 12px}
+  .rows .bar{grid-column:1/-1;order:3}
+  .quick{display:none}
+}
+@media(max-width:1320px){.quick{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="클라우드메시 처음으로">
+      <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 2.5l9 5.2v10.6l-9 5.2-9-5.2V7.7z" stroke="#38d0ff" stroke-width="1.6"/><path d="M4 7.7l9 5.3 9-5.3M13 13v10.5" stroke="#38d0ff" stroke-width="1.2" opacity=".6"/></svg>
+      cloudmesh
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#top">제품</a><a href="#infra">인프라</a><a href="#price">요금</a><a href="#status">상태</a><a href="#contact">문의</a>
+    </nav>
+    <span class="lang"><b>KO</b> / EN</span>
+    <a class="btn btn-ac btn-sm" href="#contact">콘솔 시작</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-l enter">
+      <h1>푸시하면 배포되고,<br>단계별 로그가 남습니다</h1>
+      <p>클라우드메시는 서울·도쿄 리전의 서버, 컨테이너 레지스트리, 배포 파이프라인을 한 콘솔에서 다루는 클라우드 플랫폼입니다. 터미널 한 줄로 배포하고, 문제가 생기면 이전 버전으로 되돌립니다.</p>
+      <div class="acts"><a class="btn btn-ac" href="#contact">콘솔 시작</a><a class="btn btn-line" href="#price">요금 계산</a></div>
+      <div class="now" aria-live="polite">운영 버전 <b id="nowProd">v2.14.3</b><br>스테이징 <b id="nowStg">v2.14.3</b><br>서버 <b id="nowSrv">3대</b> · 미디엄</div>
+    </div>
+    <div class="stack enter d2" id="stack">
+      <div class="tilt" id="tilt">
+        <div class="term">
+          <div class="term-h"><b>cm · seoul-prod</b><span>터미널에 직접 입력하세요</span></div>
+          <div class="out" id="out" role="log" aria-live="polite" aria-label="터미널 출력" tabindex="0"></div>
+          <form class="prompt" id="pf" autocomplete="off" aria-label="명령어 입력" style="border:0;background:none;padding:6px 16px 12px;border-radius:0">
+            <span aria-hidden="true">$</span>
+            <input id="cmd" type="text" spellcheck="false" autocapitalize="off" aria-label="명령어" placeholder="명령어 입력 (예: cm status)">
+          </form>
+          <div class="cmds" role="group" aria-label="명령어 예시">
+            <button type="button" data-c="cm deploy">cm deploy</button>
+            <button type="button" data-c="cm deploy --env prod">cm deploy --env prod</button>
+            <button type="button" data-c="cm deploy --ref feature/coupon-fail">--ref feature/coupon-fail</button>
+            <button type="button" data-c="cm status">cm status</button>
+            <button type="button" data-c="cm logs web">cm logs web</button>
+            <button type="button" data-c="cm rollback">cm rollback</button>
+          </div>
+        </div>
+        <div class="pipe" aria-label="배포 파이프라인">
+          <div class="pipe-h"><span>shop-web · <b id="pEnv">운영 v2.14.3 배포 완료</b></span><span id="pMeta">a41c9e7 쿠폰 중복 적용 수정</span></div>
+          <ol id="pipe">
+            <li data-s="idle"><b>빌드</b><small></small></li>
+            <li data-s="idle"><b>테스트</b><small></small></li>
+            <li data-s="idle"><b>이미지 푸시</b><small></small></li>
+            <li data-s="idle"><b>롤링 배포</b><small></small></li>
+            <li data-s="idle"><b>헬스체크</b><small></small></li>
+            <li data-s="idle"><b>트래픽 전환</b><small></small></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="infra" id="infra">
+  <div class="wrap">
+    <div>
+      <h2>서울과 도쿄, 두 리전에서 운영합니다</h2>
+      <p>서버는 가용 영역에 나눠 배치됩니다. 컨테이너 이미지는 설정을 켜면 리전 사이에 복제되어, 한쪽 리전이 멈춰도 다른 쪽에서 같은 버전을 띄울 수 있습니다.</p>
+      <table class="reg">
+        <thead><tr><th>리전</th><th>코드</th><th>가용 영역</th><th>제공 상품</th></tr></thead>
+        <tbody>
+          <tr><td>서울</td><td class="mono">ap-seoul-1</td><td>3개</td><td>서버, 레지스트리, 로드밸런서, 블록 스토리지</td></tr>
+          <tr><td>도쿄</td><td class="mono">ap-tokyo-1</td><td>2개</td><td>서버, 레지스트리, 블록 스토리지</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="shots">
+      <img class="big" src="../../photos/cloudmesh-devops/hall.jpg" alt="서버 랙이 양쪽으로 늘어선 데이터센터 통로" width="1000" height="667">
+      <img class="small" src="../../photos/cloudmesh-devops/fiber.jpg" alt="랙 뒤쪽에 정리된 광케이블과 패치 패널" width="1000" height="665">
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="head">
+      <h2>서버 수와 트래픽을 넣으면 월 요금이 나옵니다</h2>
+      <p>아래 단가표 그대로 계산합니다. 터미널에서 <span class="mono" style="color:var(--ac)">cm scale web=4</span>를 입력하면 서버 수가 함께 바뀝니다.</p>
+    </div>
+    <div class="calc cf">
+      <div class="calc-in">
+        <div>
+          <label class="l" for="nSrv">서버 수 <b id="vSrv">3대</b></label>
+          <div class="step">
+            <button type="button" id="mn" aria-label="서버 한 대 줄이기">−</button>
+            <input type="number" id="nSrv" min="1" max="50" value="3">
+            <button type="button" id="pl" aria-label="서버 한 대 늘리기">+</button>
+            <input type="range" id="rSrv" min="1" max="50" value="3" aria-label="서버 수 슬라이더">
+          </div>
+        </div>
+        <div>
+          <div class="l" id="lbSpec">서버 사양</div>
+          <div class="seg" role="radiogroup" aria-labelledby="lbSpec">
+            <button type="button" role="radio" aria-checked="false" data-k="small"><b>스몰</b><small>2 vCPU · 4GB</small></button>
+            <button type="button" role="radio" aria-checked="true" data-k="medium"><b>미디엄</b><small>4 vCPU · 8GB</small></button>
+            <button type="button" role="radio" aria-checked="false" data-k="large"><b>라지</b><small>8 vCPU · 16GB</small></button>
+          </div>
+        </div>
+        <div>
+          <label class="l" for="rTr">월 아웃바운드 트래픽 <b id="vTr">1,200GB</b></label>
+          <input type="range" id="rTr" min="0" max="10000" step="100" value="1200" style="width:100%">
+        </div>
+        <div>
+          <label class="l" for="rSt">블록 스토리지 <b id="vSt">200GB</b></label>
+          <input type="range" id="rSt" min="0" max="4000" step="50" value="200" style="width:100%">
+        </div>
+        <label class="tog"><input type="checkbox" id="cLb" checked><i></i>로드밸런서 1개 사용</label>
+      </div>
+      <div class="rcpt" aria-live="polite">
+        <div class="tt">월 예상 요금</div>
+        <dl id="bd"></dl>
+        <div class="sum"><span>합계 (부가세 별도)</span><b id="total">0원</b><small>매월 말일 기준으로 사용한 만큼 청구합니다</small></div>
+      </div>
+    </div>
+    <div class="plist">
+      <div><b>스몰</b><span>월 38,000원 / 대</span></div>
+      <div><b>미디엄</b><span>월 74,000원 / 대</span></div>
+      <div><b>라지</b><span>월 142,000원 / 대</span></div>
+      <div><b>로드밸런서</b><span>월 22,000원 / 개</span></div>
+      <div><b>트래픽</b><span>서버당 500GB 포함, 초과 GB당 40원</span></div>
+      <div><b>블록 스토리지</b><span>서버당 50GB 포함, 초과 GB당 월 110원</span></div>
+      <div><b>레지스트리</b><span>저장 용량 20GB까지 무료</span></div>
+      <div><b>파이프라인</b><span>동시 실행 2개까지 무료</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="status" id="status">
+  <div class="wrap">
+    <div>
+      <div class="st-h">
+        <div class="allok" id="allok">모든 서비스가 정상 운영 중입니다</div>
+        <span class="chk" id="chk">마지막 확인 --:--:--</span>
+      </div>
+      <h2 style="font-size:24px;margin-top:22px">서비스별 최근 30일</h2>
+      <ul class="rows" id="rows"></ul>
+      <div class="legend"><span><i style="background:var(--ac)"></i>정상</span><span><i style="background:var(--warn)"></i>지연</span><span><i style="background:var(--err)"></i>장애</span></div>
+    </div>
+    <div>
+      <h2 style="font-size:24px;margin-bottom:16px">최근 공지</h2>
+      <ul class="inc">
+        <li><time>12월 5일 14:20~14:52</time><b>빌드 러너 대기열 지연</b><br>서울 리전 빌드 러너의 대기열이 길어져 파이프라인 시작이 늦어졌습니다. 러너를 추가해 해소했습니다.</li>
+        <li><time>12월 2일 02:00~02:25</time><b>콘솔 정기 점검</b><br>점검 시간 동안 콘솔 로그인이 제한되었고, 이미 실행 중인 서버와 배포에는 영향이 없었습니다.</li>
+        <li><time>11월 24일 20:10~20:18</time><b>도쿄 리전 레지스트리 지연</b><br>이미지 푸시가 평소보다 느렸습니다. 원인 점검 후 복구했습니다.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>콘솔 사용을 신청합니다</h2>
+      <p>접수 후 영업일 기준으로 담당자가 연락해 현재 쓰는 환경을 확인합니다. 이전하는 서비스가 있으면 함께 적어 주세요.</p>
+      <ul class="checks">
+        <li><span>01</span>쓰는 배포 방식과 저장소 종류를 확인합니다</li>
+        <li><span>02</span>서버 사양과 예상 트래픽으로 견적을 냅니다</li>
+        <li><span>03</span>콘솔 계정과 서울 리전 프로젝트를 만들어 드립니다</li>
+      </ul>
+    </div>
+    <form id="cf2" novalidate>
+      <label class="fld"><span>회사명</span><input type="text" autocomplete="organization"></label>
+      <label class="fld"><span>담당자 이메일</span><input type="text" inputmode="email" autocomplete="email"></label>
+      <label class="fld"><span>지금 운영 중인 환경</span><select><option>직접 구성한 서버</option><option>다른 클라우드</option><option>아직 없음</option></select></label>
+      <label class="fld"><span>이전하려는 서비스</span><textarea rows="3"></textarea></label>
+      <button class="btn btn-ac" type="submit">신청하기</button>
+      <p class="sent" id="sent2" role="status">문의가 접수되었습니다. 확인 후 연락드리겠습니다.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 2.5l9 5.2v10.6l-9 5.2-9-5.2V7.7z" stroke="#38d0ff" stroke-width="1.6"/><path d="M4 7.7l9 5.3 9-5.3M13 13v10.5" stroke="#38d0ff" stroke-width="1.2" opacity=".6"/></svg>cloudmesh</a>
+      클라우드메시 주식회사<br>대표 윤석진<br>사업자등록번호 107-88-15293
+    </div>
+    <div>
+      서울 금천구 디지털로 9길 31 7층<br>
+      전화 02-555-0142 · 평일 09:30~18:00<br>
+      기술 지원 support@cloudmesh.example
+    </div>
+    <div>
+      <a href="#">이용약관</a><br><a href="#"><b>개인정보 처리방침</b></a><br><a href="#">서비스 수준 약정</a>
+    </div>
+  </div>
+  <div class="wrap"><small>최근 업데이트 2026.12.04 · 2026 cloudmesh Inc.</small></div>
+</footer>
+<div class="quick"><a href="#contact">문의</a><a href="#top">위로</a></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var sleep=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
+
+/* nav */
+var burger=$('#burger'),nav=$('#nav');
+burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('a',nav).forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)})});
+
+/* ---------- calculator ---------- */
+var UNIT={small:38000,medium:74000,large:142000},NAME={small:'스몰',medium:'미디엄',large:'라지'};
+var st={n:3,spec:'medium',tr:1200,sg:200,lb:true};
+var nSrv=$('#nSrv'),rSrv=$('#rSrv'),rTr=$('#rTr'),rSt=$('#rSt'),cLb=$('#cLb');
+function fmt(n){return n.toLocaleString('ko-KR')}
+function calc(){
+  var srv=st.n*UNIT[st.spec],incT=st.n*500,exT=Math.max(0,st.tr-incT),feeT=exT*40,incS=st.n*50,exS=Math.max(0,st.sg-incS),feeS=exS*110,lb=st.lb?22000:0;
+  var total=srv+feeT+feeS+lb;
+  $('#vSrv').textContent=st.n+'대';$('#vTr').textContent=fmt(st.tr)+'GB';$('#vSt').textContent=fmt(st.sg)+'GB';
+  $('#bd').innerHTML=
+    '<dt>서버 '+NAME[st.spec]+' × '+st.n+'<small>'+fmt(UNIT[st.spec])+'원 × '+st.n+'</small></dt><dd>'+fmt(srv)+'원</dd>'+
+    '<dt>트래픽 초과분<small>포함 '+fmt(incT)+'GB, 초과 '+fmt(exT)+'GB</small></dt><dd>'+fmt(feeT)+'원</dd>'+
+    '<dt>스토리지 초과분<small>포함 '+fmt(incS)+'GB, 초과 '+fmt(exS)+'GB</small></dt><dd>'+fmt(feeS)+'원</dd>'+
+    '<dt>로드밸런서</dt><dd>'+fmt(lb)+'원</dd>';
+  $('#total').textContent=fmt(total)+'원';
+  $('#nowSrv').textContent=st.n+'대 · '+NAME[st.spec];
+}
+function setN(v){v=Math.max(1,Math.min(50,Math.round(+v)||1));st.n=v;nSrv.value=v;rSrv.value=v;calc();return v}
+nSrv.addEventListener('input',function(){if(nSrv.value!=='')setN(nSrv.value)});
+nSrv.addEventListener('blur',function(){setN(nSrv.value)});
+rSrv.addEventListener('input',function(){setN(rSrv.value)});
+$('#mn').addEventListener('click',function(){setN(st.n-1)});
+$('#pl').addEventListener('click',function(){setN(st.n+1)});
+rTr.addEventListener('input',function(){st.tr=+rTr.value;calc()});
+rSt.addEventListener('input',function(){st.sg=+rSt.value;calc()});
+cLb.addEventListener('change',function(){st.lb=cLb.checked;calc()});
+$$('.seg button').forEach(function(b){b.addEventListener('click',function(){
+  $$('.seg button').forEach(function(x){x.setAttribute('aria-checked',x===b)});st.spec=b.dataset.k;calc()})});
+calc();
+
+/* ---------- terminal ---------- */
+var out=$('#out'),inp=$('#cmd'),busy=false,hist=[],hi=0;
+var prod=['v2.14.1','v2.14.2','v2.14.3'],stg='v2.14.3',nextPatch=4;
+function line(t,c){var d=document.createElement('div');d.className='ln '+(c||'');d.textContent=t;out.appendChild(d);out.scrollTop=out.scrollHeight;return d}
+function wd(s){var n=0;for(var i=0;i<s.length;i++)n+=s.charCodeAt(i)>0x2e80?2:1;return n}
+function pad(s,n){var k=n-wd(s);return s+(k>0?new Array(k+1).join(' '):'')}
+function nowTxt(){return $('#nowProd').textContent=prod[prod.length-1],$('#nowStg').textContent=stg}
+var steps=$$('#pipe li');
+['41.2s','58.7s','9.4s','22.0s','6.1s','3.8s'].forEach(function(t,i){steps[i].dataset.s='ok';steps[i].querySelector('small').textContent=t});
+function resetPipe(){steps.forEach(function(li){li.dataset.s='idle';$('small',li).textContent=''})}
+function setStep(i,s,t){steps[i].dataset.s=s;if(t!==undefined)$('small',steps[i]).textContent=t}
+function fmtT(ms){var s=Math.round(ms/100)/10;return s.toFixed(1)+'s'}
+
+function help(){
+  [['cm deploy [--env staging|prod] [--ref 브랜치]','배포 파이프라인 실행'],['cm status','서비스 상태'],['cm logs web|api|worker','최근 로그'],['cm rollback','운영을 이전 버전으로 되돌림'],['cm scale web=N','서버 수 변경 (1~50)'],['clear','화면 지우기']].forEach(function(r){line(pad(r[0],46)+r[1])});
+}
+function status(){
+  line(pad('서비스',14)+pad('환경',9)+pad('버전',10)+pad('인스턴스',10)+'상태','dim');
+  var rows=[['shop-web','prod',prod[prod.length-1],st.n+'/'+st.n],['shop-web','staging',stg,'1/1'],['shop-api','prod','v1.9.0','2/2'],['shop-worker','prod','v1.9.0','1/1']];
+  rows.forEach(function(r){line(pad(r[0],14)+pad(r[1],9)+pad(r[2],10)+pad(r[3],10)+'정상')});
+}
+function logs(w){
+  if(['web','api','worker'].indexOf(w)<0){line('사용법: cm logs web|api|worker','warn');return}
+  var d=new Date(),h=function(m){var t=new Date(d.getTime()-m*1000);return ('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2)+':'+('0'+t.getSeconds()).slice(-2)};
+  var set={web:['GET /products/2291 200','GET /cart 200','POST /cart/coupon 200','GET /healthz 200','GET /products?page=3 200','POST /checkout 201'],
+    api:['order.create id=88213 ok','stock.reserve sku=BK-0412 qty=2 ok','payment.confirm id=88213 ok','order.create id=88214 ok','stock.reserve sku=NT-0118 qty=1 ok','payment.confirm id=88214 ok'],
+    worker:['queue mail.send 2 대기','mail.send order=88213 ok','queue mail.send 1 대기','mail.send order=88214 ok','cron settle.daily 시작','cron settle.daily 완료']}[w];
+  set.forEach(function(m,i){line(h(60-i*10)+'  '+w+'  '+m,'dim')});
+}
+async function runStage(i,lines,ms){
+  setStep(i,'run','...');var t0=Date.now();
+  for(var k=0;k<lines.length;k++){line(lines[k]);await sleep(ms)}
+  return t0;
+}
+async function deploy(env,ref){
+  busy=true;resetPipe();var ver='v2.14.'+nextPatch,isProd=env==='prod',fail=/fail/i.test(ref);
+  $('#pEnv').textContent=(isProd?'운영':'스테이징')+' 배포 중';$('#pMeta').textContent=ref+' · a41c9e7';
+  line('shop-web '+ver+' 를 '+env+' 에 배포합니다 (ref: '+ref+')','dim');
+  var S=[
+    ['[1/6] 빌드','  docker build -t shop-web:'+ver.slice(1)+' .','  레이어 7개 중 5개는 캐시를 사용했습니다'],
+    ['[2/6] 테스트','  단위 테스트를 실행합니다'],
+    ['[3/6] 이미지 푸시','  registry.seoul.internal/shop-web:'+ver.slice(1)+' 업로드'],
+    ['[4/6] 롤링 배포',isProd?'  카나리 서버 1대를 먼저 교체합니다':'  스테이징 서버 1대를 교체합니다','  새 컨테이너가 준비되었습니다'],
+    ['[5/6] 헬스체크','  GET /healthz 200 (3회 연속)'],
+    ['[6/6] 트래픽 전환',isProd?'  카나리 10%, 이상 없음. 100%로 전환합니다':'  라우팅 규칙을 갱신합니다']
+  ];
+  for(var i=0;i<S.length;i++){
+    var t0=await runStage(i,S[i],380);
+    if(i===1&&fail){
+      line('  FAIL  payment/coupon.test.ts','err');
+      line('   ● 쿠폰 중복 적용 방지 › 같은 쿠폰을 두 번 적용하면 거부한다','err');
+      line('     기대 1, 실제 2','err');
+      line('배포를 중단했습니다. 종료 코드 1','err');
+      setStep(i,'fail','실패');$('#pEnv').textContent='배포 중단';busy=false;return;
+    }
+    if(i===1)line('  모든 테스트를 통과했습니다','ok');
+    await sleep(160);setStep(i,'ok',fmtT(Date.now()-t0));
+  }
+  if(isProd){prod.push(ver);nextPatch++}else stg=ver;
+  nowTxt();
+  line('완료. shop-web '+ver+' → '+env,'ok');
+  $('#pEnv').textContent=(isProd?'운영':'스테이징')+' 배포 완료';busy=false;
+}
+async function rollback(){
+  if(prod.length<2){line('되돌릴 이전 버전이 없습니다','warn');return}
+  busy=true;var from=prod[prod.length-1],to=prod[prod.length-2];
+  resetPipe();$('#pEnv').textContent='롤백 중';$('#pMeta').textContent=from+' → '+to;
+  line(to+' 이미지를 확인합니다','dim');await sleep(400);
+  setStep(2,'ok','캐시');setStep(3,'run','...');line('서버를 '+to+' 로 교체합니다');await sleep(600);setStep(3,'ok','');
+  setStep(4,'run','...');line('GET /healthz 200 (3회 연속)');await sleep(450);setStep(4,'ok','');
+  setStep(5,'run','...');line('트래픽을 '+to+' 로 전환합니다');await sleep(450);setStep(5,'ok','');
+  prod.pop();nowTxt();line('완료. 운영 버전은 '+to+' 입니다','ok');$('#pEnv').textContent='롤백 완료';busy=false;
+}
+async function exec(raw){
+  var s=raw.trim();if(!s)return;line('$ '+s,'cmd');hist.push(s);hi=hist.length;
+  if(busy){line('진행 중인 작업이 있습니다. 끝난 뒤 다시 입력하세요','warn');return}
+  var a=s.split(/\s+/);if(a[0]==='cm')a.shift();var c=a.shift()||'help';
+  if(c==='help'||c==='-h'||c==='--help')return help();
+  if(c==='clear'){out.innerHTML='';return}
+  if(c==='status')return status();
+  if(c==='logs')return logs(a[0]||'web');
+  if(c==='rollback')return rollback();
+  if(c==='scale'){
+    var m=/^web=(\d+)$/.exec(a[0]||'');
+    if(!m||+m[1]<1||+m[1]>50){line('사용법: cm scale web=N (1~50)','warn');return}
+    var from=st.n,to=setN(+m[1]);line('shop-web 서버를 '+from+'대에서 '+to+'대로 '+(to>=from?'늘립니다':'줄입니다'));await sleep(300);line('완료. 아래 요금 계산기에 반영되었습니다','ok');return;
+  }
+  if(c==='deploy'){
+    var env='staging',ref='main';
+    for(var i=0;i<a.length;i++){
+      if(a[i]==='--env'&&a[i+1]){env=a[++i]}else if(a[i]==='--ref'&&a[i+1]){ref=a[++i]}else if(a[i]==='prod'||a[i]==='staging'){env=a[i]}
+    }
+    if(env!=='prod'&&env!=='staging'){line('환경은 staging 또는 prod 입니다','warn');return}
+    return deploy(env,ref);
+  }
+  line('알 수 없는 명령: '+c+'. cm help 로 목록을 볼 수 있습니다','warn');
+}
+$('#pf').addEventListener('submit',function(e){e.preventDefault();var v=inp.value;inp.value='';exec(v)});
+inp.addEventListener('keydown',function(e){
+  if(e.key==='ArrowUp'&&hist.length){e.preventDefault();hi=Math.max(0,hi-1);inp.value=hist[hi]}
+  else if(e.key==='ArrowDown'&&hist.length){e.preventDefault();hi=Math.min(hist.length,hi+1);inp.value=hist[hi]||''}
+});
+$$('.cmds button').forEach(function(b){b.addEventListener('click',function(){exec(b.dataset.c);inp.focus({preventScroll:true})})});
+line('cloudmesh cli 1.8.0 · 프로젝트 shop · 리전 ap-seoul-1','dim');
+line('cm help 로 명령어 목록을 볼 수 있습니다. 아래 버튼을 눌러도 됩니다','dim');
+line('$ cm status','cmd');status();nowTxt();
+
+/* tilt (pointer only) */
+var tilt=$('#tilt'),stack=$('#stack');
+if(window.matchMedia&&matchMedia('(hover:hover) and (min-width:1000px) and (prefers-reduced-motion:no-preference)').matches){
+  stack.addEventListener('pointermove',function(e){var r=stack.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;tilt.style.transform='rotateY('+(x*3).toFixed(2)+'deg) rotateX('+(-y*2.4).toFixed(2)+'deg)'});
+  stack.addEventListener('pointerleave',function(){tilt.style.transform=''});
+}
+
+/* ---------- status ---------- */
+var SV=[
+ {n:'콘솔',s:'웹 콘솔과 API 키 관리',x:{},w:{23:1},d:'콘솔 로그인과 프로젝트 화면입니다. 12월 2일 정기 점검 시간에 로그인이 제한되었습니다.'},
+ {n:'컴퓨트',s:'서버 생성·삭제·재시작',x:{},w:{},d:'서버 생성과 재시작 요청 처리 상태입니다. 최근 30일 동안 기록된 지연과 장애가 없습니다.'},
+ {n:'빌드 러너',s:'파이프라인 빌드·테스트',x:{},w:{26:1},d:'12월 5일 오후 대기열이 길어져 시작이 늦어졌고, 러너를 늘려 해소했습니다.'},
+ {n:'컨테이너 레지스트리',s:'이미지 저장·복제',x:{},w:{15:1},d:'11월 24일 도쿄 리전에서 이미지 푸시가 느렸습니다.'},
+ {n:'서울 리전 네트워크',s:'ap-seoul-1',x:{},w:{},d:'서울 리전의 서버 간 통신과 외부 연결 상태입니다. 기록된 지연과 장애가 없습니다.'},
+ {n:'도쿄 리전 네트워크',s:'ap-tokyo-1',x:{9:1},w:{},d:'11월 18일 한 가용 영역의 외부 연결이 짧게 끊겼습니다. 서버는 다른 영역으로 옮겨 복구했습니다.'}
+];
+var rowsEl=$('#rows');
+SV.forEach(function(sv,idx){
+  var li=document.createElement('li'),bar='',wc=0,xc=0,d0=new Date(2026,11,8);
+  for(var i=0;i<30;i++){var dt=new Date(d0.getTime()-(29-i)*86400000),k=sv.x[i]?'x':sv.w[i]?'w':'';if(k==='w')wc++;if(k==='x')xc++;
+    bar+='<i class="'+k+'" title="'+(dt.getMonth()+1)+'월 '+dt.getDate()+'일 '+(k==='x'?'장애':k==='w'?'지연':'정상')+'"></i>'}
+  var now='ok';
+  li.innerHTML='<button type="button" class="row" aria-expanded="false" aria-controls="det'+idx+'"><span class="nm">'+sv.n+'<small>'+sv.s+'</small></span><span class="bar" aria-hidden="true">'+bar+'</span><span class="stt '+now+'">'+(now==='w'?'지연 확인 중':'정상')+'</span></button><div class="det" id="det'+idx+'">'+sv.d+' 최근 30일 기록: 지연 '+wc+'일, 장애 '+xc+'일.</div>';
+  rowsEl.appendChild(li);
+  $('.row',li).addEventListener('click',function(){var b=$('.row',li),o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);$('.det',li).classList.toggle('on',!o)});
+});
+var d1=new Date(),p2=function(n){return ('0'+n).slice(-2)};
+$('#chk').textContent='마지막 확인 '+p2(d1.getHours())+':'+p2(d1.getMinutes())+':'+p2(d1.getSeconds());
+
+/* form */
+$('#cf2').addEventListener('submit',function(e){e.preventDefault();$('#sent2').classList.add('on')});
+})();
+</script>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#38d0ff"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

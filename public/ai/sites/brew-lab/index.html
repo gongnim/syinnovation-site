@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>브루랩 로스터스 | 직접 볶고 볶은 날짜를 적어 드리는 로스터리 카페</title>
+<meta name="description" content="브루랩 로스터스는 매장 안쪽 작업실에서 원두를 직접 볶는 로스터리 카페입니다. 원두 종류, 메뉴와 가격, 로스팅 단계, 영업시간을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/nanumsquare.css">
+<style>
+:root{--bg:#2a1a12;--bg2:#35221a;--bg3:#422a1e;--ink:#f3e9dc;--mut:#cdbba6;--org:#e0602a;--orl:#f4915f;--dk:#1d120c;--line:rgba(243,233,220,.2);--head:'Gasoek One','Malgun Gothic',system-ui,sans-serif;--sans:'NanumSquare','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;padding-top:64px}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--orl);outline-offset:3px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.3;letter-spacing:-.01em}
+.logo,.og-btn,.mi-row b,.ft b{font-synthesis-weight:none}
+h2{font-size:clamp(26px,3vw,38px)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--org);color:var(--dk);padding:10px 14px;z-index:100;border-radius:6px}
+.skip:focus{left:8px}
+
+/* header */
+header.top{position:fixed;inset:0 0 auto 0;height:64px;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none;font:800 21px/1 var(--head);letter-spacing:-.02em}
+.logo small{font:500 12px/1 var(--sans);color:var(--mut);letter-spacing:.04em}
+nav.gnb{display:flex;align-items:center;gap:4px}
+nav.gnb a{padding:8px 14px;text-decoration:none;font-weight:500;font-size:15px;border-radius:6px;transition:background .2s}
+nav.gnb a:hover{background:var(--bg3)}
+nav.gnb a.btn{margin-left:8px;background:var(--org);color:var(--dk);font-weight:700;padding:9px 16px}
+nav.gnb a.btn:hover{background:var(--orl)}
+.state{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);margin-left:6px}
+.state i{width:8px;height:8px;border-radius:50%;background:#7bd88f}
+.state.off i{background:var(--org)}
+.burger{display:none;width:44px;height:44px;border-radius:6px}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:var(--ink);margin:auto;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+@media(max-width:900px){
+  .burger{display:block}
+  nav.gnb{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:10px 24px 22px;border-bottom:1px solid var(--line)}
+  nav.gnb.open{display:flex}
+  nav.gnb a{padding:14px 6px;min-height:44px}
+  nav.gnb a.btn{margin:10px 0 0;text-align:center}
+  .state{margin:8px 6px 0}
+}
+
+/* hero */
+.hero{position:relative;min-height:min(calc(100svh - 64px),760px);display:flex;align-items:center;overflow:hidden;background:#1d120c}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,18,12,.94) 0%,rgba(29,18,12,.78) 38%,rgba(29,18,12,.12) 78%)}
+.hero .wrap{position:relative;z-index:2;padding:64px 0}
+.hero .wrap>div{max-width:560px}
+.hero h1{font-size:clamp(34px,4.2vw,52px);line-height:1.2}
+.hero h1 em{font-style:normal;color:var(--orl)}
+.hero .lead{margin-top:20px;font-size:17px;color:#e8dccb;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--org);transition:background .2s,color .2s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn.solid{background:var(--org);color:var(--dk)}
+.btn.solid:hover{background:var(--orl);border-color:var(--orl)}
+.btn.line{border-color:var(--ink);color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--dk)}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.facts b{display:block;color:var(--ink);font-size:15px;font-weight:700}
+@media(max-width:900px){.hero::after{background:linear-gradient(180deg,rgba(29,18,12,.9),rgba(29,18,12,.72))}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero .wrap>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+
+/* sections */
+.sec{padding:88px 0}
+.sec-head{margin-bottom:36px;max-width:640px}
+.sec-head p{margin-top:12px;color:var(--mut)}
+
+/* origins */
+.og{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.og-list{border-top:1px solid var(--line)}
+.og-btn{width:100%;display:grid;grid-template-columns:36px 1fr auto;gap:10px;align-items:center;text-align:left;padding:18px 8px;border-bottom:1px solid var(--line);transition:background .2s,padding .25s}
+.og-btn:hover{background:var(--bg2)}
+.og-btn .n{font:500 14px var(--head);color:var(--mut)}
+.og-btn b{display:block;font:700 22px/1.2 var(--head)}
+.og-btn small{display:block;font-size:14px;color:var(--mut);margin-top:2px}
+.og-btn .ar{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:14px}
+.og-btn[aria-pressed=true]{background:var(--org);color:var(--dk);padding-left:16px}
+.og-btn[aria-pressed=true] .n,.og-btn[aria-pressed=true] small{color:var(--dk)}
+.og-btn[aria-pressed=true] .ar{border-color:var(--dk)}
+.og-panel{perspective:1100px}
+.og-card{background:var(--bg2);border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);transition:transform .25s ease-out;transform-style:preserve-3d;will-change:transform}
+.og-card img{width:100%;height:240px;object-fit:cover}
+.og-body{padding:26px 28px 28px}
+.og-body h3{font-size:24px}
+.notes{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.notes li{padding:4px 12px;border-radius:999px;border:1px solid var(--orl);color:var(--orl);font-size:14px;font-weight:500}
+.og-body p{color:#e3d6c4}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-top:20px}
+.bar{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:center;font-size:14px;color:var(--mut)}
+.bar span.t{height:6px;border-radius:3px;background:rgba(243,233,220,.14);overflow:hidden}
+.bar span.t i{display:block;height:100%;width:0;background:var(--org);border-radius:3px;transition:width .5s ease}
+.og-dl{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.og-dl dt{font-size:13px;color:var(--mut)}
+.og-dl dd{font-weight:700;font-size:15px}
+@media(max-width:900px){.og{grid-template-columns:1fr}.og-dl{grid-template-columns:1fr 1fr}.bars{grid-template-columns:1fr}}
+
+/* menu */
+.menu{background:var(--bg2)}
+.menu-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px;align-items:start}
+.menu-ph{border-radius:10px;overflow:hidden;aspect-ratio:3/4}
+.menu-ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.menu-ph:hover img{transform:scale(1.03)}
+.mgrp+.mgrp{margin-top:40px}
+.mgrp>h3{font-size:19px;color:var(--orl);padding-bottom:10px;border-bottom:2px solid var(--orl)}
+.mi{border-bottom:1px solid var(--line)}
+.mi-row{width:100%;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:baseline;padding:16px 4px;text-align:left}
+.mi-row b{font:700 19px/1.3 var(--head);transition:color .2s}
+.mi-row .pr{font-weight:500;color:var(--ink)}
+.mi:hover .mi-row b,.mi.open .mi-row b{color:var(--orl)}
+.mi-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.mi-more>div{overflow:hidden}
+.mi-more p{padding:0 4px 18px;max-width:560px;color:#e3d6c4;font-size:15px}
+.mi-more p span{display:inline-block;margin-right:8px;padding:1px 10px;border-radius:999px;border:1px solid var(--mut);font-size:12px;color:var(--mut)}
+.mi.open .mi-more{grid-template-rows:1fr}
+@media(hover:hover){.mi:hover .mi-more{grid-template-rows:1fr}}
+.menu-note{margin-top:20px;font-size:14px;color:var(--mut)}
+@media(max-width:900px){.menu-grid{grid-template-columns:1fr}.menu-ph{aspect-ratio:16/9}}
+
+/* roast */
+.roast{background:var(--org);color:var(--dk)}
+.roast .sec-head p{color:#3a1d10}
+.roast-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.roast-ph{border-radius:10px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 24px 40px -24px rgba(29,18,12,.7)}
+.roast-ph img{width:100%;height:100%;object-fit:cover}
+.rng-l{display:flex;justify-content:space-between;font-weight:700;font-size:14px}
+.rng{width:100%;margin:12px 0 8px;-webkit-appearance:none;appearance:none;height:10px;border-radius:5px;background:linear-gradient(90deg,#c9985b,#7a4a28,#2a1a12);outline-offset:8px}
+.rng::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#f3e9dc;border:4px solid var(--dk);cursor:grab}
+.rng::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#f3e9dc;border:4px solid var(--dk);cursor:grab}
+.swatch{display:flex;align-items:center;gap:16px;margin-top:22px}
+.swatch i{width:72px;height:72px;border-radius:50%;border:3px solid var(--dk);transition:background .15s}
+.swatch span{font-size:14px;font-weight:700}
+.rinfo{margin-top:20px;min-height:170px}
+.rinfo h3{font-size:28px}
+.rinfo p{margin-top:8px;max-width:480px}
+.rinfo ul{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.rinfo li{padding:4px 14px;border-radius:999px;background:var(--dk);color:var(--ink);font-size:14px;font-weight:500}
+@media(max-width:900px){.roast-grid{grid-template-columns:1fr}}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px}
+.hours{border-top:1px solid var(--line);margin-top:6px}
+.hours li{display:flex;justify-content:space-between;padding:12px 8px;border-bottom:1px solid var(--line)}
+.hours li.today{background:var(--org);color:var(--dk);font-weight:700;border-radius:6px;border-color:transparent}
+.visit address{font-style:normal;margin-top:24px;font-size:17px;font-weight:700;line-height:1.6}
+.visit address span{display:block;color:var(--mut);font-weight:400;font-size:15px}
+.visit-ph{margin-top:24px;border-radius:10px;overflow:hidden;height:200px}
+.visit-ph img{width:100%;height:100%;object-fit:cover}
+form.f{display:grid;gap:16px;background:var(--bg2);padding:30px;border-radius:12px;align-self:start}
+form.f h3{font-size:22px}
+.fl{display:grid;gap:6px;font-weight:700;font-size:14px}
+.fl input,.fl select,.fl textarea{width:100%;padding:12px 14px;border-radius:6px;border:1.5px solid rgba(243,233,220,.3);background:var(--bg);font-weight:400;font-size:16px;transition:border-color .2s}
+.fl input:focus,.fl select:focus,.fl textarea:focus{outline:none;border-color:var(--org)}
+.fl textarea{resize:vertical;min-height:90px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+.err{color:var(--orl);font-weight:700;font-size:14px;min-height:1.2em}
+.done{display:none;padding:10px 0}
+.done.on{display:block}
+.done h3{margin-bottom:8px}
+form.sent .fields{display:none}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:8px;overflow:hidden;background:var(--org);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:var(--dk);transition:background .2s}
+.qm a+a{border-top:1px solid rgba(29,18,12,.25)}
+.qm a:hover{background:var(--orl)}
+@media(max-width:640px){.qm{display:none}}
+
+footer{background:var(--dk);padding:48px 0 90px;font-size:14px;color:var(--mut)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.ft b{display:block;color:var(--ink);font:700 18px var(--head);margin-bottom:8px}
+.ft a{color:var(--ink);margin-right:14px}
+.copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:760px){.ft{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#home">본문으로 건너뛰기</a>
+<header class="top">
+  <div class="wrap hd">
+    <a href="#top" class="logo" aria-label="브루랩 로스터스 처음으로">브루랩<small>ROASTERS</small></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="gnb" aria-label="메뉴 열기"><span></span></button>
+    <nav class="gnb" id="gnb" aria-label="주요 메뉴">
+      <a href="#origin">원두</a><a href="#menu">메뉴</a><a href="#roast">로스팅</a><a href="#visit">오시는 길</a>
+      <a href="#inquiry" class="btn">원두 주문 문의</a>
+      <span class="state" id="state"><i></i><span id="stateTxt">영업 확인 중</span></span>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero" id="top">
+  <img src="/ai/photos/brew-lab/hero.jpg" alt="로스팅 드럼 안에서 교반기가 볶는 중인 원두를 젓고 있다" width="1000" height="667">
+  <div class="wrap">
+    <div>
+      <h1>직접 볶은 원두에<br><em>볶은 날짜</em>를 적어 드립니다</h1>
+      <p class="lead">한 번에 많이 볶지 않고 그 주에 소진할 만큼만 준비합니다. 컵 홀더에도 같은 날짜를 적어 두었으니 원두가 언제 볶인 것인지 바로 확인하실 수 있습니다.</p>
+      <div class="cta">
+        <a class="btn solid" href="#origin">원두 고르기</a>
+        <a class="btn line" href="#menu">메뉴와 가격</a>
+      </div>
+      <div class="facts">
+        <div><b>평일 08:00 – 21:00</b>주말 09:00 – 21:00</div>
+        <div><b>좌석 12석</b>원두 포장 가능</div>
+        <div><b>마포구 와우산로 21길</b>역에서 도보 5분</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="origin">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>이번 주 원두 네 가지</h2>
+      <p>나라를 고르면 맛 구성과 추천 추출 방법이 바뀝니다. 100g 단위로 포장해 드립니다.</p>
+    </div>
+    <div class="og">
+      <div class="og-list" id="ogList" role="group" aria-label="원산지 선택"></div>
+      <div class="og-panel">
+        <div class="og-card tilt" id="ogPanel">
+          <img src="/ai/photos/brew-lab/beans.jpg" alt="볶아 낸 원두가 담긴 쟁반" width="1000" height="667">
+          <div class="og-body" aria-live="polite">
+            <h3 id="ogT"></h3>
+            <ul class="notes" id="ogNotes"></ul>
+            <p id="ogP"></p>
+            <div class="bars" id="bars"></div>
+            <dl class="og-dl" id="ogDl"></dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>메뉴와 가격</h2>
+      <p>이름을 누르면 설명이 열립니다. 가격은 부가세 포함입니다.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-ph"><img src="/ai/photos/brew-lab/steam.jpg" alt="로스터에서 볶은 원두가 쏟아져 나오고 김이 오르는 모습" width="1000" height="1500"></div>
+      <div>
+        <div class="mgrp" id="m1"><h3>커피</h3></div>
+        <div class="mgrp" id="m2"><h3>베이커리</h3></div>
+        <p class="menu-note">원두를 두 가지 이상 섞어 쓰는 메뉴는 하우스 블렌드로 나갑니다. 우유는 일반 우유이며 오트 음료로 바꾸면 500원이 더해집니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec roast" id="roast">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>같은 생두도 볶는 정도에 따라 맛이 갈립니다</h2>
+      <p>막대를 움직여 가볍게 볶은 원두와 깊게 볶은 원두의 차이를 확인해 보세요.</p>
+    </div>
+    <div class="roast-grid">
+      <div class="roast-ph"><img src="/ai/photos/brew-lab/drum.jpg" alt="어두운 작업실의 로스터 드럼 안에서 볶이고 있는 원두" width="1000" height="667"></div>
+      <div>
+        <div class="rng-l" aria-hidden="true"><span>가볍게</span><span>중간</span><span>깊게</span></div>
+        <input type="range" class="rng" id="rng" min="0" max="100" value="38" aria-label="로스팅 강도" aria-valuetext="미디엄">
+        <div class="swatch"><i id="sw"></i><span id="swT">원두 색</span></div>
+        <div class="rinfo" aria-live="polite"><h3 id="rT"></h3><p id="rP"></p><ul id="rU"></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head"><h2>오시는 길과 영업시간</h2></div>
+    <div class="visit-grid">
+      <div>
+        <ul class="hours" id="hours"></ul>
+        <address>서울 마포구 와우산로 21길 9, 1층<span>전화 02-555-0136 · 합정역 3번 출구에서 걸어서 5분</span></address>
+        <div class="visit-ph"><img src="/ai/photos/brew-lab/tools.jpg" alt="로스터 안에서 원두를 식히는 교반 팔" width="1000" height="643"></div>
+      </div>
+      <form class="f" id="qf" novalidate>
+        <div class="fields" style="display:grid;gap:16px" id="inquiry">
+          <h3>원두 선물, 단체 주문 문의</h3>
+          <div class="row2">
+            <label class="fl">이름<input id="qn" autocomplete="name"></label>
+            <label class="fl">연락처<input id="qp" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+          </div>
+          <label class="fl">관심 있는 원두<select id="qs"></select></label>
+          <label class="fl">남기실 말<textarea id="qm" placeholder="필요한 수량, 받고 싶은 날짜"></textarea></label>
+          <button class="btn solid" type="submit">문의 남기기</button>
+          <p class="err" id="qe" role="alert"></p>
+        </div>
+        <div class="done" id="qd" aria-live="polite"><h3 id="qdT"></h3><p>문의가 접수되었습니다. 확인 후 영업시간 안에 연락드리겠습니다.</p><button type="button" class="btn line" id="qr" style="margin-top:18px">다시 작성하기</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><b>브루랩 로스터스</b>대표 윤서진<br>사업자등록번호 214-86-30417<br>서울 마포구 와우산로 21길 9, 1층</div>
+      <div>전화 02-555-0136<br>평일 08:00–21:00<br>주말 09:00–21:00</div>
+      <div><a href="#top">맨 위로</a><br><a href="#" data-x>이용약관</a><br><a href="#" data-x>개인정보 처리방침</a></div>
+    </div>
+    <p class="copy">© 2026 브루랩 로스터스. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="qm"><a href="tel:025550136" aria-label="전화 02-555-0136">전화</a><a href="#inquiry">문의</a></div>
+
+<script>
+(function(){
+'use strict';
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,HOVER=matchMedia('(hover:hover)').matches;
+function $(s,c){return (c||document).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
+function lerp(a,b,t){return a+(b-a)*t}
+
+/* nav */
+var bg=$('#burger'),gnb=$('#gnb');
+bg.addEventListener('click',function(){var o=gnb.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('a',gnb).forEach(function(a){a.addEventListener('click',function(){gnb.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+$$('[data-x]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+
+/* tilt cards follow the pointer */
+if(HOVER&&!RM)$$('.tilt').forEach(function(el){
+  el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='rotateY('+(x*7).toFixed(2)+'deg) rotateX('+(-y*7).toFixed(2)+'deg)'});
+  el.addEventListener('pointerleave',function(){el.style.transform=''});
+});
+
+/* menu */
+var MENU=[
+['coffee','에스프레소','3,800원','진하게 한 모금','하우스 블렌드 18g을 28초 안팎으로 추출합니다. 초콜릿과 구운 견과 쪽으로 맞춘 배합입니다.','브라질 · 콜롬비아'],
+['coffee','플랫화이트','5,200원','우유와 에스프레소의 균형','더블 샷에 곱게 데운 우유를 얹습니다. 우유 맛에 묻히지 않게 샷을 조금 진하게 잡았습니다.','하우스 블렌드'],
+['coffee','오늘의 필터 커피','5,500원','매일 바뀌는 싱글 오리진','위 원두 목록 가운데 그날 상태가 가장 좋은 것을 핸드드립으로 내립니다. 칠판에 볶은 날짜가 적혀 있습니다.','싱글 오리진'],
+['coffee','콜드브루','5,000원','찬물에 천천히','굵게 간 원두를 찬물에 열두 시간 담가 두었다가 걸러 냅니다. 얼음 없이 마셔도 묽지 않게 만듭니다.','12시간 침출'],
+['coffee','오렌지 에스프레소 토닉','6,000원','상시 메뉴','토닉워터와 오렌지 시럽 위에 에스프레소를 천천히 붓습니다. 산미 있는 에티오피아 원두와 잘 어울립니다.','에티오피아 구지'],
+['bakery','브라운 버터 파운드','4,800원','매장에서 굽습니다','태운 듯 고소하게 녹인 버터를 넣은 파운드케이크입니다. 필터 커피와 같이 드시면 단맛이 선명해집니다.','당일 오전 베이킹'],
+['bakery','올리브유 스콘','4,200원','겉은 바삭, 속은 촉촉','버터 대신 올리브유로 반죽해 담백합니다. 잼은 따로 드리지 않고 소금만 곁들입니다.','플레인 / 로즈마리'],
+['bakery','크림치즈 쿠키','3,500원','두툼한 한 장','가운데에 크림치즈 필링을 넣은 쿠키입니다. 에스프레소나 콜드브루와 먹기 좋게 단맛을 줄였습니다.','한정 수량']
+];
+MENU.forEach(function(m){
+  var li=document.createElement('div');li.className='mi';
+  li.innerHTML='<button class="mi-row" type="button" aria-expanded="false"><b>'+m[1]+'</b><span class="pr">'+m[2]+'</span></button><div class="mi-more"><div><p><span>'+m[5]+'</span><strong>'+m[3]+'.</strong> '+m[4]+'</p></div></div>';
+  var b=$('button',li);
+  b.addEventListener('click',function(){var o=li.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  $('#'+(m[0]==='coffee'?'m1':'m2')).appendChild(li);
+});
+
+/* origins */
+var OG=[
+{n:'에티오피아',s:'구지 · 내추럴',v:[.8,.7,.35,.95,.2,.95],notes:['블루베리 잼','재스민','복숭아'],t:'꽃향과 과일 향이 먼저 오고, 끝은 가볍게 닫힙니다',p:'말린 과일을 닮은 단맛과 꽃 향이 중심입니다. 뜨거울 때보다 조금 식었을 때 과일 향이 더 또렷해집니다. 설탕이나 우유 없이 마시길 권합니다.',d:[['고도','약 1,900m'],['가공','내추럴'],['로스팅','라이트'],['추천 추출','핸드드립']]},
+{n:'콜롬비아',s:'우일라 · 워시드',v:[.6,.85,.6,.3,.5,.7],notes:['붉은 사과','캐러멜','밀크 초콜릿'],t:'처음 드시는 분께 가장 먼저 권하는 균형형입니다',p:'산미와 단맛이 서로 밀지 않고, 우유를 넣어도 맛이 흐려지지 않습니다. 하우스 블렌드의 중심이 되는 원두입니다.',d:[['고도','약 1,700m'],['가공','워시드'],['로스팅','미디엄'],['추천 추출','필터 · 라떼']]},
+{n:'과테말라',s:'안티구아',v:[.5,.6,.8,.2,.8,.4],notes:['다크 초콜릿','구운 아몬드','오렌지 껍질'],t:'묵직한 바디에 쌉쌀한 끝맛이 남습니다',p:'입안에 닿는 질감이 두껍고, 식을수록 오렌지 껍질 같은 쌉쌀함이 올라옵니다. 에스프레소로 뽑으면 크레마가 두텁게 나옵니다.',d:[['고도','약 1,600m'],['가공','워시드'],['로스팅','미디엄 다크'],['추천 추출','에스프레소']]},
+{n:'브라질',s:'세하도 · 내추럴',v:[.25,.8,.85,.1,.95,.25],notes:['헤이즐넛','카카오닙','흑설탕'],t:'산미가 거의 없는 고소하고 둥근 맛입니다',p:'신맛이 부담스러운 분께 맞는 원두입니다. 우유와 만나면 견과류 향이 더 길게 남습니다. 블렌드의 바닥을 받쳐 주는 역할도 합니다.',d:[['고도','약 1,100m'],['가공','내추럴'],['로스팅','미디엄 다크'],['추천 추출','에스프레소 · 콜드브루']]}
+];
+var AX=['산미','단맛','바디','꽃향','견과·초콜릿','과일'];
+var list=$('#ogList');
+$('#bars').innerHTML=AX.map(function(a){return '<div class="bar"><span>'+a+'</span><span class="t"><i></i></span></div>'}).join('');
+var fills=$$('#bars i');
+function pickOg(i){
+  var o=OG[i];$$('.og-btn',list).forEach(function(b,k){b.setAttribute('aria-pressed',k===i)});
+  $('#ogT').textContent=o.n+' '+o.s;$('#ogP').innerHTML='<strong>'+o.t+'.</strong> '+o.p;
+  $('#ogNotes').innerHTML=o.notes.map(function(t){return '<li>'+t+'</li>'}).join('');
+  $('#ogDl').innerHTML=o.d.map(function(x){return '<div><dt>'+x[0]+'</dt><dd>'+x[1]+'</dd></div>'}).join('');
+  fills.forEach(function(f,k){f.style.width=Math.round(o.v[k]*100)+'%'});
+}
+OG.forEach(function(o,i){var b=document.createElement('button');b.className='og-btn';b.type='button';b.innerHTML='<span class="n">0'+(i+1)+'</span><span><b>'+o.n+'</b><small>'+o.s+'</small></span><span class="ar" aria-hidden="true">→</span>';b.addEventListener('click',function(){pickOg(i)});list.appendChild(b)});
+pickOg(0);
+
+/* roast */
+var rng=$('#rng'),sw=$('#sw');
+function hex(h){return [1,3,5].map(function(i){return parseInt(h.substr(i,2),16)})}
+function mixc(a,b,t){var x=hex(a),y=hex(b);return 'rgb('+x.map(function(v,i){return Math.round(lerp(v,y[i],t))}).join(',')+')'}
+var RS=[
+{max:34,t:'라이트',p:'볶는 시간이 짧아 생두 본래의 산미와 꽃 향, 과일 향이 살아 있습니다. 표면은 마르고 기름기가 거의 없습니다.',u:['산미 또렷','향 중심','핸드드립 추천']},
+{max:67,t:'미디엄',p:'산미와 단맛이 균형을 이루는 구간입니다. 캐러멜 같은 단맛이 생기고 우유와도 잘 어울려 카페에서 가장 많이 쓰는 단계입니다.',u:['단맛 중심','균형형','라떼 · 필터 모두']},
+{max:101,t:'다크',p:'오래 볶아 산미는 줄고 쌉쌀함과 구운 향이 앞섭니다. 표면에 기름이 올라오고, 에스프레소나 콜드브루로 뽑으면 진합니다.',u:['쌉쌀함','묵직한 바디','에스프레소 추천']}];
+var lastZ=-1;
+function roast(){
+  var v=+rng.value,t=v/100;
+  sw.style.background=t<.5?mixc('#c9985b','#6b3d20',t*2):mixc('#6b3d20','#241610',(t-.5)*2);
+  var z=0;while(v>=RS[z].max)z++;
+  if(z!==lastZ){lastZ=z;var r=RS[z];$('#rT').textContent=r.t;$('#rP').textContent=r.p;$('#rU').innerHTML=r.u.map(function(x){return '<li>'+x+'</li>'}).join('');rng.setAttribute('aria-valuetext',r.t);$('#swT').textContent=r.t+' 단계의 원두 색'}
+}
+rng.addEventListener('input',roast);roast();
+
+/* hours */
+var DAYS=['일','월','화','수','목','금','토'];
+function hr(d){return d===0||d===6?[9,21]:[8,21]}
+var hl=$('#hours'),now=new Date(),td=now.getDay();
+[1,2,3,4,5,6,0].forEach(function(d){var o=hr(d),li=document.createElement('li');if(d===td)li.className='today';li.innerHTML='<span>'+DAYS[d]+'요일'+(d===td?' · 오늘':'')+'</span><span>'+('0'+o[0]).slice(-2)+':00 – '+o[1]+':00</span>';hl.appendChild(li)});
+var hnow=now.getHours()+now.getMinutes()/60,ho=hr(td),isOpen=hnow>=ho[0]&&hnow<ho[1];
+$('#stateTxt').textContent=isOpen?'지금 영업 중':'지금은 영업 종료';$('#state').classList.toggle('off',!isOpen);
+
+/* form */
+var qs=$('#qs');['에티오피아 구지','콜롬비아 우일라','과테말라 안티구아','브라질 세하도','하우스 블렌드','아직 정하지 못했습니다'].forEach(function(t){var o=document.createElement('option');o.textContent=t;qs.appendChild(o)});
+var qf=$('#qf');
+qf.addEventListener('submit',function(e){
+  e.preventDefault();var n=$('#qn').value.trim(),p=$('#qp').value.replace(/\D/g,''),er=$('#qe');
+  if(!n){er.textContent='이름을 적어 주세요.';$('#qn').focus();return}
+  if(p.length<9){er.textContent='연락처를 숫자로 9자리 이상 적어 주세요.';$('#qp').focus();return}
+  er.textContent='';$('#qdT').textContent=n+'님, 감사합니다';qf.classList.add('sent');$('#qd').classList.add('on');
+});
+$('#qr').addEventListener('click',function(){qf.classList.remove('sent');$('#qd').classList.remove('on');qf.reset()});
+})();
+</script>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

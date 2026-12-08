@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>맑은숨치과 | 임플란트 교정 충치 사랑니, 진료시간과 비용 안내</title>
+<meta name="description" content="맑은숨치과는 임플란트, 교정, 충치, 사랑니를 진료합니다. 화요일과 목요일은 저녁 8시 30분까지 야간 진료. 비용 안내와 첫 방문 순서, 예약 상담.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#fff; --white:#fff; --ink:#12343b; --muted:#476067; --teal:#0b7a7a; --teal-d:#0a5a5c; --acc:#0e8c8c;
+  --mist:#e4f2f2; --tint:#f3f8f8; --sand:#eef5f5; --night:#12343b; --line:#d3e0e0; --ok:#1d6b45;
+  --r:4px; --r2:6px;
+  --serif:'Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+  --sans:'Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--night);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.3;letter-spacing:-.025em}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* utility bar */
+.util{background:var(--ink);color:#dcebe9;font-size:14px}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;min-height:38px;align-items:center;flex-wrap:wrap}
+.util b{color:#fff;font-weight:600}
+.util .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#7fd4a6;margin-right:8px}
+.util .dot.off{background:#e3a07a}
+
+/* header */
+header.top{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:-.03em}
+.logo svg{width:34px;height:34px}
+nav ul{list-style:none;display:flex;gap:30px;align-items:center}
+nav a{text-decoration:none;font-size:16px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 22px;border-radius:var(--r);text-decoration:none;font-weight:600;border:0;cursor:pointer;transition:background .2s;font-size:16px}
+.btn:hover{background:var(--teal-d)}
+nav a.btn{padding:10px 20px;border-bottom:0;font-weight:600}
+.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn.ghost:hover{background:var(--mist)}
+.burger{display:none;width:44px;height:44px;background:none;border:1px solid var(--line);border-radius:var(--r);cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:11px;width:20px;height:2px;background:var(--ink);content:"";transition:.2s}
+.burger span{top:20px}.burger span::before{left:0;top:-7px}.burger span::after{left:0;top:7px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{background:var(--white)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-top:56px;padding-bottom:56px;align-items:center}
+.hero h1{font-size:clamp(30px,3.5vw,46px);line-height:1.28;letter-spacing:-.035em}
+.hero .lead{margin-top:20px;max-width:31em;color:#2f4a51;font-size:17px}
+.hero .btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.ph{position:relative;overflow:hidden;border-radius:var(--r2);background:var(--mist)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.025)}
+.hero .ph{aspect-ratio:3/2}
+.tag{display:inline-block;font-size:13px;padding:0 9px;border-radius:99px;background:var(--ink);color:#fff;vertical-align:2px;margin-left:6px;line-height:1.7}
+
+/* sections */
+section{padding:80px 0}
+.head{margin-bottom:38px;max-width:40em}
+.head h2{font-size:clamp(26px,3vw,34px)}
+.head p{margin-top:12px;color:var(--muted)}
+.alt{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* quick info band */
+.band{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.band li{padding:26px 24px;border-left:1px solid var(--line);font-size:15px;color:var(--muted);line-height:1.6}
+.band li:first-child{border-left:0;padding-left:0}
+.band b{display:block;font-size:18px;color:var(--ink);margin-bottom:2px}
+.band b.off{color:#9a4a22}
+
+/* care tabs */
+.care{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start}
+.tablist{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
+.tablist button{text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 4px;cursor:pointer;font-size:20px;font-weight:700;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;color:var(--muted);transition:color .2s,padding .2s}
+.tablist button small{font-family:var(--sans);font-weight:400;font-size:13.5px}
+.tablist button:hover{color:var(--ink)}
+.tablist button[aria-selected=true]{color:var(--teal);padding-left:14px;box-shadow:inset 4px 0 0 var(--teal);background:var(--mist)}
+.panel h3{font-size:26px;margin-bottom:10px}
+.panel>p{max-width:36em;color:#2f4947}
+.meta{display:flex;flex-wrap:wrap;gap:4px 40px;margin:24px 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.meta div{font-size:14.5px;color:var(--muted);line-height:1.5}
+.meta b{display:inline;font-size:17px;color:var(--ink);font-weight:600;margin-left:8px}
+.steps{list-style:none;counter-reset:s;margin:0 0 24px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:6px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--mist);color:var(--teal);font-weight:600;display:grid;place-items:center;font-size:15px}
+.steps b{font-weight:600}
+.steps span{display:block;color:var(--muted);font-size:15px;line-height:1.6}
+.caution{background:var(--sand);border-left:4px solid var(--acc);border-radius:var(--r2);padding:16px 20px;font-size:15px;color:#2a4249}
+.caution b{display:block;margin-bottom:2px}
+.panel .btn{margin-top:20px}
+
+/* cost */
+.ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:1.5px solid var(--line);background:var(--white);border-radius:99px;padding:6px 16px;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+table.cost{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line)}
+table.cost th,table.cost td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.cost thead th{background:var(--ink);color:#fff;font-weight:500;font-size:14.5px}
+table.cost td.p{font-weight:700;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.cost td small{display:block;color:var(--muted);font-size:14px;line-height:1.55}
+table.cost tr.hl td{background:#f0f7f6}
+table.cost td.c{color:var(--teal);font-weight:600;white-space:nowrap}
+table.cost tr.hide{display:none}
+.fine{margin-top:14px;font-size:14px;color:var(--muted)}
+
+/* doctors */
+.docs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0;border-top:1px solid var(--ink)}
+.doc{padding:30px 0 30px 40px}
+.doc:first-child{grid-row:1/3;padding:34px 56px 34px 0;border-right:1px solid var(--line)}
+.doc:first-child h3{font-size:30px;margin-bottom:12px}
+.doc:first-child p{font-size:17px}
+.doc:nth-child(2){border-bottom:1px solid var(--line)}
+.doc .role{font-size:14px;color:var(--teal);font-weight:600}
+.doc h3{font-size:22px;margin:2px 0 8px}
+.doc p{color:var(--muted);font-size:15.5px}
+.doc ul{list-style:none;margin-top:14px;font-size:15px}
+.doc li{padding:6px 0;border-top:1px solid var(--line)}
+.doc li span{color:var(--muted)}
+
+/* hours */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+table.hrs{width:100%;border-collapse:collapse}
+table.hrs th,table.hrs td{padding:13px 8px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+table.hrs th{width:4em;font-weight:600}
+table.hrs td:nth-child(3){color:var(--muted);font-size:14.5px}
+table.hrs tr.night td:nth-child(2){font-weight:600}
+table.hrs tr.today-row{background:var(--mist)}
+table.hrs tr.today-row th{box-shadow:inset 4px 0 0 var(--teal)}
+.legend{margin-top:14px;font-size:14.5px;color:var(--muted)}
+.timeline{list-style:none;border-left:2px solid var(--teal);margin-left:10px}
+.timeline li{position:relative;padding:0 0 26px 30px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--white);border:3px solid var(--teal)}
+.timeline b{font-size:18px;display:block}
+.timeline span{color:var(--muted);font-size:15.5px;display:block;margin-top:2px}
+
+/* reserve */
+#reserve{background:var(--ink);color:#e8f2f1}
+#reserve .head p{color:#bcd3d6}
+#reserve h2{color:#fff}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;background:var(--white);color:var(--ink);padding:34px;border-radius:var(--r2)}
+.form label,.form legend{display:block;font-size:14.5px;font-weight:600;margin-bottom:5px}
+.form input[type=text],.form input[type=tel],.form select,.form textarea{width:100%;padding:11px 13px;border:1px solid #a9bdba;border-radius:var(--r);background:#fff;min-height:46px}
+.form textarea{min-height:104px;resize:vertical}
+.form .full{grid-column:1/-1}
+.form fieldset{border:0}
+.form .radios{display:flex;gap:22px;padding-top:6px}
+.form .radios label{font-weight:400;display:flex;gap:8px;align-items:center;margin:0}
+.form input[type=radio],.form input[type=checkbox]{width:18px;height:18px;accent-color:var(--teal)}
+.form .agree{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--muted)}
+.form .agree input{margin-top:5px}
+.form .foot{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.msg{font-size:15px;color:var(--teal);min-height:1.5em}
+.hint{font-size:13.5px;font-weight:400;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:stretch}
+.visit dl{margin-top:20px}
+.visit dt{font-size:14px;color:var(--muted);margin-top:14px}
+.visit dd{font-size:18px}
+.map{border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;background:#eef4f2}
+.map svg{display:block;width:100%;height:100%;min-height:300px}
+
+footer{background:#0b2328;color:#b9cdd0;padding:48px 0 92px;font-size:14.5px;line-height:1.9}
+footer .wrap{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap}
+footer b{font-size:19px;color:#fff;display:block;margin-bottom:4px}
+footer a{color:#b9cdd0;margin-right:16px}
+footer .cp{width:100%;border-top:1px solid rgba(188,208,205,.2);padding-top:16px;color:#8fa8ac}
+
+/* rooms */
+.rooms{display:grid;grid-template-columns:5fr 4fr 4fr;gap:20px;align-items:stretch}
+.rooms .ph{min-height:420px}
+.rooms .ph img{position:absolute;inset:0}
+.rooms .txt{display:flex;flex-direction:column;justify-content:center;gap:12px;padding-right:12px}
+.rooms .txt h2{font-size:clamp(26px,3vw,34px)}
+.rooms .txt p{color:var(--muted)}
+.rooms .txt ul{list-style:none;border-top:1px solid var(--line)}
+.rooms .txt li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .panel{animation:none}
+}
+
+@media (max-width:980px){
+  .hero .wrap,.care,.two,.visit,.rooms{grid-template-columns:1fr}
+  .rooms .ph{min-height:0;aspect-ratio:4/3}
+  .hero .wrap{gap:36px;padding-top:52px;padding-bottom:52px}
+  .band ul{grid-template-columns:1fr 1fr}
+  .band li:nth-child(3){border-left:0;padding-left:0}
+  .band li:nth-child(n+3){border-top:1px solid var(--line)}
+  .tablist{flex-direction:row;overflow-x:auto;border-top:0;border-bottom:1px solid var(--ink)}
+  .tablist button{border-bottom:0;flex:1 0 auto;padding:12px 16px;font-size:19px}
+  .tablist button small{display:none}
+  .tablist button[aria-selected=true]{box-shadow:inset 0 -4px 0 var(--teal);padding-left:16px}
+  .docs{grid-template-columns:1fr}
+  .doc,.doc:first-child{grid-row:auto;padding:26px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .doc:first-child h3{font-size:24px}
+  .two{gap:40px}
+  .map svg{min-height:260px}
+}
+@media (max-width:820px){
+  .burger{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:72px;background:var(--white);flex-direction:column;align-items:stretch;gap:0;padding:6px 28px 20px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  nav li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+  nav a.btn{margin-top:14px;text-align:center;border-bottom:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  section{padding:60px 0}
+  .util .hide-s{display:none}
+  .meta{flex-direction:column;gap:6px}
+  .form{grid-template-columns:1fr;padding:22px}
+  table.cost th,table.cost td{padding:12px 10px}
+  table.cost thead th:nth-child(3),table.cost td.n{display:none}
+  table.cost td.p{white-space:normal}
+  nav ul{padding:6px 20px 20px}
+}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:6px;overflow:hidden;background:#0b7a7a;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:#fff;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(255,255,255,.3)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="util">
+  <div class="wrap">
+    <span><i class="dot" id="uDot"></i><b id="uState">진료 시간 확인 중</b></span>
+    <span class="hide-s">화·목 야간진료 20:30까지 · 토요일 14:00까지 · 건물 지하 주차 2시간 무료</span>
+    <span>진료 문의 <b>02-555-0187</b></span>
+  </div>
+</div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="맑은숨치과 처음으로">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6c-3-3-10-3-12 3-1.5 4.500 1 8 1.800 12 .8 4 1.200 12 4.200 12 2.400 0 2-6 3.200-9.500.4-1.200 1.600-1.200 2 0C20.400 27 20 33 22.400 33c3 0 3.400-8 4.200-12 .8-4 3.300-7.500 1.800-12-2-6-9-6-12-3z" fill="none" stroke="#0f5a5c" stroke-width="2.200" stroke-linejoin="round" transform="translate(0 0)"/><path d="M14 14c2 2 10 2 12 0" fill="none" stroke="#0f5a5c" stroke-width="2" stroke-linecap="round"/></svg>
+      맑은숨치과
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="gnb" aria-label="메뉴 열기"><span></span></button>
+    <nav aria-label="주 메뉴">
+      <ul id="gnb">
+        <li><a href="#care">진료과목</a></li>
+        <li><a href="#doctors">의료진</a></li>
+        <li><a href="#hours">진료시간</a></li>
+        <li><a href="#first">첫 방문 안내</a></li>
+        <li><a href="#visit">오시는 길</a></li>
+        <li><a class="btn" href="#reserve">예약 상담</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>치료를 시작하기 전에<br>비용과 기간부터 말씀드립니다</h1>
+      <p class="lead">검사 결과를 보면서 어떤 치료가 필요한지, 몇 번 오셔야 하는지, 비용은 얼마인지 그 자리에서 설명합니다. 설명을 듣고 치료를 받지 않기로 하셔도 상담 비용은 받지 않습니다.</p>
+      <div class="btns">
+        <a class="btn" href="#reserve">예약 상담 신청</a>
+        <a class="btn ghost" href="#cost">비용 안내 보기</a>
+      </div>
+    </div>
+    <div class="ph"><img src="/ai/photos/clear-dental/hero.jpg" alt="환한 진료실에서 환자와 이야기하는 치과 의료진" width="1000" height="667"></div>
+  </div>
+</div>
+
+<div class="band">
+  <div class="wrap">
+    <ul>
+      <li><b id="tBig">확인 중</b><span id="tSub">오늘 진료 안내</span></li>
+      <li><b>평일 09:30 - 18:30</b>화, 목은 20:30까지</li>
+      <li><b>토 09:00 - 14:00</b>일요일과 공휴일은 쉽니다</li>
+      <li><b>점심 13:00 - 14:00</b>토요일은 점심시간 없이 진료</li>
+    </ul>
+  </div>
+</div>
+
+<section id="care">
+  <div class="wrap">
+    <div class="head">
+      <h2>진료과목</h2>
+      <p>과목을 고르면 진행 순서와 기간, 비용이 바뀝니다. 아래 비용표와 예약 상담 신청서에도 같은 과목이 선택됩니다.</p>
+    </div>
+    <div class="care">
+      <div class="tablist" role="tablist" aria-label="진료과목" id="tabs"></div>
+      <div id="panel" class="panel" role="tabpanel" tabindex="0"></div>
+    </div>
+  </div>
+</section>
+
+<section id="cost" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <h2>비용 안내</h2>
+      <p>선택한 과목의 항목을 먼저 보여 드립니다. 금액은 검사 후 치아 상태에 따라 달라지므로 참고용 범위로 적었습니다.</p>
+    </div>
+    <div class="ctl">
+      <button class="chip" type="button" id="costAll" aria-pressed="false">전체 항목 보기</button>
+      <span class="hint" id="costNote"></span>
+    </div>
+    <div  style="overflow-x:auto">
+      <table class="cost">
+        <thead><tr><th>진료</th><th>항목</th><th>비용 범위</th></tr></thead>
+        <tbody id="costBody"></tbody>
+      </table>
+    </div>
+    <p class="fine">금액은 부가세를 포함한 총액입니다. 스케일링은 만 19세 이상 연 1회 건강보험이 적용됩니다.</p>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="wrap">
+    <div class="head"><h2>의료진</h2></div>
+    <div class="docs">
+      <article class="doc">
+        <div class="role">대표원장 · 구강악안면외과 전문의</div>
+        <h3>송도현</h3>
+        <p>임플란트와 사랑니 발치를 맡습니다. 수술 전에 CT 화면을 같이 보면서 신경과 뼈의 위치를 설명하고, 수술 당일에는 마취 후 시작 시각과 예상 소요 시간을 알려 드립니다.</p>
+        <ul><li>진료일 <span>월, 화, 목, 토</span></li><li>맡은 진료 <span>임플란트 · 사랑니 · 뼈이식</span></li></ul>
+      </article>
+      <article class="doc">
+        <div class="role">원장 · 치과교정과 전문의</div>
+        <h3>윤지안</h3>
+        <p>성인 교정과 투명교정을 진료합니다. 정밀 검사 뒤 완성될 치아 배열을 화면으로 먼저 보여 드리고, 발치가 필요한지 여부를 이유와 함께 설명합니다.</p>
+        <ul><li>진료일 <span>화, 수, 금, 토</span></li><li>맡은 진료 <span>교정 · 투명교정</span></li></ul>
+      </article>
+      <article class="doc">
+        <div class="role">원장 · 보존과 전문의</div>
+        <h3>이서영</h3>
+        <p>충치와 신경치료, 보철을 진료합니다. 가능하면 치아를 덜 깎는 방법부터 권하고, 레진과 인레이의 차이를 입 안 사진으로 보여 드립니다.</p>
+        <ul><li>진료일 <span>월, 수, 목, 금</span></li><li>맡은 진료 <span>충치 · 신경치료 · 보철</span></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="wrap rooms">
+    <div class="txt">
+      <h2>진료실</h2>
+      <p>진료 의자마다 모니터가 달려 있어 검사 결과를 누운 채로 같이 봅니다. 의자 사이에는 가림막을 두었습니다.</p>
+      <ul><li>진료 의자 4대, 상담실 1곳</li><li>파노라마 X-ray, 구강 스캐너</li><li>기구는 환자마다 멸균 포장을 새로 뜯습니다</li></ul>
+    </div>
+    <div class="ph"><img src="/ai/photos/clear-dental/room.jpg" alt="진료 의자와 모니터가 놓인 진료실" width="1000" height="1498"></div>
+    <div class="ph"><img src="/ai/photos/clear-dental/exam.jpg" alt="모니터의 X-ray 사진을 보며 이야기하는 의료진" width="1000" height="1500"></div>
+  </div>
+</section>
+
+<section id="hours" class="alt">
+  <div class="wrap two">
+    <div >
+      <div class="head"><h2>진료시간</h2></div>
+      <table class="hrs" id="hrs">
+        <tbody>
+          <tr data-d="1"><th>월</th><td>09:30 - 18:30</td><td>점심 13:00 - 14:00</td></tr>
+          <tr data-d="2" class="night"><th>화</th><td>09:30 - 20:30</td><td>야간진료 · 점심 13:00 - 14:00</td></tr>
+          <tr data-d="3"><th>수</th><td>09:30 - 18:30</td><td>점심 13:00 - 14:00</td></tr>
+          <tr data-d="4" class="night"><th>목</th><td>09:30 - 20:30</td><td>야간진료 · 점심 13:00 - 14:00</td></tr>
+          <tr data-d="5"><th>금</th><td>09:30 - 18:30</td><td>점심 13:00 - 14:00</td></tr>
+          <tr data-d="6"><th>토</th><td>09:00 - 14:00</td><td>점심시간 없음</td></tr>
+          <tr data-d="0"><th>일</th><td>휴진</td><td>공휴일도 쉽니다</td></tr>
+        </tbody>
+      </table>
+      <p class="legend">접수는 진료 종료 30분 전까지입니다. 야간진료 때는 원장 한 명이 남아 진료합니다. 야간에 원장별 진료일이 다르니 예약할 때 확인해 드립니다.</p>
+    </div>
+    <div  id="first">
+      <div class="head"><h2>첫 방문 안내</h2></div>
+      <ol class="timeline">
+        <li><b>접수 (5분)</b><span>신분증을 가져오세요. 건강보험증은 접수 때 조회하므로 따로 필요 없습니다. 태블릿으로 문진표를 쓰고, 복용 중인 약을 적어 주세요.</span></li>
+        <li><b>검사 (10~15분)</b><span>입 안 사진과 파노라마 X-ray를 찍습니다. 임플란트와 사랑니는 필요하면 CT를 추가합니다.</span></li>
+        <li><b>상담 (15~20분)</b><span>화면으로 검사 결과를 보면서 치료 순서와 비용, 기간을 설명합니다. 같은 날 치료를 시작하지 않아도 됩니다.</span></li>
+        <li><b>치료 일정 잡기</b><span>일정을 정하면 문자로 보내 드립니다. 하루 전날 한 번 더 알려 드립니다.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="reserve">
+  <div class="wrap">
+    <div class="head">
+      <h2>예약 상담</h2>
+      <p>신청서를 남기면 진료 시간 안에 전화드립니다. 응급 통증은 전화로 02-555-0187에 먼저 연락해 주세요.</p>
+    </div>
+    <form class="form" id="rsv" novalidate>
+      <div><label for="f-name">이름</label><input type="text" id="f-name" autocomplete="name"></div>
+      <div><label for="f-tel">연락처</label><input type="tel" id="f-tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+      <div><label for="f-sub">진료과목</label>
+        <select id="f-sub"><option value="imp">임플란트</option><option value="ortho">교정</option><option value="cavity">충치 치료</option><option value="wisdom">사랑니</option><option value="etc">잘 모르겠음, 검진</option></select></div>
+      <div><label for="f-day">희망 요일</label>
+        <select id="f-day"><option value="1">월요일</option><option value="2">화요일 (야간 가능)</option><option value="3">수요일</option><option value="4">목요일 (야간 가능)</option><option value="5">금요일</option><option value="6">토요일</option></select></div>
+      <div><label for="f-time">희망 시간대 <span class="hint" id="f-hint"></span></label>
+        <select id="f-time"></select></div>
+      <fieldset><legend>우리 치과 방문</legend>
+        <div class="radios"><label><input type="radio" name="v" value="n" checked>처음입니다</label><label><input type="radio" name="v" value="r">진료받은 적 있습니다</label></div></fieldset>
+      <div class="full"><label for="f-memo">불편한 곳이나 궁금한 점</label><textarea id="f-memo" placeholder="예) 오른쪽 아래 어금니가 찬 것에 시립니다"></textarea></div>
+      <div class="full"><label class="agree"><input type="checkbox" id="f-agree">개인정보 수집과 이용에 동의합니다 (이름, 연락처, 상담 내용 / 상담 후 6개월 보관)</label></div>
+      <div class="full foot"><button class="btn" type="submit">상담 신청하기</button><span class="msg" id="msg" role="status"></span></div>
+    </form>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit">
+    <div >
+      <div class="head" style="margin-bottom:0"><h2>오시는 길</h2></div>
+      <dl>
+        <dt>주소</dt><dd>서울 노원구 맑은내로 27, 맑은빌딩 3층</dd>
+        <dt>지하철</dt><dd>맑은내역 3번 출구에서 도보 4분</dd>
+        <dt>주차</dt><dd>건물 지하 1~2층. 진료 확인 후 2시간 무료</dd>
+        <dt>전화</dt><dd><a href="tel:025550187">02-555-0187</a></dd>
+        <dt>엘리베이터</dt><dd>건물 정문 오른쪽, 휠체어와 유모차 이용 가능</dd>
+      </dl>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="맑은숨치과 약도. 맑은내역 3번 출구에서 맑은내로를 따라 오른쪽 맑은빌딩 3층">
+        <rect width="600" height="380" fill="#eef4f2"/>
+        <g fill="#dbe8e5"><rect x="20" y="20" width="200" height="120"/><rect x="260" y="20" width="320" height="120"/><rect x="20" y="226" width="200" height="140"/><rect x="420" y="226" width="160" height="140"/></g>
+        <g fill="#fff" stroke="#c4d6d2" stroke-width="2"><rect x="0" y="152" width="600" height="62"/><rect x="226" y="0" width="28" height="380"/></g>
+        <path d="M0 183H600" stroke="#b5cbc7" stroke-width="2" stroke-dasharray="16 12"/>
+        <text x="30" y="188" font-size="15" fill="#4a6160" font-family="Pretendard Variable,Pretendard,sans-serif">맑은내로</text>
+        <rect x="290" y="226" width="110" height="140" fill="#dbe8e5"/>
+        <rect x="290" y="226" width="110" height="64" fill="#0f5a5c"/>
+        <text x="345" y="254" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Pretendard Variable,Pretendard,sans-serif">맑은빌딩</text>
+        <text x="345" y="276" text-anchor="middle" font-size="12.500" fill="#cfe5e2" font-family="Pretendard Variable,Pretendard,sans-serif">3층 맑은숨치과</text>
+        <rect x="296" y="296" width="98" height="26" fill="#c4d6d2"/><text x="345" y="314" text-anchor="middle" font-size="12" fill="#14302f" font-family="Pretendard Variable,Pretendard,sans-serif">지하주차장 입구</text>
+        <g><rect x="62" y="108" width="28" height="28" rx="4" fill="#1f3a5f"/><text x="76" y="128" text-anchor="middle" font-size="14" fill="#fff" font-family="sans-serif">3</text><text x="98" y="127" font-size="13.500" fill="#1f3a5f" font-family="Pretendard Variable,Pretendard,sans-serif" font-weight="600">맑은내역 3번 출구</text></g>
+        <path d="M76 140V183H345V224" stroke="#0f5a5c" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="2 9"/>
+        <text x="130" y="170" font-size="13" fill="#0f5a5c" font-family="Pretendard Variable,Pretendard,sans-serif" font-weight="600">도보 4분, 약 280m</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>맑은숨치과</b>대표원장 송도현 · 사업자등록번호 308-91-45726<br>서울 노원구 맑은내로 27, 맑은빌딩 3층<br>전화 02-555-0187</div>
+    <div>평일 09:30-18:30 (화·목 20:30) · 토 09:00-14:00<br>일요일·공휴일 휴진<br><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></div>
+    <p class="cp">© 2026 맑은숨치과</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var DONE='상담 신청이 접수되었습니다. 진료 시간 안에 전화드리겠습니다.';
+
+/* nav */
+var bg=$('.burger'),gnb=$('#gnb');
+bg.addEventListener('click',function(){var o=gnb.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('#gnb a').forEach(function(a){a.addEventListener('click',function(){gnb.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+
+/* today state */
+var HRS={0:null,1:[570,1110],2:[570,1230],3:[570,1110],4:[570,1230],5:[570,1110],6:[540,840]};
+function fm(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')}
+(function(){
+  var n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),h=HRS[d];
+  var dot=$('#uDot'),us=$('#uState'),big=$('#tBig'),sub=$('#tSub');
+  var row=$('#hrs tr[data-d="'+d+'"]');if(row)row.classList.add('today-row');
+  if(d===6)$$('.hs').forEach(function(e){e.style.display='none'});
+  var state,note,off=false;
+  if(!h){state='오늘은 휴진입니다';note='다음 진료는 월요일 09:30입니다';off=true}
+  else if(m<h[0]){state='오늘 '+fm(h[0])+'에 진료를 시작합니다';note='';off=true}
+  else if(m>=h[1]){state='오늘 진료가 끝났습니다';note='다음 진료일에 다시 확인해 주세요';off=true}
+  else if(d!==6&&m>=780&&m<840){state='지금은 점심시간입니다';note='14:00부터 진료합니다';off=true}
+  else{state='지금 진료 중입니다';note=fm(h[1])+'까지 진료'+(h[1]-30>m?'하며 접수는 '+fm(h[1]-30)+'까지입니다':', 접수는 마감되었습니다')}
+  us.textContent=state;dot.classList.toggle('off',off);
+  big.textContent=state;big.classList.toggle('off',off);sub.textContent=note||'접수는 진료 종료 30분 전까지';
+})();
+
+/* care data */
+var CARE=[
+ {k:'imp',n:'임플란트',s:'빠진 치아',
+  lead:'빠진 치아 자리의 잇몸뼈에 인공 치근을 심고, 뼈와 붙은 뒤 그 위에 치아 모양 보철을 씌웁니다.',
+  meta:[['방문 횟수','5~7회'],['전체 기간','3~6개월'],['수술 시간','1개 40~60분']],
+  steps:[['검사와 상담','파노라마 X-ray와 CT로 뼈의 높이와 신경 위치를 확인합니다.'],['식립 수술','국소마취 후 인공 치근을 심습니다. 수술 후 소독을 위해 일주일 뒤 오세요.'],['뼈와 붙는 기간','아래턱은 2~3개월, 위턱은 3~4개월 기다립니다. 이 사이 임시 치아를 쓸 수 있습니다.'],['보철 장착','본을 떠 보철을 만들고 색과 교합을 맞춰 끼웁니다.'],['정기 검진','6개월마다 잇몸과 보철 상태를 봅니다.']],
+  caution:['미리 알려 주세요','당뇨, 골다공증 약, 혈액 응고 관련 약을 드시는 분은 수술 전에 꼭 말씀해 주세요. 흡연은 잇몸뼈와 붙는 데 영향을 줍니다.']},
+ {k:'ortho',n:'교정',s:'치아 배열',
+  lead:'삐뚤어진 치아와 맞물림을 정밀 검사로 진단하고, 장치를 붙여 서서히 움직입니다. 투명교정과 세라믹 브라켓 교정 중에서 고릅니다.',
+  meta:[['방문 주기','월 1회'],['전체 기간','12~30개월'],['투명교정','6~8주마다 점검']],
+  steps:[['정밀 검사','구강 스캔, 사진, 측모 X-ray를 찍고 발치 여부를 판단합니다.'],['치료 계획 설명','치아가 움직이는 순서와 예상 기간을 화면으로 보여 드립니다.'],['장치 부착','브라켓을 붙이거나 투명교정 장치를 처음 끼는 날입니다.'],['조정 방문','와이어를 바꾸거나 새 장치를 받습니다. 통증이 있으면 2~3일 지속될 수 있습니다.'],['유지 장치','교정이 끝나면 치아가 되돌아가지 않도록 유지 장치를 끼웁니다.']],
+  caution:['꼭 지켜야 할 것','투명교정은 하루 20시간 이상 끼워야 계획대로 움직입니다. 식사 후 양치를 하고 다시 끼는 습관이 필요합니다.']},
+ {k:'cavity',n:'충치 치료',s:'시린 치아',
+  lead:'충치 깊이에 따라 레진, 인레이, 크라운, 신경치료 중에서 정합니다. 가능한 한 치아를 덜 깎는 방법부터 권합니다.',
+  meta:[['방문 횟수','1~2회'],['신경치료','3~4회'],['치료 시간','회당 30~60분']],
+  steps:[['검진과 X-ray','충치 위치와 깊이, 신경까지 갔는지 확인합니다.'],['충치 제거','마취 후 썩은 부분을 걷어 냅니다. 마취 주사 전에 잇몸에 바르는 마취제를 씁니다.'],['치료 방법 결정','레진은 그날 바로 채우고, 인레이와 크라운은 본을 떠서 다음 방문 때 붙입니다.'],['교합 확인','씹을 때 높거나 걸리는 곳이 없는지 맞춥니다.']],
+  caution:['치료 뒤 주의','마취가 풀릴 때까지 2~3시간은 뜨거운 음식과 씹는 식사를 피하세요. 며칠간 찬물에 시리면 연락 주세요.']},
+ {k:'wisdom',n:'사랑니',s:'발치',
+  lead:'반드시 뽑아야 하는 것은 아닙니다. 옆 치아를 상하게 하거나 잇몸이 반복해서 붓는 경우에 발치를 권합니다.',
+  meta:[['단순 발치','10~20분'],['매복 발치','30~60분'],['실밥 제거','1주 뒤']],
+  steps:[['파노라마 촬영','사랑니의 방향과 아래턱 신경까지의 거리를 확인합니다.'],['발치 방법 설명','똑바로 난 사랑니는 단순 발치, 잇몸이나 뼈에 묻힌 사랑니는 절개하는 매복 발치입니다.'],['발치','국소마취 후 진행합니다. 한쪽씩 뽑는 것을 권합니다.'],['소독과 실밥 제거','일주일 뒤 방문해 상처를 확인합니다.']],
+  caution:['발치 당일','거즈를 1시간 물고 계세요. 음주, 흡연, 빨대 사용, 뜨거운 목욕과 격한 운동은 2~3일 피하세요. 붓기는 둘째 날이 가장 심합니다.']}
+];
+var COST=[
+ ['imp','임플란트 1개 (국산 재료)','90 ~ 120만원','식립, 지대주, 보철 포함'],
+ ['imp','임플란트 1개 (수입 재료)','130 ~ 180만원','식립, 지대주, 보철 포함'],
+ ['imp','뼈이식 추가','20 ~ 50만원','잇몸뼈가 부족한 경우'],
+ ['ortho','부분 투명교정','250 ~ 400만원','앞니 위주, 검사비 포함'],
+ ['ortho','전체 투명교정','500 ~ 800만원','치아 이동량에 따라 장치 수 변동'],
+ ['ortho','세라믹 브라켓 교정','400 ~ 600만원','조정 비용 포함'],
+ ['cavity','레진 충전','8 ~ 15만원','치아 1개, 크기에 따라'],
+ ['cavity','인레이','25 ~ 40만원','치아 1개, 재료에 따라'],
+ ['cavity','지르코니아 크라운','55 ~ 75만원','치아 1개'],
+ ['cavity','신경치료','3 ~ 7만원','건강보험 적용, 치아 위치별 본인부담'],
+ ['wisdom','사랑니 단순 발치','4 ~ 7만원','건강보험 적용'],
+ ['wisdom','사랑니 매복 발치','12 ~ 25만원','절개와 봉합 포함, 난이도별'],
+ ['wisdom','파노라마 촬영','1.5 ~ 2만원','건강보험 적용, 발치 시 같이 진행']
+];
+var nameOf={};CARE.forEach(function(c){nameOf[c.k]=c.n});
+var cur=CARE[0].k,showAll=false;
+
+/* tabs */
+var tabs=$('#tabs'),panel=$('#panel');
+CARE.forEach(function(c,i){
+  var b=document.createElement('button');b.type='button';b.id='tab-'+c.k;b.setAttribute('role','tab');b.setAttribute('aria-controls','panel');
+  b.innerHTML=c.n+'<small>'+c.s+'</small>';
+  b.addEventListener('click',function(){select(c.k,false)});
+  b.addEventListener('keydown',function(e){
+    var j=i;if(e.key==='ArrowDown'||e.key==='ArrowRight')j=(i+1)%CARE.length;else if(e.key==='ArrowUp'||e.key==='ArrowLeft')j=(i+CARE.length-1)%CARE.length;else return;
+    e.preventDefault();select(CARE[j].k,true);
+  });
+  tabs.appendChild(b);
+});
+function select(k,focus){
+  cur=k;
+  CARE.forEach(function(c){var b=$('#tab-'+c.k),on=c.k===k;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});
+  var c=CARE.filter(function(x){return x.k===k})[0];
+  panel.setAttribute('aria-labelledby','tab-'+k);
+  panel.style.animation='none';void panel.offsetWidth;panel.style.animation='';
+  panel.innerHTML='<h3>'+c.n+'</h3><p>'+c.lead+'</p>'
+    +'<div class="meta">'+c.meta.map(function(m){return '<div>'+m[0]+'<b>'+m[1]+'</b></div>'}).join('')+'</div>'
+    +'<ol class="steps">'+c.steps.map(function(s){return '<li><div><b>'+s[0]+'</b><span>'+s[1]+'</span></div></li>'}).join('')+'</ol>'
+    +'<div class="caution"><b>'+c.caution[0]+'</b>'+c.caution[1]+'</div>'
+    +'<a class="btn" href="#reserve" id="goRsv">'+c.n+' 상담 신청</a>';
+  $('#goRsv').addEventListener('click',function(){$('#f-sub').value=k});
+  paintCost();
+}
+
+/* cost */
+function paintCost(){
+  var body=$('#costBody');body.innerHTML='';
+  COST.forEach(function(r){
+    var tr=document.createElement('tr'),on=r[0]===cur;
+    if(on)tr.className='hl';else if(!showAll)tr.className='hide';
+    tr.innerHTML='<td class="c">'+nameOf[r[0]]+'</td><td>'+r[1]+'<small>'+r[3]+'</small></td><td class="p">'+r[2]+'</td>';
+    body.appendChild(tr);
+  });
+  $('#costAll').setAttribute('aria-pressed',showAll);
+  $('#costAll').textContent=showAll?'선택한 과목만 보기':'전체 항목 보기';
+  $('#costNote').textContent=showAll?'전체 항목을 보고 있습니다. '+nameOf[cur]+' 항목은 색으로 표시됩니다.':nameOf[cur]+' 항목만 보고 있습니다.';
+}
+$('#costAll').addEventListener('click',function(){showAll=!showAll;paintCost()});
+select(cur,false);
+
+/* form */
+var day=$('#f-day'),tsel=$('#f-time');
+function paintTimes(){
+  var d=+day.value,opts=[];
+  if(d===6)opts=['오전 (09:00 - 12:00)','오후 (12:00 - 14:00)'];
+  else{opts=['오전 (09:30 - 13:00)','오후 (14:00 - 18:30)'];if(d===2||d===4)opts.push('야간 (18:30 - 20:30)')}
+  tsel.innerHTML=opts.map(function(o){return '<option>'+o+'</option>'}).join('');
+  $('#f-hint').textContent=(d===2||d===4)?'야간 선택 가능':'';
+}
+day.addEventListener('change',paintTimes);paintTimes();
+$('#rsv').addEventListener('submit',function(e){e.preventDefault();if(!$('#f-name').value.trim()||!$('#f-tel').value.trim()){$('#msg').textContent='이름과 연락처를 적어 주세요.';return}if(!$('#f-agree').checked){$('#msg').textContent='개인정보 수집과 이용에 동의해 주세요.';return}$('#msg').textContent=DONE});
+
+})();
+</script>
+<div class="qm"><a href="tel:025550187" aria-label="전화 02-555-0187">전화</a><a href="#reserve">예약</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

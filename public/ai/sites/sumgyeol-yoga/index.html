@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>숨결 요가 | 방배역 하타·빈야사·인요가 스튜디오</title>
+<meta name="description" content="숨결 요가는 방배역 도보 4분, 한 반 12명 이하로 하타, 빈야사, 인요가, 명상 수업을 하는 요가 스튜디오입니다. 주간 시간표와 회원권 비교, 첫 수업 신청을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Diphylleia&display=swap">
+<style>
+:root{--bg:#e8e4f0;--bg2:#dedaea;--paper:#f3f1f8;--ink:#2e2a45;--mut:#585470;--acc:#7a6bb0;--acc-d:#5a4c92;--line:rgba(46,42,69,.18);--c-hata:#7a6bb0;--c-vinyasa:#b0734f;--c-yin:#4e7a8a;--c-med:#6b8f6a;--serif:'Diphylleia','Batang',serif;--sans:'SUIT Variable','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.8 var(--sans);word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
+a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}ul,ol{list-style:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--acc-d);outline-offset:3px}
+.wrap{width:min(1120px,100% - 56px);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.015em}
+h1{font-size:clamp(30px,3.7vw,46px);line-height:1.3}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.3}
+section{padding:92px 0}
+.sh{margin-bottom:40px;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:end}
+.sh p{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 28px;border-radius:999px;background:var(--ink);color:#fff;font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--ink);transition:background .25s,color .25s,transform .2s}
+.btn:hover{background:var(--acc-d);border-color:var(--acc-d)}.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--ink)}.btn.line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.sm{padding:8px 18px;font-size:14px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}.skip:focus{left:8px;top:8px}
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;position:relative}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 22px/1 var(--serif)}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a:not(.btn){text-decoration:none;font-size:15px;padding:6px 0;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1px no-repeat;transition:background-size .3s}
+.nav a:not(.btn):hover{background-size:100% 1px}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;content:"";width:22px;height:2px;background:var(--ink);position:relative}
+.burger span::before{position:absolute;top:-7px}.burger span::after{position:absolute;top:7px}
+@media(max-width:860px){.burger{display:flex}.nav{position:absolute;left:-28px;right:-28px;top:68px;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:0 28px 18px;border-bottom:1px solid var(--line);display:none}.nav.open{display:flex}.nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}.nav .btn{margin-top:14px}}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.lead{margin-top:18px;max-width:470px;color:var(--mut)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.tdy{margin-top:34px;border-top:1px solid var(--line);max-width:470px}
+.tdy h2{font:700 16px/1 var(--sans);padding:16px 0 4px;display:flex;justify-content:space-between}
+.tdy h2 small{font-weight:400;color:var(--mut)}
+.tdy li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}
+.tdy time{font:400 17px var(--serif)}
+.tdy small{color:var(--mut)}
+.circ{position:relative;width:min(100%,480px);aspect-ratio:1;margin-inline:auto}
+.circ .c1{position:absolute;inset:0;border-radius:50%;overflow:hidden;animation:pop 1.1s cubic-bezier(.2,.8,.2,1) both}
+.circ .c2{position:absolute;right:-4%;bottom:-2%;width:38%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--bg);animation:pop 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
+.circ img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.circ .c1:hover img{transform:scale(1.03)}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.hero h1,.hero .lead,.hero .acts{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.hero .lead{animation-delay:.1s}.hero .acts{animation-delay:.2s}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:900px){.hero{padding-top:32px}.hero .wrap{grid-template-columns:1fr;gap:36px}.circ{width:min(100%,360px);order:-1}.sh{grid-template-columns:1fr;gap:10px}section{padding:60px 0}}
+/* classes */
+.alt{background:var(--paper)}
+.grid{display:grid;grid-template-columns:4fr 8fr;gap:48px;align-items:start}
+.tabs{display:grid;border-top:1px solid var(--ink)}
+.tab{display:grid;grid-template-columns:34px 1fr;gap:0 8px;text-align:left;padding:16px 8px;border-bottom:1px solid var(--line);transition:background .2s,padding .25s}
+.tab:hover{background:var(--bg2)}
+.tab .n{font:400 15px var(--serif);color:var(--acc-d);grid-row:1/3;padding-top:3px}
+.tab .t{font:400 19px var(--serif)}.tab .m{font-size:13.5px;color:var(--mut)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;padding-left:18px}.tab[aria-selected=true] .n,.tab[aria-selected=true] .m{color:#d5cfe8}
+.panel{display:none}.panel.on{display:block}
+.panel .top{display:grid;grid-template-columns:1fr 170px;gap:32px;align-items:start}
+.panel h3{font-size:30px}
+.panel .sub{color:var(--acc-d);font-weight:500;margin:4px 0 12px}
+.panel .ph{width:170px;aspect-ratio:1;border-radius:50%;overflow:hidden}
+.panel .ph img{width:100%;height:100%;object-fit:cover}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0;border-block:1px solid var(--line)}
+.spec div{padding:14px 18px}.spec div+div{border-left:1px solid var(--line)}
+.spec dt{font-size:13px;color:var(--mut)}.spec dd{font:400 18px var(--serif)}
+.dots{display:inline-flex;gap:3px;margin-left:8px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.f{background:var(--acc)}
+.panel h4{font-size:19px}
+.flow{margin-top:8px}.flow li{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.flow b{font-weight:500;color:var(--acc-d)}
+.who{margin-top:16px;color:var(--mut);font-size:15px}
+.panel .acts{margin-top:18px}
+@media(max-width:900px){.grid{grid-template-columns:1fr;gap:28px}.panel .top{grid-template-columns:1fr}.panel .ph{width:130px;order:-1}.spec{grid-template-columns:1fr}.spec div+div{border-left:0;border-top:1px solid var(--line)}.flow li{grid-template-columns:84px 1fr;gap:10px}}
+/* timetable */
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{padding:7px 18px;border-radius:999px;border:1px solid var(--line);font-size:14px;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.week{border-top:1px solid var(--ink)}
+.dayc{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.dayc h4{font-size:22px;display:flex;align-items:baseline;gap:8px}.dayc h4 small{font:500 12px var(--sans);color:var(--acc-d)}
+.dayc.today{background:rgba(122,107,176,.12)}
+.list{display:flex;gap:10px;flex-wrap:wrap}
+.ses{display:grid;grid-template-columns:auto 1fr;gap:0 12px;padding:8px 18px 8px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--cc);align-items:baseline;transition:opacity .25s,transform .2s}
+.ses:hover{transform:translateY(-2px)}
+.ses time{font:400 17px var(--serif);grid-row:1/3;align-self:center}.ses span{font-weight:500;font-size:15px}.ses small{font-size:12.5px;color:var(--mut)}
+.ses.dim{opacity:.25}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--mut)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ttnote{margin-top:12px;font-size:14px;color:var(--mut)}
+@media(max-width:700px){.dayc{grid-template-columns:1fr;gap:8px}.ses{width:100%}}
+/* membership */
+.ask fieldset{border:0;display:flex;gap:10px 28px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.ask legend{font:400 18px var(--serif);float:left;margin-right:10px;padding:0}
+.radio{display:flex;gap:8px;align-items:center;cursor:pointer;font-size:15px}
+.radio input{accent-color:var(--acc-d);width:17px;height:17px}
+.cmpwrap{overflow-x:auto}
+.cmp{width:100%;border-collapse:collapse;min-width:720px;background:var(--bg)}
+.cmp th,.cmp td{padding:14px 16px;border:1px solid var(--line);text-align:left;vertical-align:top;font-size:15px}
+.cmp thead th{font:400 17px var(--serif);background:var(--paper);position:relative}
+.cmp thead th small,.cmp td small{display:block;font:400 13px var(--sans);color:var(--mut)}
+.cmp tbody th{font-weight:500;color:var(--mut);width:130px;background:var(--paper)}
+.cmp .pr{font:400 20px var(--serif)}
+.tagbest{display:none;position:absolute;top:-1px;right:-1px;background:var(--acc-d);color:#fff;font:500 12px var(--sans);padding:2px 10px}
+.cmp th.best .tagbest{display:block}
+.cmp .best{background:#d9d0ee}.cmp thead th.best{background:#cfc4ea}
+.cmp tr.cost td{font:400 19px var(--serif)}
+.memnote{margin-top:16px;font-size:14px;color:var(--mut)}
+/* teachers */
+.tlist{border-top:1px solid var(--ink)}
+.tlist li{display:grid;grid-template-columns:200px 280px 1fr;gap:28px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.nm{font:400 24px var(--serif)}.nm small{display:block;font:400 14px var(--sans);color:var(--acc-d)}
+.tlist .cl{font-weight:500;font-size:15px}.tlist .cl span{display:block;font-weight:400;color:var(--mut);font-size:14px}
+.tlist p{color:var(--mut);font-size:15px}
+@media(max-width:900px){.tlist li{grid-template-columns:1fr;gap:6px}}
+/* first */
+.first .grid{grid-template-columns:1fr 1fr}
+.faq{margin-top:26px;border-top:1px solid var(--line)}
+.faq summary{padding:15px 0;cursor:pointer;font-weight:500;border-bottom:1px solid var(--line);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-size:20px;line-height:1;color:var(--acc-d)}
+.faq details[open] summary::after{content:"\2212"}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{padding:12px 0 6px;color:var(--mut);font-size:15px}
+.steps{counter-reset:s}.steps li{counter-increment:s;padding:0 0 20px 54px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font:400 16px var(--serif)}
+.steps h3{font-size:19px}.steps p{color:var(--mut);font-size:15px}
+.trial{margin-top:12px;background:var(--paper);padding:30px;border-radius:24px;border:1px solid var(--line)}
+.trial h3{font-size:22px}.trial>p{color:var(--mut);margin-bottom:14px;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.fld{display:grid;gap:5px}.fld label{font-size:14px;font-weight:500}
+.inp{width:100%;padding:11px 14px;border:1px solid var(--ink);border-radius:12px;background:var(--bg);font-size:16px}
+.inp:focus{outline:2px solid var(--acc);outline-offset:1px}
+.msg{margin-top:12px;font-weight:500;color:var(--acc-d);min-height:1.5em}
+@media(max-width:900px){.first .grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+/* footer */
+.ft{background:var(--ink);color:#d8d4e6;padding:56px 0 100px;font-size:14px}
+.ft .logo{color:#fff;margin-bottom:14px}
+.ft .grid{grid-template-columns:1.2fr 1fr 1.2fr;gap:40px}
+.ft h4{font:400 16px var(--serif);color:#fff;margin-bottom:8px}
+.ft b{font-weight:500;color:#fff}.ft table td{padding:2px 16px 2px 0}
+.legal{display:flex;gap:20px;flex-wrap:wrap;margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2)}
+.legal a{text-underline-offset:3px}
+@media(max-width:860px){.ft .grid{grid-template-columns:1fr;gap:24px}}
+.sy-qm{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;flex-direction:column;width:60px;background:var(--paper);border:1px solid var(--ink);border-radius:12px;overflow:hidden}.sy-qm a{display:flex;align-items:center;justify-content:center;height:48px;font:500 13px/1 var(--sans);text-decoration:none;color:var(--ink);transition:background .25s,color .25s}.sy-qm a+a{border-top:1px solid var(--ink);background:var(--ink);color:#fff}.sy-qm a:hover{background:var(--acc-d);color:#fff}@media(max-width:860px){.sy-qm{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001s!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#classes">본문으로 건너뛰기</a>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="숨결 요가 처음으로"><svg width="28" height="28" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M15 3.5a11.5 11.5 0 1 0 10.6 7" stroke="#5a4c92" stroke-width="2.2" stroke-linecap="round"/></svg>숨결 요가</a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#classes">수업</a><a href="#timetable">시간표</a><a href="#membership">회원권</a><a href="#teachers">강사</a><a href="#first">처음 오시는 분</a>
+      <a class="btn sm" href="#trial">첫 수업 신청</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>수업은 숨 쉬는 것부터<br>시작합니다</h1>
+      <p class="lead">방배역에서 도보 4분, 한 반은 열두 명 이하입니다. 매트와 블록은 스튜디오에 있으니 몸만 오시면 되고, 수업이 끝나면 따뜻한 보리차를 내어 드립니다.</p>
+      <div class="acts"><a class="btn" href="#trial">첫 수업 신청</a><a class="btn line" href="#timetable">시간표 보기</a></div>
+      <div class="tdy" aria-live="polite"><h2 id="todayH">오늘의 수업</h2><ul id="todayL"></ul></div>
+    </div>
+    <div class="circ">
+      <div class="c1"><img src="/ai/photos/sumgyeol-yoga/hero.jpg" alt="블록을 앞에 두고 앉아 몸을 숙이는 수강생들" style="object-position:35% 50%"></div>
+      <div class="c2"><img src="/ai/photos/sumgyeol-yoga/stretch.jpg" alt="바닥에 앉아 다리를 뻗고 스트레칭하는 모습" style="object-position:70% 50%"></div>
+    </div>
+  </div>
+</div>
+
+<section class="alt" id="classes">
+  <div class="wrap">
+    <div class="sh"><h2>수업</h2><p>네 가지 수업이 있습니다. 처음이시면 하타나 인요가로 시작하시길 권합니다.</p></div>
+    <div class="grid">
+      <div class="tabs" role="tablist" aria-label="수업 종류" aria-orientation="vertical" id="tabs"></div>
+      <div id="panels"></div>
+    </div>
+  </div>
+</section>
+
+<section id="timetable">
+  <div class="wrap">
+    <div class="sh"><h2>주간 시간표</h2><p>수업 종류를 누르면 해당 수업만 진하게 보입니다. 시작 5분 전에 문을 닫고 매트를 정리합니다.</p></div>
+    <div class="filter" id="filter" role="group" aria-label="수업 종류로 시간표 걸러 보기"></div>
+    <div class="week" id="week"></div>
+    <div class="legend" id="legend"></div>
+    <p class="ttnote">예약은 수업 시작 3시간 전까지 전화나 앱으로 받습니다. 공휴일에는 일요일 시간표로 운영합니다.</p>
+  </div>
+</section>
+
+<section class="alt" id="membership">
+  <div class="wrap">
+    <div class="sh"><h2>회원권</h2><p>한 달에 몇 번 오실지 고르면 가장 적게 드는 회원권에 색이 칠해집니다.</p></div>
+    <div class="ask">
+      <fieldset>
+        <legend>일주일에</legend>
+        <label class="radio"><input type="radio" name="freq" value="4" checked> 한 번 (한 달 4회)</label>
+        <label class="radio"><input type="radio" name="freq" value="10"> 두세 번 (한 달 10회)</label>
+        <label class="radio"><input type="radio" name="freq" value="16"> 네 번 이상 (한 달 16회)</label>
+      </fieldset>
+    </div>
+    <div class="cmpwrap">
+      <table class="cmp" id="cmp">
+        <caption style="position:absolute;left:-999px">회원권 비교표</caption>
+        <thead><tr><th scope="col"></th>
+          <th scope="col" data-p="single"><span class="tagbest">가장 저렴</span>1회권<small>첫 수업은 15,000원</small></th>
+          <th scope="col" data-p="pack8"><span class="tagbest">가장 저렴</span>월 8회<small>한 달에 8번</small></th>
+          <th scope="col" data-p="unl"><span class="tagbest">가장 저렴</span>월 무제한<small>한 달 동안 횟수 제한 없음</small></th>
+          <th scope="col" data-p="q"><span class="tagbest">가장 저렴</span>3개월 무제한<small>석 달 묶음</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">가격</th>
+            <td class="pr" data-p="single">20,000원<small>1회</small></td>
+            <td class="pr" data-p="pack8">128,000원<small>1회당 16,000원</small></td>
+            <td class="pr" data-p="unl">168,000원<small>1개월</small></td>
+            <td class="pr" data-p="q">438,000원<small>월 146,000원</small></td></tr>
+          <tr><th scope="row">유효 기간</th><td data-p="single">구매 후 2주</td><td data-p="pack8">구매 후 1개월</td><td data-p="unl">구매 후 1개월</td><td data-p="q">구매 후 3개월</td></tr>
+          <tr><th scope="row">홀딩</th><td data-p="single">없음</td><td data-p="pack8">없음</td><td data-p="unl">7일, 1회</td><td data-p="q">14일, 1회</td></tr>
+          <tr><th scope="row">포함</th><td data-p="single">매트와 블록 대여</td><td data-p="pack8">매트와 블록 대여, 사물함 1개월</td><td data-p="unl">매트와 블록 대여, 사물함 1개월</td><td data-p="q">개인 매트 보관, 사물함 3개월</td></tr>
+          <tr class="cost"><th scope="row" id="costL">한 달 예상 비용</th><td data-p="single" id="c-single"></td><td data-p="pack8" id="c-pack8"></td><td data-p="unl" id="c-unl"></td><td data-p="q" id="c-q"></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="memnote">월 8회권은 8회를 넘겨 오시면 1회당 16,000원을 더 받습니다. 회원권은 환불이 가능하며, 사용한 횟수는 1회권 가격으로 계산해 빼고 돌려 드립니다.</p>
+  </div>
+</section>
+
+<section id="teachers">
+  <div class="wrap">
+    <div class="sh"><h2>강사</h2><p>수업마다 담당 강사가 정해져 있어 같은 수업에서는 같은 얼굴을 만납니다.</p></div>
+    <ul class="tlist">
+      <li><div class="nm">이지우<small>하타 담당</small></div><div class="cl">주 5회, 아침과 저녁<span>월 07:00, 화 10:30, 수 19:30, 금 07:00, 일 10:00</span></div><p>한 자세에서 호흡 다섯 번을 같이 셉니다. 정렬이 어긋난 곳은 말보다 손으로 한 번 짚어 줍니다. 어깨와 허리가 굳은 분이 많이 찾습니다.</p></li>
+      <li><div class="nm">정태오<small>빈야사 담당</small></div><div class="cl">주 4회, 저녁과 토요일 오전<span>월 19:30, 수 07:00, 금 19:30, 토 09:30</span></div><p>음악을 작게 틀고 동작을 호흡에 얹어 이어 갑니다. 속도는 가장 느린 분에게 맞추고, 힘든 동작에는 항상 쉬운 대안을 같이 알려 드립니다.</p></li>
+      <li><div class="nm">한서윤<small>인요가 담당</small></div><div class="cl">주 3회, 저녁과 토요일<span>화 19:00, 목 19:00, 토 11:00</span></div><p>불을 낮추고 한 자세에 3분에서 5분씩 머뭅니다. 담요와 볼스터를 넉넉히 쓰고, 중간에 말을 거의 하지 않습니다. 잠이 얕은 분께 맞는 수업입니다.</p></li>
+      <li><div class="nm">오세령<small>명상 담당</small></div><div class="cl">주 3회, 밤과 일요일 오후<span>화 20:30, 목 20:30, 일 17:00</span></div><p>앉아서 호흡을 관찰하고, 마지막 10분은 천천히 걷습니다. 바닥에 앉기 어려운 분은 의자를 쓰셔도 됩니다. 종이 한 번 울리면 시작합니다.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt first" id="first">
+  <div class="wrap grid">
+    <div>
+      <h2>처음 오시는 분</h2>
+      <p style="color:var(--mut);margin-top:12px">요가를 해 본 적이 없어도 괜찮습니다. 첫 수업은 1회 15,000원이고, 하타와 인요가 중에서 고르실 수 있습니다.</p>
+      <div class="faq">
+        <details><summary>어떤 옷을 입어야 하나요</summary><p>몸에 너무 붙지 않고 신축성 있는 옷이면 됩니다. 양말은 벗고 하며, 미끄럼 방지 양말이 필요하시면 안내데스크에서 1,500원에 팝니다.</p></details>
+        <details><summary>식사는 언제까지 마쳐야 하나요</summary><p>수업 두 시간 전까지 드시길 권합니다. 속이 비어 어지러우시면 수업 전에 바나나나 견과류를 조금 드세요.</p></details>
+        <details><summary>임신 중이거나 다친 곳이 있어요</summary><p>예약하실 때 말씀해 주세요. 수업 전에 강사가 따로 상태를 듣고, 쓰기 어려운 동작은 대안 동작을 알려 드립니다.</p></details>
+        <details><summary>수업 도중에 쉬어도 되나요</summary><p>언제든 매트에 앉거나 누워 쉬셔도 됩니다. 아이의 자세로 쉬는 방법을 처음에 알려 드립니다.</p></details>
+      </div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><h3>수업을 고르고 신청합니다</h3><p>아래 첫 수업 신청을 남기시면 하루 안에 문자로 시간을 확정해 드립니다. 급하시면 02-555-0364로 전화 주세요.</p></li>
+        <li><h3>수업 15분 전에 도착합니다</h3><p>4층 현관에서 신발을 벗고, 안내데스크에서 몸 상태를 간단히 적습니다. 사물함 열쇠를 드립니다.</p></li>
+        <li><h3>매트를 고릅니다</h3><p>스튜디오 벽쪽에 놓인 매트 중 하나를 쓰세요. 처음 오신 분은 강사 가까운 줄에 자리를 드립니다.</p></li>
+        <li><h3>수업이 끝나면 차를 마십니다</h3><p>로비에서 보리차를 드시며 5분 정도 쉬다 가셔도 됩니다. 회원권 상담도 이때 해 드립니다.</p></li>
+      </ol>
+      <form class="trial" id="trial" novalidate>
+        <h3>첫 수업 신청</h3>
+        <p>1회 15,000원, 수업 당일 현장에서 결제합니다.</p>
+        <div class="two">
+          <div class="fld"><label for="tn">이름</label><input class="inp" id="tn" autocomplete="name"></div>
+          <div class="fld"><label for="tp">연락처</label><input class="inp" id="tp" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+        </div>
+        <div class="two">
+          <div class="fld"><label for="tc">수업</label><select class="inp" id="tc"><option>하타 요가</option><option>인요가</option></select></div>
+          <div class="fld"><label for="td">희망 날짜</label><input class="inp" id="td" type="date"></div>
+        </div>
+        <button class="btn" type="submit" style="margin-top:6px">신청하기</button>
+        <p class="msg" id="tmsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M15 3.5a11.5 11.5 0 1 0 10.6 7" stroke="#cfc4ea" stroke-width="2.2" stroke-linecap="round"/></svg>숨결 요가</a>
+        <div><b>상호</b> 숨결요가스튜디오 &nbsp; <b>대표</b> 강다온</div>
+        <div><b>사업자등록번호</b> 106-91-35728</div>
+        <div><b>주소</b> 서울 서초구 방배로15길 7, 4층</div>
+      </div>
+      <div>
+        <h4>안내데스크</h4>
+        <table><tr><td>평일</td><td>06:30 - 21:30</td></tr><tr><td>토·일</td><td>09:00 - 18:00</td></tr></table>
+        <div><b>전화</b> 02-555-0364</div>
+      </div>
+      <div>
+        <h4>오시는 길</h4>
+        <div>방배역 3번 출구에서 도보 4분. 1층 약국 옆 출입구로 들어와 4층까지 엘리베이터를 이용하세요. 건물 지하에 2시간 무료 주차가 됩니다.</div>
+      </div>
+    </div>
+    <div class="legal"><a href="#top">이용약관</a><a href="#top">개인정보 처리방침</a><span>&copy; 숨결 요가. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var burger=$('#burger'),nav=$('#nav');
+  function closeNav(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','메뉴 열기')}
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  $$('a',nav).forEach(function(a){a.addEventListener('click',closeNav)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){closeNav();burger.focus()}});
+
+  var CL=[
+    {id:'hata',t:'하타 요가',short:'하타',m:'75분 · 강도 2',c:'var(--c-hata)',min:75,cap:12,lv:2,img:'standing',pos:'50% 30%',alt:'양팔을 벌리고 서서 전사 자세를 하는 수강생들',
+     sub:'한 자세에 다섯 호흡씩 머무는 기본 수업',
+     p:'서서 하는 자세와 균형, 바닥 자세를 차례로 합니다. 자세마다 정렬을 짚고 천천히 넘어가서 요가가 처음인 분이 몸의 방향을 익히기에 좋습니다.',
+     flow:[['0 - 10분','앉아서 호흡 관찰, 목과 어깨 풀기'],['10 - 45분','서서 하는 자세와 한 발 균형'],['45 - 65분','바닥 자세, 척추 비틀기'],['65 - 75분','누워서 이완, 사바사나']],
+     who:'요가가 처음인 분, 자세 정렬을 확인하고 싶은 분, 어깨와 허리가 자주 뻐근한 분'},
+    {id:'vinyasa',t:'빈야사 요가',short:'빈야사',m:'75분 · 강도 4',c:'var(--c-vinyasa)',min:75,cap:12,lv:4,img:'class',pos:'50% 45%',alt:'창가에서 삼각 자세를 하는 수강생들',
+     sub:'호흡 하나에 동작 하나를 이어 가는 수업',
+     p:'들숨에 팔을 올리고 날숨에 내려놓으며 자세를 이어 갑니다. 땀이 나고 심박이 오릅니다. 같은 시퀀스를 한 달 단위로 반복해서 어제보다 나아진 동작을 스스로 알아볼 수 있습니다.',
+     flow:[['0 - 10분','태양경배 준비, 호흡 맞추기'],['10 - 50분','흐름 시퀀스 두 번, 서서 하는 자세 연결'],['50 - 65분','하체와 코어 집중'],['65 - 75분','누워서 이완']],
+     who:'몸을 움직여 땀을 내고 싶은 분, 하타를 몇 달 해 보신 분, 운동 후 근육이 짧아진 분'},
+    {id:'yin',t:'인요가',short:'인요가',m:'75분 · 강도 1',c:'var(--c-yin)',min:75,cap:10,lv:1,img:'stretch',pos:'75% 50%',alt:'바닥에 앉아 앞으로 몸을 숙이는 모습',
+     sub:'바닥에 누워 한 자세에 서너 분씩 머무는 수업',
+     p:'조명을 낮추고 볼스터와 담요에 몸을 기댑니다. 근육을 쓰기보다 오래 머물며 결합 조직을 늘리는 수업이라, 몸은 편한데 잠이 오지 않는 분께 권합니다.',
+     flow:[['0 - 10분','자리 잡기, 호흡으로 몸 가라앉히기'],['10 - 60분','자세 여덟 개를 3~5분씩 유지'],['60 - 70분','반대 방향으로 천천히 풀기'],['70 - 75분','담요를 덮고 쉬기']],
+     who:'잠이 얕은 분, 근육이 늘 긴장되어 있는 분, 운동 뒤 회복하는 날을 만들고 싶은 분'},
+    {id:'med',t:'명상',short:'명상',m:'45분 · 강도 1',c:'var(--c-med)',min:45,cap:10,lv:1,img:'room',pos:'50% 65%',alt:'햇빛이 드는 스튜디오 바닥의 매트',
+     sub:'앉아서 호흡을 관찰하는 짧은 수업',
+     p:'바닥이나 의자에 앉아 호흡의 들고 남을 지켜봅니다. 생각이 떠올라도 쫓아가지 않고 호흡으로 돌아오는 연습을 합니다. 종이 울릴 때 시작하고 한 번 더 울리면 끝납니다.',
+     flow:[['0 - 5분','자리 잡고 몸 살피기'],['5 - 30분','호흡 관찰, 중간에 짧은 안내 두 번'],['30 - 40분','천천히 걷기 명상'],['40 - 45분','마무리 호흡']],
+     who:'퇴근 후 머릿속이 정리되지 않는 분, 요가 동작이 부담스러운 분, 회사에서 가까운 곳에서 짧게 하고 싶은 분'}
+  ];
+  var byId={};CL.forEach(function(c){byId[c.id]=c});
+  var cur='hata',flt='all';
+
+  var tabs=$('#tabs'),panels=$('#panels');
+  tabs.innerHTML=CL.map(function(c,i){return '<button class="tab" role="tab" id="tab-'+c.id+'" aria-controls="pn-'+c.id+'" aria-selected="'+(c.id===cur)+'" tabindex="'+(c.id===cur?0:-1)+'" data-id="'+c.id+'"><span class="n">0'+(i+1)+'</span><span class="t">'+c.t+'</span><span class="m">'+c.m+'</span></button>'}).join('');
+  panels.innerHTML=CL.map(function(c){
+    var dots='';for(var i=1;i<=5;i++)dots+='<i'+(i<=c.lv?' class="f"':'')+'></i>';
+    return '<div class="panel'+(c.id===cur?' on':'')+'" role="tabpanel" id="pn-'+c.id+'" aria-labelledby="tab-'+c.id+'" tabindex="0">'+
+      '<div class="top"><div><h3>'+c.t+'</h3><p class="sub">'+c.sub+'</p><p>'+c.p+'</p></div><div class="ph"><img src="/ai/photos/sumgyeol-yoga/'+c.img+'.jpg" alt="'+c.alt+'" style="object-position:'+c.pos+'" loading="lazy"></div></div>'+
+      '<dl class="spec"><div><dt>수업 시간</dt><dd>'+c.min+'분</dd></div><div><dt>정원</dt><dd>'+c.cap+'명</dd></div><div><dt>강도</dt><dd>'+c.lv+' / 5<span class="dots" aria-hidden="true">'+dots+'</span></dd></div></dl>'+
+      '<h4>수업은 이렇게 흘러갑니다</h4><ul class="flow">'+c.flow.map(function(f){return '<li><b>'+f[0]+'</b><span>'+f[1]+'</span></li>'}).join('')+'</ul>'+
+      '<p class="who">'+c.who+'에게 맞습니다.</p>'+
+      '<div class="acts"><button type="button" class="btn line sm" data-go="'+c.id+'">이 수업만 시간표에서 보기</button></div></div>';
+  }).join('');
+  function selectTab(id,focus){
+    cur=id;
+    $$('.tab',tabs).forEach(function(t){var on=t.dataset.id===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
+    $$('.panel',panels).forEach(function(p){p.classList.toggle('on',p.id==='pn-'+id)});
+  }
+  $$('.tab',tabs).forEach(function(t,i,all){
+    t.addEventListener('click',function(){selectTab(t.dataset.id)});
+    t.addEventListener('keydown',function(e){var k=e.key,n=null;
+      if(k==='ArrowDown'||k==='ArrowRight')n=all[(i+1)%all.length];else if(k==='ArrowUp'||k==='ArrowLeft')n=all[(i-1+all.length)%all.length];else if(k==='Home')n=all[0];else if(k==='End')n=all[all.length-1];
+      if(n){e.preventDefault();selectTab(n.dataset.id,true)}});
+  });
+  $$('[data-go]').forEach(function(b){b.addEventListener('click',function(){setFilter(b.dataset.go);$('#timetable').scrollIntoView()})});
+
+  var DAYS=['월','화','수','목','금','토','일'];
+  var S=[
+    [['07:00','hata','이지우'],['19:30','vinyasa','정태오']],
+    [['10:30','hata','이지우'],['19:00','yin','한서윤'],['20:30','med','오세령']],
+    [['07:00','vinyasa','정태오'],['19:30','hata','이지우']],
+    [['19:00','yin','한서윤'],['20:30','med','오세령']],
+    [['07:00','hata','이지우'],['19:30','vinyasa','정태오']],
+    [['09:30','vinyasa','정태오'],['11:00','yin','한서윤']],
+    [['10:00','hata','이지우'],['17:00','med','오세령']]
+  ];
+  var tdIdx=(new Date().getDay()+6)%7;
+  $('#week').innerHTML=S.map(function(d,i){
+    return '<div class="dayc'+(i===tdIdx?' today':'')+'"><h4>'+DAYS[i]+'<small>'+(i===tdIdx?'오늘':'')+'</small></h4><div class="list">'+d.map(function(s){var c=byId[s[1]];return '<div class="ses" data-c="'+s[1]+'" style="--cc:'+c.c+'"><time>'+s[0]+'</time><span>'+c.short+'</span><small>'+s[2]+' · '+c.min+'분</small></div>'}).join('')+'</div></div>';
+  }).join('');
+  $('#todayH').innerHTML='오늘의 수업 <small>'+DAYS[tdIdx]+'요일</small>';
+  $('#todayL').innerHTML=S[tdIdx].map(function(s){var c=byId[s[1]];return '<li><time>'+s[0]+'</time><span>'+c.t+'</span><small>'+s[2]+' 강사</small></li>'}).join('');
+  $('#legend').innerHTML=CL.map(function(c){return '<span><i style="background:'+c.c+'"></i>'+c.short+'</span>'}).join('');
+  var fbox=$('#filter');
+  fbox.innerHTML=[{id:'all',t:'전체'}].concat(CL.map(function(c){return {id:c.id,t:c.short}})).map(function(c){return '<button type="button" class="chip" data-f="'+c.id+'" aria-pressed="'+(c.id===flt)+'">'+c.t+'</button>'}).join('');
+  function setFilter(id){
+    flt=id;
+    $$('.chip',fbox).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===id)});
+    $$('.ses').forEach(function(s){s.classList.toggle('dim',id!=='all'&&s.dataset.c!==id)});
+    if(id!=='all')selectTab(id);
+  }
+  $$('.chip',fbox).forEach(function(b){b.addEventListener('click',function(){setFilter(b.dataset.f)})});
+
+  var PL=['single','pack8','unl','q'];
+  function cost(p,n){if(p==='single')return 20000*n;if(p==='pack8')return n<=8?128000:128000+(n-8)*16000;if(p==='unl')return 168000;return 146000}
+  function calc(){
+    var n=+$('input[name=freq]:checked').value,min=1e9,best=null,vals={};
+    PL.forEach(function(p){vals[p]=cost(p,n);if(vals[p]<min){min=vals[p];best=p}});
+    PL.forEach(function(p){$('#c-'+p).textContent=vals[p].toLocaleString('ko-KR')+'원';$$('[data-p="'+p+'"]').forEach(function(el){el.classList.toggle('best',p===best)})});
+    $('#costL').textContent='한 달 '+n+'회 기준';
+  }
+  $$('input[name=freq]').forEach(function(r){r.addEventListener('change',calc)});
+  calc();
+
+  $('#trial').addEventListener('submit',function(e){e.preventDefault();var m=$('#tmsg');if(!$('#tn').value.trim()){m.textContent='이름을 적어 주세요.';$('#tn').focus();return}if($('#tp').value.replace(/\D/g,'').length<9){m.textContent='연락처를 확인해 주세요.';$('#tp').focus();return}m.textContent='첫 수업 신청이 접수되었습니다. 하루 안에 문자로 시간을 확정해 드립니다.'});
+})();
+</script>
+<div class="sy-qm"><a href="tel:025550364">전화</a><a href="#trial">신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

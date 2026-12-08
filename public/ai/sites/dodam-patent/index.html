@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>도담 특허법률사무소 | 특허 · 실용신안 · 상표 · 디자인 출원</title>
+<meta name="description" content="도담 특허법률사무소는 특허, 실용신안, 상표, 디자인 출원을 대리하는 변리사 사무소입니다. 출원 종류별 절차와 관납료, 수수료를 확인하고 선행 기술 조사를 의뢰하세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
+<style>
+:root{
+  --bg:#5c1a2b;
+  --bg2:#4a1322;
+  --panel:#6a2336;
+  --ink:#f4ece6;
+  --mute:#d9c4c4;
+  --rose:#e8b4b8;
+  --dark:#35101a;
+  --line:rgba(244,236,230,.22);
+  --line2:rgba(244,236,230,.38);
+  --head:'Wanted Sans Variable','Wanted Sans','Malgun Gothic',system-ui,sans-serif;
+  --body:'Nanum Gothic','Malgun Gothic',system-ui,sans-serif;
+  --r:3px;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:84px}
+body{font-family:var(--body);font-size:16px;line-height:1.75;color:var(--ink);background:var(--bg);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--rose);color:var(--dark);padding:8px 14px;z-index:100}
+.skip:focus{left:8px}
+h1,h2,h3,.num{font-family:var(--head);font-variant-numeric:tabular-nums}
+.num{font-variant-numeric:tabular-nums}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--bg2);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:19px;letter-spacing:-.02em}
+.logo small{font-family:var(--body);font-size:12.5px;font-weight:400;color:var(--mute);letter-spacing:0}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{text-decoration:none;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--rose)}
+.nav a.btn{background:var(--rose);color:var(--dark);padding:9px 18px;border-radius:var(--r);font-weight:700;border:0}
+.nav a.btn:hover{background:var(--ink)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line2);background:transparent;border-radius:var(--r)}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto;transition:transform .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* buttons */
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:var(--r);border:1px solid var(--rose);background:var(--rose);color:var(--dark);font-size:16px;transition:background .15s,color .15s,transform .15s}
+.b:hover{background:var(--ink);border-color:var(--ink)}
+.b:active{transform:translateY(1px)}
+.b.o{background:transparent;color:var(--ink);border-color:var(--line2)}
+.b.o:hover{background:var(--ink);color:var(--dark);border-color:var(--ink)}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:6fr 5fr;gap:56px;align-items:start}
+.hero h1{font-size:clamp(30px,3.3vw,44px);line-height:1.28;letter-spacing:-.03em;font-weight:700}
+.hero .lead{margin-top:18px;color:var(--mute);max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.h-in{opacity:0;transform:translateY(14px);animation:up .6s ease forwards}
+.h-in:nth-child(2){animation-delay:.07s}.h-in:nth-child(3){animation-delay:.14s}.h-in:nth-child(4){animation-delay:.21s}
+@keyframes up{to{opacity:1;transform:none}}
+
+.types{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden}
+.types button{background:transparent;border:0;border-right:1px solid var(--line2);padding:12px 10px;text-align:center;line-height:1.35;font-family:var(--head);font-weight:600;font-size:16px;transition:background .15s,color .15s}
+.types button:last-child{border-right:0}
+.types button:hover:not([aria-selected=true]){background:rgba(244,236,230,.1)}
+.types button[aria-selected=true]{background:var(--rose);color:var(--dark)}
+.hero .types{margin-top:34px}
+.hsteps{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;counter-reset:s}
+.hsteps li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.hsteps .n{font-family:var(--head);font-weight:700;font-size:14px;color:var(--rose)}
+.hsteps b{display:block;font-weight:700;font-size:15px;line-height:1.4}
+.hsteps span{display:block;font-size:13.5px;color:var(--mute);line-height:1.5}
+
+/* cost panel */
+.cost{background:var(--bg2);border:1px solid var(--line2);border-radius:var(--r);padding:26px 26px 22px;box-shadow:8px 8px 0 -1px var(--panel),8px 8px 0 0 var(--line),16px 16px 0 -1px #531727,16px 16px 0 0 var(--line)}
+.cost h2{font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.4}
+.step{display:flex;align-items:center;gap:14px;margin:14px 0 18px;flex-wrap:wrap}
+.step label{font-weight:700;font-size:15px}
+.stp-c{display:inline-flex;border:1px solid var(--line2);border-radius:var(--r)}
+.stp-c button{width:42px;height:42px;border:0;background:transparent;font-size:20px;line-height:1;transition:background .15s,color .15s}
+.stp-c button:hover:not(:disabled){background:var(--rose);color:var(--dark)}
+.stp-c button:disabled{opacity:.35;cursor:default}
+.stp-c output{min-width:62px;display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:17px;border-left:1px solid var(--line2);border-right:1px solid var(--line2);font-variant-numeric:tabular-nums}
+.hintn{font-size:13.5px;color:var(--mute);line-height:1.5}
+table.c{width:100%;border-collapse:collapse;font-size:15px}
+table.c th,table.c td{padding:10px 0 10px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;line-height:1.45}
+table.c th:first-child,table.c td:first-child{text-align:left;padding-left:0;padding-right:10px}
+table.c thead th{font-size:13px;color:var(--mute);font-weight:700;border-bottom:1px solid var(--line2);padding-top:0}
+table.c td{font-family:var(--head);font-variant-numeric:tabular-nums;font-size:14.5px;white-space:nowrap}
+table.c td:first-child{font-family:var(--body);white-space:normal;font-size:14.5px}
+table.c tfoot td{border-bottom:0;border-top:1px solid var(--line2);font-weight:700;padding-top:12px}
+table.c tfoot td:first-child{font-family:var(--body)}
+.tot{margin-top:14px}
+.tot .big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tot .big b{font-family:var(--head);font-size:clamp(28px,3vw,36px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tot .big span{font-size:14px;color:var(--mute)}
+.sbar{display:flex;height:12px;margin-top:10px;border-radius:2px;overflow:hidden;background:rgba(0,0,0,.25)}
+.sbar i{display:block;height:100%;transition:width .35s ease}
+.sbar .g{background:var(--ink)}
+.sbar .s{background:var(--rose)}
+.leg{display:flex;gap:22px;margin-top:8px;font-size:13.5px;color:var(--mute);flex-wrap:wrap}
+.leg i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:1px}
+.leg b{font-family:var(--head);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.cnote{margin-top:14px;font-size:13px;color:var(--mute);line-height:1.65}
+
+/* photos */
+.ph{position:relative;overflow:hidden;border-radius:var(--r);background:var(--bg2)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ph:hover img{transform:scale(1.03)}
+.band{height:260px}
+.band img{object-position:50% 40%}
+
+/* sections */
+section{padding:80px 0}
+.alt{background:var(--bg2)}
+.h2{font-size:clamp(26px,2.8vw,36px);line-height:1.3;letter-spacing:-.03em;font-weight:700}
+.sub{margin-top:12px;color:var(--mute);max-width:40em}
+.shead{margin-bottom:40px}
+
+/* services */
+.sv-grid{display:grid;grid-template-columns:4fr 8fr;gap:48px;align-items:stretch}
+.sv-grid .ph{min-height:320px}
+.sv-list{border-top:1px solid var(--line2)}
+.sv{display:grid;grid-template-columns:1fr 220px;gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--line2);transition:background .2s,padding .2s}
+.sv:hover{background:rgba(244,236,230,.05);padding-left:14px;padding-right:14px}
+.sv h3{font-size:22px;letter-spacing:-.02em;line-height:1.35;font-weight:700}
+.sv p{margin-top:6px;color:var(--mute);font-size:15.5px}
+.sv dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-content:start;font-size:14px;padding-top:4px}
+.sv dt{color:var(--mute)}
+.sv dd{font-weight:700}
+
+/* process detail */
+.pr-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:32px}
+.pr-head .types{min-width:360px}
+.pr-grid{display:grid;grid-template-columns:4fr 8fr;gap:48px;align-items:stretch}
+.pr-grid .ph{min-height:360px}
+.g-sum{display:flex;gap:40px;flex-wrap:wrap;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid var(--line2)}
+.g-sum div{font-size:14px;color:var(--mute);line-height:1.5}
+.g-sum b{display:block;font-family:var(--head);font-size:22px;color:var(--ink);font-weight:700;letter-spacing:-.02em}
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:40px 1fr;gap:16px;padding-bottom:20px;position:relative;animation:up .45s ease both}
+.tl li::before{content:"";position:absolute;left:19px;top:40px;bottom:0;width:1px;background:var(--line2)}
+.tl li:last-child{padding-bottom:0}
+.tl li:last-child::before{display:none}
+.tl .nd{width:40px;height:40px;border:1px solid var(--line2);display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:15px;background:var(--bg);border-radius:50%}
+.alt .tl .nd{background:var(--bg2)}
+.tl li.me .nd{background:var(--rose);color:var(--dark);border-color:var(--rose)}
+.tl h3{font-size:18px;line-height:1.4;font-weight:700;letter-spacing:-.015em;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.tl .who{font-family:var(--body);font-size:12.5px;font-weight:700;padding:0 9px;border:1px solid var(--line2);border-radius:999px;line-height:1.7}
+.tl .who.dd{background:var(--rose);color:var(--dark);border-color:var(--rose)}
+.tl .who.cu{border-style:dashed}
+.tl .du{font-family:var(--head);font-size:14px;color:var(--rose);margin-top:1px}
+.tl p{margin-top:2px;font-size:15.5px;color:var(--mute)}
+
+/* fees */
+.tw{overflow-x:auto}
+table.t{width:100%;border-collapse:collapse;font-size:16px}
+table.t th,table.t td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+table.t thead th{font-size:14px;font-weight:700;color:var(--mute);border-bottom:1px solid var(--line2);background:rgba(0,0,0,.18)}
+table.t tbody tr{transition:background .15s}
+table.t tbody tr:hover{background:rgba(244,236,230,.06)}
+table.t td.n,table.t th.n{text-align:right;font-family:var(--head);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t thead th.n{font-family:var(--body)}
+table.t tbody th{font-weight:700;font-family:var(--head)}
+table.t tbody th small{display:block;font-family:var(--body);font-weight:400;font-size:13px;color:var(--mute)}
+.fn{margin-top:14px;font-size:13.5px;color:var(--mute);line-height:1.65}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:56px}
+.two h3{font-size:20px;font-weight:700;letter-spacing:-.02em;margin-bottom:10px}
+
+/* consult */
+table.t td.tm{white-space:nowrap}
+.cs-grid{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:stretch}
+.cs-grid .ph{min-height:300px}
+
+/* search form */
+.sg{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.sg .lt .sub{max-width:28em}
+.sg ul{list-style:none;margin-top:26px;border-top:1px solid var(--line2)}
+.sg li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.sg li b{font-family:var(--head);font-weight:600;white-space:nowrap}
+.sg .ph{height:200px;margin-top:26px}
+.sg .nb{margin-top:14px;font-size:13.5px;color:var(--mute)}
+form.f{display:grid;grid-template-columns:1fr 1fr;gap:18px 18px;background:var(--bg);border:1px solid var(--line2);padding:30px;border-radius:var(--r)}
+.fld{display:grid;gap:6px;align-content:start}
+.fld.full{grid-column:1/-1}
+.fld label{font-weight:700;font-size:14.5px}
+.fld input,.fld select,.fld textarea{padding:11px 13px;border:1px solid var(--line2);background:rgba(0,0,0,.22);font-size:16px;width:100%;border-radius:var(--r)}
+.fld select option{background:var(--bg2);color:var(--ink)}
+.fld input::placeholder,.fld textarea::placeholder{color:#b99da1}
+.fld textarea{min-height:120px;resize:vertical}
+.fld .help{font-size:13px;color:var(--mute)}
+.agree{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute)}
+.agree input{margin-top:5px;width:17px;height:17px;accent-color:var(--rose)}
+form.f button.b{grid-column:1/-1;justify-self:start}
+.fmsg{grid-column:1/-1;color:var(--rose);font-weight:700;min-height:1.6em;font-size:15px}
+
+/* place */
+.place{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.place dl{display:grid;grid-template-columns:84px 1fr;border-top:1px solid var(--line2);font-size:16px;margin-top:22px}
+.place dt,.place dd{padding:12px 0;border-bottom:1px solid var(--line)}
+.place dt{color:var(--mute)}
+.mapb{border:1px solid var(--line2);border-radius:var(--r);overflow:hidden}
+.mapb svg{display:block;width:100%;height:auto}
+
+footer{background:var(--dark);color:#cdb8b9;padding:44px 0 110px;font-size:14px;line-height:1.9}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+footer b{color:var(--ink)}
+footer a{color:var(--ink)}
+footer .links{display:flex;gap:20px;margin-top:6px;flex-wrap:wrap}
+footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;font-size:13px}
+
+@media (prefers-reduced-motion:reduce){
+  .h-in,.tl li{opacity:1;transform:none;animation:none}
+  .ph img,.sbar i,.sv{transition:none}
+}
+
+@media (max-width:1100px){
+  .hero .wrap,.sg,.sv-grid,.pr-grid,.two,.place,.cs-grid{grid-template-columns:1fr}
+  .sv-grid .ph,.pr-grid .ph,.cs-grid .ph{min-height:0;height:240px}
+  .hero .wrap{gap:40px}
+}
+@media (max-width:820px){
+  .burger{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);border-bottom:1px solid var(--line2);padding:8px 24px 22px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .nav a.btn{margin-top:14px;text-align:center}
+  .pr-head .types{min-width:0;width:100%}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  section{padding:56px 0}
+  .hero{padding:36px 0 48px}
+  .logo small{display:none}
+  .hsteps{grid-template-columns:1fr}
+  .types button{font-size:15px;padding:12px 4px}
+  .cost{padding:20px 18px 18px;box-shadow:6px 6px 0 -1px var(--panel),6px 6px 0 0 var(--line)}
+  table.c td,table.c td:first-child{font-size:13.5px}
+  .band{height:160px}
+  .sv{grid-template-columns:1fr}
+  .sv:hover{padding-left:0;padding-right:0}
+  form.f{grid-template-columns:1fr;padding:22px 18px}
+  .tl li{grid-template-columns:34px 1fr;gap:12px}
+  .tl .nd{width:34px;height:34px;font-size:14px}
+  .tl li::before{left:16px;top:34px}
+  table.t th,table.t td{padding:12px 8px;font-size:14px}
+  table.t td.n{white-space:normal}
+  .g-sum{gap:28px}
+  footer .wrap{grid-template-columns:1fr}
+}
+.qm{position:fixed;right:16px;bottom:24px;z-index:50;display:grid;width:60px;background:var(--rose);color:var(--dark);border-radius:var(--r);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18);}.qm a{display:grid;place-items:center;padding:13px 4px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;color:inherit;word-break:keep-all}.qm a+a{border-top:1px solid rgba(53,16,26,.3)}.qm a:hover{opacity:.82}@media(max-width:640px){.qm{display:none}}.hsum{margin-top:20px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}.hsum b{color:var(--ink);font-family:var(--head);font-size:17px;margin-right:6px}.hsum a{color:var(--rose);text-underline-offset:3px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="도담 특허법률사무소 처음으로">도담 특허법률사무소<small>변리사 사무소</small></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#guide">출원 절차</a>
+      <a href="#services">업무 분야</a>
+      <a href="#fees">비용</a>
+      <a href="#consult">상담</a>
+      <a href="#place">오시는 길</a>
+      <a class="btn" href="#search">선행 기술 조사 의뢰</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <h1 id="h1" class="h-in">출원 종류를 고르면<br>절차와 비용이 바로 보입니다</h1>
+      <p class="lead h-in">특허, 실용신안, 상표, 디자인 출원을 대리합니다. 출원 종류를 고르면 단계별 기간과 관납료, 수수료를 확인할 수 있습니다.</p>
+      <div class="cta h-in">
+        <a class="b" href="#search">선행 기술 조사 의뢰</a>
+        <a class="b o" href="tel:025550489">전화 상담 02-555-0489</a>
+      </div>
+      <div class="h-in">
+        <div class="types" role="tablist" aria-label="출원 종류" id="types">
+          <button role="tab" id="ty0" aria-selected="true" data-i="0">특허</button>
+          <button role="tab" id="ty1" aria-selected="false" data-i="1" tabindex="-1">실용신안</button>
+          <button role="tab" id="ty2" aria-selected="false" data-i="2" tabindex="-1">상표</button>
+          <button role="tab" id="ty3" aria-selected="false" data-i="3" tabindex="-1">디자인</button>
+        </div>
+        <p class="hsum" id="hsum" aria-live="polite"></p>
+      </div>
+    </div>
+    <aside class="cost h-in" aria-live="polite" aria-labelledby="c-h">
+      <h2 id="c-h"><span id="c-name">특허</span> 출원 비용</h2>
+      <div class="step">
+        <label for="n-out" id="n-lab">청구항 수</label>
+        <div class="stp-c">
+          <button type="button" id="n-m" aria-label="줄이기">-</button>
+          <output id="n-out" for="n-m n-p">5</output>
+          <button type="button" id="n-p" aria-label="늘리기">+</button>
+        </div>
+        <span class="hintn" id="n-hint"></span>
+      </div>
+      <table class="c">
+        <thead><tr><th scope="col">단계</th><th scope="col">관납료(원)</th><th scope="col">수수료(원)</th></tr></thead>
+        <tbody id="c-body"></tbody>
+        <tfoot><tr><td>합계</td><td id="c-g"></td><td id="c-s"></td></tr></tfoot>
+      </table>
+      <div class="tot">
+        <div class="big"><b id="c-t">0</b><span>원 (수수료 부가세 별도)</span></div>
+        <div class="sbar" role="img" aria-label="관납료와 수수료의 비율" id="sbar"><i class="g" id="sb-g"></i><i class="s" id="sb-s"></i></div>
+        <div class="leg"><span><i style="background:var(--ink)"></i>관납료 <b id="lg-g"></b></span><span><i style="background:var(--rose)"></i>수수료 <b id="lg-s"></b></span></div>
+      </div>
+      <p class="cnote">관납료는 특허청에 내는 출원료, 심사청구료, 등록료이고 수수료는 사무소 보수입니다. 관납료는 특허청 고시가 개정되면 달라질 수 있습니다.</p>
+    </aside>
+  </div>
+</section>
+
+<div class="ph band"><img src="/ai/photos/dodam-patent/patents.jpg" alt="특허 명세서 요약집이 꽂혀 있는 서가" width="1000" height="556"></div>
+
+<section id="guide" aria-labelledby="gd-h">
+  <div class="wrap">
+    <div class="pr-head">
+      <div>
+        <h2 class="h2" id="gd-h">단계별로 하는 일</h2>
+        <p class="sub">사무소가 맡는 단계, 특허청이 처리하는 단계, 고객이 직접 하는 단계를 나누어 적었습니다. 기간은 선행 기술 조사 결과와 거절이유 통지 횟수에 따라 달라집니다.</p>
+      </div>
+      <div class="types" role="tablist" aria-label="출원 종류 선택" id="types2">
+        <button role="tab" id="tz0" aria-selected="true" data-i="0">특허</button>
+        <button role="tab" id="tz1" aria-selected="false" data-i="1" tabindex="-1">실용신안</button>
+        <button role="tab" id="tz2" aria-selected="false" data-i="2" tabindex="-1">상표</button>
+        <button role="tab" id="tz3" aria-selected="false" data-i="3" tabindex="-1">디자인</button>
+      </div>
+    </div>
+    <div class="pr-grid">
+      <figure class="ph"><img src="/ai/photos/dodam-patent/drawing.jpg" alt="발명의 도면을 놓고 의견을 나누는 모습" width="1000" height="668" loading="lazy"></figure>
+      <div>
+        <div class="g-sum" id="g-sum"></div>
+        <ol class="tl" id="tl"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt" aria-labelledby="sv-h">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2" id="sv-h">대리하는 출원은 네 가지입니다</h2>
+      <p class="sub">보호하려는 대상이 기술인지, 물건의 모양인지, 이름인지에 따라 권리가 나뉩니다. 한 제품에 두세 가지를 함께 출원하는 일도 많습니다.</p>
+    </div>
+    <div class="sv-grid">
+      <figure class="ph"><img src="/ai/photos/dodam-patent/drawing2.jpg" alt="특허 도면과 노트북이 놓인 책상" width="1000" height="668" loading="lazy"></figure>
+      <div class="sv-list">
+        <article class="sv">
+          <div>
+            <h3>특허</h3>
+            <p>물건, 방법, 소프트웨어 구성 같은 기술적 아이디어를 보호합니다. 제품을 출시하거나 논문으로 발표하기 전에 출원해야 합니다.</p>
+          </div>
+          <dl><dt>존속기간</dt><dd>출원일로부터 20년</dd><dt>심사</dt><dd>대략 12 ~ 18개월</dd></dl>
+        </article>
+        <article class="sv">
+          <div>
+            <h3>실용신안</h3>
+            <p>물품의 모양, 구조, 조합에 관한 작은 개량을 보호합니다. 특허보다 심사가 빠르고 존속기간이 짧아 생활용품과 부품에 많이 씁니다.</p>
+          </div>
+          <dl><dt>존속기간</dt><dd>출원일로부터 10년</dd><dt>심사</dt><dd>대략 8 ~ 12개월</dd></dl>
+        </article>
+        <article class="sv">
+          <div>
+            <h3>상표</h3>
+            <p>상호, 제품명, 로고, 슬로건을 지정한 상품과 서비스 범위에서 보호합니다. 출원 전 검색에서 비슷한 상표가 나오면 이름을 바꾸는 편이 빠릅니다.</p>
+          </div>
+          <dl><dt>존속기간</dt><dd>등록일로부터 10년, 갱신 가능</dd><dt>심사</dt><dd>대략 10 ~ 12개월</dd></dl>
+        </article>
+        <article class="sv">
+          <div>
+            <h3>디자인</h3>
+            <p>물품의 모양, 무늬, 색의 조합이 만드는 외관을 보호합니다. 6면도와 사시도 같은 도면의 품질이 권리 범위를 정합니다.</p>
+          </div>
+          <dl><dt>존속기간</dt><dd>출원일로부터 20년</dd><dt>심사</dt><dd>대략 6 ~ 8개월</dd></dl>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fees" aria-labelledby="fe-h">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2" id="fe-h">비용 안내</h2>
+      <p class="sub">기본 조건으로 등록까지 드는 비용을 비교한 표입니다. 조건을 바꿔 보려면 맨 위의 비용 계산에서 청구항 수와 상품류 수를 조정하세요.</p>
+    </div>
+    <div class="tw">
+      <table class="t" id="cmp">
+        <thead><tr><th scope="col">출원 종류</th><th class="n" scope="col">관납료(원)</th><th class="n" scope="col">수수료(원)</th><th class="n" scope="col">합계(원)</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="fn">수수료는 부가세 별도입니다. 특허 청구항 5개, 실용신안 청구항 4개, 상표 1개 상품류, 디자인 1건을 기본 조건으로 했습니다.</p>
+    <div class="two">
+      <div>
+        <h3>추가 업무 수수료</h3>
+        <div class="tw">
+        <table class="t">
+          <thead><tr><th scope="col">업무</th><th class="n" scope="col">수수료</th></tr></thead>
+          <tbody>
+            <tr><td>의견제출통지 대응 (의견서, 보정서)</td><td class="n">300,000원 ~</td></tr>
+            <tr><td>우선권 주장 출원</td><td class="n">출원 수수료 + 100,000원</td></tr>
+            <tr><td>등록 후 연차료 납부 관리</td><td class="n">건당 30,000원</td></tr>
+            <tr><td>해외 출원 (PCT 국제 출원)</td><td class="n">상담 후 견적</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+      <div>
+        <h3>선행 기술 조사</h3>
+        <div class="tw">
+        <table class="t">
+          <thead><tr><th scope="col">범위</th><th class="n" scope="col">수수료</th></tr></thead>
+          <tbody>
+            <tr><td>국내 특허, 실용신안 문헌</td><td class="n">200,000원</td></tr>
+            <tr><td>국내외 문헌 (한국, 미국, 일본, 유럽)</td><td class="n">400,000원</td></tr>
+            <tr><td>상표 검색 보고서</td><td class="n">출원 시 무료</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="fn">특허 출원을 맡기시면 조사 수수료는 출원 수수료에서 차감합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="consult" class="alt" aria-labelledby="cs-h">
+  <div class="wrap">
+    <div class="shead">
+      <h2 class="h2" id="cs-h">기술 분야별 상담</h2>
+      <p class="sub">첫 상담에서 발명의 분야를 듣고 담당 변리사를 정합니다. 명세서와 도면은 담당 변리사가 직접 쓰고, 초안은 발명자가 두 번 검토합니다.</p>
+    </div>
+    <div class="cs-grid">
+      <figure class="ph"><img src="/ai/photos/dodam-patent/signing.jpg" alt="서류에 서명하는 손" width="1000" height="668" loading="lazy"></figure>
+      <div class="tw">
+        <table class="t">
+          <thead><tr><th scope="col">분야</th><th scope="col">맡는 일</th><th scope="col">상담 시간</th><th scope="col">방식</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">기계, 전기전자, 소프트웨어</th><td>구조와 동작을 도면 부호와 함께 정리해 청구항을 씁니다.</td><td class="tm">월 · 수 · 금<br>10:00 - 17:00</td><td>방문, 화상, 전화</td></tr>
+            <tr><th scope="row">화학, 소재, 바이오</th><td>실험 데이터를 청구항의 수치 범위로 옮깁니다.</td><td class="tm">화 · 목<br>10:00 - 17:00</td><td>방문, 화상</td></tr>
+            <tr><th scope="row">상표, 디자인</th><td>상표는 출원 전 검색 보고서를, 디자인은 도면 시안을 먼저 드립니다.</td><td class="tm">월 ~ 금<br>14:00 - 18:00</td><td>방문, 화상, 전화</td></tr>
+          </tbody>
+        </table>
+        <p class="fn">점심시간은 12:30 - 13:30입니다. 상담은 예약제로 운영합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="search" aria-labelledby="se-h">
+  <div class="wrap sg">
+    <div class="lt">
+      <h2 class="h2" id="se-h">선행 기술 조사 의뢰</h2>
+      <p class="sub">출원 전에 같은 기술이 이미 공개되어 있는지 조사합니다. 이미 발표나 판매를 하셨다면 날짜를 꼭 적어 주세요. 공지 예외 주장은 공개일로부터 12개월 안에만 할 수 있습니다.</p>
+      <ul>
+        <li><span>회신 기간</span><b>5 ~ 10 영업일</b></li>
+        <li><span>회신 형식</span><b>PDF 보고서</b></li>
+        <li><span>유사 문헌</span><b>핵심 10건 이내</b></li>
+        <li><span>비밀유지약정서</span><b>의뢰 전 발송</b></li>
+      </ul>
+      <p class="nb">발명 내용은 폼에 자세히 쓰지 않으셔도 됩니다. 비밀유지약정서를 받으신 뒤 메일로 보내 주세요.</p>
+      <figure class="ph"><img src="/ai/photos/dodam-patent/binder.jpg" alt="문헌이 꽂힌 바인더" width="1000" height="667" loading="lazy"></figure>
+    </div>
+    <form class="f" id="form" novalidate>
+      <div class="fld full"><label for="f-title">발명의 명칭 (가칭)</label><input id="f-title" placeholder="예: 회전식 케이블 정리 장치"></div>
+      <div class="fld"><label for="f-field">기술 분야</label>
+        <select id="f-field"><option>기계 · 자동차 부품</option><option>전기 · 전자</option><option>소프트웨어 · 앱</option><option>화학 · 소재</option><option>바이오 · 식품</option><option>의료기기</option><option>생활용품</option><option>잘 모르겠습니다</option></select></div>
+      <div class="fld"><label for="f-scope">조사 범위</label>
+        <select id="f-scope"><option>국내 문헌 (200,000원)</option><option>국내외 문헌 (400,000원)</option></select></div>
+      <div class="fld"><label for="f-open">발명 공개 여부</label>
+        <select id="f-open"><option>공개한 적 없음</option><option>전시 · 발표를 했음</option><option>제품을 판매했음</option><option>논문으로 발표했음</option></select></div>
+      <div class="fld"><label for="f-due">희망 회신</label>
+        <select id="f-due"><option>5영업일</option><option>10영업일</option></select></div>
+      <div class="fld full"><label for="f-sum">발명 한 줄 설명</label><textarea id="f-sum" placeholder="무엇을 해결하는 물건 또는 방법인지 두세 문장으로 적어 주세요."></textarea><span class="help">구체적인 구조, 수치, 도면은 비밀유지약정서를 받은 뒤 보내 주세요.</span></div>
+      <div class="fld"><label for="f-name">성함 · 회사명</label><input id="f-name" autocomplete="name" required></div>
+      <div class="fld"><label for="f-tel">연락처</label><input id="f-tel" type="tel" autocomplete="tel" placeholder="010-0000-0000" required></div>
+      <label class="agree"><input type="checkbox" id="f-ag" required> 의뢰 접수를 위해 성함과 연락처를 수집하고 이용하는 데 동의합니다.</label>
+      <button class="b" type="submit">조사 의뢰하기</button>
+      <p class="fmsg" id="fmsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="place" class="alt" aria-labelledby="pl-h">
+  <div class="wrap place">
+    <div>
+      <h2 class="h2" id="pl-h">오시는 길</h2>
+      <dl>
+        <dt>주소</dt><dd>서울 서초구 서초대로78길 14, 7층</dd>
+        <dt>전화</dt><dd class="num">02-555-0489</dd>
+        <dt>팩스</dt><dd class="num">02-555-0490</dd>
+        <dt>운영</dt><dd>평일 09:30 - 18:30</dd>
+        <dt>지하철</dt><dd>교대역 14번 출구에서 도보 5분</dd>
+        <dt>주차</dt><dd>방문 시 건물 지하 2시간 지원</dd>
+      </dl>
+    </div>
+    <div class="mapb">
+      <svg viewBox="0 0 440 280" role="img" aria-label="약도: 서초대로78길, 교대역 14번 출구에서 도보 5분">
+        <rect width="440" height="280" fill="#4a1322"/>
+        <path d="M0 80h440M0 190h440" stroke="#6a2336" stroke-width="26"/>
+        <path d="M130 0v280M320 0v280" stroke="#6a2336" stroke-width="18"/>
+        <g fill="#5c1a2b" stroke="#7d3347"><rect x="20" y="14" width="90" height="46"/><rect x="150" y="14" width="150" height="46"/><rect x="340" y="14" width="80" height="46"/><rect x="20" y="104" width="90" height="62"/><rect x="340" y="104" width="80" height="62"/><rect x="20" y="214" width="90" height="52"/><rect x="150" y="214" width="150" height="52"/><rect x="340" y="214" width="80" height="52"/></g>
+        <rect x="150" y="104" width="150" height="62" fill="#e8b4b8"/>
+        <text x="225" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#35101a" font-family="Wanted Sans Variable,Malgun Gothic,sans-serif">도담 특허법률</text>
+        <circle cx="130" cy="190" r="14" fill="#f4ece6"/>
+        <text x="130" y="195" text-anchor="middle" font-size="13" font-weight="700" fill="#35101a" font-family="Wanted Sans Variable,Malgun Gothic,sans-serif">교</text>
+        <path d="M130 190V80H225V104" fill="none" stroke="#f4ece6" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <text x="152" y="208" font-size="12" fill="#f4ece6" font-weight="700" font-family="Nanum Gothic,Malgun Gothic,sans-serif">교대역 14번 출구</text>
+        <text x="330" y="76" font-size="12" fill="#d9c4c4" font-family="Nanum Gothic,Malgun Gothic,sans-serif">서초대로78길</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>도담 특허법률사무소</b> · 대표 변리사 오세린<br>
+      사업자등록번호 117-81-64203<br>
+      서울 서초구 서초대로78길 14, 7층 · 전화 02-555-0489 · 팩스 02-555-0490
+      <div class="links"><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></div>
+    </div>
+    <div>관납료는 특허청 고시에 따라 달라질 수 있으며, 기간은 심사 상황에 따라 달라집니다.</div>
+    <div class="copy">&copy; 2026 Dodam Patent &amp; Law. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var fmt=function(n){return n.toLocaleString('ko-KR')};
+
+  /* nav */
+  var burger=$('.burger'),nav=$('#nav');
+  burger.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.focus();}});
+
+  /* ---------- data ---------- */
+  var TY=[
+    {name:'특허',nLab:'청구항 수',nUnit:'항',n:5,min:1,max:30,hint:'청구항이 많을수록 심사청구료와 등록료가 늘어납니다',
+     total:'등록까지 대략 14 ~ 20개월',note:'출원 후 3년 안에 심사청구',
+     steps:[
+      ['상담과 선행 기술 조사','1 ~ 2주','도담','발명 내용을 듣고 국내외 문헌을 조사해 등록 가능성과 청구범위의 방향을 정리합니다.'],
+      ['명세서 작성','2 ~ 3주','도담','청구항, 상세한 설명, 도면을 쓰고 발명자 검토를 두 번 거칩니다.'],
+      ['특허 출원','당일','특허청','전자 출원으로 접수합니다. 접수된 날이 출원일이 됩니다.'],
+      ['심사청구','출원일로부터 3년 이내','도담','심사청구를 해야 심사가 시작됩니다. 대부분 출원과 함께 신청합니다.'],
+      ['심사','대략 12 ~ 18개월','특허청','심사관이 선행 문헌과 비교해 등록 여부를 판단합니다.'],
+      ['의견제출통지 대응','응답 기간 2개월','도담','거절이유가 통지되면 보정서와 의견서를 작성해 제출합니다.'],
+      ['등록결정과 등록료 납부','결정 후 3개월 이내','고객','등록료를 내면 설정 등록 절차로 넘어갑니다.'],
+      ['설정 등록','납부 후 1 ~ 2주','특허청','등록원부에 올라간 날부터 특허권이 생깁니다.']],
+     fee:function(n){return [['출원 (명세서 작성, 전자 출원)',46000,600000+Math.max(0,n-10)*30000],['심사청구',143000+44000*n,150000],['등록 (1 ~ 3년차 등록료)',3*(13000+12000*n),250000]]}},
+    {name:'실용신안',nLab:'청구항 수',nUnit:'항',n:4,min:1,max:20,hint:'청구항이 많을수록 심사청구료와 등록료가 늘어납니다',
+     total:'등록까지 대략 10 ~ 14개월',note:'출원 후 3년 안에 심사청구',
+     steps:[
+      ['상담과 선행 기술 조사','1주','도담','물품의 구조가 이미 알려져 있는지 조사하고 청구범위를 구조 중심으로 정합니다.'],
+      ['명세서와 도면 작성','2주','도담','구조를 설명하는 도면 비중이 큽니다. 부호와 설명을 일치시킵니다.'],
+      ['실용신안 출원','당일','특허청','전자 출원으로 접수합니다.'],
+      ['심사청구','출원일로부터 3년 이내','도담','심사청구와 동시에 신청하면 등록이 빨라집니다.'],
+      ['심사','대략 8 ~ 12개월','특허청','구조의 신규성과 쉽게 고안할 수 있는지를 심사합니다.'],
+      ['의견제출통지 대응','응답 기간 2개월','도담','거절이유가 있으면 보정서와 의견서를 냅니다.'],
+      ['등록결정과 등록료 납부','결정 후 3개월 이내','고객','등록료 납부 후 설정 등록됩니다.'],
+      ['설정 등록','납부 후 1 ~ 2주','특허청','등록일부터 권리가 생기고 존속기간은 출원일로부터 10년입니다.']],
+     fee:function(n){return [['출원 (명세서, 도면 작성, 전자 출원)',20000,450000],['심사청구',71000+19000*n,120000],['등록 (1 ~ 3년차 등록료)',3*(6000+4000*n),200000]]}},
+    {name:'상표',nLab:'상품류 수',nUnit:'류',n:1,min:1,max:5,hint:'상품류마다 출원료와 등록료가 따로 붙습니다',
+     total:'등록까지 대략 10 ~ 14개월',note:'등록료는 10년분 일시 납부 기준',
+     steps:[
+      ['상표 검색','1 ~ 3일','도담','같거나 비슷한 상표가 있는지 찾고 지정할 상품류를 정합니다. 검색 보고서를 드립니다.'],
+      ['상표 출원','당일','도담','상표와 지정상품을 적은 출원서를 전자 출원합니다.'],
+      ['방식 심사','1 ~ 2주','특허청','서류 형식과 출원료 납부 여부를 확인합니다.'],
+      ['실체 심사','대략 10 ~ 12개월','특허청','다른 상표와 혼동할 우려가 있는지, 식별력이 있는지를 판단합니다. 거절이유가 오면 의견서를 냅니다.'],
+      ['출원공고','2개월','특허청','누구나 이의신청을 할 수 있는 기간입니다.'],
+      ['등록결정과 등록료 납부','결정 후 2개월 이내','고객','10년분을 한 번에 내거나 5년씩 나누어 낼 수 있습니다.'],
+      ['설정 등록','납부 후 1 ~ 2주','특허청','등록일로부터 10년 동안 권리가 유지되고 갱신할 수 있습니다.']],
+     fee:function(n){return [['출원 (류당 출원료, 검색 포함)',62000*n,150000+(n-1)*80000],['등록 (10년분 등록료)',211000*n,100000+(n-1)*50000]]}},
+    {name:'디자인',nLab:'디자인 수',nUnit:'건',n:1,min:1,max:5,hint:'건수만큼 출원료와 도면 작성료가 늘어납니다',
+     total:'등록까지 대략 6 ~ 9개월',note:'일반 디자인 심사등록 기준',
+     steps:[
+      ['상담과 유사 디자인 조사','3 ~ 5일','도담','이미 등록된 비슷한 외관이 있는지 조사하고 출원할 물품명을 정합니다.'],
+      ['도면 작성','1 ~ 2주','도담','정면, 배면, 좌우측면, 평면, 저면의 6면도와 사시도를 그립니다.'],
+      ['디자인 출원','당일','특허청','물품의 명칭과 도면을 전자 출원합니다.'],
+      ['심사','대략 6 ~ 8개월','특허청','신규성과 창작성을 심사합니다. 거절이유가 오면 의견서를 냅니다.'],
+      ['등록결정과 등록료 납부','결정 후 3개월 이내','고객','1 ~ 3년차 등록료를 한 번에 냅니다.'],
+      ['설정 등록','납부 후 1 ~ 2주','특허청','등록일부터 권리가 생기고 존속기간은 출원일로부터 20년입니다.']],
+     fee:function(n){return [['출원 (건당 출원료, 도면 작성 포함)',94000*n,350000*n],['등록 (1 ~ 3년차 등록료)',63000*n,100000*n]]}}
+  ];
+  var cur=0,N=TY.map(function(t){return t.n});
+  var tl=$('#tl'),hs=$('#hsum');
+  function sum(a,i){return a.reduce(function(s,r){return s+r[i]},0)}
+
+  function renderType(){
+    var t=TY[cur];
+    ['#types','#types2'].forEach(function(id,k){
+      document.querySelectorAll(id+' button').forEach(function(b,i){
+        b.setAttribute('aria-selected',i===cur);b.tabIndex=i===cur?0:-1;
+      });
+    });
+    hs.innerHTML='<span><b>'+t.total.replace('등록까지 ','')+'</b>출원부터 등록까지</span><span><b>'+t.steps.length+'단계</b>'+t.note+'</span><a href="#guide">단계별 안내</a>';
+    $('#g-sum').innerHTML='<div><b>'+t.total.replace('등록까지 ','')+'</b>출원부터 등록까지</div><div><b>'+t.steps.length+'단계</b>'+t.note+'</div>';
+    tl.innerHTML=t.steps.map(function(s,i){
+      var cls=s[2]==='도담'?'dd':(s[2]==='고객'?'cu':'');
+      return '<li class="'+(s[2]==='도담'?'me':'')+'" style="animation-delay:'+(i*45)+'ms"><span class="nd">'+(i+1)+'</span><div><h3>'+s[0]+'<span class="who '+cls+'">'+s[2]+'</span></h3><div class="du">'+s[1]+'</div><p>'+s[3]+'</p></div></li>';
+    }).join('');
+    $('#c-name').textContent=t.name;
+    $('#n-lab').textContent=t.nLab;
+    $('#n-hint').textContent=t.hint;
+    renderCost();
+  }
+  function renderCost(){
+    var t=TY[cur],n=N[cur],rows=t.fee(n);
+    $('#n-out').textContent=n+t.nUnit;
+    $('#n-m').disabled=n<=t.min;$('#n-p').disabled=n>=t.max;
+    $('#c-body').innerHTML=rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+fmt(r[1])+'</td><td>'+fmt(r[2])+'</td></tr>'}).join('');
+    var g=sum(rows,1),s=sum(rows,2),tot=g+s;
+    $('#c-g').textContent=fmt(g);$('#c-s').textContent=fmt(s);
+    $('#c-t').textContent=fmt(tot);
+    $('#sb-g').style.width=(g/tot*100)+'%';$('#sb-s').style.width=(s/tot*100)+'%';
+    $('#lg-g').textContent=fmt(g)+'원 ('+Math.round(g/tot*100)+'%)';
+    $('#lg-s').textContent=fmt(s)+'원 ('+Math.round(s/tot*100)+'%)';
+  }
+  function bindTabs(id,pre){
+    var el=$(id);
+    el.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;renderType();
+    });
+    el.addEventListener('keydown',function(e){
+      var k=e.key,d=0;
+      if(k==='ArrowRight')d=1;else if(k==='ArrowLeft')d=-1;else return;
+      e.preventDefault();cur=(cur+d+TY.length)%TY.length;renderType();$('#'+pre+cur).focus();
+    });
+  }
+  bindTabs('#types','ty');bindTabs('#types2','tz');
+  $('#n-m').addEventListener('click',function(){var t=TY[cur];if(N[cur]>t.min){N[cur]--;renderCost();}});
+  $('#n-p').addEventListener('click',function(){var t=TY[cur];if(N[cur]<t.max){N[cur]++;renderCost();}});
+  renderType();
+
+  /* comparison table */
+  var cond=['청구항 5개','청구항 4개','1개 상품류','1건'];
+  $('#cmp tbody').innerHTML=TY.map(function(t,i){
+    var rows=t.fee(t.n),g=sum(rows,1),s=sum(rows,2);
+    return '<tr><th scope="row">'+t.name+'<small>'+cond[i]+'</small></th><td class="n">'+fmt(g)+'</td><td class="n">'+fmt(s)+'</td><td class="n"><b>'+fmt(g+s)+'</b></td></tr>';
+  }).join('');
+
+  /* form */
+  $('#form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var msg=$('#fmsg');
+    if(!$('#f-name').value.trim()||!$('#f-tel').value.trim()||!$('#f-ag').checked){
+      msg.textContent='성함, 연락처를 입력하고 개인정보 수집 동의에 체크해 주세요.';return;
+    }
+    msg.textContent='조사 의뢰가 접수되었습니다. 영업일 기준 1일 안에 비밀유지약정서와 함께 연락드리겠습니다.';
+    this.reset();
+  });
+})();
+</script>
+
+<div class="qm" role="group" aria-label="빠른 문의"><a href="tel:025550489">전화</a><a href="#search">상담<br>신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

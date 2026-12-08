@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>루멘 | VR·AR 콘텐츠 개발 스튜디오, 성수동</title>
+<meta name="description" content="루멘은 서울 성수동의 VR·AR 콘텐츠 스튜디오입니다. 전시, 산업 교육, 게임 프로젝트 사례와 사용하는 기술, 작업 순서, 프로젝트 문의 방법을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/NEXONLv1Gothic/NEXONLv1Gothic.css">
+<style>
+:root{--bg:#06262b;--sf:#0b3138;--sf2:#0f3d45;--tx:#e6f4f1;--mu:#9fc2bf;--ln:rgba(230,244,241,.18);--am:#ffb347;--r:6px;
+ --h:'NEXON Lv1 Gothic','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;--m:'Michroma','NEXON Lv1 Gothic','Noto Sans KR',system-ui,sans-serif;--b:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:76px}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.75 var(--b);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;text-align:inherit}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--am);outline-offset:3px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:700;letter-spacing:-.02em;line-height:1.3}
+h2{font-size:clamp(26px,3vw,38px)}
+.m{font-family:var(--m);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+.skip{position:absolute;left:-999px;top:8px;background:var(--am);color:#06262b;padding:10px 16px;z-index:300}
+.skip:focus{left:8px}
+
+/* header */
+.top{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--ln)}
+.top .wrap{display:flex;align-items:center;gap:32px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:26px;height:26px}
+.logo b{font:700 22px/1 var(--h);letter-spacing:-.03em}
+.logo span{font:400 10px/1 var(--m);letter-spacing:.22em;color:var(--am)}
+.nav{display:flex;gap:30px;margin-left:auto;align-items:center}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;padding:6px 0;background:linear-gradient(var(--am),var(--am)) 0 100%/0 2px no-repeat;transition:background-size .25s}
+.nav a:hover{background-size:100% 2px}
+.nav a.btn{background:var(--am);color:#06262b;padding:9px 18px;font-weight:700}
+.lang{font:400 10px var(--m);color:var(--mu);letter-spacing:.1em}
+.lang b{color:var(--tx);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;background:var(--am);color:#06262b;font-weight:700;font-size:15px;text-decoration:none;border-radius:var(--r);transition:background .2s,transform .15s}
+.btn:hover{background:#ffc274}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--tx)}
+.btn.line:hover{background:var(--tx);color:#06262b}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1.5px solid var(--tx);border-radius:var(--r);position:relative}
+.burger i,.burger i::before,.burger i::after{position:absolute;left:11px;width:18px;height:2px;background:var(--tx);content:'';transition:transform .2s,top .2s}
+.burger i{top:19px}.burger i::before{top:-6px;left:0}.burger i::after{top:6px;left:0}
+.burger[aria-expanded=true] i{background:transparent}
+.burger[aria-expanded=true] i::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] i::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--ln);height:clamp(560px,calc(100vh - 68px),760px)}
+.hero .ph{position:absolute;top:0;bottom:0;right:0;width:68%;perspective:1100px;animation:fade 1.2s ease both}
+.hero .ph .in{position:absolute;inset:-4% -4% -4% 0;transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,var(--bg) 30%,rgba(6,38,43,.78) 46%,rgba(6,38,43,0) 68%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;align-items:center}
+.hero-t{max-width:520px;animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{font-size:clamp(32px,3.5vw,48px);line-height:1.3;margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--am)}
+.hero p{margin-top:22px;color:var(--mu);max-width:29em}
+.acts{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.hmeta{display:flex;gap:28px;margin-top:38px;padding-top:16px;border-top:1px solid var(--ln);font-size:13px;color:var(--mu)}
+.hmeta b{color:var(--tx);font-weight:500}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+section.sec{padding:112px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
+.sh p{max-width:28em;color:var(--mu)}
+
+/* cases */
+#cases{border-bottom:1px solid var(--ln)}
+.chips{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.chips button{padding:7px 18px;border:1.5px solid var(--ln);border-radius:999px;font-size:14px;font-weight:500;transition:background .15s,color .15s,border-color .15s}
+.chips button:hover{border-color:var(--tx)}
+.chips button[aria-pressed=true]{background:var(--tx);color:#06262b;border-color:var(--tx)}
+.tiles{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:116px;gap:16px;grid-auto-flow:dense}
+.tile{position:relative;overflow:hidden;border-radius:var(--r);background:var(--sf);text-align:left;display:block;width:100%;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.tile[hidden]{display:none}
+.tile:hover{transform:translateY(-3px)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.04)}
+.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 18px;background:linear-gradient(0deg,rgba(3,22,25,.9),rgba(3,22,25,0))}
+.tile .cap b{display:block;font:700 19px/1.35 var(--h);letter-spacing:-.02em}
+.tile .cap span{font-size:13px;color:var(--mu)}
+.tile .tg{position:absolute;left:16px;top:16px;z-index:2;font:400 10px var(--m);letter-spacing:.12em;padding:5px 10px;background:var(--am);color:#06262b;border-radius:2px}
+.t-a{grid-column:span 6;grid-row:span 4}
+.t-b{grid-column:span 3;grid-row:span 4}
+.t-c{grid-column:span 3;grid-row:span 2}
+.t-d{grid-column:span 3;grid-row:span 2}
+.t-e{grid-column:span 7;grid-row:span 3}
+.t-f{grid-column:span 5;grid-row:span 3;background:var(--am);color:#06262b;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.t-f b{font:700 21px/1.4 var(--h);letter-spacing:-.02em}
+.t-f span{font-size:14px}
+.t-f:hover{transform:none}
+.mock{position:absolute;inset:0;background:var(--sf2)}
+.mock svg{width:100%;height:100%}
+.mock text{font-family:var(--b)}
+
+/* dialog */
+dialog{margin:auto;max-width:560px;width:calc(100% - 32px);background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:var(--r);padding:32px}
+dialog::backdrop{background:rgba(2,16,19,.8)}
+dialog h3{font-size:24px;margin:10px 0 6px}
+dialog p{color:var(--mu);margin-top:14px}
+dialog dl{margin-top:20px;border-top:1px solid var(--ln)}
+dialog dl div{display:grid;grid-template-columns:80px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--ln);font-size:14px}
+dialog dt{color:var(--am);font-weight:700}
+dialog dd{margin:0}
+dialog .x{margin-top:22px}
+
+/* stack */
+#stack{border-bottom:1px solid var(--ln)}
+.sk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:72px}
+.sk>div:first-child p{color:var(--mu);margin-top:18px}
+.sk dl{border-top:1px solid var(--tx)}
+.sk dl div{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--ln);align-items:baseline}
+.sk dt{font-weight:700;color:var(--am);font-size:14px}
+.sk dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk dd span{font:400 12px var(--m);letter-spacing:.04em;padding:7px 12px;border:1px solid var(--ln);border-radius:2px;transition:border-color .15s,background .15s}
+.sk dd span:hover{border-color:var(--am);background:var(--sf)}
+
+/* flow */
+#flow{border-bottom:1px solid var(--ln)}
+.fl{border-top:1px solid var(--tx)}
+.fl li{display:grid;grid-template-columns:90px minmax(0,4fr) minmax(0,6fr);gap:36px;padding:28px 0;border-bottom:1px solid var(--ln);align-items:start}
+.fl .n{font:400 14px var(--m);color:var(--am);padding-top:6px}
+.fl h3{font-size:22px}
+.fl p{color:var(--mu);font-size:15px}
+.fl p b{color:var(--tx);font-weight:500}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px}
+.ct dl{margin-top:30px;border-top:1px solid var(--ln)}
+.ct dl div{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--ln);font-size:15px}
+.ct dt{color:var(--am);font-weight:700;font-size:13px;padding-top:2px}
+.ct dd{margin:0}
+.ct>div:first-child>p{color:var(--mu);margin-top:18px}
+.fm{background:var(--sf);padding:32px;border-radius:var(--r);border:1px solid var(--ln)}
+.fm label,.fm legend{display:block;font-size:13px;font-weight:500;color:var(--mu);margin:16px 0 6px;padding:0}
+.fm fieldset{border:0}
+.fm input[type=text],.fm input[type=email],.fm select,.fm textarea{width:100%;background:var(--bg);border:1px solid rgba(230,244,241,.4);border-radius:var(--r);padding:11px 12px;font-size:15px}
+.fm textarea{min-height:100px;resize:vertical}
+.fm select option{background:#0b3138}
+.fm .r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ck{display:flex;gap:8px;flex-wrap:wrap}
+.ck label{margin:0;position:relative}
+.ck input{position:absolute;opacity:0}
+.ck span{display:block;padding:7px 14px;border:1.5px solid var(--ln);border-radius:999px;font-size:14px;color:var(--tx);cursor:pointer;transition:background .15s,border-color .15s}
+.ck input:checked+span{background:var(--am);color:#06262b;border-color:var(--am);font-weight:700}
+.ck input:focus-visible+span{outline:2px solid var(--am);outline-offset:3px}
+.fm .btn{margin-top:22px;width:100%}
+.fm .ok{margin-top:14px;padding:10px 12px;font-size:14px;border-left:3px solid var(--am);background:var(--sf2)}
+
+footer{position:relative;overflow:hidden;border-top:1px solid var(--ln);padding:56px 0 0;font-size:13px;color:var(--mu);line-height:1.9}
+footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;position:relative;z-index:1}
+footer .logo{color:var(--tx)}
+footer a{text-underline-offset:3px}
+.wm{display:block;font:400 17vw/1 var(--m);letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(255,179,71,.55);white-space:nowrap;margin:36px 0 -3.4vw 3vw;pointer-events:none;user-select:none}
+
+@media(max-width:1040px){
+ .hero .ph{width:100%}
+ .hero .ph img{object-position:60% 40%}
+ .hero::after{background:linear-gradient(90deg,var(--bg) 0,rgba(6,38,43,.85) 40%,rgba(6,38,43,.25) 100%)}
+ .sk,.ct{grid-template-columns:1fr;gap:48px}
+ section.sec{padding:80px 0}
+ .sh{flex-direction:column;align-items:flex-start;gap:10px}
+ .tiles{grid-auto-rows:96px}
+ .t-a{grid-column:span 7}.t-b{grid-column:span 5}.t-c,.t-d{grid-column:span 6}.t-e{grid-column:span 7}.t-f{grid-column:span 5}
+ .fl li{grid-template-columns:60px 1fr;}
+ .fl li p{grid-column:2}
+}
+@media(max-width:820px){
+ .nav{position:fixed;inset:68px 0 0 0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:12px 24px;margin:0;transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s}
+ .nav.open{transform:none;visibility:visible}
+ .nav a{padding:18px 0;font-size:20px;border-bottom:1px solid var(--ln);background:none}
+ .nav a.btn{margin-top:20px;font-size:17px;text-align:center;border:0}
+ .lang{display:none}
+ .burger{display:block}
+ .hero{height:auto;min-height:0}
+ .hero .ph{position:relative;width:100%;height:320px;order:2}
+ .hero .ph .in{inset:0}
+ .hero{display:flex;flex-direction:column}
+ .hero::after{display:none}
+ .hero .wrap{height:auto;padding:36px 0 32px;order:1}
+ .hero .ph{order:2}
+ .tiles{grid-template-columns:repeat(6,1fr);grid-auto-rows:88px}
+ .t-a{grid-column:span 6;grid-row:span 4}.t-b{grid-column:span 3;grid-row:span 4}.t-c,.t-d{grid-column:span 3;grid-row:span 2}.t-e{grid-column:span 6;grid-row:span 4}.t-f{grid-column:span 6;grid-row:span 2}
+ .sk dl div{grid-template-columns:1fr;gap:8px}
+ .fm{padding:20px}.fm .r2{grid-template-columns:1fr}
+ footer .wrap{grid-template-columns:1fr;gap:16px}
+}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:30px}.hmeta{flex-direction:column;gap:2px}.tile .cap b{font-size:16px}.tile .cap{padding:36px 14px 12px}.tile .tg{left:10px;top:10px}.ct dl div{grid-template-columns:1fr;gap:2px}.dl-fix{}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap">
+ <a class="logo" href="#top" aria-label="루멘 처음으로"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="23" rx="3" fill="none" stroke="#ffb347" stroke-width="2"/><path d="M6 13h14M13 6v14" stroke="#ffb347" stroke-width="2"/><circle cx="13" cy="13" r="3.2" fill="#ffb347"/></svg><b>루멘</b><span>LUMEN</span></a>
+ <nav class="nav" id="nav" aria-label="주 메뉴"><a href="#cases">프로젝트</a><a href="#stack">기술</a><a href="#flow">작업 순서</a><a href="#contact">문의</a><span class="lang"><b>KR</b> / EN</span><a class="btn" href="#contact">프로젝트 문의</a></nav>
+ <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><i></i></button>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+ <div class="ph" id="ph"><div class="in" id="phin"><img src="/ai/photos/lumen-vr/hero.jpg" width="1000" height="667" alt="회로 기판이 드러난 시제품 헤드셋을 쓴 사람"></div></div>
+ <div class="wrap"><div class="hero-t">
+  <span class="m" style="color:var(--am)">VR / AR studio</span>
+  <h1>헤드셋 안에서 쓰이는<br>콘텐츠를 <em>끝까지</em> 만듭니다</h1>
+  <p>루멘은 서울 성수동의 VR·AR 스튜디오입니다. 전시와 산업 교육, 게임을 Unity와 Unreal Engine으로 개발하고 Quest와 스마트폰 AR로 출시합니다.</p>
+  <div class="acts"><a class="btn" href="#contact">프로젝트 문의</a><a class="btn line" href="#cases">프로젝트 사례</a></div>
+  <div class="hmeta"><span><b>회신</b> 영업일 3일 안에</span><span><b>스튜디오</b> 서울 성동구 성수동</span></div>
+ </div></div>
+</section>
+
+<section class="sec" id="cases"><div class="wrap">
+ <div class="sh"><h2>프로젝트 사례</h2><p>사례를 누르면 만든 기기와 내용이 나옵니다. 고객사 이름은 계약에 따라 적지 않았습니다.</p></div>
+ <div class="chips" role="group" aria-label="분류 거르기"><button type="button" aria-pressed="true" data-f="">전체</button><button type="button" aria-pressed="false" data-f="vr">VR</button><button type="button" aria-pressed="false" data-f="ar">AR</button><button type="button" aria-pressed="false" data-f="edu">교육·산업</button></div>
+ <div class="tiles" id="tiles">
+  <button type="button" class="tile t-a" data-k="a" data-c="vr edu"><img src="/ai/photos/lumen-vr/work-1.jpg" width="1000" height="667" alt="장갑을 끼고 허공에 손을 뻗은 헤드셋 사용자" loading="lazy"><span class="tg">VR</span><span class="cap"><b>정비 라인 안전 교육</b><span>산업 교육 · Meta Quest</span></span></button>
+  <button type="button" class="tile t-b" data-k="b" data-c="ar"><div class="mock"><svg viewBox="0 0 240 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="성곽길 AR 안내 앱의 지도 화면"><rect width="240" height="480" fill="#0f3d45"/><rect x="48" y="40" width="144" height="300" rx="18" fill="#06262b" stroke="#9fc2bf" stroke-opacity=".6" stroke-width="2"/><path d="M62 300C74 250 100 244 112 214S150 170 176 110" fill="none" stroke="#ffb347" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/><circle cx="176" cy="110" r="9" fill="#ffb347"/><circle cx="62" cy="300" r="5" fill="#e6f4f1"/><path d="M110 70h60M66 120h30M72 162h46M70 226h40" stroke="#9fc2bf" stroke-opacity=".35" stroke-width="2"/><rect x="58" y="270" width="124" height="60" rx="8" fill="#0b3138" stroke="#ffb347" stroke-width="1.5"/><text x="68" y="292" font-size="11" fill="#e6f4f1" font-weight="700">다음 안내 지점</text><text x="68" y="314" font-size="11" fill="#ffb347">북쪽 120m</text><rect x="130" y="298" width="42" height="22" rx="4" fill="#ffb347"/><text x="151" y="313" font-size="10" fill="#06262b" text-anchor="middle" font-weight="700">AR 보기</text></svg></div><span class="tg">AR</span><span class="cap"><b>성곽길 AR 해설</b><span>문화유산 · iOS, Android</span></span></button>
+  <button type="button" class="tile t-c" data-k="c" data-c="vr"><img src="/ai/photos/lumen-vr/work-2.jpg" width="1000" height="667" alt="파란 조명 속에서 두 손을 든 사용자" loading="lazy"><span class="tg">VR</span><span class="cap"><b>빈 방의 전시</b><span>전시 · Meta Quest</span></span></button>
+  <button type="button" class="tile t-d" data-k="d" data-c="vr"><img src="/ai/photos/lumen-vr/work-3.jpg" width="1000" height="667" alt="푸른 터널 영상 앞에서 손을 뻗은 헤드셋 사용자" loading="lazy"><span class="tg">VR</span><span class="cap"><b>오로라 터널 리듬</b><span>게임 · Meta Quest</span></span></button>
+  <button type="button" class="tile t-e" data-k="e" data-c="ar"><div class="mock"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="쇼룸 가구 배치 앱의 바닥 인식 화면"><rect width="400" height="300" fill="#0f3d45"/><path d="M60 300L150 170H400V300z" fill="#0b3138"/><path d="M150 170H400M110 235H400M60 300H400M150 170L60 300M230 170L170 300M310 170L290 300M390 170L400 190" stroke="#9fc2bf" stroke-opacity=".3" stroke-width="1.4"/><path d="M200 100h150v68H200z" fill="none" stroke="#ffb347" stroke-width="2.4"/><path d="M200 132h150" stroke="#ffb347" stroke-width="2.4"/><path d="M212 92h126v8H212z" fill="#ffb347" fill-opacity=".35"/><path d="M200 190h150M200 184v12M350 184v12" stroke="#e6f4f1" stroke-width="1.6"/><text x="275" y="212" font-size="12" fill="#e6f4f1" text-anchor="middle">폭 2,100 mm</text><path d="M372 100v68M366 100h12M366 168h12" stroke="#e6f4f1" stroke-width="1.6"/><text x="380" y="140" font-size="11" fill="#e6f4f1">850</text><rect x="22" y="54" width="132" height="34" rx="6" fill="#06262b" stroke="#9fc2bf" stroke-opacity=".5"/><text x="34" y="76" font-size="12" fill="#e6f4f1">3인용 소파 · 그레이</text></svg></div><span class="tg">AR</span><span class="cap"><b>쇼룸 가구 배치</b><span>커머스 · iOS, Android</span></span></button>
+  <div class="tile t-f" role="note"><span class="m">more</span><b>의료 재활 VR, 건축 공간 투어 같은 비공개 프로젝트는 문의하시면 화면으로 보여 드립니다.</b><span>NDA 체결 후 공유</span></div>
+ </div>
+ <dialog id="dlg" aria-labelledby="dt"><span class="m" id="dg" style="color:var(--am)"></span><h3 id="dt"></h3><p id="dp"></p><dl id="dd"></dl><button type="button" class="btn line x" id="dx">닫기</button></dialog>
+</div></section>
+
+<section class="sec" id="stack"><div class="wrap sk">
+ <div><h2>쓰는 기술</h2><p>프로젝트마다 기기와 일정이 달라서 엔진을 고정하지 않습니다. 대상 기기를 먼저 정하고 그에 맞는 조합을 고릅니다.</p></div>
+ <dl>
+  <div><dt>엔진</dt><dd><span>Unity</span><span>Unreal Engine 5</span><span>Three.js</span></dd></div>
+  <div><dt>XR 표준</dt><dd><span>OpenXR</span><span>WebXR</span><span>ARKit</span><span>ARCore</span></dd></div>
+  <div><dt>대상 기기</dt><dd><span>Meta Quest</span><span>Pico</span><span>Apple Vision Pro</span><span>iOS · Android</span></dd></div>
+  <div><dt>3D 제작</dt><dd><span>Blender</span><span>Substance Painter</span><span>Gaussian Splatting</span></dd></div>
+  <div><dt>서버·배포</dt><dd><span>Photon</span><span>Firebase</span><span>AWS</span><span>App Lab</span></dd></div>
+ </dl>
+</div></section>
+
+<section class="sec" id="flow"><div class="wrap">
+ <div class="sh"><h2>작업 순서</h2><p>견적과 일정은 아래 순서를 기준으로 잡습니다. 단계마다 확인용 결과물을 기기에 넣어서 드립니다.</p></div>
+ <ol class="fl">
+  <li><span class="n">01</span><h3>기획과 프로토타입</h3><p>어떤 기기에서 몇 분 동안 쓰는지 정한 뒤, <b>흰 상자로 만든 시제품</b>을 먼저 보내 드립니다. 이 단계에서 멀미가 나는 동선을 걸러 냅니다.</p></li>
+  <li><span class="n">02</span><h3>제작</h3><p>모델링, 상호작용, 소리를 만듭니다. 격주로 <b>설치 가능한 빌드</b>를 올려서 직접 써 보고 의견을 주시면 됩니다.</p></li>
+  <li><span class="n">03</span><h3>기기 테스트</h3><p>실제 설치 장소의 공간과 조명, 네트워크에서 확인합니다. 장비를 저희가 들고 가서 <b>현장에서 같이 보고</b> 고칩니다.</p></li>
+  <li><span class="n">04</span><h3>출시와 운영</h3><p>스토어 심사나 설치형 납품을 맡고, 출시 후 일정 기간 오류를 고칩니다. <b>운영 매뉴얼</b>은 현장 담당자가 읽는 쪽으로 씁니다.</p></li>
+ </ol>
+</div></section>
+
+<section class="sec" id="contact" style="border-top:1px solid var(--ln)"><div class="wrap ct">
+ <div>
+  <h2>프로젝트 문의</h2>
+  <p>대상 기기와 쓰임새만 알려 주셔도 됩니다. 일정과 예산이 정해지지 않았다면 그 부분부터 같이 정리합니다.</p>
+  <dl><div><dt>전화</dt><dd>02-555-0163</dd></div><div><dt>이메일</dt><dd>studio@lumen-vr.example</dd></div><div><dt>주소</dt><dd>서울 성동구 아차산로 17길 48, 5층</dd></div><div><dt>운영</dt><dd>평일 10:00 – 18:30, 방문은 사전 예약</dd></div></dl>
+ </div>
+ <form class="fm" id="form" novalidate>
+  <div class="r2"><div><label for="c1">이름 또는 회사</label><input type="text" id="c1" name="n" autocomplete="organization"></div><div><label for="c2">이메일</label><input type="email" id="c2" name="e" autocomplete="email"></div></div>
+  <label for="c3">프로젝트 종류</label><select id="c3"><option>전시·행사 콘텐츠</option><option>산업·교육 시뮬레이션</option><option>게임</option><option>커머스 AR</option><option>기타</option></select>
+  <fieldset><legend>대상 기기</legend><div class="ck"><label><input type="checkbox" checked><span>Meta Quest</span></label><label><input type="checkbox"><span>스마트폰 AR</span></label><label><input type="checkbox"><span>PC VR</span></label><label><input type="checkbox"><span>아직 모름</span></label></div></fieldset>
+  <label for="c4">예산 범위</label><select id="c4"><option>3천만 원 미만</option><option>3천만 원 ~ 7천만 원</option><option>7천만 원 ~ 1.5억 원</option><option>1.5억 원 이상</option><option>협의</option></select>
+  <label for="c5">내용</label><textarea id="c5" placeholder="쓰임새와 희망 출시 시기를 적어 주세요"></textarea>
+  <button class="btn" type="submit">문의 접수하기</button>
+  <p class="ok" id="ok" role="status" hidden></p>
+ </form>
+</div></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="logo" href="#top"><b>루멘</b><span>LUMEN</span></a>
+  <div>주식회사 루멘인터랙티브 · 대표 노승환<br>사업자등록번호 407-81-55260 · 서울 성동구 아차산로 17길 48, 5층 · 전화 02-555-0163</div>
+  <div><a href="#top">이용약관</a> · <a href="#top">개인정보 처리방침</a><br>© 2026 Lumen Interactive</div>
+ </div>
+ <span class="wm" aria-hidden="true">LUMEN</span>
+</footer>
+
+<script>
+(function(){
+var D={a:['VR · 산업 교육','정비 라인 안전 교육','공장 정비 라인에서 작업자가 자주 틀리는 순서를 VR로 연습하게 만든 교육 콘텐츠입니다. 전원 차단, 잠금 장치 확인, 작업 시작 순서를 컨트롤러 없이 손으로 직접 따라 합니다.',['기기','Meta Quest, 핸드 트래킹'],['엔진','Unity'],['운영','한 사람씩, 교육 담당자 화면 공유']],
+b:['AR · 문화유산','성곽길 AR 해설','지자체 의뢰로 만든 성곽 산책로 안내 앱입니다. 걷는 위치에 따라 사라진 성문과 망루의 모습을 스마트폰 화면 위에 겹쳐 보여 줍니다.',['기기','iOS, Android'],['기술','ARKit, ARCore, GPS 보정'],['특징','통신이 약한 구간은 미리 내려받은 데이터로 표시']],
+c:['VR · 전시','빈 방의 전시','실제 갤러리 도면을 그대로 옮긴 VR 전시관입니다. 작가는 작품을 벽에 걸어 위치를 정하고, 관람객은 헤드셋을 쓰고 걸어 다니며 봅니다.',['기기','Meta Quest, PC VR'],['엔진','Unreal Engine 5'],['특징','작가용 배치 도구 포함']],
+d:['VR · 게임','오로라 터널 리듬','터널 안을 날아가며 박자에 맞춰 손으로 빛을 치는 리듬 게임입니다. 곡마다 터널 모양이 바뀝니다.',['기기','Meta Quest'],['엔진','Unity'],['출시','스토어 심사와 업데이트 포함']],
+e:['AR · 커머스','쇼룸 가구 배치','스마트폰으로 방을 비추면 실제 크기의 가구를 바닥에 놓아 보는 앱입니다. 가구 치수와 문 너비도 함께 보여 줍니다.',['기기','iOS, Android'],['기술','ARKit, ARCore, 평면 인식'],['특징','상품 데이터는 쇼핑몰 API로 연동']]};
+var dlg=document.getElementById('dlg'),last=null;
+[].forEach.call(document.querySelectorAll('button.tile'),function(t){t.addEventListener('click',function(){var d=D[t.dataset.k];last=t;document.getElementById('dg').textContent=d[0];document.getElementById('dt').textContent=d[1];document.getElementById('dp').textContent=d[2];document.getElementById('dd').innerHTML=d.slice(3).map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'}).join('');if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')})});
+document.getElementById('dx').addEventListener('click',function(){dlg.close()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',function(){if(last)last.focus()});
+[].forEach.call(document.querySelectorAll('.chips button'),function(b){b.addEventListener('click',function(){var f=b.dataset.f;[].forEach.call(document.querySelectorAll('.chips button'),function(o){o.setAttribute('aria-pressed',o===b)});[].forEach.call(document.querySelectorAll('.tile'),function(t){if(t.classList.contains('t-f')){t.hidden=!!f;return}t.hidden=!!f&&t.dataset.c.split(' ').indexOf(f)<0})})});
+/* hero tilt (pointer only) */
+var ph=document.getElementById('ph'),inn=document.getElementById('phin');
+if(window.matchMedia('(pointer:fine) and (min-width:1041px)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+ var hero=document.getElementById('top');
+ hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;inn.style.transform='rotateY('+(x*-6)+'deg) rotateX('+(y*5)+'deg) scale(1.04)'});
+ hero.addEventListener('pointerleave',function(){inn.style.transform=''})}
+/* menu */
+var bg=document.getElementById('burger'),nav=document.getElementById('nav');
+function closeM(){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.setAttribute('aria-label','메뉴 열기');document.body.classList.remove('lock')}
+bg.addEventListener('click',function(){var o=!nav.classList.contains('open');nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');document.body.classList.toggle('lock',o)});
+[].forEach.call(nav.querySelectorAll('a'),function(a){a.addEventListener('click',closeM)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM()});
+/* form */
+var fm=document.getElementById('form'),ok=document.getElementById('ok');
+fm.addEventListener('submit',function(e){e.preventDefault();ok.hidden=false;var em=document.getElementById('c2').value;if(!document.getElementById('c1').value.trim()||em.indexOf('@')<1){ok.textContent='이름과 이메일을 확인해 주세요.';return}ok.textContent='문의가 접수되었습니다. 확인 후 연락드리겠습니다.';fm.reset()});
+})();
+</script>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#ffb347"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>스튜디오 모노 | 주택과 작은 상업 공간을 설계하는 건축·인테리어 스튜디오</title>
+<meta name="description" content="주택, 작은 상점과 사무실, 리모델링을 설계하고 공사 중에도 현장을 확인하는 서울 마포구 건축·인테리어 스튜디오.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--bg:#f2f2f0;--ink:#111;--mid:#66665f;--ln:rgba(17,17,17,.18);--f:'SUIT Variable',SUIT,system-ui,-apple-system,'Segoe UI','Malgun Gothic',sans-serif;--m:'SUIT Variable',SUIT,system-ui,'Malgun Gothic',sans-serif;--ease:cubic-bezier(.7,0,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:auto}
+body{font-family:var(--f);font-weight:400;background:var(--bg);color:var(--ink);line-height:1.7;word-break:keep-all;overflow-x:hidden;-webkit-font-smoothing:antialiased;font-size:16px}
+body.lock{overflow:hidden}
+a{color:inherit}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;text-align:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+img{display:block;max-width:100%}
+.mono{font-family:var(--m);font-size:12px;letter-spacing:.03em}
+.wrap{padding-inline:clamp(20px,4vw,56px);max-width:1500px;margin-inline:auto}
+/* header */
+header{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--ink)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo i{width:18px;height:18px;border:2px solid currentColor;position:relative;display:inline-block;transition:transform .6s var(--ease)}
+.logo i::after{content:'';position:absolute;inset:3px 3px 3px 7px;background:currentColor}
+.logo:hover i{transform:rotate(90deg)}
+nav{display:flex;gap:clamp(14px,2.4vw,32px);align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:15px;position:relative;padding:4px 0}
+nav a::after{content:'';position:absolute;left:0;bottom:0;height:1.5px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+nav a:hover::after{transform:scaleX(1);transform-origin:left}
+nav a.cta{border:1px solid var(--ink);border-radius:999px;padding:7px 18px;transition:background .25s,color .25s}
+nav a.cta::after{display:none}nav a.cta:hover{background:var(--ink);color:var(--bg)}
+@media(max-width:640px){nav a:nth-child(-n+3){display:none}}
+/* hero */
+.hero{padding-block:clamp(40px,5vw,72px) 0}
+.hero-t{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end;animation:up .9s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.hero h1{grid-column:1/span 8;font-size:clamp(32px,4.6vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1.15}
+.hero-t p{grid-column:9/span 4;font-weight:300;font-size:16px;color:#2c2c29}
+.hg{display:grid;grid-template-columns:7fr 5fr;gap:12px;margin-top:clamp(28px,3.5vw,48px);height:clamp(300px,36vw,520px)}
+.ph{position:relative;overflow:hidden;background:#d9d9d5}
+.ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.04);transition:filter .7s,transform .8s var(--ease)}
+.ph:hover img{filter:grayscale(0);transform:scale(1.03)}
+.hero-m{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:16px 0 28px;border-bottom:1px solid var(--ink);color:var(--mid)}
+@media(max-width:860px){.hero-t p,.hero h1{grid-column:1/-1}.hg{grid-template-columns:1fr;height:auto}.hg .ph{aspect-ratio:3/2}}
+/* section head */
+section{position:relative}
+.sh{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;padding-block:clamp(56px,7vw,96px) 28px;align-items:end}
+.sh h2{grid-column:1/span 7;font-size:clamp(28px,3.4vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1.15}
+.sh p{grid-column:9/span 4;color:#3c3c38;font-size:15px;font-weight:300}
+@media(max-width:860px){.sh h2,.sh p{grid-column:1/-1}}
+/* work */
+.filter{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-block:14px;border-block:1px solid var(--ink)}
+.filter button{padding:6px 18px;border:1px solid var(--ink);border-radius:999px;font-weight:500;font-size:15px;transition:background .25s,color .25s}
+.filter button:hover,.filter button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.filter .cnt{margin-left:auto;color:var(--mid)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(260px,26vw,400px);gap:0;border-left:1px solid var(--ink)}
+.tile{position:relative;overflow:hidden;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--bg);color:var(--ink);display:block;transition:background .5s var(--ease),color .5s var(--ease);--mx:0;--my:0}
+.tile.dk{background:var(--ink);color:var(--bg)}
+.tile:hover,.tile:focus-visible{background:var(--ink);color:var(--bg);outline-offset:-6px;outline-color:var(--bg)}
+.tile.dk:hover,.tile.dk:focus-visible{background:var(--bg);color:var(--ink);outline-color:var(--ink)}
+.tile .art{position:absolute;inset:14% 12% 22%;transform:translate(calc(var(--mx)*18px),calc(var(--my)*14px));transition:transform .3s ease-out}
+.tile svg{width:100%;height:100%;overflow:visible}
+.tile .rr{fill:none;stroke:currentColor;stroke-width:.35;transition:transform .7s var(--ease);transform-box:fill-box;transform-origin:center}
+.tile .rr.f1{fill:currentColor}.tile .rr.f2{fill:currentColor;fill-opacity:.28}
+.tile:hover .rr,.tile:focus-visible .rr{transform:translate(calc(var(--dx)*1px),calc(var(--dy)*1px)) scale(.9)}
+.tile .cap{position:absolute;left:18px;right:18px;bottom:16px;display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+.tile h3{font-size:clamp(18px,1.8vw,24px);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.tile .tp{font-family:var(--m);font-size:12px;opacity:.75;text-align:right;white-space:nowrap}
+.tile .ix{position:absolute;left:18px;top:14px;font-family:var(--m);font-size:12px;opacity:.75}
+.tile.hide{display:none}
+@media(max-width:760px){.grid{grid-template-columns:1fr;grid-auto-rows:260px}.tile{grid-column:1/-1!important}}
+/* approach */
+#approach{border-top:1px solid var(--ink);margin-top:clamp(56px,7vw,96px)}
+#approach .sh{padding-top:clamp(40px,5vw,64px)}
+.ap{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;padding-bottom:clamp(56px,7vw,96px)}
+.pl{grid-column:1/span 7;list-style:none;padding:0;border-top:1px solid var(--ink)}
+.pl li{border-bottom:1px solid var(--ink)}
+.pl button{display:grid;grid-template-columns:56px 1fr;gap:6px;width:100%;padding:22px 0;transition:padding .4s var(--ease),opacity .3s}
+.pl:hover button:not(:hover):not(:focus-visible){opacity:.45}
+.pl button:hover,.pl button[aria-expanded=true]{padding-left:16px}
+.pl strong{font-size:clamp(20px,2.2vw,30px);font-weight:800;letter-spacing:-.035em;line-height:1.2;grid-column:2}
+.pl span.n{font-weight:100;font-size:30px;line-height:1.1;letter-spacing:-.04em}
+.pl p{grid-column:2;max-height:0;overflow:hidden;opacity:0;transition:max-height .5s var(--ease),opacity .4s,margin .4s;font-size:16px;max-width:32em;color:#33332f}
+.pl button[aria-expanded=true] p{max-height:200px;opacity:1;margin-top:8px}
+.sq{grid-column:9/span 4;position:relative;aspect-ratio:4/5;overflow:hidden;background:#d9d9d5}
+.sq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1);opacity:0;transition:opacity .5s}
+.sq img.on{opacity:1}
+@media(max-width:860px){.pl,.sq{grid-column:1/-1}.sq{aspect-ratio:3/2}}
+/* process */
+#process{background:var(--ink);color:var(--bg);padding-bottom:clamp(56px,7vw,96px)}
+#process .sh p{color:#b5b5af}
+.tl{display:block;border-top:1px solid #4a4a46}
+.st{display:grid;grid-template-columns:120px 260px minmax(0,1fr);gap:0 28px;align-items:baseline;padding:22px 0;border-bottom:1px solid #4a4a46;transition:padding .4s var(--ease)}
+.st:hover{padding-left:16px}
+.st .n{font-weight:100;font-size:44px;line-height:1;letter-spacing:-.05em;color:#d8d8d2}
+.st h3{font-size:clamp(20px,2vw,26px);font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.2}
+.st p{font-size:15px;color:#cacac4;font-weight:300;max-width:34em}
+@media(max-width:900px){.st{grid-template-columns:64px 1fr;gap:4px 16px}.st .n{font-size:32px;grid-row:span 2}.st p{grid-column:2}}
+/* contact */
+#contact{border-bottom:1px solid var(--ink)}
+.ct{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;padding-bottom:clamp(56px,7vw,96px)}
+.ct .info{grid-column:1/span 4;display:grid;gap:22px;align-content:start}
+.ct .info dt{color:var(--mid);margin-bottom:2px}
+.ct .info dd{margin:0;font-size:18px;font-weight:600}
+form{grid-column:6/span 7;display:grid;gap:26px}
+.fl{display:grid;gap:8px}
+.fl>label,.fl>legend{padding:0;font-size:13px;color:var(--mid);font-weight:500}
+fieldset{border:0;padding:0;min-width:0}
+input[type=text],input[type=tel],textarea{width:100%;background:none;border:0;border-bottom:1.5px solid var(--ink);padding:10px 0;font-size:19px;font-weight:600;border-radius:0;transition:padding .3s,background .3s}
+textarea{resize:vertical;min-height:90px;font-size:17px}
+input:focus,textarea:focus{outline:none;padding-left:10px;background:rgba(17,17,17,.04)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:8px 18px;border:1px solid var(--ink);border-radius:999px;font-weight:500;transition:background .25s,color .25s}
+.chips button:hover{background:rgba(17,17,17,.1)}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.size{display:grid;grid-template-columns:1fr 130px;gap:22px;align-items:center}
+input[type=range]{width:100%;appearance:none;-webkit-appearance:none;height:2px;background:var(--ink);outline-offset:10px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--ink);border:4px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink);cursor:grab}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--ink);border:4px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}
+.sz{font-size:clamp(22px,2.4vw,30px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.sz small{display:block;font:400 13px var(--f);color:var(--mid);letter-spacing:0}
+.box{height:130px;display:flex;align-items:flex-end}
+.box i{display:block;background:var(--ink);transition:width .25s,height .25s;width:50px;height:50px}
+.go{justify-self:start;display:inline-flex;gap:14px;align-items:center;padding:15px 30px;background:var(--ink);color:var(--bg);border-radius:999px;font-weight:700;font-size:17px;transition:gap .3s,background .25s}
+.go:hover{gap:22px}.go:active{transform:scale(.97)}
+.go.sent{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.err{display:none;color:#b00020;font-size:14px;font-weight:600}.bad .err{display:block}.bad input{border-color:#b00020}
+@media(max-width:860px){.ct .info,form{grid-column:1/-1}.two{grid-template-columns:1fr}.size{grid-template-columns:1fr}}
+footer{padding:28px clamp(20px,4vw,56px) 80px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;color:var(--mid);font-size:13px;line-height:1.8;max-width:1500px;margin-inline:auto}
+footer a{text-decoration:none;margin-right:14px}footer a:hover{text-decoration:underline}
+/* overlay */
+#ov{position:fixed;inset:0;z-index:100;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:1.25fr 1fr;clip-path:circle(0 at var(--ox,50%) var(--oy,50%));visibility:hidden;transition:clip-path .8s var(--ease),visibility 0s .8s;overflow:hidden}
+#ov.open{clip-path:circle(var(--or,150vmax) at var(--ox,50%) var(--oy,50%));visibility:visible;transition:clip-path .8s var(--ease),visibility 0s}
+.ov-l{position:relative;background:var(--ink);color:var(--bg);display:flex;flex-direction:column;min-height:0}
+.ov-tools{display:flex;gap:6px;padding:20px 24px;position:relative;z-index:2}
+.ov-tools button{padding:8px 20px;border:1px solid var(--bg);border-radius:999px;font-weight:500;transition:background .25s,color .25s}
+.ov-tools button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+#drawing{flex:1;min-height:0;padding:0 24px 24px;display:grid;place-items:center}
+#drawing svg{width:100%;height:100%;max-height:78vh;overflow:visible}
+.ov-r{padding:clamp(22px,3.4vw,52px);overflow:auto;display:flex;flex-direction:column;gap:18px;position:relative}
+.ov-r h3{font-size:clamp(28px,3.2vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.ov-r dl{display:grid;grid-template-columns:auto 1fr;gap:0 24px;border-top:1px solid var(--ink)}
+.ov-r dt,.ov-r dd{padding:10px 0;border-bottom:1px solid var(--ln);margin:0}
+.ov-r dt{font-size:13px;color:var(--mid);padding-top:11px}
+.ov-r dd{font-weight:600}
+.ov-nav{margin-top:auto;display:flex;justify-content:space-between;gap:12px;padding-top:10px}
+.ov-nav button{padding:11px 20px;border:1px solid var(--ink);border-radius:999px;font-weight:700;transition:background .25s,color .25s}
+.ov-nav button:hover{background:var(--ink);color:var(--bg)}
+.x{position:absolute;right:clamp(16px,2.4vw,34px);top:clamp(16px,2.4vw,30px);width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:20px;background:var(--bg);z-index:3;transition:transform .4s var(--ease)}
+.x:hover{transform:rotate(90deg)}
+.ov-r h3,.ov-r .mono{padding-right:56px}
+#drawing .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.4s var(--ease) forwards;animation-delay:calc(var(--i)*70ms)}
+@keyframes dr{to{stroke-dashoffset:0}}
+#drawing .iso g{animation:rise .8s var(--ease) backwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes rise{from{opacity:0;transform:translateY(-36px)}}
+@media(max-width:860px){#ov{grid-template-columns:1fr;grid-template-rows:minmax(0,42vh) minmax(0,1fr);overflow:auto}.ov-l{border-bottom:1px solid var(--ink)}#drawing svg{max-height:30vh}.ov-tools{padding:12px 16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+.qm{position:fixed;right:16px;bottom:24px;z-index:50;display:grid;width:60px;background:#111;color:#f2f2f0;border-radius:0;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18);}.qm a{display:grid;place-items:center;padding:13px 4px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;color:inherit;word-break:keep-all}.qm a+a{border-top:1px solid rgba(242,242,240,.3)}.qm a:hover{opacity:.82}@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><a class="logo" href="#top" aria-label="스튜디오 모노 처음으로"><i></i>스튜디오 모노</a>
+  <nav aria-label="주 메뉴"><a href="#work">작업</a><a href="#approach">설계 방식</a><a href="#process">진행 순서</a><a class="cta" href="#contact">상담 신청</a></nav></div>
+</header>
+
+<main id="top">
+<div class="hero wrap" id="hero">
+  <div class="hero-t">
+    <h1>주택과 작은 상점, 사무실을 설계하고 공사 중에도 현장을 확인합니다</h1>
+    <p>벽을 세우기 전에 그 공간에서 보낼 하루의 동선을 먼저 그립니다. 서울 마포구에 있는 건축·인테리어 스튜디오입니다.</p>
+  </div>
+  <div class="hg">
+    <div class="ph"><img src="/ai/photos/studio-mono/board.jpg" alt="코르크 보드에 공간 스케치를 붙여 놓고 보는 설계자" width="1000" height="667"></div>
+    <div class="ph"><img src="/ai/photos/studio-mono/plan.jpg" alt="평면도와 마감재 견본을 펼쳐 놓은 회의 테이블" width="1000" height="1500"></div>
+  </div>
+  <div class="hero-m mono"><span>건축 · 인테리어 · 리모델링</span><span>서울 마포구 모노길 18, 2층</span><span>평일 10:00 ~ 18:00</span></div>
+</div>
+
+<section id="work" class="wrap">
+  <div class="sh"><h2>작업 아홉 점</h2><p>타일을 누르면 평면도와 입체도, 면적과 주 재료가 열립니다.</p></div>
+  <div class="filter" role="group" aria-label="프로젝트 종류 필터">
+    <button data-f="all" aria-pressed="true">전체</button><button data-f="주거" aria-pressed="false">주거</button><button data-f="상업" aria-pressed="false">상업</button><button data-f="리모델링" aria-pressed="false">리모델링</button>
+    <span class="cnt mono" id="cnt" aria-live="polite"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="approach">
+  <div class="wrap">
+  <div class="sh"><h2>설계할 때 지키는 네 가지</h2><p>항목을 누르면 설명과 사진이 바뀝니다.</p></div>
+  <div class="ap">
+    <ul class="pl" id="pl"></ul>
+    <div class="sq" id="sq"></div>
+  </div></div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sh"><h2>상담에서 입주 후 점검까지</h2><p>프로젝트마다 기간은 다릅니다. 순서는 같습니다.</p></div>
+    <div class="tl" id="tl">
+      <div class="st"><span class="n">01</span><h3>상담</h3><p>땅이나 공간을 함께 보고, 쓰는 사람과 하루 일과를 먼저 듣습니다.</p></div>
+      <div class="st"><span class="n">02</span><h3>실측</h3><p>치수와 설비 위치를 직접 재고 사진으로 남깁니다.</p></div>
+      <div class="st"><span class="n">03</span><h3>계획</h3><p>동선 스케치와 모형으로 두세 가지 안을 비교합니다.</p></div>
+      <div class="st"><span class="n">04</span><h3>견적과 계약</h3><p>도면이 확정되면 항목별 견적서를 만들어 설명드립니다.</p></div>
+      <div class="st"><span class="n">05</span><h3>시공 관리</h3><p>공사 중 매주 현장을 확인하고 바뀐 내용은 도면에 반영합니다.</p></div>
+      <div class="st"><span class="n">06</span><h3>입주 후 점검</h3><p>살아 본 뒤 고칠 곳이 있는지 함께 보고 마무리합니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="sh"><h2>공간 이야기를 들려 주세요</h2><p>접수 후 스튜디오에서 연락드립니다. 첫 상담은 이야기를 듣는 시간입니다.</p></div>
+  <div class="ct">
+    <dl class="info"><div><dt>전화</dt><dd>02-555-0187</dd></div><div><dt>주소</dt><dd>서울 마포구 모노길 18, 2층</dd></div><div><dt>운영</dt><dd>평일 10:00 ~ 18:00<br>방문 상담은 예약제</dd></div></dl>
+    <form id="form" novalidate>
+      <div class="two">
+        <div class="fl" id="f1"><label for="nm">이름</label><input type="text" id="nm" autocomplete="name" placeholder="이름"><span class="err">이름을 적어 주세요.</span></div>
+        <div class="fl" id="f2"><label for="tel">연락처</label><input type="tel" id="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13" autocomplete="tel"><span class="err">연락처를 적어 주세요.</span></div>
+      </div>
+      <fieldset class="fl"><legend>공간 종류</legend><div class="chips" id="kinds"><button type="button" aria-pressed="true">주택 신축</button><button type="button" aria-pressed="false">주거 리모델링</button><button type="button" aria-pressed="false">상점 · 카페</button><button type="button" aria-pressed="false">사무실</button></div></fieldset>
+      <div class="fl"><label for="rg">공간 크기</label>
+        <div class="size"><input type="range" id="rg" min="20" max="200" step="1" value="84" aria-describedby="szout"><div class="sz"><span id="szv">84㎡</span><small id="szout">약 25평</small></div></div>
+        <div class="box" aria-hidden="true"><i id="bx"></i></div></div>
+      <div class="fl"><label for="mm">남기고 싶은 이야기</label><textarea id="mm" placeholder="지금 공간에서 불편한 점이나 원하는 분위기를 적어 주세요."></textarea></div>
+      <button class="go" type="submit" id="go"><span id="gotx">상담 신청</span><span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>스튜디오 모노 · 대표 윤서진<br>사업자등록번호 318-12-47026 · 서울 마포구 모노길 18, 2층 · 02-555-0187</div>
+  <div><a href="#">이용약관</a><a href="#">개인정보 처리방침</a><br>© 스튜디오 모노</div>
+</footer>
+
+<div id="ov" role="dialog" aria-modal="true" aria-label="프로젝트 상세" aria-hidden="true">
+  <div class="ov-l"><div class="ov-tools" role="group" aria-label="도면 보기 방식"><button id="mPlan" aria-pressed="true">평면</button><button id="mIso" aria-pressed="false">입체</button></div><div id="drawing"></div></div>
+  <div class="ov-r"><button class="x" id="xb" aria-label="닫기">✕</button><span class="mono" id="oType"></span><h3 id="oTitle"></h3><p id="oDesc"></p><dl id="oSpec"></dl>
+    <div class="ov-nav"><button id="pv">← 이전 프로젝트</button><button id="nx">다음 프로젝트 →</button></div></div>
+</div>
+
+<script>
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const NS='http://www.w3.org/2000/svg';
+/* data: rooms [x,y,w,d,name,height] unit = 0.3m */
+const P=[
+{id:'p1',t:'북쪽 마당집',k:'주거',y:2023,w:'단독주택',pl:'서울 마포구',d:'북쪽 마당을 가운데 두고 거실과 침실이 마당을 바라보게 앉힌 단층 주택입니다. 해가 가장 짧은 겨울에도 거실 안쪽까지 빛이 들도록 지붕선을 낮췄습니다.',m:'노출 콘크리트, 오크 마루, 회반죽',
+ r:[[0,0,16,12,'거실',7],[16,0,10,12,'주방',6],[26,0,10,24,'마당',.4],[0,12,10,12,'침실',6],[10,12,8,12,'서재',6],[18,12,8,12,'욕실',6]]},
+{id:'p2',t:'열두 평 아파트',k:'리모델링',y:2024,w:'공동주택',pl:'서울 성동구',d:'작은 아파트의 방 벽을 한 칸 걷어 내고 주방에서 베란다까지 한 줄로 이어지게 고쳤습니다. 수납은 벽 두께 안으로 넣었습니다.',m:'합판, 무광 타일, 흰 도장',
+ r:[[0,0,12,10,'거실',6],[12,0,8,10,'주방',6],[0,10,8,8,'침실',6],[8,10,6,8,'욕실',6],[14,10,6,8,'수납',6]]},
+{id:'p3',t:'모퉁이 커피',k:'상업',y:2024,w:'카페',pl:'서울 용산구',d:'길 모퉁이의 좁은 상가를 L자 바 하나로 정리했습니다. 주문하는 줄과 앉는 자리가 서로 부딪히지 않도록 입구 위치를 옮겼습니다.',m:'검정 철, 테라초, 느티나무',
+ r:[[0,0,24,6,'바',6],[0,6,10,12,'좌석',6],[10,6,14,6,'입구',6],[10,12,14,6,'창가석',6]]},
+{id:'p4',t:'계단 위 사무실',k:'상업',y:2022,w:'사무실',pl:'서울 서대문구',d:'건물 2층의 긴 사무실 한가운데에 계단 모양 서가를 놓아 회의실과 업무 공간을 나누었습니다. 벽을 세우지 않고 높낮이로 구분했습니다.',m:'합판, 아연 도금 철판, 카펫 타일',
+ r:[[0,0,30,8,'업무',6],[0,8,12,8,'서가',8],[12,8,10,8,'회의',6],[22,8,8,8,'탕비',6]]},
+{id:'p5',t:'가벼운 벽',k:'주거',y:2023,w:'연립주택',pl:'서울 마포구',d:'움직이는 얇은 벽으로 방을 하나로도, 둘로도 쓸 수 있게 만든 집입니다. 아이가 커서 방이 더 필요해지면 벽만 옮기면 됩니다.',m:'오동나무 합판, 회반죽, 노출 배관',
+ r:[[0,0,14,14,'거실',6],[14,0,8,7,'방 A',6],[14,7,8,7,'방 B',6],[0,14,22,5,'복도',6]]},
+{id:'p6',t:'책이 많은 집',k:'주거',y:2025,w:'단독주택',pl:'서울 종로구',d:'집 한가운데 세로로 긴 서가를 세우고 모든 방이 그 서가에 면하도록 배치했습니다. 어느 방에서든 책을 꺼내 올 수 있습니다.',m:'합판 서가, 석고보드, 오크',
+ r:[[0,0,10,18,'침실',6],[10,0,6,18,'서가',9],[16,0,12,10,'거실',7],[16,10,12,8,'주방',6]]},
+{id:'p7',t:'작은 약국',k:'리모델링',y:2022,w:'상점',pl:'서울 은평구',d:'오래된 약국의 진열장을 걷어 내고 조제실이 보이는 구조로 다시 짰습니다. 손님이 기다리는 자리는 창 쪽으로 옮겼습니다.',m:'스테인리스, 흰 라미네이트, 인조 대리석',
+ r:[[0,0,16,6,'조제',6],[0,6,10,8,'진열',6],[10,6,6,8,'대기',6],[16,0,6,14,'창고',6]]},
+{id:'p8',t:'마루가 있는 한옥',k:'리모델링',y:2025,w:'한옥',pl:'서울 종로구',d:'낡은 한옥의 기둥과 보는 그대로 두고 부엌과 욕실만 새로 넣었습니다. 대청마루를 거실처럼 쓸 수 있게 단열은 지붕 쪽에서 해결했습니다.',m:'기존 소나무 구조, 한지, 황토 미장',
+ r:[[0,0,8,14,'안방',6],[8,0,12,14,'대청',7],[20,0,8,14,'건넌방',6],[0,14,28,5,'툇마루',2.5],[28,0,6,10,'부엌',6]]},
+{id:'p9',t:'일요일의 거실',k:'주거',y:2024,w:'공동주택',pl:'서울 성북구',d:'가족이 가장 오래 머무는 거실을 집의 가장 큰 방으로 만들고 침실은 잠잘 만큼만 남겼습니다. 방문을 모두 거실 쪽으로 냈습니다.',m:'오크, 흰 도장, 린넨 커튼',
+ r:[[0,0,18,14,'거실',6],[18,0,8,7,'침실 A',6],[18,7,8,7,'침실 B',6],[0,14,12,6,'주방',6],[12,14,14,6,'욕실·세탁',6]]}];
+const UNIT=.3;
+const indoor=p=>p.r.filter(r=>r[5]>1);
+const area=p=>Math.round(indoor(p).reduce((s,r)=>s+r[2]*r[3]*UNIT*UNIT,0));
+const SPAN=[7,5,4,8,3,5,4,5,7];
+
+/* grid */
+const grid=$('#grid');let flt='all';
+const art=p=>{const W=Math.max(...p.r.map(r=>r[0]+r[2])),H=Math.max(...p.r.map(r=>r[1]+r[3]));
+ return `<svg viewBox="-1 -1 ${W+2} ${H+2}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${p.r.map((r,i)=>{const a=(i*2.4+p.id.charCodeAt(1))%6.28;return `<rect class="rr ${i%3==0?'f1':i%3==1?'f2':''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" style="--dx:${(Math.cos(a)*5).toFixed(1)};--dy:${(Math.sin(a)*4).toFixed(1)}"/>`}).join('')}</svg>`};
+grid.innerHTML=P.map((p,i)=>`<button class="tile${i%2?' dk':''}" data-id="${p.id}" aria-label="${p.t}, ${p.k}, ${p.y}년 상세 보기"><span class="ix">${String(i+1).padStart(2,'0')}</span><div class="art">${art(p)}</div><div class="cap"><h3>${p.t}</h3><span class="tp">${p.k} · ${p.y}</span></div></button>`).join('');
+const tiles=$$('.tile',grid);
+function layout(){let n=0;tiles.forEach(t=>{const p=P.find(x=>x.id===t.dataset.id);const show=flt==='all'||p.k===flt;t.classList.toggle('hide',!show);if(show){t.style.gridColumn=`span ${SPAN[n%SPAN.length]}`;n++}});$('#cnt').textContent=`${n} / ${P.length} 프로젝트`}
+$('.filter').addEventListener('click',e=>{const b=e.target.closest('button[data-f]');if(!b)return;
+ $$('.filter button').forEach(x=>x.setAttribute('aria-pressed',x===b));flt=b.dataset.f;layout()});
+layout();
+grid.addEventListener('pointermove',e=>{const t=e.target.closest('.tile');if(!t||RM)return;const r=t.getBoundingClientRect();t.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5).toFixed(3));t.style.setProperty('--my',((e.clientY-r.top)/r.height-.5).toFixed(3))});
+grid.addEventListener('pointerout',e=>{const t=e.target.closest('.tile');if(t&&!t.contains(e.relatedTarget)){t.style.setProperty('--mx',0);t.style.setProperty('--my',0)}});
+/* drawing */
+const mk=(n,a,tx)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(tx!=null)e.textContent=tx;return e};
+function drawPlan(p){const W=Math.max(...p.r.map(r=>r[0]+r[2])),H=Math.max(...p.r.map(r=>r[1]+r[3]));
+ const s=mk('svg',{viewBox:`-5 -7 ${W+10} ${H+14}`,role:'img','aria-label':`${p.t} 평면도`});const st={fill:'none',stroke:'#efefec','stroke-width':.35,pathLength:1};
+ p.r.forEach((r,i)=>{const out=r[5]<1;const g=mk('g',{});
+  g.appendChild(mk('rect',{x:r[0],y:r[1],width:r[2],height:r[3],...st,class:'dr',style:`--i:${i}`,'stroke-width':out?.2:.6,'stroke-dasharray':out?'1':'1'}));
+  if(out){g.appendChild(mk('rect',{x:r[0],y:r[1],width:r[2],height:r[3],fill:'url(#h)',opacity:.5}))}
+  g.appendChild(mk('text',{x:r[0]+r[2]/2,y:r[1]+r[3]/2,'text-anchor':'middle','dominant-baseline':'middle',fill:'#efefec','font-size':1.55,'font-weight':700,'font-family':'SUIT Variable,sans-serif'},r[4]));
+  g.appendChild(mk('text',{x:r[0]+r[2]/2,y:r[1]+r[3]/2+2.2,'text-anchor':'middle',fill:'#85857f','font-size':1,'font-family':'monospace'},`${(r[2]*UNIT).toFixed(1)} × ${(r[3]*UNIT).toFixed(1)} m`));s.appendChild(g)});
+ const df=mk('defs',{});df.innerHTML='<pattern id="h" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.2" stroke="#efefec" stroke-width=".2"/></pattern>';s.prepend(df);
+ s.appendChild(mk('line',{x1:0,y1:-3,x2:W,y2:-3,stroke:'#85857f','stroke-width':.2}));s.appendChild(mk('line',{x1:0,y1:-4,x2:0,y2:-2,stroke:'#85857f','stroke-width':.2}));s.appendChild(mk('line',{x1:W,y1:-4,x2:W,y2:-2,stroke:'#85857f','stroke-width':.2}));
+ s.appendChild(mk('text',{x:W/2,y:-4.2,'text-anchor':'middle',fill:'#85857f','font-size':1.2,'font-family':'monospace'},`${(W*UNIT).toFixed(1)} m`));
+ s.appendChild(mk('path',{d:`M${W+2.5} ${H+3.5}l1.2 -3.4 1.2 3.4`,fill:'none',stroke:'#efefec','stroke-width':.25}));s.appendChild(mk('text',{x:W+3.7,y:H+5.6,'text-anchor':'middle',fill:'#efefec','font-size':1.2,'font-family':'monospace'},'N'));
+ return s}
+function drawIso(p){const pr=(x,y,z)=>[(x-y)*.866,(x+y)*.5-z];const pts=[];
+ const rs=[...p.r].sort((a,b)=>(a[0]+a[1]+a[2]/2+a[3]/2)-(b[0]+b[1]+b[2]/2+b[3]/2)).map((r,i)=>({r,i}));
+ const faces=rs.map(({r,i})=>{const[x,y,w,d,n,h]=r;const f=a=>a.map(q=>{const o=pr(...q);pts.push(o);return o.join(',')}).join(' ');
+  return {i,top:f([[x,y,h],[x+w,y,h],[x+w,y+d,h],[x,y+d,h]]),l:f([[x,y+d,0],[x+w,y+d,0],[x+w,y+d,h],[x,y+d,h]]),rt:f([[x+w,y,0],[x+w,y+d,0],[x+w,y+d,h],[x+w,y,h]]),c:pr(x+w/2,y+d/2,h),n,out:h<1}});
+ const xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]),x0=Math.min(...xs)-4,y0=Math.min(...ys)-6;
+ const s=mk('svg',{class:'iso',viewBox:`${x0} ${y0} ${Math.max(...xs)-x0+4} ${Math.max(...ys)-y0+6}`,role:'img','aria-label':`${p.t} 입체도`});
+ faces.forEach(f=>{const g=mk('g',{style:`--i:${f.i}`});
+  g.appendChild(mk('polygon',{points:f.l,fill:f.out?'#2b2b29':'#9d9d97',stroke:'#0b0b0b','stroke-width':.25}));g.appendChild(mk('polygon',{points:f.rt,fill:f.out?'#1d1d1c':'#62625e',stroke:'#0b0b0b','stroke-width':.25}));
+  g.appendChild(mk('polygon',{points:f.top,fill:f.out?'#4a4a47':'#efefec',stroke:'#0b0b0b','stroke-width':.25}));
+  g.appendChild(mk('text',{x:f.c[0],y:f.c[1]+.5,'text-anchor':'middle',fill:f.out?'#efefec':'#0b0b0b','font-size':1.3,'font-weight':700,'font-family':'SUIT Variable,sans-serif'},f.n));s.appendChild(g)});
+ return s}
+
+/* overlay */
+const ov=$('#ov'),dw=$('#drawing');let cur=null,mode='plan',lastFocus=null;
+function fill(id){cur=P.findIndex(p=>p.id===id);const p=P[cur];
+ $('#oType').textContent=`${String(cur+1).padStart(2,'0')} / ${P.length} · ${p.k}`;$('#oTitle').textContent=p.t;$('#oDesc').textContent=p.d;
+ $('#oSpec').innerHTML=`<dt>용도</dt><dd>${p.w}</dd><dt>위치</dt><dd>${p.pl}</dd><dt>완공</dt><dd>${p.y}년</dd><dt>실내 면적</dt><dd>약 ${area(p)}㎡ (${Math.round(area(p)/3.3058)}평)</dd><dt>주 재료</dt><dd>${p.m}</dd>`;draw()}
+function draw(){dw.innerHTML='';dw.appendChild(mode==='plan'?drawPlan(P[cur]):drawIso(P[cur]));$('#mPlan').setAttribute('aria-pressed',mode==='plan');$('#mIso').setAttribute('aria-pressed',mode==='iso')}
+function open(id,x,y,el){lastFocus=el||document.activeElement;x=Math.min(Math.max(x,0),innerWidth);y=Math.min(Math.max(y,0),innerHeight);ov.style.setProperty('--or',Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))+40+'px');ov.style.setProperty('--ox',x+'px');ov.style.setProperty('--oy',y+'px');mode='plan';fill(id);ov.classList.add('open');ov.setAttribute('aria-hidden','false');document.body.classList.add('lock');setTimeout(()=>$('#xb').focus({preventScroll:true}),RM?0:300)}
+function close(){const r=$('#xb').getBoundingClientRect();ov.style.setProperty('--ox',(r.left+r.width/2)+'px');ov.style.setProperty('--oy',(r.top+r.height/2)+'px');ov.classList.remove('open');ov.setAttribute('aria-hidden','true');document.body.classList.remove('lock');lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true})}
+grid.addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;const r=t.getBoundingClientRect();open(t.dataset.id,e.detail?e.clientX:r.left+r.width/2,e.detail?e.clientY:r.top+r.height/2,t)});
+$('#xb').onclick=close;$('#mPlan').onclick=()=>{mode='plan';draw()};$('#mIso').onclick=()=>{mode='iso';draw()};
+const step=d=>{cur=(cur+d+P.length)%P.length;fill(P[cur].id)};$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(!ov.classList.contains('open'))return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);
+ else if(e.key==='Tab'){const f=$$('button',ov);const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+
+
+const PR=[['동선부터 그립니다','벽을 세우기 전에 하루 동선을 종이에 먼저 그립니다. 지나다니는 길 때문에 쓸모없어지는 면적이 줄어듭니다.','wall','자료를 붙여 놓은 스튜디오 벽 앞에 선 설계자'],
+['재료는 다섯 가지 안에서','한 공간에 쓰는 마감재는 다섯 가지를 넘기지 않습니다. 재료가 적으면 이음매가 줄고 공사 중에 바뀌는 것도 줄어듭니다.','samples','목재와 석재, 직물 마감재 견본'],
+['설계한 사람이 현장에 갑니다','공사 중에도 매주 현장을 확인하고, 바뀐 부분은 도면에 그대로 반영합니다. 도면과 실제 집이 달라지지 않게 합니다.','library','마감재 견본집을 넘겨 보는 설계자'],
+['고치기 쉽게 남깁니다','배관과 전기 위치는 도면에 남겨 입주 뒤에도 쉽게 고칠 수 있게 합니다. 벽을 열기 전에 어디가 지나가는지 알 수 있습니다.','drafting','도면 위에 놓인 제도 도구와 삼각 스케일']];
+const pl=$('#pl'),sq=$('#sq');
+pl.innerHTML=PR.map((p,i)=>`<li><button aria-expanded="${i==0}" aria-controls="pp${i}" data-i="${i}"><span class="n">0${i+1}</span><strong>${p[0]}</strong><p id="pp${i}">${p[1]}</p></button></li>`).join('');
+sq.innerHTML=PR.map((p,i)=>`<img src="/ai/photos/studio-mono/${p[2]}.jpg" alt="${p[3]}" class="${i==0?'on':''}" loading="lazy">`).join('');
+pl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;$$('button',pl).forEach((x,j)=>x.setAttribute('aria-expanded',j===i));$$('img',sq).forEach((s,j)=>s.classList.toggle('on',j===i))});
+/* form */
+const rg=$('#rg'),bx=$('#bx');
+function sz(){const v=+rg.value;$('#szv').textContent=v+'㎡';$('#szout').textContent=`약 ${Math.round(v/3.3058)}평`;const s=Math.sqrt(v)*10;bx.style.width=bx.style.height=Math.min(s,125)+'px'}
+rg.addEventListener('input',sz);sz();
+$('#kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#kinds button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const phone=$('#tel');
+phone.addEventListener('input',()=>{const d=phone.value.replace(/\D/g,'').slice(0,11);phone.value=d.length>7?`${d.slice(0,3)}-${d.slice(3,7)}-${d.slice(7)}`:d.length>3?`${d.slice(0,3)}-${d.slice(3)}`:d});
+$('#form').addEventListener('submit',e=>{e.preventDefault();
+ const nm=$('#nm'),f1=$('#f1'),f2=$('#f2');f1.classList.toggle('bad',!nm.value.trim());const okP=/^\d{3}-\d{3,4}-\d{4}$/.test(phone.value);f2.classList.toggle('bad',!okP);
+ if(!nm.value.trim()){nm.focus();return}if(!okP){phone.focus();return}
+ const g=$('#go');g.classList.add('sent');$('#gotx').textContent=`${nm.value.trim()}님, 접수되었습니다`;g.disabled=true});
+})();
+</script>
+<div class="qm" role="group" aria-label="빠른 문의"><a href="tel:02-555-0187">전화</a><a href="#contact">상담<br>신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#d4ff3a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

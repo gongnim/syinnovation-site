@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>스파크 아카데미 | 초3~중3 국어·영어·수학·과학 종합 학원</title>
+<meta name="description" content="스파크 아카데미는 초등 3학년부터 중학교 3학년까지 국어, 영어, 수학, 과학을 가르치는 종합 학원입니다. 학년별 반 구성, 시간표, 수강료와 입학 상담을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sunflower:wght@300;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{
+  --paper:#ffffff;--paper2:#f3f4f9;--white:#ffffff;--navy:#1e1b4b;--navy2:#15133a;--mute:#55577a;--rule:#dcdde9;
+  --brick:#4338ca;--brick-d:#3730a3;
+  --s0:#fde9c9;--s1:#d8e6f7;--s2:#fbd5d5;--s3:#d5ecdc;
+  --head:'Sunflower','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto;scroll-padding-top:76px}
+body{font-family:var(--sans);font-size:16px;line-height:1.75;color:var(--navy);background:var(--paper);word-break:keep-all;overflow-x:hidden;font-synthesis:none}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+svg{display:block;max-width:100%}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:0;line-height:1.4}
+h2{font-size:clamp(26px,2.6vw,34px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--r);font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid var(--navy);transition:background .2s,color .2s}
+.btn-p{background:var(--navy);color:#fff}
+.btn-p:hover{background:var(--navy2)}
+.btn-b{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn-b:hover{background:var(--brick-d);border-color:var(--brick-d)}
+.btn-o:hover{background:var(--paper2)}
+.ph{overflow:hidden;border-radius:var(--r);background:var(--paper2)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ph:hover img{transform:scale(1.025)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:1px solid var(--rule)}
+.nav{display:flex;align-items:center;gap:36px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:23px;letter-spacing:-.01em;margin-right:auto}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{text-decoration:none;font-size:15.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+.nav ul a:hover{border-color:var(--brick)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:15px}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center}
+.burger i,.burger i:before,.burger i:after{display:block;width:22px;height:2px;background:var(--navy);position:relative;transition:.2s}
+.burger i:before,.burger i:after{content:"";position:absolute;left:0}
+.burger i:before{top:-7px}.burger i:after{top:7px}
+.burger[aria-expanded=true] i{background:transparent}
+.burger[aria-expanded=true] i:before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] i:after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{padding:48px 0 56px;border-bottom:1px solid var(--rule)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(28px,2.7vw,38px);line-height:1.35}
+.hero h1 em{font-style:normal;color:var(--brick);white-space:nowrap}
+.hero p.lead{margin-top:16px;font-size:16.5px;max-width:31em;color:#3a3c63}
+.hero .ctl{margin-top:26px;background:var(--paper2);border:0}
+.hero .ctl .r{grid-template-columns:64px 1fr;padding:14px 18px}
+.hero .ctl .r+.r{border-top:1px solid var(--rule)}
+.hsum{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.hsum p{font-size:15.5px;color:#3a3c63}
+.hsum b{font-family:var(--head);font-weight:700;font-size:20px;color:var(--navy)}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.art{position:relative}
+.art .ph{aspect-ratio:4/3.1}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero .wrap>*{animation:enter .7s ease both}.hero .wrap>*+*{animation-delay:.1s}
+.brief{position:absolute;left:-24px;bottom:-24px;width:min(300px,80%);background:var(--navy);color:#fff;padding:18px 20px 20px;border-radius:var(--r)}
+.brief small{font-size:13.5px;color:#c9c8ea}
+.brief b{display:block;font-family:var(--head);font-weight:700;font-size:20px;line-height:1.4;margin:2px 0 4px}
+.brief p{font-size:14px;color:#dcdcf3;line-height:1.6}
+.brief a{display:inline-block;margin-top:8px;font-weight:700;font-size:14.5px;color:#fff;text-underline-offset:4px}
+
+/* section grid */
+.sec{padding:80px 0;border-bottom:1px solid var(--rule)}
+.sec .wrap{display:grid;grid-template-columns:280px 1fr;gap:56px}
+.sec .ttl{align-self:start}
+.sec .wrap>*{min-width:0}
+.sec .ttl p{margin-top:12px;color:var(--mute);font-size:15.5px;max-width:17em}
+
+/* finder */
+.fnd{background:var(--paper)}
+.ctl{border:1px solid var(--rule);border-radius:var(--r);background:var(--paper)}
+.ctl .r{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:16px;padding:18px 22px}
+.ctl .r+.r{border-top:1px solid var(--rule)}
+.ctl .r>b{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;min-width:56px;padding:0 14px;border:1.5px solid var(--rule);border-radius:var(--r);background:var(--white);font-weight:500;font-size:16px;transition:background .15s,border-color .15s}
+.chip:hover{border-color:var(--navy)}
+.chip[aria-pressed=true],.chip[aria-checked=true]{background:var(--brick);border-color:var(--brick);color:#fff;font-weight:700}
+.res{margin-top:0}
+.res h3{font-size:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}
+.res h3 span{font:500 15px var(--sans);color:var(--mute)}
+.cl{list-style:none;border-top:2px solid var(--navy)}
+.cl li{display:grid;grid-template-columns:8px 1.5fr 1.3fr 1fr;gap:6px 20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--rule)}
+.cl .bar{align-self:stretch;border-radius:4px}
+.cl strong{display:block;font-family:var(--head);font-weight:700;font-size:19px;line-height:1.35}
+.cl small{font-size:14.5px;color:var(--mute);display:block;line-height:1.5}
+.cl .tm{font-size:15.5px;line-height:1.55}
+.cl .pr{text-align:right;font-weight:700;font-size:17px}
+.cl .pr small{font-weight:400}
+.left{color:var(--brick-d);font-weight:700}
+.empty{padding:28px;border:1.5px dashed var(--rule);text-align:center;color:var(--mute);border-radius:var(--r)}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0 0}
+.sum p{font-size:16px}
+.sum b{font-family:var(--head);font-weight:700;font-size:24px}
+.warn{margin-top:14px;padding:12px 16px;background:#eceafc;border-left:4px solid var(--brick);font-size:15px;color:#2b2778;border-radius:0 var(--r) var(--r) 0}
+.tt{margin-top:28px;overflow-x:auto}
+.tt table{min-width:640px}
+table{width:100%;border-collapse:collapse}
+.tt th,.tt td{border:1px solid var(--rule);padding:6px;text-align:center;font-size:14px;height:70px;vertical-align:middle;background:var(--white)}
+.tt thead th{height:40px;background:var(--paper2);font-weight:700}
+.tt tbody th{width:78px;background:var(--paper2);font:500 13.5px var(--sans);line-height:1.4}
+.blk{padding:6px 4px;border-radius:6px;font-size:13.5px;line-height:1.35;font-weight:700}
+.blk small{display:block;font-weight:400;font-size:12.5px}
+.blk.s0{background:var(--s0)}.blk.s1{background:var(--s1)}.blk.s2{background:var(--s2)}.blk.s3{background:var(--s3)}
+.blk.off{opacity:.28}
+.bar.s0{background:#e6a94d}.bar.s1{background:#6f9bd1}.bar.s2{background:#e07c7c}.bar.s3{background:#6bb283}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px;color:var(--mute)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* class table */
+.lvl{display:flex;gap:0;margin-bottom:18px}
+.lvl button{min-height:46px;padding:0 24px;border:1.5px solid var(--navy);font-weight:700;background:var(--white)}
+.lvl button:first-child{border-radius:var(--r) 0 0 var(--r)}
+.lvl button:last-child{border-radius:0 var(--r) var(--r) 0}
+.lvl button+button{border-left:0}
+.lvl button[aria-selected=true]{background:var(--navy);color:#fff}
+.ct th,.ct td{text-align:left;padding:16px 14px 16px 0;border-bottom:1px solid var(--rule);vertical-align:top;font-size:16px;line-height:1.6}
+.ct thead th{font-size:14px;color:var(--mute);border-bottom:2px solid var(--navy);padding-block:10px}
+.ct tbody th{font-family:var(--head);font-weight:700;font-size:21px;width:90px}
+.ct small{display:block;color:var(--mute);font-size:14px}
+.cnote{margin-top:16px;font-size:15px;color:var(--mute)}
+
+/* method */
+.mth{background:var(--paper2)}
+.mth .wrap{grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.mth .ph{aspect-ratio:4/3.2;margin-top:20px}
+.mlist{list-style:none;counter-reset:m;border-top:2px solid var(--navy)}
+.mlist li{counter-increment:m;display:grid;grid-template-columns:56px 1fr;gap:4px 18px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule)}
+.mlist li:before{content:counter(m,decimal-leading-zero);font-family:var(--head);font-weight:700;font-size:30px;color:var(--brick);line-height:1;grid-row:1/3}
+.mlist h3{font-size:21px}
+.mlist p{color:#3a3c63;grid-column:2}
+
+/* teachers */
+.tch .row{display:grid;grid-template-columns:90px 1fr 1fr;gap:28px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.tch .row:first-child{border-top:2px solid var(--navy)}
+.tch .sj{font-family:var(--head);font-weight:700;font-size:28px;line-height:1.2}
+.tch h4{font-size:19px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.tch h4 small{font:500 13.5px var(--sans);color:var(--brick-d)}
+.tch p{margin-top:6px;font-size:15.5px;color:#3a3c63;line-height:1.7}
+.tch .ph{aspect-ratio:21/8;margin-bottom:26px}
+.tch .ph img{object-position:50% 40%}
+
+/* fee */
+.fee th,.fee td{padding:14px 10px;border-bottom:1px solid var(--rule);text-align:right;font-size:16px;font-variant-numeric:tabular-nums}
+.fee th:first-child,.fee td:first-child{text-align:left;font-family:var(--head);font-weight:700;font-size:19px}
+.fee thead th{font-size:14.5px;color:var(--mute);border-bottom:2px solid var(--navy)}
+.fee tr.sp td,.fee tr.sp th{border-top:2px solid var(--navy)}
+.fee .u{font-size:13.5px;color:var(--mute);font-weight:400;font-family:var(--sans)}
+.fnote{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:6px 36px;list-style:none;font-size:15px}
+.fnote li{padding:8px 0;border-bottom:1px solid var(--rule)}
+.fnote b{margin-right:6px}
+
+/* apply */
+.apply{background:var(--navy);color:#fff}
+.apply .ttl p{color:#c9c8ea}
+.apply .ttl .tel{margin-top:26px;font-size:15px;color:#c9c8ea}
+.apply .ttl .tel b{display:block;font-family:var(--head);font-weight:700;font-size:30px;color:#fff}
+.tabs{display:flex;border-bottom:1px solid #4a4a84;margin-bottom:26px}
+.tabs button{padding:14px 26px;font-weight:700;color:#c9c8ea;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:17px}
+.tabs button[aria-selected=true]{color:#fff;border-color:#fff}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.form[hidden]{display:none}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld.w{grid-column:1/-1}
+.fld label,.fld legend{font-size:14.5px;color:#dcdcf3;font-weight:500}
+.fld input,.fld select,.fld textarea{background:#fff;color:var(--navy);border:1.5px solid #fff;border-radius:var(--r);height:50px;padding:0 14px}
+.fld textarea{height:110px;padding:12px 14px;resize:vertical}
+.fld fieldset{border:0;display:flex;flex-wrap:wrap;gap:8px}
+.fld fieldset legend{width:100%;margin-bottom:8px}
+.fld fieldset label{display:flex;align-items:center;gap:8px;padding:12px 16px;border:1.5px solid #5e5e9a;border-radius:var(--r);color:#fff;cursor:pointer;font-size:15.5px}
+.fld fieldset input{height:auto;width:18px;accent-color:var(--brick)}
+.fld fieldset label:has(input:checked){background:#fff;color:var(--navy);border-color:#fff}
+.picked{grid-column:1/-1;font-size:15px;color:#fff;background:#2c2970;padding:12px 16px;border-radius:var(--r)}
+.picked[hidden]{display:none}
+.form .btn{grid-column:1/-1;justify-self:start;background:#fff;border-color:#fff;color:var(--navy)}
+.form .btn:hover{background:#e6e6f7}
+.ok{display:none;grid-column:1/-1;background:#fff;color:var(--navy);padding:14px 18px;border-radius:var(--r);font-weight:500}
+.ok.show{display:block}
+.fld .priv{font-size:13.5px;color:#b9b8dd}
+
+/* notices */
+.nt details{border-bottom:1px solid var(--rule)}
+.nt details:first-child{border-top:2px solid var(--navy)}
+.nt summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:104px 80px 1fr 20px;gap:12px;align-items:baseline;padding:20px 0}
+.nt summary::-webkit-details-marker{display:none}
+.nt summary time{font-size:15px;color:var(--mute);font-variant-numeric:tabular-nums}
+.nt summary em{font-style:normal;font-size:13.5px;font-weight:700;color:var(--brick-d)}
+.nt summary b{font-family:var(--head);font-weight:700;font-size:19px;line-height:1.45}
+.nt summary:after{content:"";width:9px;height:9px;border:solid var(--navy);border-width:0 2px 2px 0;transform:rotate(45deg);transition:.2s;justify-self:end}
+.nt details[open] summary:after{transform:rotate(-135deg)}
+.nt details p{padding:0 32px 24px 196px;color:#3a3c63}
+
+/* map */
+.map{background:var(--paper2)}
+.map .wrap{align-items:start}
+.mapbox{display:grid;grid-template-columns:1.25fr 1fr;gap:40px}
+.mapbox svg{width:100%;height:auto;border:1px solid var(--rule);border-radius:var(--r);background:var(--white)}
+.info dl{border-top:2px solid var(--navy)}
+.info div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.info dt{font-weight:700;font-size:15px}
+.info dd{font-size:16px;line-height:1.65}
+
+footer{background:var(--navy2);color:#b9b8dd;padding:52px 0 100px;font-size:14.5px;line-height:1.85}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:36px}
+footer .logo{color:#fff;margin-bottom:12px}
+footer a{color:#e8e8f7}
+footer .lk{display:flex;gap:22px;margin-top:12px;font-weight:700}
+.cp{grid-column:1/-1;border-top:1px solid #2f2d6a;padding-top:18px;font-size:13.5px}
+
+@media(max-width:1060px){
+  .sec .wrap{grid-template-columns:1fr;gap:28px}
+  .mth .wrap{grid-template-columns:1fr}
+  .sec .ttl p{max-width:34em}
+  .nav ul{gap:20px}
+}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .brief{left:12px;bottom:-20px}
+  .art{margin-bottom:24px}
+  .mapbox{grid-template-columns:1fr}
+  .tch .row{grid-template-columns:1fr 1fr;gap:20px}
+  .tch .sj{grid-column:1/-1}
+  .nav{gap:12px}
+  .burger{display:flex}
+  .nav ul{position:absolute;left:0;right:0;top:68px;background:var(--paper);flex-direction:column;gap:0;padding:6px 28px 20px;border-bottom:1px solid var(--rule);display:none}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid var(--rule)}
+  .nav>.btn{display:none}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  .hero{padding:28px 0 40px}
+  .hero .ctl .r{grid-template-columns:1fr;gap:8px}
+  .sec{padding:56px 0}
+  .ctl .r{grid-template-columns:1fr;gap:10px;padding:16px}
+  .chip{min-width:48px;padding:0 10px}
+  .cl li{grid-template-columns:6px 1fr;gap:4px 14px}
+  .cl .tm,.cl .pr{grid-column:2;text-align:left}
+  .tch .row{grid-template-columns:1fr}
+  .tch .ph{aspect-ratio:16/9}
+  .form{grid-template-columns:1fr}
+  .fnote{grid-template-columns:1fr}
+  .nt summary{grid-template-columns:1fr 20px;gap:2px 12px}
+  .nt summary time,.nt summary em{grid-column:1}
+  .nt summary b{grid-column:1}
+  .nt summary:after{grid-row:1/4;grid-column:2;align-self:center}
+  .nt details p{padding:0 0 22px}
+  .ct thead{display:none}
+  .ct tr{display:block;padding:14px 0;border-bottom:1px solid var(--rule)}
+  .ct th,.ct td{display:block;border:0;padding:2px 0;width:auto!important}
+  .fee th,.fee td{padding:11px 4px;font-size:15px}
+  .fee th:first-child,.fee td:first-child{font-size:16px}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+.qm{position:fixed;right:16px;bottom:24px;z-index:50;display:grid;width:60px;background:#4338ca;color:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18);}.qm a{display:grid;place-items:center;padding:13px 4px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;color:inherit;word-break:keep-all}.qm a+a{border-top:1px solid rgba(255,255,255,.3)}.qm a:hover{opacity:.82}@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="스파크 아카데미 처음으로">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#4338ca"/><path d="M17 7l2.4 7.6H27l-6.2 4.5 2.4 7.4L17 22l-6.2 4.5 2.4-7.4L7 14.6h7.6z" fill="#fff"/></svg>
+      스파크 아카데미
+    </a>
+    <ul id="menu">
+      <li><a href="#finder">반 찾기</a></li>
+      <li><a href="#method">수업 방식</a></li>
+      <li><a href="#teachers">강사진</a></li>
+      <li><a href="#fee">수강료</a></li>
+      <li><a href="#notice">공지</a></li>
+      <li><a href="#map">오시는 길</a></li>
+    </ul>
+    <a class="btn btn-b" href="#apply" data-tab="0">입학 상담 신청</a>
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기"><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>초3부터 중3까지<br>국어 영어 수학 과학을 <em>한 건물</em>에서</h1>
+      <p class="lead">과목마다 학원을 옮겨 다니지 않도록 시간표를 한 장으로 짰습니다. 매주 토요일 테스트 결과는 월요일 아침 문자로 보냅니다. 학년과 과목을 고르면 반과 월 수강료가 바로 나옵니다.</p>
+      <div class="ctl">
+        <div class="r"><b id="gl">학년</b><div class="chips" id="gr" role="radiogroup" aria-labelledby="gl"></div></div>
+        <div class="r"><b id="sl">과목</b><div class="chips" id="sb" role="group" aria-labelledby="sl"></div></div>
+      </div>
+      <div class="hsum"><p id="hsum" aria-live="polite"></p><div class="cta"><a class="btn btn-b" href="#finder">반과 시간표 보기</a><a class="btn btn-o" href="#apply" data-tab="0">입학 상담 신청</a></div></div>
+    </div>
+    <div class="art">
+      <div class="ph"><img src="/ai/photos/edu-spark/hero.jpg" width="1000" height="667" alt="교실에서 손을 든 초등부 학생들"></div>
+      <div class="brief">
+        <small>12월 입학 설명회</small>
+        <b>12월 20일 토 14:00</b>
+        <p>3층 대강의실, 약 60분. 커리큘럼 설명과 자유 질문 시간이 있습니다. 12월 18일까지 신청해 주세요.</p>
+        <a href="#apply" data-tab="1">설명회 신청하기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fnd" id="finder">
+  <div class="wrap">
+    <div class="ttl"><h2>고른 학년의 반과 시간표</h2><p>정원, 남은 자리, 수강료는 오늘 기준 안내입니다. 위에서 학년과 과목을 바꾸면 이곳이 바뀝니다.</p></div>
+    <div><div class="res" aria-live="polite" id="res"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="classes">
+  <div class="wrap">
+    <div class="ttl"><h2>학년별 반 구성</h2><p>같은 학년군은 같은 시간표를 씁니다. 반 편성 테스트는 입학 상담 때 20분 정도 봅니다.</p></div>
+    <div>
+      <div class="lvl" role="tablist" aria-label="학년군"><button role="tab" aria-selected="true" data-l="el">초등부 초3 – 초6</button><button role="tab" aria-selected="false" data-l="mid">중등부 중1 – 중3</button></div>
+      <table class="ct"><thead><tr><th scope="col">과목</th><th scope="col">반</th><th scope="col">수업 시간</th><th scope="col">정원</th></tr></thead><tbody id="ctb"></tbody></table>
+      <p class="cnote">토요일 수업이 있는 과목은 토요일 주간 테스트를 같은 날 치릅니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec mth" id="method">
+  <div class="wrap">
+    <div class="ttl"><h2>수업은 이렇게 굴러갑니다</h2><div class="ph"><img src="/ai/photos/edu-spark/study.jpg" width="1000" height="667" alt="자습 공간에서 노트북으로 공부하는 학생과 강사" loading="lazy"></div></div>
+    <ol class="mlist">
+      <li><h3>반이 커지면 나눕니다</h3><p>초등 10명, 중등 12명이 한 반의 상한입니다. 정원이 차면 대기 접수를 받고 대기자가 6명이 되면 새 반을 엽니다.</p></li>
+      <li><h3>토요일마다 20분 테스트</h3><p>그 주에 배운 범위만 냅니다. 결과는 월요일 오전 9시 전에 학부모님께 문자로 보내고, 기준 점수에 못 미친 문항은 다음 수업 앞 10분에 다시 풉니다.</p></li>
+      <li><h3>한 달에 한 번 리포트</h3><p>매월 마지막 금요일에 출결, 테스트 점수 변화, 강사 의견 한 단락을 서면으로 드립니다. 상담이 필요하면 리포트 날짜에 맞춰 예약을 받습니다.</p></li>
+      <li><h3>빠진 수업은 토요일에 채웁니다</h3><p>수업 시작 1시간 전까지 문자로 알려 주시면 같은 주 토요일 오후 3시 보강 시간에 배정합니다. 보강은 횟수 제한이 없습니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec tch" id="teachers">
+  <div class="wrap">
+    <div class="ttl"><h2>강사진</h2><p>과목마다 초등부와 중등부 담당이 다릅니다.</p></div>
+    <div><div class="ph"><img src="/ai/photos/edu-spark/board.jpg" width="1000" height="667" alt="칠판 앞에서 수업하는 강사와 손을 든 학생" loading="lazy"></div><div id="tl"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="fee">
+  <div class="wrap">
+    <div class="ttl"><h2>수강료</h2><p>과목별 월 수강료입니다. 교재비는 따로 받습니다.</p></div>
+    <div>
+      <table class="fee"><thead><tr><th scope="col">학년</th><th scope="col">국어</th><th scope="col">영어</th><th scope="col">수학</th><th scope="col">과학</th></tr></thead><tbody id="ftb"></tbody></table>
+      <ul class="fnote">
+        <li><b>교재비</b>초등 과목당 월 10,000원, 중등 15,000원</li>
+        <li><b>할인</b>3과목 이상 수강하면 수강료 합계에서 5%</li>
+        <li><b>납부</b>매월 1일 계좌이체 또는 방문 카드 결제</li>
+        <li><b>환불</b>학원법 시행규칙의 교습비 반환 기준에 따릅니다</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec apply" id="apply">
+  <div class="wrap">
+    <div class="ttl"><h2>입학 상담과 설명회를 신청합니다</h2><p>신청해 주시면 영업일 기준 하루 안에 전화드립니다.</p><div class="tel">전화 상담<b>02-555-0187</b>평일 14:00 – 20:00</div></div>
+    <div>
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true" id="tb0" aria-controls="f0">입학 상담</button><button role="tab" aria-selected="false" id="tb1" aria-controls="f1">설명회 참석</button></div>
+      <form class="form" id="f0" role="tabpanel" aria-labelledby="tb0">
+        <div class="fld"><label for="a1">학부모 성함</label><input id="a1" required autocomplete="off"></div>
+        <div class="fld"><label for="a2">연락처</label><input id="a2" type="tel" placeholder="010-0000-0000" required></div>
+        <div class="fld"><label for="a3">학생 학년</label><select id="a3" class="gsel"></select></div>
+        <div class="fld"><label for="a4">통화 가능 시간</label><select id="a4"><option>평일 14:00 – 16:00</option><option>평일 16:00 – 18:00</option><option>평일 18:00 – 20:00</option></select></div>
+        <div class="fld w"><fieldset><legend>관심 과목</legend><label><input type="checkbox">국어</label><label><input type="checkbox">영어</label><label><input type="checkbox">수학</label><label><input type="checkbox">과학</label></fieldset></div>
+        <div class="fld w"><label for="a5">문의 내용</label><textarea id="a5" placeholder="현재 다니는 학원, 고민되는 과목 등"></textarea></div>
+        <div class="picked" id="pk" hidden></div>
+        <p class="fld w priv">입력하신 정보는 상담 연락 외에는 쓰지 않으며 상담 후 6개월 안에 삭제합니다.</p>
+        <button class="btn" type="submit">상담 신청하기</button>
+        <p class="ok" role="status">신청이 접수되었습니다. 영업일 기준 하루 안에 전화드립니다.</p>
+      </form>
+      <form class="form" id="f1" role="tabpanel" aria-labelledby="tb1" hidden>
+        <div class="fld"><label for="b1">학부모 성함</label><input id="b1" required autocomplete="off"></div>
+        <div class="fld"><label for="b2">연락처</label><input id="b2" type="tel" placeholder="010-0000-0000" required></div>
+        <div class="fld"><label for="b3">학생 학년</label><select id="b3" class="gsel"></select></div>
+        <div class="fld"><label for="b4">참석 인원</label><select id="b4"><option>1명</option><option>2명</option><option>3명</option></select></div>
+        <div class="fld w"><fieldset><legend>참석 회차</legend><label><input type="radio" name="s" checked>12월 20일(토) 14:00</label><label><input type="radio" name="s">12월 23일(화) 19:30</label></fieldset></div>
+        <p class="fld w priv">설명회는 3층 대강의실에서 약 60분 진행하며 신청 마감은 각 회차 이틀 전입니다.</p>
+        <button class="btn" type="submit">설명회 신청하기</button>
+        <p class="ok" role="status">신청이 접수되었습니다. 영업일 기준 하루 안에 전화드립니다.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec nt" id="notice">
+  <div class="wrap">
+    <div class="ttl"><h2>학부모 공지</h2></div>
+    <div>
+      <details open><summary><time>2026.12.04</time><em>설명회</em><b>12월 입학 설명회 일정 안내</b></summary><p>12월 20일(토) 14:00와 12월 23일(화) 19:30 두 차례 열립니다. 3층 대강의실에서 약 60분 진행하며 신청은 이 홈페이지 또는 전화로 받습니다. 신청 마감은 각 회차 이틀 전입니다.</p></details>
+      <details><summary><time>2026.12.03</time><em>시간표</em><b>겨울방학 특강 시간표 공개</b></summary><p>12월 22일부터 1월 30일까지 평일 오전 10:00에 특강반을 엽니다. 초등은 국어와 수학, 중등은 영어와 수학 특강을 엽니다. 기존 수강생은 12월 15일부터 우선 접수합니다.</p></details>
+      <details><summary><time>2026.12.01</time><em>휴원</em><b>연말연시 휴원 안내</b></summary><p>12월 29일(월)부터 1월 1일(목)까지 휴원합니다. 이 기간의 수업은 12월 27일 토요일과 1월 3일 토요일 보강 시간에 나누어 진행하며 개별 일정은 문자로 안내합니다.</p></details>
+      <details><summary><time>2026.11.28</time><em>상담</em><b>학부모 상담 주간(12월 15일 – 19일)</b></summary><p>이 주간에는 평일 16:00 – 20:00에 20분 단위로 개별 상담을 받습니다. 전화 또는 홈페이지로 예약해 주세요. 월말 리포트를 가져오시면 더 구체적인 이야기를 나눌 수 있습니다.</p></details>
+      <details><summary><time>2026.11.20</time><em>안내</em><b>결석과 보강 신청 방법</b></summary><p>수업 시작 1시간 전까지 학원 문자번호로 학생 이름, 학년, 과목을 보내 주세요. 토요일 오후 3시 보강 시간에 배정해 답장드립니다.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec map" id="map">
+  <div class="wrap">
+    <div class="ttl"><h2>오시는 길</h2></div>
+    <div class="mapbox">
+      <svg viewBox="0 0 480 340" role="img" aria-label="한울역 2번 출구에서 스파크 아카데미까지 걷는 길을 그린 약도">
+        <rect width="480" height="340" fill="#ffffff"/>
+        <g fill="#f3f4f9"><rect x="20" y="20" width="150" height="90"/><rect x="200" y="20" width="110" height="90"/><rect x="340" y="20" width="120" height="90"/><rect x="20" y="140" width="150" height="70"/><rect x="340" y="140" width="120" height="70"/><rect x="20" y="240" width="150" height="80"/><rect x="200" y="240" width="110" height="80"/><rect x="340" y="240" width="120" height="80"/></g>
+        <g stroke="#fff" stroke-width="18" stroke-linecap="butt"><path d="M0 125H480"/><path d="M185 0V340"/><path d="M325 0V340"/><path d="M0 225H480"/></g>
+        <g stroke="#dcdde9" stroke-width="1" fill="none"><path d="M0 125H480M185 0V340M325 0V340M0 225H480" stroke-dasharray="6 6"/></g>
+        <rect x="200" y="140" width="110" height="70" fill="#1e1b4b"/><path d="M255 148l3 9.5H268l-8 5.8 3 9.4-8-5.8-8 5.8 3-9.4-8-5.8h10z" fill="#ffffff"/>
+        <text x="255" y="198" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" font-family="Noto Sans KR,sans-serif">스파크 아카데미</text>
+        <g transform="translate(60 258)"><rect width="76" height="30" rx="4" fill="#4338ca"/><text x="38" y="20" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" font-family="Noto Sans KR,sans-serif">한울역 2번</text></g>
+        <path d="M98 258V225H185V190H200" fill="none" stroke="#4338ca" stroke-width="3.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <g font-size="12" fill="#55577a" font-family="Noto Sans KR,sans-serif"><text x="196" y="34" transform="rotate(90 196 34)">가람로</text><text x="250" y="119">가람로 23길</text><text x="30" y="219">한울대로</text></g>
+        <text x="110" y="214" font-size="12.5" font-weight="700" fill="#4338ca" font-family="Noto Sans KR,sans-serif">도보 4분</text>
+      </svg>
+      <div class="info"><dl>
+        <div><dt>주소</dt><dd>서울 서초구 가람로 23길 8, 스파크빌딩 3 – 5층</dd></div>
+        <div><dt>지하철</dt><dd>한울역 2번 출구에서 도보 4분</dd></div>
+        <div><dt>운영 시간</dt><dd>평일 13:00 – 21:30<br>토요일 09:00 – 17:00 · 일요일 휴무</dd></div>
+        <div><dt>상담 시간</dt><dd>평일 14:00 – 20:00, 방문 상담은 예약 후 오세요</dd></div>
+        <div><dt>주차</dt><dd>학원 주차장은 없습니다. 인근 공영주차장을 이용해 주세요. 하원 시간 차량 대기는 건물 앞 5분까지 가능합니다.</dd></div>
+      </dl></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#fff"/><path d="M17 7l2.4 7.6H27l-6.2 4.5 2.4 7.4L17 22l-6.2 4.5 2.4-7.4L7 14.6h7.6z" fill="#4338ca"/></svg>스파크 아카데미</a>
+      <div>스파크교육 주식회사 · 대표 임도현<br>사업자등록번호 318-81-04622 · 학원등록번호 제 2026-0417호<br>서울 서초구 가람로 23길 8, 스파크빌딩 3 – 5층</div>
+      <div class="lk"><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></div>
+    </div>
+    <div>전화 02-555-0187 · 팩스 02-555-0188<br>평일 13:00 – 21:30 · 토 09:00 – 17:00<br>help@spark-academy.example</div>
+    <div class="cp">© 2026 Spark Academy. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var SUB=['국어','영어','수학','과학'],DAY='일월화수목금토',GR=['초3','초4','초5','초6','중1','중2','중3'];
+  var LV={
+    el:{n:'초등부',g:[0,1,2,3],cap:10,tx:10000,slots:['10:00','15:00','16:30'],
+      c:[['독해·서술형반',[[1,'15:00','16:20'],[4,'15:00','16:20']]],['리딩·어휘반',[[2,'15:00','16:20'],[5,'15:00','16:20']]],['개념·연산반',[[1,'16:30','17:50'],[3,'16:30','17:50'],[5,'16:30','17:50']]],['실험·탐구반',[[6,'10:00','11:40']]]]},
+    mid:{n:'중등부',g:[4,5,6],cap:12,tx:15000,slots:['10:00','12:00','17:30','19:20'],
+      c:[['문법·비문학반',[[3,'17:30','19:10'],[6,'10:00','11:40']]],['내신 독해반',[[1,'17:30','19:10'],[4,'17:30','19:10']]],['내신 수학반',[[2,'17:30','19:10'],[5,'17:30','19:10']]],['내신 과학반',[[3,'19:20','21:00'],[6,'12:00','13:40']]]]}
+  };
+  var FEE=[[120,140,150,130],[130,150,160,140],[140,160,170,150],[150,170,180,160],[170,190,210,180],[180,200,220,190],[190,210,230,200]];
+  var LEFT=[[4,2,5,3],[3,6,2,4],[5,1,3,6],[2,0,4,3],[6,3,2,5],[4,2,0,1],[3,5,2,4]];
+  var TEA={el:['이서현','오지안','박태건','최가온'],mid:['정민규','한도윤','윤하린','신재우']};
+  var TBIO={el:['받아쓰기 대신 매주 한 편 요약문을 씁니다. 첨삭은 수업 다음 날까지 돌려줍니다.','수업 첫 15분은 어휘 쓰기 시험, 나머지는 소리 내어 읽습니다. 읽은 분량은 알림장에 적어 보냅니다.','연산은 매 수업 5분 타이머로 풉니다. 틀린 문제는 풀이 과정을 말로 설명하게 합니다.','토요일 수업의 절반은 실험입니다. 결과 기록지는 집으로 보냅니다.'],
+    mid:['비문학은 문단마다 한 줄 요약부터 시작합니다. 내신 기간에는 학교별 기출 지문을 따로 묶어 풀이합니다.','교과서 본문을 문장 단위로 분석하고 서술형으로 확인합니다. 학교별 진도에 맞춰 반을 나눕니다.','개념 설명 40분, 문제 풀이 60분입니다. 오답 노트는 직접 쓰되 양식은 학원에서 줍니다.','개념 도식을 빈칸 채우기로 복습하고 내신 직전 2주는 기출을 분석합니다.']};
+  function lvOf(g){return g<4?'el':'mid'}
+  function won(n){return n.toLocaleString('ko-KR')}
+  function mins(t){var p=t.split(':');return +p[0]*60+ +p[1]}
+  function cls(g,s){var k=lvOf(g),L=LV[k],c=L.c[s];return{k:k,name:GR[g]+' '+SUB[s]+' '+c[0],sess:c[1],t:TEA[k][s],cap:L.cap,left:LEFT[g][s],fee:FEE[g][s]*1000,tx:L.tx,s:s}}
+  function dayList(sess){var o={},ks=[];sess.forEach(function(x){var k=x[1]+'–'+x[2];if(!o[k]){o[k]=[];ks.push(k)}o[k].push(DAY[x[0]])});return ks.map(function(k){return o[k].join('·')+' '+k}).join(' / ')}
+
+  var st={g:2,s:[1,2]};
+  var gr=$('#gr'),sb=$('#sb'),res=$('#res');
+  GR.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=n;b.setAttribute('role','radio');b.dataset.i=i;gr.appendChild(b)});
+  SUB.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=n;b.setAttribute('aria-pressed','false');b.dataset.i=i;sb.appendChild(b)});
+  gr.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;st.g=+b.dataset.i;draw()});
+  sb.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;var i=+b.dataset.i,k=st.s.indexOf(i);if(k<0)st.s.push(i);else st.s.splice(k,1);draw()});
+  gr.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(!d)return;e.preventDefault();st.g=(st.g+d+7)%7;draw();$('.chip[data-i="'+st.g+'"]',gr).focus()});
+  function overlap(a,b){for(var i=0;i<a.sess.length;i++)for(var j=0;j<b.sess.length;j++){var x=a.sess[i],y=b.sess[j];if(x[0]===y[0]&&mins(x[1])<mins(y[2])&&mins(y[1])<mins(x[2]))return true}return false}
+  function grid(g){
+    var L=LV[lvOf(g)],h='<table><thead><tr><th scope="col"></th>';
+    for(var d=1;d<=6;d++)h+='<th scope="col">'+DAY[d]+'</th>';
+    h+='</tr></thead><tbody>';
+    L.slots.forEach(function(sl){
+      h+='<tr><th scope="row">'+sl+'<br>시작</th>';
+      for(var d=1;d<=6;d++){
+        var cell='';
+        for(var s=0;s<4;s++){L.c[s][1].forEach(function(x){if(x[0]===d&&x[1]===sl)cell+='<div class="blk s'+s+(st.s.indexOf(s)<0?' off':'')+'">'+SUB[s]+'<small>'+x[1]+'–'+x[2]+'</small></div>'});}
+        h+='<td>'+cell+'</td>';
+      }
+      h+='</tr>';
+    });
+    return h+'</tbody></table>';
+  }
+  function draw(){
+    $$('.chip',gr).forEach(function(b){var on=+b.dataset.i===st.g;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1});
+    $$('.chip',sb).forEach(function(b){b.setAttribute('aria-pressed',st.s.indexOf(+b.dataset.i)>-1)});
+    var list=st.s.slice().sort().map(function(s){return cls(st.g,s)});
+    var h='<h3>'+GR[st.g]+' 수업 안내<span>'+LV[lvOf(st.g)].n+'</span></h3>';
+    if(!list.length){h+='<div class="empty">과목을 하나 이상 골라 주세요.</div>';}
+    else{
+      h+='<ul class="cl">';
+      var tuition=0,tx=0,wk=0,conflict=false;
+      list.forEach(function(c,i){
+        tuition+=c.fee;tx+=c.tx;wk+=c.sess.length;
+        for(var j=0;j<i;j++)if(overlap(c,list[j]))conflict=true;
+        h+='<li><span class="bar s'+c.s+'"></span><div><strong>'+c.name+'</strong><small>'+c.t+' 선생님 · 정원 '+c.cap+'명</small></div><div class="tm">'+dayList(c.sess)+'<small>'+(c.left?'<span class="left">남은 자리 '+c.left+'</span>':'<span class="left">정원 마감 · 대기 접수</span>')+'</small></div><div class="pr">월 '+won(c.fee)+'원<small>교재비 '+won(c.tx)+'원 별도</small></div></li>';
+      });
+      h+='</ul>';
+      var dc=list.length>=3?Math.round(tuition*.05):0,total=tuition-dc+tx;
+      h+='<div class="sum"><p>'+list.length+'과목 · 주 '+wk+'회 수업'+(dc?' · 3과목 이상 할인 −'+won(dc)+'원':'')+'</p><p>월 합계 <b>'+won(total)+'원</b> <span style="font-size:14px;color:var(--mute)">(교재비 포함)</span></p></div>';
+      if(conflict)h+='<div class="warn">고른 과목의 수업 시간이 겹칩니다. 상담 때 다른 반이나 시간으로 조정해 드립니다.</div>';
+      h+='<div class="tt">'+grid(st.g)+'</div><div class="leg">'+SUB.map(function(n,i){return '<span><i style="background:var(--s'+i+')"></i>'+n+'</span>'}).join('')+'<span>진하게 보이는 칸이 선택한 과목입니다</span></div>';
+    }
+    res.innerHTML=h;
+    var hs=$('#hsum');if(list.length){var tu=0,tx2=0;list.forEach(function(c){tu+=c.fee;tx2+=c.tx});var d2=list.length>=3?Math.round(tu*.05):0;hs.innerHTML=GR[st.g]+' '+list.map(function(c){return SUB[c.s]}).join('·')+' 월 합계 <b>'+won(tu-d2+tx2)+'원</b>'}else hs.textContent='과목을 하나 이상 골라 주세요.';
+    var pk=$('#pk');
+    if(list.length){pk.hidden=false;pk.textContent='선택한 반: '+list.map(function(c){return c.name}).join(', ')+' (이 내용이 상담 메모에 함께 전달됩니다)'}else pk.hidden=true;
+    $$('.gsel').forEach(function(s){s.value=GR[st.g]});
+  }
+  $$('.gsel').forEach(function(s){GR.forEach(function(n){var o=document.createElement('option');o.textContent=n;s.appendChild(o)});s.addEventListener('change',function(){st.g=GR.indexOf(s.value);draw()})});
+  draw();
+
+  var ctb=$('#ctb');
+  function drawCT(k){
+    var L=LV[k],h='';
+    for(var s=0;s<4;s++){var c=L.c[s];h+='<tr><th scope="row">'+SUB[s]+'</th><td>'+c[0]+'<small>'+TEA[k][s]+' 선생님</small></td><td>'+dayList(c[1])+'</td><td>'+L.cap+'명</td></tr>'}
+    ctb.innerHTML=h;
+    $$('.lvl button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.l===k)});
+  }
+  $$('.lvl button').forEach(function(b){b.addEventListener('click',function(){drawCT(b.dataset.l)})});
+  drawCT('el');
+
+  var tl='';
+  for(var s=0;s<4;s++){tl+='<div class="row"><div class="sj">'+SUB[s]+'</div>';['el','mid'].forEach(function(k){tl+='<div><h4>'+TEA[k][s]+' <small>'+LV[k].n+' · '+GR[LV[k].g[0]]+'–'+GR[LV[k].g[LV[k].g.length-1]]+'</small></h4><p>'+TBIO[k][s]+'</p></div>'});tl+='</div>'}
+  $('#tl').innerHTML=tl;
+
+  var ft='';
+  GR.forEach(function(n,i){ft+='<tr'+(i===4?' class="sp"':'')+'><td>'+n+'</td>'+FEE[i].map(function(v){return '<td>'+won(v*1000)+'<span class="u">원</span></td>'}).join('')+'</tr>'});
+  $('#ftb').innerHTML=ft;
+
+  var tabs=$$('.tabs [role=tab]'),forms=[$('#f0'),$('#f1')];
+  function tab(i){tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i)});forms.forEach(function(f,k){f.hidden=k!==i})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){tab(i)})});
+  $$('[data-tab]').forEach(function(a){a.addEventListener('click',function(){tab(+a.dataset.tab)})});
+  forms.forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();$('.ok',f).classList.add('show')})});
+
+  var bg=$('.burger'),mn=$('#menu');
+  bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  $$('#menu a').forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+
+})();
+</script>
+<div class="qm" role="group" aria-label="빠른 문의"><a href="tel:0255550187">전화</a><a href="#apply">상담<br>신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>리딩숲 영어 | 원서를 읽은 만큼 레벨이 올라가는 영어 학원</title>
+<meta name="description" content="리딩숲 영어는 초등 1학년부터 중학교 3학년까지 읽기 수준에 맞춰 반을 나누는 영어 독서 학원입니다. 레벨 체계, 반 편성 기준, 주간 시간표, 강사진, 수강료와 레벨 테스트 예약을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff;--paper2:#eef1fc;--card:#ffffff;--ink:#101a4f;--mute:#4a5380;--line:#d5dbf2;
+  --navy:#2346d6;--navy-d:#12206b;--navy-t:#e3e9fc;--ox:#1a37ac;--tan:#ffd23f;
+  --r:6px;--r2:12px;
+  --serif:'DM Serif Display','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16.5px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+svg,img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.3}
+p{margin:0}ul,ol{margin:0;padding:0;list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ox);outline-offset:3px;border-radius:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px}
+
+/* utility + header */
+.util{background:var(--navy);color:#dbe3ee;font-size:13.5px}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 0;flex-wrap:wrap}
+.util a{text-decoration:none;font-weight:600;color:#fff}
+.top{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:-.03em}
+.logo svg{width:34px;height:34px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{text-decoration:none;font-size:15.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--ox)}
+.nav .btn{border:0;padding:11px 18px;font-size:15px;color:#fff}
+.nav .btn:hover{background:var(--navy-d)}
+.nav-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:var(--r);cursor:pointer;padding:0;align-items:center;justify-content:center}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{display:block;width:20px;height:2px;background:var(--ink);position:relative;content:"";transition:transform .2s}
+.nav-toggle span::before{position:absolute;top:-6px}.nav-toggle span::after{position:absolute;top:6px}
+.nav-toggle[aria-expanded=true] span{background:transparent}
+.nav-toggle[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;font-weight:600;font-size:16px;padding:14px 26px;border-radius:var(--r);text-decoration:none;border:1.5px solid var(--navy);cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:var(--navy-d)}
+.btn.line{background:transparent;color:var(--navy)}
+.btn.line:hover{background:var(--navy);color:#fff}
+.btn.ox{background:var(--ox);border-color:var(--ox)}
+.btn.ox:hover{background:#6f2020;border-color:#6f2020}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+section{padding:96px 0}
+h2.big{font-size:clamp(26px,3.2vw,40px)}
+
+/* hero */
+.hero{padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,60px);line-height:1.22;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--ox)}
+.hero .lead{margin-top:26px;font-size:18px;color:var(--mute);max-width:540px}
+.hero .cta{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+.arch-host{perspective:1000px;max-width:460px;margin-left:auto;width:100%}
+.arch{width:100%;transform:rotateY(-9deg);transition:transform .3s ease-out;filter:drop-shadow(16px 18px 0 rgba(23,48,79,.12)) drop-shadow(0 26px 28px rgba(15,34,56,.2))}
+.band{background:var(--navy);color:#fff}
+.band dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0}
+.band dl div{padding:26px 28px 28px 0}
+.band dl div+div{padding-left:28px;border-left:1px solid rgba(255,255,255,.22)}
+.band dt{font-size:14px;color:#c4d0e0}
+.band dd{margin:2px 0 0;font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:-.02em;line-height:1.4}
+.band dd small{display:block;font-family:var(--sans);font-weight:400;font-size:14px;color:#c4d0e0;letter-spacing:0}
+
+/* levels */
+.levels-grid{display:grid;grid-template-columns:4fr 8fr;gap:56px}
+.intro p{margin-top:18px;color:var(--mute)}
+.intro .note{margin-top:24px;padding:16px 20px;border-left:3px solid var(--ox);background:var(--card);font-size:15px;color:var(--ink)}
+.stairs{border-top:2px solid var(--ink)}
+.stair{display:grid;grid-template-columns:76px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.stair .lv{font-family:var(--serif);font-weight:700;font-size:38px;line-height:1;color:var(--navy);letter-spacing:-.04em}
+.stair .lv small{display:block;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--ox);letter-spacing:0;margin-top:8px}
+.stair h3{font-size:21px}
+.stair h3 span{font-family:var(--sans);font-weight:500;font-size:14.5px;color:var(--mute);margin-left:8px;letter-spacing:0}
+.stair p{margin-top:6px;font-size:15.5px;color:#2e3a50}
+.stair .bar{height:8px;background:var(--paper2);margin-top:14px;border-radius:2px;position:relative}
+.stair .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);width:var(--w);border-radius:2px}
+.stair:nth-child(5) .bar i,.stair:nth-child(6) .bar i{background:var(--ox)}
+.stair .ar{margin-top:6px;font-size:13.5px;color:var(--mute)}
+
+/* placement */
+.placement{background:var(--navy-d);color:#f1ece0}
+.placement h2{color:#fff;max-width:640px}
+.placement .sub{margin-top:14px;color:#b9c6d8;max-width:620px}
+.steps{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.3)}
+.steps li{padding:28px 32px 8px 0}
+.steps li+li{padding-left:32px;border-left:1px solid rgba(255,255,255,.2)}
+.steps .n{font-family:var(--serif);font-size:15px;color:#e8b9a4;font-weight:600}
+.steps h3{font-size:22px;margin-top:6px;color:#fff}
+.steps p{margin-top:10px;color:#d3dbe7;font-size:15.5px}
+.steps ul{margin-top:12px;font-size:15px;color:#d3dbe7}
+.steps ul li{padding:5px 0 5px 16px;border:0;position:relative}
+.steps ul li::before{content:"";position:absolute;left:0;top:1em;width:8px;height:1.5px;background:#e8b9a4}
+.rule-row{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.3);padding-top:28px;font-size:15px;color:#d3dbe7}
+.rule-row div{padding-right:32px}
+.rule-row b{display:block;margin-bottom:6px;font-family:var(--serif);font-size:30px;color:#fff;font-weight:600;line-height:1.2}
+
+/* quiz */
+.quiz-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.quiz-grid .intro p+p{margin-top:12px}
+.quiz{background:var(--card);border:1.5px solid var(--ink);border-radius:var(--r2);padding:34px;min-height:430px;display:flex;flex-direction:column}
+.prog{display:flex;gap:6px;margin-bottom:22px}
+.prog i{flex:1;height:5px;background:var(--paper2);border-radius:2px}
+.prog i.on{background:var(--navy)}
+.q-meta{font-size:14px;color:var(--ox);font-weight:600}
+.q-text{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.5;margin-top:6px;letter-spacing:-.01em;word-break:normal}
+.q-pass{margin-top:12px;padding:14px 18px;background:var(--paper2);border-radius:var(--r);font-family:var(--serif);font-size:16.5px;line-height:1.7;word-break:normal}
+.opts{margin-top:18px;display:grid;gap:8px}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts label{display:flex;gap:14px;padding:12px 16px;border:1.5px solid var(--line);border-radius:var(--r);cursor:pointer;background:#fff;word-break:normal;transition:border-color .15s,background .15s}
+.opts label b{font-family:var(--serif);color:var(--navy);min-width:16px}
+.opts label:hover{border-color:var(--navy)}
+.opts input:checked+label{border-color:var(--navy);background:var(--navy-t)}
+.opts input:focus-visible+label{outline:3px solid var(--ox);outline-offset:2px}
+.q-foot{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.q-foot span{font-size:14px;color:var(--mute)}
+.q-res h3{font-size:30px;margin-top:6px}
+.q-res .score{font-size:15px;color:var(--mute);margin-top:4px}
+.q-res p{margin-top:16px}
+.q-res .acts{margin-top:auto;padding-top:24px;display:flex;gap:10px;flex-wrap:wrap}
+.q-res dl{margin:20px 0 0;border-top:1px solid var(--line)}
+.q-res dl div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.q-res dt{color:var(--mute)}.q-res dd{margin:0}
+
+/* method */
+.method{background:var(--card);border-block:1px solid var(--line)}
+.m-head{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end;margin-bottom:40px}
+.m-head p{color:var(--mute)}
+.lesson{display:flex;height:64px;border-radius:var(--r);overflow:hidden;border:1.5px solid var(--ink)}
+.lesson div{display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:600;font-size:18px;color:#fff;min-width:0}
+.lesson div:nth-child(1){background:#2c4a73;flex:15}
+.lesson div:nth-child(2){background:var(--navy);flex:30}
+.lesson div:nth-child(3){background:#4d6e93;flex:15}
+.lesson div:nth-child(4){background:var(--ox);flex:20}
+.lesson div:nth-child(5){background:#b9694f;flex:10}
+.lesson-leg{display:flex;margin-top:12px;font-size:14.5px}
+.lesson-leg div{padding-right:8px;min-width:0}
+.lesson-leg div:nth-child(1){flex:15}.lesson-leg div:nth-child(2){flex:30}.lesson-leg div:nth-child(3){flex:15}.lesson-leg div:nth-child(4){flex:20}.lesson-leg div:nth-child(5){flex:10}
+.lesson-leg b{display:block;font-weight:600}
+.lesson-leg span{color:var(--mute)}
+.m-cols{margin-top:56px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 64px}
+.m-cols dl{margin:0}
+.m-cols div{padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:120px 1fr;gap:16px}
+.m-cols dt{font-family:var(--serif);font-weight:700;font-size:18px}
+.m-cols dd{margin:0;color:#2e3a50;font-size:15.5px}
+
+/* schedule */
+.sch-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px;flex-wrap:wrap}
+.sch-head p{color:var(--mute);max-width:480px}
+.sch{display:grid;grid-template-columns:78px repeat(6,1fr);border-top:2px solid var(--ink);border-left:1px solid var(--line)}
+.sch>div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px;min-height:78px;font-size:14px}
+.sch .h{min-height:0;text-align:center;font-family:var(--serif);font-weight:700;font-size:16px;padding:10px 4px;background:var(--paper2)}
+.sch .tm{font-family:var(--serif);font-weight:600;font-size:15px;color:var(--navy);display:flex;align-items:center;justify-content:center;background:var(--card)}
+.cls{display:block;height:100%;padding:8px 10px;border-radius:var(--r);border-left:4px solid var(--navy);background:var(--navy-t);line-height:1.4}
+.cls b{display:block;font-family:var(--serif);font-size:16px}
+.cls span{font-size:13px;color:#33415a}
+.cls.hi{border-color:var(--ox);background:#f1dcd6}
+.cls.mid{border-color:#4d6e93;background:#e6ecf3}
+.sch-list{display:none}
+.sch-note{margin-top:20px;font-size:14.5px;color:var(--mute);display:flex;gap:28px;flex-wrap:wrap}
+
+/* teachers */
+.teachers{background:var(--paper2)}
+.t-grid{display:grid;grid-template-columns:4fr 8fr;gap:56px}
+.t-list{border-top:2px solid var(--ink)}
+.t-list li{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line)}
+.t-list h3{font-size:24px}
+.t-list h3 small{display:block;font-family:var(--sans);font-size:14.5px;font-weight:500;color:var(--ox);margin-top:2px;letter-spacing:0}
+.t-list p{color:#2e3a50;font-size:15.5px}
+.lv-tags{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.lv-tags span{font-family:var(--serif);font-weight:600;font-size:13.5px;padding:2px 10px;border:1px solid var(--navy);color:var(--navy);border-radius:99px}
+
+/* tuition */
+.price-list{border-top:2px solid var(--ink)}
+.price-list li{display:grid;grid-template-columns:200px 1fr auto;gap:28px;padding:28px 0;border-bottom:1px solid var(--line);align-items:center}
+.price-list h3{font-size:23px}
+.price-list h3 small{display:block;font-family:var(--sans);font-size:14.5px;color:var(--mute);font-weight:500;letter-spacing:0;margin-top:2px}
+.price-list .desc{color:#2e3a50;font-size:15.5px}
+.price-list .amt{font-family:var(--serif);font-weight:700;font-size:34px;letter-spacing:-.03em;color:var(--navy);text-align:right;white-space:nowrap}
+.price-list .amt small{font-family:var(--sans);font-size:14.5px;color:var(--mute);font-weight:500;letter-spacing:0;margin-left:4px}
+.fees{margin-top:36px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px 56px;font-size:15px;color:#2e3a50}
+.fees li{padding-left:18px;position:relative}
+.fees li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1.5px;background:var(--ox)}
+
+/* reserve */
+.reserve{background:var(--navy);color:#fff}
+.res-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px}
+.reserve h2{color:#fff}
+.reserve .lead{margin-top:16px;color:#c9d4e4}
+.info{margin-top:30px;border-top:1px solid rgba(255,255,255,.25)}
+.info div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:15.5px}
+.info dt{color:#b9c6d8}.info dd{margin:0}
+.info a{text-decoration:none;font-family:var(--serif);font-weight:700;font-size:20px}
+.booking{background:var(--card);color:var(--ink);border-radius:var(--r2);padding:34px}
+.booking h3{font-size:22px;margin-bottom:6px}
+.booking .hint{font-size:14px;color:var(--mute)}
+.pick{margin-top:18px}
+.pick>label,.pick>span.l{display:block;font-weight:600;font-size:14.5px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:block;padding:9px 14px;border:1.5px solid var(--line);border-radius:var(--r);background:#fff;font-size:15px;cursor:pointer;text-align:center;min-width:76px}
+.chips label small{display:block;font-size:12.5px;color:var(--mute);line-height:1.3}
+.chips label:hover{border-color:var(--navy)}
+.chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:checked+label small{color:#c9d4e4}
+.chips input:focus-visible+label{outline:3px solid var(--ox);outline-offset:2px}
+.sel-sum{margin-top:16px;padding:12px 16px;background:var(--navy-t);border-radius:var(--r);font-size:15px}
+.fgrid{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrid .full{grid-column:1/-1}
+.fgrid label.l{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.fgrid input[type=text],.fgrid input[type=tel],.fgrid select,.fgrid textarea{width:100%;padding:11px 14px;border:1.5px solid #c9c0a8;border-radius:var(--r);background:#fff;font-size:16px}
+.fgrid textarea{min-height:84px;resize:vertical}
+.fgrid input:focus-visible,.fgrid select:focus-visible,.fgrid textarea:focus-visible{outline:3px solid var(--ox);outline-offset:1px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute)}
+.agree input{margin-top:5px;width:18px;height:18px;accent-color:var(--navy)}
+.demo-msg{margin-top:12px;font-weight:600;color:var(--ox);font-size:15px}
+.booking .btn{width:100%}
+
+footer{background:var(--navy-d);color:#b4c0d2;padding:48px 0 96px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:28px}
+footer b{color:#f1ece0;font-family:var(--serif);font-size:17px}
+footer p{margin-top:8px;line-height:1.85}
+footer nav{display:flex;gap:20px}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+
+@media (prefers-reduced-motion:no-preference){
+  .arch .bk{transform-box:fill-box;transform-origin:50% 100%;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+  .arch .bk:nth-child(2){animation-delay:.08s}.arch .bk:nth-child(3){animation-delay:.16s}.arch .bk:nth-child(4){animation-delay:.24s}.arch .bk:nth-child(5){animation-delay:.32s}.arch .bk:nth-child(6){animation-delay:.4s}
+  @keyframes grow{from{transform:scaleY(.2);opacity:0}to{transform:none;opacity:1}}
+}
+
+@media (max-width:1000px){
+  .nav-toggle{display:flex}
+  .nav{position:absolute;left:0;right:0;top:72px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 20px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .nav .btn{margin-top:14px;padding:14px;border-bottom:0}
+  .top .wrap{position:relative}
+  section{padding:64px 0}
+  .hero{padding:40px 0 48px}
+  .hero-grid,.levels-grid,.quiz-grid,.m-head,.t-grid,.res-grid{grid-template-columns:1fr;gap:32px}
+  .arch-host{margin:0 auto;max-width:400px}
+  .band dl{grid-template-columns:1fr 1fr}
+  .band dl div:nth-child(3){padding-left:0;border-left:0}
+  .band dl div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
+  .steps,.rule-row{grid-template-columns:1fr}
+  .steps li,.steps li+li{padding:24px 0 8px;border-left:0;border-top:1px solid rgba(255,255,255,.2)}
+  .steps{border-top:0}
+  .rule-row div{padding:0 0 20px}
+  .m-cols{grid-template-columns:1fr}
+  .m-cols dl+dl div:first-child{border-top:1px solid var(--line)}
+  .sch{display:none}
+  .sch-list{display:block}
+  .t-list li{grid-template-columns:1fr;gap:10px}
+  .price-list li{grid-template-columns:1fr auto;gap:8px 16px}
+  .price-list .desc{grid-column:1/-1;order:3}
+  .fees{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{width:min(1180px,100% - 40px)}
+  .util .wrap span:last-child{display:none}
+  body{font-size:16px}
+  .hero .lead{font-size:16.5px}
+  .band dd{font-size:18px}
+  .stair{grid-template-columns:56px 1fr;gap:14px}
+  .stair .lv{font-size:30px}
+  .lesson{height:56px}.lesson div{font-size:14px}
+  .lesson-leg{flex-wrap:wrap;gap:8px 0}
+  .lesson-leg div{flex:none!important;width:50%}
+  .m-cols div{grid-template-columns:1fr;gap:4px}
+  .quiz{padding:22px;min-height:0}
+  .q-text{font-size:19px}
+  .booking{padding:22px}
+  .fgrid{grid-template-columns:1fr}
+  .price-list .amt{font-size:28px}
+  footer .wrap{grid-template-columns:1fr}
+  .sch-list li{display:grid;grid-template-columns:64px 1fr;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+}
+.sch-list li{display:grid;grid-template-columns:70px 1fr auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}
+.sch-list{border-top:2px solid var(--ink)}
+.sch-list b{font-family:var(--serif);font-size:18px;color:var(--navy)}
+.sch-list span:last-child{color:var(--mute);font-size:14px}
+/* blue / white / yellow theme */
+:focus-visible{outline-color:#2346d6}
+.hero :focus-visible,.placement :focus-visible,.reserve :focus-visible,.util :focus-visible,.band :focus-visible{outline-color:#ffd23f}
+body{font-size:16px}
+section{padding:80px 0}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.01em}
+h2.big{font-size:clamp(26px,2.6vw,34px)}
+.util{background:var(--navy-d)}
+.logo{font-size:22px}
+.ph{overflow:hidden;border-radius:var(--r2);background:var(--paper2)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ph:hover img{transform:scale(1.025)}
+.btn.ox{background:#ffd23f;border-color:#ffd23f;color:#101a4f}
+.btn.ox:hover{background:#ffc400;border-color:#ffc400}
+.btn.line.on-blue{color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line.on-blue:hover{background:#fff;color:var(--navy)}
+.nav .btn{background:var(--navy);color:#fff}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:48px 0 0}
+.hero-grid{grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(30px,3.4vw,46px);line-height:1.3;letter-spacing:-.015em}
+.hero h1 em{color:#ffd23f}
+.hero .lead{margin-top:16px;font-size:17px;color:#dbe3fb;max-width:31em}
+.lvfind{margin-top:26px;background:#fff;color:var(--ink);border-radius:var(--r2);padding:20px 22px 22px}
+.lvfind>b{display:block;font-size:15px;margin-bottom:10px}
+.lvfind .chips label{padding:8px 12px;min-width:60px;font-size:15px;background:#fff}
+.lvfind .chips{gap:6px}
+.lvout{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:15.5px;min-height:92px}
+.lvout strong{font-family:var(--serif);font-size:22px;color:var(--navy);display:block}
+.lvout span{display:block;color:var(--mute);font-size:14.5px;margin-top:2px}
+.lvfind .cta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.lvfind .btn{padding:11px 20px;font-size:15px}
+.lvfind .btn.line{color:var(--navy);border-color:var(--navy)}
+.arch-host{max-width:none;margin:0;perspective:1000px}
+.hero-photo{position:relative;transform:rotateY(-6deg);transition:transform .3s ease-out}
+.hero-photo .ph{aspect-ratio:1/1.02;border-radius:var(--r2);box-shadow:14px 14px 0 #ffd23f}
+.hero-photo .ph img{object-position:22% 50%}
+.band{background:var(--navy-d);margin-top:56px}
+.band .wrap{width:min(1180px,100% - 48px)}
+.band dd{font-size:19px}
+/* levels */
+.levels-grid .intro .ph{margin-top:26px;aspect-ratio:4/3}
+.stair .lv{color:var(--navy)}
+.stair .lv small{color:var(--ox)}
+.stair:nth-child(5) .bar i,.stair:nth-child(6) .bar i{background:#f2b705}
+/* placement */
+.placement{background:var(--navy-d)}
+.steps .n{color:#ffd23f}
+.steps ul li::before{background:#ffd23f}
+.rule-row b{font-size:26px;color:#ffd23f}
+/* quiz */
+#quiz{background:var(--paper2)}
+.quiz{border:1.5px solid var(--navy);background:#fff}
+.q-meta{color:var(--navy)}
+.opts input:checked+label{background:var(--navy-t)}
+/* method */
+.method{background:#fff;border-block:0}
+.method .m-photo{margin-top:40px;aspect-ratio:21/8}
+.method .m-photo img{object-position:50% 45%}
+.lesson{border-color:var(--navy)}
+.lesson div:nth-child(1){background:#2346d6}
+.lesson div:nth-child(2){background:#1a37ac}
+.lesson div:nth-child(3){background:#4a69e0}
+.lesson div:nth-child(4){background:#ffd23f;color:#101a4f}
+.lesson div:nth-child(5){background:#f2b705;color:#101a4f}
+.m-cols{margin-top:40px}
+/* schedule */
+.cls.hi{border-color:#d4a300;background:#fff3c4}
+.cls.mid{border-color:#4a69e0;background:#e3e9fc}
+.cls{border-left-color:var(--navy)}
+/* teachers */
+.teachers{background:var(--paper2)}
+.teachers .ph{margin-top:26px;aspect-ratio:4/3}
+.t-list h3 small{color:var(--navy)}
+.lv-tags span{background:#fff}
+/* tuition */
+.price-list .amt{font-size:30px}
+.price-list h3{font-size:22px}
+/* reserve */
+.reserve{background:var(--navy)}
+.reserve .ph{margin-top:28px;aspect-ratio:16/9}
+.booking{background:#fff}
+.demo-msg{color:var(--navy)}
+footer{background:var(--navy-d)}
+@media (prefers-reduced-motion:reduce){.hero-photo{transform:none!important}}
+@media (max-width:1000px){
+  section{padding:56px 0}
+  .hero{padding-top:32px}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-photo{transform:none!important}
+  .hero-photo .ph{box-shadow:8px 8px 0 #ffd23f;aspect-ratio:4/3}
+  .band{margin-top:40px}
+  .method .m-photo{aspect-ratio:16/9}
+}
+@media (max-width:640px){
+  .lvfind{padding:16px}
+  .lvout{min-height:0}
+}
+.qm{position:fixed;right:16px;bottom:24px;z-index:50;display:grid;width:60px;background:#ffd23f;color:#111;border-radius:var(--r2);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18);}.qm a{display:grid;place-items:center;padding:13px 4px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;color:inherit;word-break:keep-all}.qm a+a{border-top:1px solid rgba(17,17,17,.25)}.qm a:hover{opacity:.82}@media(max-width:640px){.qm{display:none}}
+.hero{padding-bottom:64px}
+/* placement 2열 */
+.placement .wrap{display:grid;grid-template-columns:5fr 7fr;column-gap:72px;align-items:start}
+.placement .wrap>div:first-child{grid-column:1;grid-row:1}
+.placement .steps{grid-column:2;grid-row:1/span 2;grid-template-columns:1fr;margin-top:0;border-top:1px solid rgba(255,255,255,.3)}
+.placement .steps>li,.placement .steps>li+li{padding:26px 0 26px;border-left:0;border-bottom:1px solid rgba(255,255,255,.2)}
+.placement .steps>li:last-child{border-bottom:0}
+.placement .rule-row{grid-column:1;grid-row:2;grid-template-columns:1fr;margin-top:36px;border-top:0;padding-top:0}
+.placement .rule-row div{padding:16px 0;border-top:1px solid rgba(255,255,255,.2)}
+.placement .rule-row b{font-size:20px;margin-bottom:4px;color:#ffd23f}
+@media(max-width:900px){.placement .steps ul li,.placement .steps ul li+li{padding:5px 0 5px 16px;border-top:0}.placement .wrap{display:block}.placement .steps{margin-top:32px}.placement .rule-row{margin-top:24px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<div class="util"><div class="wrap"><span>레벨 테스트 접수 평일 14:00~20:00 · 토 10:00~16:00</span><span>상담 전화 <a href="tel:025550187">02-555-0187</a></span></div></div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="리딩숲 영어 처음으로">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#2346d6"/><rect x="8" y="17" width="5" height="9" fill="#fff"/><rect x="14.5" y="12" width="5" height="14" fill="#fff"/><rect x="21" y="7" width="5" height="19" fill="#ffd23f"/></svg>
+      리딩숲 영어
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#levels">레벨 체계</a>
+      <a href="#method">수업 방식</a>
+      <a href="#schedule">시간표</a>
+      <a href="#teachers">강사진</a>
+      <a href="#tuition">수강료</a>
+      <a class="btn" href="#reserve">레벨 테스트 예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="h-hero">원서를 읽은 만큼<br><em>레벨이 올라가는</em> 영어 학원</h1>
+      <p class="lead">초등 1학년부터 중학교 3학년까지, 레벨 테스트로 읽기 수준을 먼저 재고 같은 수준의 학생 8명 이하로 반을 만듭니다.</p>
+      <div class="lvfind">
+        <b id="lf-l">학년을 고르면 시작 레벨과 수업 요일이 보입니다</b>
+        <div class="chips" id="lfGrades" role="radiogroup" aria-labelledby="lf-l"></div>
+        <div class="lvout" id="lfOut" aria-live="polite"><strong>학년을 골라 주세요</strong><span>실제 반은 레벨 테스트 결과로 정해집니다.</span></div>
+        <div class="cta"><a class="btn ox" href="#reserve">레벨 테스트 예약</a><a class="btn line" href="#quiz">5문항으로 먼저 가늠해 보기</a></div>
+      </div>
+    </div>
+    <div class="arch-host"><div class="hero-photo" data-tilt="4"><div class="ph"><img src="/ai/photos/readingsup-english/hero.jpg" width="1000" height="667" alt="화이트보드에 영어 문장을 쓰며 학생과 이야기하는 강사"></div></div></div>
+  </div>
+</section>
+
+<section id="levels" aria-labelledby="h-lv" style="padding-top:88px">
+  <div class="wrap levels-grid">
+    <div class="intro">
+      <h2 class="big" id="h-lv">레벨은 읽을 수 있는 책으로 정합니다</h2>
+      <p>같은 5학년이라도 읽는 책의 수준은 L2부터 L5까지 다양합니다. 학년은 참고만 하고, 레벨 테스트로 잰 읽기 수준에 맞춰 레벨을 정합니다.</p>
+      <p class="note">AR 지수는 미국에서 쓰는 도서 난이도 기준입니다. 학원에서는 AR 퀴즈로 읽은 내용을 확인하고, 한 달 단위로 지수 변화를 학부모 리포트에 적습니다.</p>
+      <div class="ph"><img src="/ai/photos/readingsup-english/chalk.jpg" width="1000" height="667" alt="칠판에 적힌 영어 받아쓰기 단어 목록" loading="lazy"></div>
+    </div>
+    <ol class="stairs" id="stairs"></ol>
+  </div>
+</section>
+
+<section class="placement" id="placement" aria-labelledby="h-pl">
+  <div class="wrap">
+    <div >
+      <h2 class="big" id="h-pl">반 편성은 레벨 테스트 한 번, 60분으로 끝납니다</h2>
+      <p class="sub">테스트 당일에 상담까지 마치고, 결과와 배정 반은 그날 안에 전화나 문자로 알려 드립니다.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="n">1단계</span>
+        <h3>레벨 테스트 60분</h3>
+        <ul>
+          <li>필기 40분: 독해, 어휘, 문법</li>
+          <li>인터뷰 10분: 짧은 글 낭독과 질문 답하기</li>
+          <li>상담 10분: 보호자와 학생의 목표 확인</li>
+        </ul>
+      </li>
+      <li>
+        <span class="n">2단계</span>
+        <h3>반 배정</h3>
+        <p>독해 점수로 레벨을 정하고, 어휘와 낭독 결과를 보고 한 단계 위아래로 조정합니다. 한 반 안의 학년 차이는 2학년 이내로 묶습니다.</p>
+      </li>
+      <li>
+        <span class="n">3단계</span>
+        <h3>승급과 재배정</h3>
+        <p>첫 수업 4주 뒤에 반이 맞는지 한 번 더 확인합니다. 이후 승급은 3개월마다 AR 퀴즈와 단어 시험, 쓰기 과제를 보고 정합니다.</p>
+      </li>
+    </ol>
+    <div class="rule-row">
+      <div><b>8명</b>한 반 최대 인원. 9번째 지원자는 같은 레벨의 다른 요일 반이나 대기 명단으로 안내합니다.</div>
+      <div><b>2학년</b>같은 반 안에서 허용하는 최대 학년 차이. 읽기 수준이 같아도 이보다 벌어지면 반을 나눕니다.</div>
+      <div><b>재시험 가능</b>방학마다 레벨 테스트를 다시 볼 수 있습니다. 재시험 비용은 받지 않습니다.</div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" aria-labelledby="h-qz">
+  <div class="wrap quiz-grid">
+    <div class="intro">
+      <h2 class="big" id="h-qz">5문항으로 대략의 위치를 먼저 확인해 보세요</h2>
+      <p>소리, 읽기, 문법, 어휘, 추론 순서로 점점 어려워집니다. 모르는 문항은 짐작해서 고르면 됩니다. 시간제한은 없습니다.</p>
+      <p>이 진단은 점수 기준의 참고용입니다. 낭독과 쓰기는 정식 레벨 테스트에서 직접 확인하기 때문에 실제 배정과 다를 수 있습니다.</p>
+    </div>
+    <div class="quiz" id="quiz-box" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="method" id="method" aria-labelledby="h-me">
+  <div class="wrap">
+    <div class="m-head">
+      <h2 class="big" id="h-me">90분 수업은 읽기에서 시작해 토론으로 끝납니다</h2>
+      <p>수업 순서는 모든 레벨이 같고, 시간 배분과 책의 난이도만 달라집니다. 숙제는 하루 20분 읽기와 읽은 기록 한 줄입니다.</p>
+    </div>
+    <div >
+      <div class="lesson" role="img" aria-label="90분 수업 구성: 낭독과 듣기 15분, 정독과 질문 30분, 어휘 15분, 쓰기 20분, 토론 10분">
+        <div>15</div><div>30</div><div>15</div><div>20</div><div>10</div>
+      </div>
+      <div class="lesson-leg">
+        <div><b>낭독·듣기</b><span>15분</span></div>
+        <div><b>정독과 질문</b><span>30분</span></div>
+        <div><b>어휘</b><span>15분</span></div>
+        <div><b>쓰기</b><span>20분</span></div>
+        <div><b>토론</b><span>10분</span></div>
+      </div>
+    </div>
+    <div class="ph m-photo"><img src="/ai/photos/readingsup-english/tiles.jpg" width="1000" height="667" alt="나무 책상 위에 흩어진 영어 알파벳 타일" loading="lazy"></div>
+    <div class="m-cols">
+      <dl>
+        <div><dt>교재</dt><dd>레벨마다 정해 둔 원서 목록에서 한 달에 한 권씩 읽습니다. 책은 교실 서가에서 빌려 가고, 학원 자체 워크북을 함께 씁니다.</dd></div>
+        <div><dt>숙제</dt><dd>음원을 들으며 하루 20분 읽고, 읽기 기록장에 한 줄을 씁니다. 기록장은 수업 시작 때 강사가 확인합니다.</dd></div>
+      </dl>
+      <dl>
+        <div><dt>평가</dt><dd>매월 마지막 주에 단어 시험과 AR 퀴즈를 봅니다. 점수는 학생 본인의 지난달 기록과만 견줍니다.</dd></div>
+        <div><dt>리포트</dt><dd>월 1회 읽은 책, AR 지수 변화, 쓰기 결과물, 강사 코멘트를 보냅니다. 정기 상담은 분기마다 15분씩 진행합니다.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="schedule" aria-labelledby="h-sc">
+  <div class="wrap">
+    <div class="sch-head">
+      <h2 class="big" id="h-sc">주간 시간표</h2>
+      <p>레벨마다 요일이 정해져 있습니다. L1, L3, L5는 월·수·금, L2, L4, L6은 화·목·토에 수업합니다. 일요일은 쉽니다.</p>
+    </div>
+    <div class="sch" id="sch" role="table" aria-label="주간 시간표"></div>
+    <ul class="sch-list" id="schList"></ul>
+    <p class="sch-note"><span>모든 수업 90분</span><span>한 반 8명 이하</span><span>공휴일은 휴강, 보강은 다음 주 같은 시간대에 진행합니다</span></p>
+  </div>
+</section>
+
+<section class="teachers" id="teachers" aria-labelledby="h-te">
+  <div class="wrap t-grid">
+    <div >
+      <h2 class="big" id="h-te">레벨마다 담임 선생님이 있습니다</h2>
+      <p style="margin-top:18px;color:var(--mute)">반이 바뀌어도 읽기 기록장은 그대로 넘어갑니다. 강사들은 매주 월요일 오전에 학생별 진도를 맞춰 봅니다.</p>
+      <div class="ph"><img src="/ai/photos/readingsup-english/teach.jpg" width="1000" height="667" alt="화이트보드 앞에서 학생에게 질문하는 강사" loading="lazy"></div>
+    </div>
+    <ul class="t-list">
+      <li>
+        <h3>강서윤<small>원장 · L5, L6 담당</small></h3>
+        <div><p>중학생 독해와 서술형 쓰기를 맡고 있습니다. 글을 읽고 근거 문장에 밑줄을 긋게 한 뒤 자기 말로 다시 쓰는 연습을 합니다. 레벨 테스트 상담도 직접 합니다.</p><div class="lv-tags"><span>L5</span><span>L6</span></div></div>
+      </li>
+      <li>
+        <h3>Daniel Reeves<small>원어민 강사 · 토론과 쓰기</small></h3>
+        <div><p>L4부터 L6 수업의 마지막 30분, 토론과 쓰기 시간에 들어갑니다. 한국어로 설명하지 않고 쉬운 영어로 바꿔 말해 주는 방식으로 진행합니다.</p><div class="lv-tags"><span>L4</span><span>L5</span><span>L6</span></div></div>
+      </li>
+      <li>
+        <h3>윤지후<small>저학년 담당 · 파닉스</small></h3>
+        <div><p>알파벳과 파닉스 규칙을 소리 내어 읽는 수업을 맡습니다. 한 번에 새로 배우는 소리는 3개를 넘기지 않고, 이전 소리를 매번 다시 읽고 시작합니다.</p><div class="lv-tags"><span>L1</span><span>L2</span></div></div>
+      </li>
+      <li>
+        <h3>정해린<small>챕터북 담당</small></h3>
+        <div><p>그림책에서 챕터북으로 넘어가는 시기를 지도합니다. 한 챕터를 읽고 세 문장으로 줄거리를 말하는 것이 이 단계의 핵심 과제입니다.</p><div class="lv-tags"><span>L3</span><span>L4</span></div></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="tuition" aria-labelledby="h-tu">
+  <div class="wrap">
+    <div class="sch-head">
+      <h2 class="big" id="h-tu">수강료</h2>
+      <p>수강료는 매월 첫 수업일에 한 달 치를 납부합니다. 카드와 계좌이체 모두 가능하고, 환불은 학원법 시행령 기준에 따릅니다.</p>
+    </div>
+    <ul class="price-list">
+      <li><h3>L1 ~ L2<small>초등 1~3학년</small></h3><p class="desc">주 3회 90분. 파닉스와 리더스북 읽기, 낭독 비중이 큽니다.</p><p class="amt">360,000<small>원 / 월</small></p></li>
+      <li><h3>L3 ~ L4<small>초등 4~6학년</small></h3><p class="desc">주 3회 90분. 챕터북 읽기와 단락 쓰기, 원어민 토론이 들어갑니다.</p><p class="amt">380,000<small>원 / 월</small></p></li>
+      <li><h3>L5 ~ L6<small>중학생</small></h3><p class="desc">주 3회 90분. 소설과 논픽션 읽기, 에세이 쓰기, 내신 서술형 대비를 함께 합니다.</p><p class="amt">410,000<small>원 / 월</small></p></li>
+    </ul>
+    <ul class="fees">
+      <li>워크북 비용은 분기마다 42,000원, 원서는 교실 서가에서 무료로 빌립니다</li>
+      <li>레벨 테스트와 상담은 무료이고, 재시험 비용도 받지 않습니다</li>
+      <li>형제·자매가 함께 다니면 두 번째부터 월 수강료 5% 할인</li>
+      <li>원서를 잃어버리거나 훼손하면 구입가 기준으로 변상합니다</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reserve" id="reserve" aria-labelledby="h-rs">
+  <div class="wrap res-grid">
+    <div >
+      <h2 class="big" id="h-rs">레벨 테스트 예약</h2>
+      <p class="lead">날짜와 시간을 고르고 학생 정보를 남기면 예약 전날 확인 문자를 보냅니다. 테스트 당일에는 필기구만 가져오시면 됩니다.</p>
+      <dl class="info">
+        <div><dt>전화</dt><dd><a href="tel:025550187">02-555-0187</a></dd></div>
+        <div><dt>접수 시간</dt><dd>평일 14:00~20:00 · 토 10:00~16:00</dd></div>
+        <div><dt>주소</dt><dd>서울 강동구 숲마루길 214, 4층 (숲마루역 1번 출구 도보 6분)</dd></div>
+        <div><dt>소요 시간</dt><dd>60분 (필기, 인터뷰, 상담)</dd></div>
+      </dl>
+      <div class="ph"><img src="/ai/photos/readingsup-english/board.jpg" width="1000" height="667" alt="화이트보드의 영어 문법을 함께 확인하는 두 사람" loading="lazy"></div>
+    </div>
+    <form class="booking" id="booking">
+      <h3>1. 날짜와 시간</h3>
+      <p class="hint">일요일은 접수하지 않습니다. 오늘부터 7일 안의 날짜만 보입니다.</p>
+      <div class="pick"><span class="l" id="dl">날짜</span><div class="chips" id="dates" role="radiogroup" aria-labelledby="dl"></div></div>
+      <div class="pick"><span class="l" id="tl">시간</span><div class="chips" id="times" role="radiogroup" aria-labelledby="tl"><p class="hint">날짜를 먼저 골라 주세요.</p></div></div>
+      <p class="sel-sum" id="sum" hidden></p>
+      <div class="fgrid">
+        <div class="full"><h3 style="font-size:22px">2. 학생 정보</h3></div>
+        <div><label class="l" for="b-name">학생 이름</label><input id="b-name" type="text" required autocomplete="off"></div>
+        <div><label class="l" for="b-grade">학년</label>
+          <select id="b-grade" required><option value="">선택</option><option>초등 1학년</option><option>초등 2학년</option><option>초등 3학년</option><option>초등 4학년</option><option>초등 5학년</option><option>초등 6학년</option><option>중학교 1학년</option><option>중학교 2학년</option><option>중학교 3학년</option></select></div>
+        <div><label class="l" for="b-tel">보호자 연락처</label><input id="b-tel" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></div>
+        <div><label class="l" for="b-lv">예상 레벨</label>
+          <select id="b-lv"><option value="">모르겠어요</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option><option>L6</option></select></div>
+        <div class="full"><label class="l" for="b-msg">영어 학습 경험, 궁금한 점</label><textarea id="b-msg" placeholder="다니던 학원, 읽어 본 책, 걱정되는 부분 등을 적어 주세요."></textarea></div>
+        <label class="agree full"><input type="checkbox" required> 예약 확인 연락을 위한 개인정보(학생 이름, 학년, 보호자 연락처) 수집에 동의합니다.</label>
+        <div class="full"><button class="btn ox" type="submit">레벨 테스트 예약하기</button><p class="demo-msg" role="status" hidden>예약 신청이 접수되었습니다. 예약 전날 확인 문자를 보내 드립니다</p></div>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>리딩숲 영어학원</b>
+      <p>대표 강서윤 · 사업자등록번호 106-82-41935<br>서울 강동구 숲마루길 214, 4층 · 전화 02-555-0187<br>평일 14:00~20:30 · 토 10:00~16:00 · 일요일 휴무</p>
+    </div>
+    <nav aria-label="약관"><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></nav>
+    <p class="copy">© 2026 리딩숲 영어학원. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+
+  /* 메뉴 */
+  var tg=$('.nav-toggle'),nav=$('#nav');
+  tg.addEventListener('click',function(){var o=nav.classList.toggle('open');tg.setAttribute('aria-expanded',o);tg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');tg.setAttribute('aria-expanded','false')})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');tg.setAttribute('aria-expanded','false');tg.focus()}});
+
+  /* 레벨 체계 */
+  var LV=[
+   {n:'L1',name:'씨앗',sub:'파닉스',grade:'초1~2',ar:'AR 1.0 미만',w:'18%',d:'알파벳과 파닉스 규칙, 사이트 워드를 익힙니다. 소리 내어 단어와 짧은 문장을 읽는 것이 목표입니다.'},
+   {n:'L2',name:'새싹',sub:'리더스북',grade:'초2~3',ar:'AR 1.0~2.0',w:'34%',d:'그림이 많은 리더스북을 한 권씩 끊김 없이 읽고, 줄거리를 한두 문장으로 말합니다.'},
+   {n:'L3',name:'가지',sub:'챕터북 입문',grade:'초4~5',ar:'AR 2.0~3.5',w:'50%',d:'얇은 챕터북으로 넘어갑니다. 챕터마다 세 문장으로 요약하고, 모르는 단어를 문맥으로 짐작해 봅니다.'},
+   {n:'L4',name:'수풀',sub:'챕터북',grade:'초5~6',ar:'AR 3.5~5.0',w:'66%',d:'시리즈 챕터북과 쉬운 비문학을 읽습니다. 인물과 사건을 분석하고 한 단락짜리 글을 씁니다.'},
+   {n:'L5',name:'숲',sub:'소설·논픽션',grade:'중1~2',ar:'AR 5.0~7.0',w:'82%',d:'아동 소설과 과학·사회 논픽션을 읽습니다. 근거를 들어 의견을 쓰고 영어로 토론합니다.'},
+   {n:'L6',name:'우듬지',sub:'심화 독해',grade:'중2~3',ar:'AR 7.0 이상',w:'100%',d:'시사 기사와 단편소설을 읽고 에세이 한 편을 완성합니다. 내신 서술형 유형도 함께 다룹니다.'}
+  ];
+  $('#stairs').innerHTML=LV.map(function(l){
+    return '<li class="stair"><div class="lv">'+l.n+'<small>'+l.grade+'</small></div><div><h3>'+l.name+'<span>'+l.sub+'</span></h3><p>'+l.d+'</p><div class="bar" aria-hidden="true"><i style="--w:'+l.w+'"></i></div><p class="ar">'+l.ar+'</p></div></li>';
+  }).join('');
+
+  /* 시간표 */
+  var DAYS=['월','화','수','목','금','토'];
+  var CL=[
+   {lv:1,g:'초1~2',days:[0,2,4],s:'15:30',e:'17:00'},
+   {lv:3,g:'초4~5',days:[0,2,4],s:'17:15',e:'18:45'},
+   {lv:5,g:'중1~2',days:[0,2,4],s:'19:00',e:'20:30'},
+   {lv:2,g:'초2~3',days:[1,3],s:'15:30',e:'17:00',sat:['10:00','11:30']},
+   {lv:4,g:'초5~6',days:[1,3],s:'17:15',e:'18:45',sat:['11:45','13:15']},
+   {lv:6,g:'중2~3',days:[1,3],s:'19:00',e:'20:30',sat:['13:30','15:00']}
+  ];
+  var sess=[];
+  CL.forEach(function(c){
+    c.days.forEach(function(d){sess.push({d:d,s:c.s,e:c.e,c:c})});
+    if(c.sat)sess.push({d:5,s:c.sat[0],e:c.sat[1],c:c});
+  });
+  var rows=['10:00','11:45','13:30','15:30','17:15','19:00'];
+  var html='<div class="h" role="columnheader"></div>'+DAYS.map(function(d){return '<div class="h" role="columnheader">'+d+'</div>'}).join('');
+  rows.forEach(function(r){
+    html+='<div class="tm" role="rowheader">'+r+'</div>';
+    for(var d=0;d<6;d++){
+      var x=sess.filter(function(s){return s.d===d&&s.s===r})[0];
+      if(x){var k=x.c.lv>=5?'hi':(x.c.lv>=3?'mid':'');html+='<div role="cell"><span class="cls '+k+'"><b>L'+x.c.lv+'</b><span>'+x.c.g+'<br>'+x.s+'~'+x.e+'</span></span></div>'}
+      else html+='<div role="cell"></div>';
+    }
+  });
+  $('#sch').innerHTML=html;
+  $('#schList').innerHTML=CL.slice().sort(function(a,b){return a.lv-b.lv}).map(function(c){
+    var dd=c.days.map(function(d){return DAYS[d]}).join('·')+(c.sat?'·토':'');
+    return '<li><b>L'+c.lv+'</b><span>'+dd+' '+c.s+'~'+c.e+(c.sat?' (토 '+c.sat[0]+'~'+c.sat[1]+')':'')+'</span><span>'+c.g+'</span></li>';
+  }).join('');
+
+
+  /* 첫 화면 학년 선택 */
+  var GN=['초1','초2','초3','초4','초5','초6','중1','중2','중3'],RNG={1:[1,2],2:[2,3],3:[4,5],4:[5,6],5:[7,8],6:[8,9]};
+  var FEE={1:'360,000',2:'360,000',3:'380,000',4:'380,000',5:'410,000',6:'410,000'};
+  var lfg=$('#lfGrades'),lfo=$('#lfOut');
+  lfg.innerHTML=GN.map(function(g,i){return '<input type="radio" name="lfg" id="lfg'+i+'" value="'+(i+1)+'"><label for="lfg'+i+'">'+g+'</label>'}).join('');
+  lfg.addEventListener('change',function(e){
+    var n=+e.target.value,ls=[];
+    for(var k=1;k<=6;k++)if(RNG[k][0]<=n&&n<=RNG[k][1])ls.push(k);
+    var lo=ls[0],hi=ls[ls.length-1],lab=GN[n-1]+' · '+(lo===hi?'L'+lo:'L'+lo+' ~ L'+hi);
+    var rows=ls.map(function(k){var c=CL.filter(function(x){return x.lv===k})[0];var dd=c.days.map(function(d){return DAYS[d]}).join('·')+(c.sat?'·토':'');return 'L'+k+' '+dd+' '+c.s+'~'+c.e}).join(' / ');
+    lfo.innerHTML='<strong>'+lab+'</strong><span>'+rows+'</span><span>월 수강료 '+FEE[lo]+(FEE[hi]!==FEE[lo]?' ~ '+FEE[hi]:'')+'원 · 실제 반은 레벨 테스트 결과로 정해집니다</span>';
+  });
+
+  /* 5문항 진단 */
+  var Q=[
+   {t:'소리',q:'Which word begins with the same sound as "fish"?',o:['ship','phone','chair','wish'],a:1},
+   {t:'읽기',p:'Mina has a red bag. She puts her book and a pencil in the bag. Then she goes to school.',q:'What does Mina put in the bag?',o:['A hat and a book','A book and a pencil','A pencil and a ball','Only a book'],a:1},
+   {t:'문법',q:'Tom ____ to school by bus every morning.',o:['go','going','goes','gone'],a:2},
+   {t:'어휘',p:'The shop was so crowded that we could hardly move.',q:'What does "crowded" mean?',o:['very quiet','full of people','quite expensive','far away'],a:1},
+   {t:'추론',p:'Although the experiment failed twice, Dr. Lee did not give up. She changed one thing and tried again.',q:'What does this show about Dr. Lee?',o:['She was careless.','She was persistent.','She was afraid of mistakes.','She disliked science.'],a:1}
+  ];
+  var RES=[
+   ['L1','씨앗','알파벳과 파닉스부터 탄탄하게 시작하는 단계입니다. 소리 내어 읽는 연습이 가장 큰 도움이 됩니다.'],
+   ['L1 ~ L2','씨앗 ~ 새싹','파닉스 규칙은 알고 있고 짧은 글을 읽기 시작하는 단계입니다.'],
+   ['L2 ~ L3','새싹 ~ 가지','리더스북을 읽는 단계이며, 챕터북으로 넘어갈 준비를 하고 있습니다.'],
+   ['L3 ~ L4','가지 ~ 수풀','챕터북을 읽고 요약하는 단계입니다. 쓰기 실력에 따라 레벨이 갈립니다.'],
+   ['L4 ~ L5','수풀 ~ 숲','긴 글의 흐름을 따라가는 힘이 있습니다. 근거를 들어 쓰는 연습이 다음 과제입니다.'],
+   ['L5 ~ L6','숲 ~ 우듬지','추론 문항까지 맞혔습니다. 정식 테스트에서 쓰기와 낭독을 보고 L5와 L6 중에서 정합니다.']
+  ];
+  var qb=$('#quiz-box'),cur=0,score=0,lastRes=0;
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function drawQ(){
+    var q=Q[cur],pr='';
+    for(var i=0;i<Q.length;i++)pr+='<i class="'+(i<=cur?'on':'')+'"></i>';
+    qb.innerHTML='<div class="prog" aria-hidden="true">'+pr+'</div>'+
+      '<p class="q-meta">문항 '+(cur+1)+' / '+Q.length+' · '+q.t+'</p>'+
+      '<p class="q-text" lang="en">'+esc(q.q)+'</p>'+
+      (q.p?'<p class="q-pass" lang="en">'+esc(q.p)+'</p>':'')+
+      '<div class="opts" role="radiogroup" aria-label="보기">'+q.o.map(function(o,i){return '<div><input type="radio" name="qa" id="qa'+i+'" value="'+i+'"><label for="qa'+i+'" lang="en"><b>'+'ABCD'[i]+'</b><span>'+esc(o)+'</span></label></div>'}).join('')+'</div>'+
+      '<div class="q-foot"><span>보기를 고르면 다음으로 넘어갈 수 있습니다</span><button class="btn" type="button" id="qnext" disabled>'+(cur===Q.length-1?'결과 보기':'다음 문항')+'</button></div>';
+    var nx=$('#qnext');
+    qb.querySelectorAll('input[name=qa]').forEach(function(r){r.addEventListener('change',function(){nx.disabled=false})});
+    nx.addEventListener('click',function(){
+      var v=+$('input[name=qa]:checked',qb).value;
+      if(v===Q[cur].a)score++;
+      cur++;
+      if(cur<Q.length)drawQ();else drawR();
+    });
+  }
+  function drawR(){
+    var r=RES[score];lastRes=score;
+    qb.innerHTML='<div class="prog" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>'+
+      '<div class="q-res"><p class="q-meta">간이 진단 결과</p><h3>'+r[0]+' <span style="font-weight:500;font-size:20px">'+r[1]+'</span></h3>'+
+      '<p class="score">5문항 중 '+score+'문항 정답</p><p>'+r[2]+'</p>'+
+      '<dl><div><dt>확인한 것</dt><dd>소리, 읽기, 문법, 어휘, 추론</dd></div><div><dt>확인 못 한 것</dt><dd>낭독, 말하기, 쓰기. 정식 레벨 테스트에서 봅니다.</dd></div></dl>'+
+      '<div class="acts"><a class="btn ox" href="#reserve" id="toRes">이 결과로 테스트 예약</a><button class="btn line" type="button" id="again">다시 풀기</button></div></div>';
+    $('#again').addEventListener('click',function(){cur=0;score=0;drawQ()});
+    $('#toRes').addEventListener('click',function(){var s=$('#b-lv');var t=RES[lastRes][0].split(' ')[0];for(var i=0;i<s.options.length;i++)if(s.options[i].text===t)s.selectedIndex=i});
+  }
+  drawQ();
+
+  /* 예약 */
+  var dates=$('#dates'),times=$('#times'),sum=$('#sum'),pickD=null,pickT=null;
+  var WD=['일','월','화','수','목','금','토'],today=new Date(),list=[];
+  for(var i=1;list.length<6&&i<14;i++){var d=new Date(today.getFullYear(),today.getMonth(),today.getDate()+i);if(d.getDay()!==0)list.push(d)}
+  dates.innerHTML=list.map(function(d,i){
+    return '<input type="radio" name="date" id="dt'+i+'" value="'+i+'"><label for="dt'+i+'"><small>'+WD[d.getDay()]+'요일</small>'+(d.getMonth()+1)+'월 '+d.getDate()+'일</label>';
+  }).join('');
+  var WK=['15:00','16:00','17:00','18:00','19:00'],ST=['10:00','11:00','13:00','14:00','15:00'];
+  dates.addEventListener('change',function(e){
+    pickD=list[+e.target.value];pickT=null;
+    var ts=pickD.getDay()===6?ST:WK;
+    times.innerHTML=ts.map(function(t,i){return '<input type="radio" name="time" id="tm'+i+'" value="'+t+'"><label for="tm'+i+'">'+t+'</label>'}).join('');
+    sum.hidden=true;
+  });
+  times.addEventListener('change',function(e){
+    if(e.target.name!=='time')return;pickT=e.target.value;
+    sum.hidden=false;sum.textContent=(pickD.getMonth()+1)+'월 '+pickD.getDate()+'일('+WD[pickD.getDay()]+') '+pickT+' 레벨 테스트 · 소요 60분';
+  });
+  var form=$('#booking');
+  form.addEventListener('submit',function(e){e.preventDefault();$('.demo-msg',form).hidden=false});
+
+  /* 마우스에 따라 기우는 입체 요소 (마우스 있는 기기에서만) */
+  if(window.matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches){
+    document.querySelectorAll('[data-tilt]').forEach(function(el){
+      var host=el.parentElement,mx=+el.dataset.tilt||8;
+      host.addEventListener('mousemove',function(e){var r=host.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='rotateY('+(x*mx*2).toFixed(2)+'deg) rotateX('+(-y*mx*2).toFixed(2)+'deg)'});
+      host.addEventListener('mouseleave',function(){el.style.transform=''});
+    });
+  }
+})();
+</script>
+<div class="qm" role="group" aria-label="빠른 문의"><a href="tel:0255550187">전화</a><a href="#reserve">상담<br>신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

@@ -12,9 +12,9 @@ export const langOf = (url: URL): Lang => {
   return p === '/en' || p.startsWith('/en/') ? 'en' : 'ko';
 };
 
-/** a site path in the given language: '/trust-gateway' → '/en/trust-gateway' (links outside the site stay as they are) */
+/** a site path in the given language: '/trust-gateway' → '/en/trust-gateway' (links outside the site and the Korean-only /ai sample site stay as they are) */
 export const href = (path: string, lang: Lang): string => {
-  if (lang === 'ko' || !path.startsWith('/') || path.startsWith('//') || path === '/en' || path.startsWith('/en/')) return path;
+  if (lang === 'ko' || !path.startsWith('/') || path.startsWith('//') || path === '/en' || path.startsWith('/en/') || path === '/ai' || path.startsWith('/ai/')) return path;
   return path === '/' ? '/en' : `/en${path}`;
 };
 

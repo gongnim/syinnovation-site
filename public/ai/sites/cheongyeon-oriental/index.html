@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>청연한의원 | 통증·소화기·여성·수면·체질 진료</title>
+<meta name="description" content="서초 청연한의원. 통증, 소화기, 여성, 수면, 체질 진료와 한의사 소개, 진료 순서, 비급여 안내, 첫 방문 문진표, 오시는 길.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Song+Myung&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f1e6d0;
+  --paper:#f8f1e2;
+  --deep:#e6d8ba;
+  --ink:#3a2a20;
+  --ink-2:#66503f;
+  --brick:#8b3a2b;
+  --brick-d:#6e2c20;
+  --line:#cdb994;
+  --dark:#2b1f18;
+  --head:'Song Myung','Noto Serif KR','Nanum Myeongjo',serif;
+  --body:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);font-weight:400;font-size:16px;line-height:1.8;color:var(--ink);background:var(--bg);word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+svg{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:400;letter-spacing:-.02em;line-height:1.35}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px}
+
+.strip{background:var(--dark);color:#e6d8ba;font-size:14px}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.strip b{color:#fff;font-weight:500}
+
+.hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;font-family:var(--head);font-size:26px;color:var(--brick);letter-spacing:-.03em}
+.logo small{font-family:var(--body);font-size:13px;color:var(--ink-2);letter-spacing:0}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{text-decoration:none;font-size:15.5px;font-weight:500;padding:6px 0;color:var(--ink)}
+.nav a:not(.btn):hover{color:var(--brick);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;background:var(--brick);color:#fff;border:1.5px solid var(--brick);border-radius:3px;font-weight:700;font-size:15.5px;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.btn:hover{background:var(--brick-d);border-color:var(--brick-d)}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--brick)}
+.btn.line:hover{background:var(--brick);color:#fff}
+.hd .btn{min-height:40px;padding:0 18px}
+.burger{display:none;width:44px;height:44px;border:1.5px solid var(--ink);background:transparent;border-radius:3px;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:11px;width:18px;height:2px;background:var(--ink);content:"";transition:transform .25s}
+.burger span{top:20px}.burger span::before{left:0;top:-6px}.burger span::after{left:0;top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero: photo strip + selector */
+.hero{padding:0}
+.hero .wrap{display:grid;grid-template-columns:420px 1fr;gap:48px;align-items:stretch}
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:28px 0 28px}
+.band .ph{min-height:560px}
+.ph{position:relative;overflow:hidden;background:var(--deep)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.03)}
+.hero .txt{padding:36px 0 36px}
+.hero h1{font-size:clamp(30px,3.2vw,42px);line-height:1.35;margin-bottom:14px}
+.hero .lead{color:var(--ink-2);max-width:34em}
+.ask{margin-top:22px;font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.chip span{display:block;padding:7px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);font-size:14.5px;transition:background .15s,border-color .15s,color .15s}
+.chip input:checked+span{background:var(--brick);border-color:var(--brick);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--brick);outline-offset:2px}
+.chip span:hover{border-color:var(--brick)}
+.reset{margin-top:8px;background:none;border:0;color:var(--ink-2);text-decoration:underline;text-underline-offset:4px;cursor:pointer;font-size:14px;padding:6px 0}
+.result{margin-top:12px;background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:18px 22px}
+.result .empty{color:var(--ink-2);font-size:15px}
+.result h3{font-size:24px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.result .who{font-family:var(--body);font-size:14.5px;color:var(--ink-2)}
+.result .who b{color:var(--brick);font-weight:700}
+.result ul{list-style:none;margin-top:8px}
+.result li{display:grid;grid-template-columns:84px 1fr;gap:14px;padding:7px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.result li b{font-weight:700;color:var(--brick)}
+.result .also{margin-top:8px;font-size:14px;color:var(--ink-2)}
+.result .fine{margin-top:6px;font-size:13px;color:var(--ink-2)}
+@media(max-width:1000px){.hero .wrap{grid-template-columns:1fr;gap:0}.band{padding:16px 0 0}.band .ph{min-height:0;aspect-ratio:2/3}.hero .txt{padding:28px 0 40px}}
+@media(max-width:560px){.band .ph{aspect-ratio:1/1.4}}
+
+.quick{background:var(--dark);color:#e6d8ba}
+.quick .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.quick .wrap>div{padding:18px 20px;border-left:1px solid rgba(230,216,186,.22);font-size:14.5px;line-height:1.55}
+.quick .wrap>div:first-child{border-left:0;padding-left:0}
+.quick b{display:block;font-family:var(--head);font-size:18px;color:#fff;font-weight:400;margin-bottom:2px}
+@media(max-width:860px){.quick .wrap{grid-template-columns:1fr 1fr}.quick .wrap>div:nth-child(3){border-left:0;padding-left:0}.quick .wrap>div:nth-child(n+3){border-top:1px solid rgba(230,216,186,.22)}}
+
+section{padding:88px 0}
+.head{max-width:640px;margin-bottom:36px}
+.head h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.head p{color:var(--ink-2)}
+
+/* fields */
+.fields{border-top:2px solid var(--ink)}
+.fields .fr{display:grid;grid-template-columns:56px 150px 1fr 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.fields .no{font-family:var(--head);font-size:22px;color:var(--brick)}
+.fields h3{font-size:22px}
+.fields p{font-size:15px;color:var(--ink-2)}
+.fields .tx{color:var(--ink)}
+
+/* herbs */
+.herb-sec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.herb{display:grid;grid-template-columns:5fr 4fr;gap:48px;align-items:center}
+.herb .imgs{display:grid;grid-template-columns:1fr;gap:12px}
+.herb .imgs .ph{aspect-ratio:3/2}
+.herb .imgs .ph+.ph{aspect-ratio:3/1.6}
+.herb h2{font-size:clamp(26px,3vw,34px);margin-bottom:12px}
+.herb p{color:var(--ink-2);margin-bottom:12px}
+.herb ul{list-style:none;border-top:1px solid var(--line);margin-top:16px}
+.herb li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media(max-width:900px){.herb{grid-template-columns:1fr;gap:28px}}
+
+/* doctors */
+.docs{border-top:2px solid var(--ink)}
+.doc{display:grid;grid-template-columns:200px 1fr 300px;gap:36px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+.doc h3{font-size:26px}
+.doc h3 small{display:block;font-family:var(--body);font-size:14px;color:var(--ink-2);margin-top:2px}
+.doc .role{color:var(--brick);font-weight:700;font-size:15px;margin-bottom:6px}
+.doc p{color:var(--ink-2);font-size:15.5px}
+.doc dl{font-size:14.5px;border-top:1px solid var(--line)}
+.doc dl div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.doc dt{color:var(--ink-2)}
+.doc dd{font-weight:500;text-align:right}
+@media(max-width:1000px){.doc{grid-template-columns:1fr;gap:12px}}
+
+/* process */
+.proc{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:72px;align-items:start}
+.proc .head{margin-bottom:0}
+.steps{list-style:none;border-top:2px solid var(--ink);counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr) auto;grid-template-areas:"n h t" "n p t";column-gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps li::before{grid-area:n;content:"0" counter(s);font-family:var(--head);font-size:22px;line-height:1.3;color:var(--brick)}
+.steps h3{grid-area:h;font-size:19px;margin-bottom:2px}
+.steps .t{grid-area:t;font-size:13.5px;color:var(--brick);font-weight:700;text-align:right;white-space:nowrap}
+.steps p{grid-area:p;font-size:14.5px;color:var(--ink-2);line-height:1.7}
+@media(max-width:900px){.proc{grid-template-columns:1fr;gap:28px}}
+
+/* fees */
+.fee-sec{background:var(--deep)}
+.fee-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px}
+caption{text-align:left;font-size:13.5px;color:var(--ink-2);padding-top:10px;caption-side:bottom}
+th,td{padding:13px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{border-top:2px solid var(--ink);font-weight:700;font-size:14px;background:transparent}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+td small{display:block;color:var(--ink-2);font-size:13.5px;line-height:1.5;margin-top:2px}
+.law{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:28px}
+.law h3{font-size:22px;margin-bottom:10px}
+.law ul{list-style:none}
+.law li{padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+@media(max-width:900px){.fee-grid{grid-template-columns:1fr;gap:32px}}
+
+/* intake */
+.form-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:56px;align-items:start}
+.form-grid aside p{color:var(--ink-2);margin-bottom:14px}
+.form-grid aside .note{border-left:3px solid var(--brick);padding:6px 0 6px 16px;font-size:15px;color:var(--ink)}
+form.f{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:32px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{margin-bottom:20px}
+.fld label,.fld legend{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}
+.fld input[type=text],.fld input[type=tel],.fld select,.fld textarea{width:100%;min-height:46px;padding:9px 12px;background:#fff;border:1px solid #b8a27a;border-radius:3px;font-size:15.5px}
+.fld textarea{min-height:84px;resize:vertical}
+fieldset{border:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{margin:0;font-weight:400;position:relative}
+.opts input{position:absolute;opacity:0}
+.opts span{display:block;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:14.5px;cursor:pointer;background:#fff}
+.opts input:checked+span{background:var(--brick);color:#fff;border-color:var(--brick)}
+.opts input:focus-visible+span{outline:3px solid var(--brick);outline-offset:2px}
+.msg{margin-top:12px;font-size:15px;color:var(--brick);font-weight:700;min-height:24px}
+@media(max-width:900px){.form-grid{grid-template-columns:1fr;gap:28px}}
+
+/* visit */
+.visit-sec{background:var(--paper);border-top:1px solid var(--line)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.time-t{border-top:2px solid var(--ink)}
+.time-t th,.time-t td{padding:12px 4px;border-bottom:1px solid var(--line);font-size:15px;text-align:left;background:none;border-top:0}
+.time-t th{color:var(--ink-2);font-weight:500;width:34%}
+.time-t td:last-child{white-space:normal}
+.map{background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:12px}
+.map svg{width:100%;height:auto}
+.addr{margin-top:22px}
+.addr b{font-family:var(--head);font-size:21px;font-weight:400}
+@media(max-width:900px){.visit{grid-template-columns:1fr;gap:28px}}
+
+footer{background:var(--dark);color:#cdbf9f;padding:48px 0 100px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
+footer .brand{font-family:var(--head);font-size:24px;color:#fff;margin-bottom:10px}
+footer address{font-style:normal;line-height:1.9}
+footer ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap;margin-bottom:12px}
+footer a{color:#e6d8ba}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(230,216,186,.2);padding-top:20px}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+
+@media (max-width:1000px){.fields .fr{grid-template-columns:44px 1fr;row-gap:4px}.fields .fr p{grid-column:2}}
+@media (max-width:900px){
+  .burger{display:block}
+  .nav{position:absolute;left:0;right:0;top:68px;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:0 24px;border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:flex;padding-bottom:16px}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav .btn{margin-top:14px;border-bottom:1.5px solid var(--brick)}
+  .hd .wrap{position:relative}
+  .logo small{display:none}
+}
+@media (max-width:560px){
+  section{padding:60px 0}
+  .strip .wrap span:last-child{display:none}
+  .row{grid-template-columns:1fr}
+  form.f,.law{padding:22px}
+  .result li{grid-template-columns:1fr;gap:0}
+  th,td{padding:11px 8px;font-size:14.5px}
+  td:last-child,th:last-child{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:4px;overflow:hidden;background:#8b3a2b;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--body);color:#f8f1e2;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(248,241,226,.3)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<div class="strip"><div class="wrap"><span>오늘 진료 <b id="todayHrs">확인 중</b></span><span>예약 02-555-0173 · 접수는 진료 종료 30분 전까지</span></div></div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="청연한의원 처음으로">청연한의원<small>한방내과 · 침구 · 부인</small></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#fields">진료 분야</a>
+      <a href="#doctors">한의사</a>
+      <a href="#process">진료 순서</a>
+      <a href="#fees">비급여 안내</a>
+      <a href="#visit">오시는 길</a>
+      <a class="btn" href="#intake">첫 방문 문진표</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+<section class="hero">
+  <div class="wrap">
+    <div class="band">
+      <div class="ph"><img src="/ai/photos/cheongyeon-oriental/strip-1.jpg" alt="절구에 말린 약재를 담은 모습" width="600" height="900"></div>
+      <div class="ph"><img src="/ai/photos/cheongyeon-oriental/strip-2.jpg" alt="대리석 위 나무 숟가락에 담긴 말린 약초" width="600" height="900" style="object-position:30% 50%"></div>
+      <div class="ph"><img src="/ai/photos/cheongyeon-oriental/strip-3.jpg" alt="유리 용기에 담긴 약초" width="600" height="979"></div>
+    </div>
+    <div class="txt">
+      <h1>아픈 곳을 보기 전에 잠, 소화, 대변 이야기부터 듣습니다</h1>
+      <p class="lead">첫 진료는 문진 15분, 진맥과 복진 10분, 치료 20분 정도 걸립니다. 한의사가 직접 침을 놓고, 한약은 필요할 때만 권합니다.</p>
+      <p class="ask" id="askL">불편한 곳을 골라 보세요. 여러 개를 골라도 됩니다</p>
+      <fieldset style="border:0" aria-labelledby="askL"><div class="chips" id="chips"></div></fieldset>
+      <button type="button" class="reset" id="resetPick">선택 모두 지우기</button>
+      <div class="result" id="result" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<div class="quick">
+  <div class="wrap">
+    <div><b>월 · 화 · 금</b>09:30~18:30</div>
+    <div><b>수 · 목</b>09:30~20:00 (야간 진료)</div>
+    <div><b>토요일</b>09:30~14:00</div>
+    <div><b>점심 · 휴진</b>13:00~14:00 점심<br>일요일, 공휴일 휴진</div>
+  </div>
+</div>
+
+<section id="fields">
+  <div class="wrap">
+    <div class="head"><h2>진료 분야</h2><p>고르신 증상은 진단이 아니라 어느 한의사에게 어떤 순서로 진료받는지 안내하는 용도입니다. 정확한 판단은 진료실에서 합니다.</p></div>
+    <div class="fields" id="fieldIndex"></div>
+  </div>
+</section>
+
+<section class="herb-sec" id="herb">
+  <div class="wrap herb">
+    <div class="imgs">
+      <div class="ph"><img src="/ai/photos/cheongyeon-oriental/mortar.jpg" alt="나무 탁자에서 절구로 약재를 빻는 손" width="1000" height="667"></div>
+      <div class="ph"><img src="/ai/photos/cheongyeon-oriental/herbs.jpg" alt="흰 접시에 담긴 환제와 은행잎" width="1000" height="667" style="object-position:50% 60%"></div>
+    </div>
+    <div>
+      <h2>한약은 필요할 때 짓습니다</h2>
+      <p>침과 뜸으로 충분한 날에는 한약을 권하지 않습니다. 짓기로 정하면 어떤 약재가 들어가는지, 얼마 동안 먹는지, 먹다가 불편하면 어떻게 하는지를 종이로 드립니다.</p>
+      <ul><li>탕제는 30일분이 기본이고, 중간에 약재를 바꿀 수 있습니다</li><li>소화기는 알약 형태의 환제도 있습니다</li><li>복용 중인 약은 처방 전에 반드시 확인합니다</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="wrap">
+    <div class="head">
+      <h2>한의사 세 명이 요일을 나누어 진료합니다</h2>
+      <p>초진은 원하는 한의사를 예약 때 말씀해 주시면 맞춥니다. 말씀이 없으면 증상에 맞는 분이 배정됩니다.</p>
+    </div>
+    <div class="docs">
+      <article class="doc">
+        <div><h3>윤서연<small>대표원장</small></h3></div>
+        <div>
+          <p class="role">한방부인과 전문의</p>
+          <p>생리통과 불규칙한 주기, 임신 준비, 갱년기 증상을 주로 봅니다. 한약을 짓기 전에 최소 4주간 기초체온과 수면 기록을 먼저 부탁드립니다.</p>
+        </div>
+        <dl><div><dt>진료 분야</dt><dd>여성, 체질</dd></div><div><dt>진료 요일</dt><dd>월 · 수 · 금 · 토</dd></div><div><dt>초진 시간</dt><dd>약 45분</dd></div></dl>
+      </article>
+      <article class="doc">
+        <div><h3>박도현<small>원장</small></h3></div>
+        <div>
+          <p class="role">침구의학과 전문의</p>
+          <p>허리, 목, 어깨, 무릎 통증과 교통사고 후 불편함을 봅니다. 침과 약침, 추나를 같은 날 쓰기보다 상태를 보며 순서를 나누는 편입니다.</p>
+        </div>
+        <dl><div><dt>진료 분야</dt><dd>통증</dd></div><div><dt>진료 요일</dt><dd>월 · 화 · 목 · 금</dd></div><div><dt>초진 시간</dt><dd>약 40분</dd></div></dl>
+      </article>
+      <article class="doc">
+        <div><h3>이현우<small>원장</small></h3></div>
+        <div>
+          <p class="role">한방내과 전문의</p>
+          <p>소화불량, 역류, 과민성 장 증상과 불면을 주로 봅니다. 식사 시간과 커피, 야식 습관을 구체적으로 물어보기 때문에 첫 문진이 조금 깁니다.</p>
+        </div>
+        <dl><div><dt>진료 분야</dt><dd>소화기, 수면</dd></div><div><dt>진료 요일</dt><dd>화 · 수 · 목 · 토</dd></div><div><dt>초진 시간</dt><dd>약 45분</dd></div></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="proc">
+    <div class="head"><h2>처음 오시면 이 순서로 진행합니다</h2><p>재진은 2번과 3번을 줄여 20~25분 안에 끝납니다.</p></div>
+    <ol class="steps">
+      <li><h3>접수와 문진표</h3><div class="t">약 10분</div><p>태블릿이나 종이 문진표에 체크합니다. 복용 중인 약 이름은 사진으로 가져오셔도 됩니다.</p></li>
+      <li><h3>문진과 진맥</h3><div class="t">약 15분</div><p>한의사가 증상 시작 시기, 수면, 식사, 대변을 묻고 맥과 혀, 배를 살핍니다.</p></li>
+      <li><h3>진단 설명</h3><div class="t">약 5분</div><p>지금 상태를 풀어서 설명하고, 치료 방법과 횟수, 비용 범위를 먼저 말씀드립니다.</p></li>
+      <li><h3>치료</h3><div class="t">약 20분</div><p>침, 뜸, 부항, 추나 중 필요한 것만 합니다. 물리치료실에서 온열 치료를 병행할 수 있습니다.</p></li>
+      <li><h3>처방과 안내</h3><div class="t">약 5분</div><p>한약이 필요하면 종류와 기간을 설명합니다. 다음 방문 시기와 집에서 할 일을 적어 드립니다.</p></li>
+    </ol>
+    </div>
+  </div>
+</section>
+
+<section id="fees" class="fee-sec">
+  <div class="wrap">
+    <div class="head">
+      <h2>비급여 항목은 진료 전에 가격부터 알려드립니다</h2>
+      <p>실제 진료비는 상태와 약재에 따라 달라지므로 진단 설명 때 한의사가 다시 안내합니다.</p>
+    </div>
+    <div class="fee-grid">
+      <div>
+        <table>
+          <thead><tr><th>항목</th><th>비용</th></tr></thead>
+          <tbody>
+            <tr><td>약침<small>부위당 1회, 염증이 심한 부위</small></td><td>20,000~30,000원</td></tr>
+            <tr><td>추나 요법 (비급여분)<small>급여 횟수를 넘거나 대상이 아닐 때</small></td><td>40,000원</td></tr>
+            <tr><td>맞춤 한약 탕제<small>1개월분(30일), 약재 가감 포함</small></td><td>240,000~360,000원</td></tr>
+            <tr><td>소화기 환제<small>2주분, 알약 형태</small></td><td>90,000원</td></tr>
+            <tr><td>매선 요법<small>1부위, 무릎과 허리</small></td><td>80,000원</td></tr>
+            <tr><td>체질 상담<small>45분, 식단 기록 검토 포함</small></td><td>50,000원</td></tr>
+            <tr><td>진단서, 소견서<small>1통</small></td><td>10,000원</td></tr>
+          </tbody>
+          <caption>부가세 면세 항목이 포함되어 있습니다.</caption>
+        </table>
+      </div>
+      <div class="law">
+        <h3>건강보험이 적용되는 진료도 있습니다</h3>
+        <ul>
+          <li>침, 뜸, 부항은 진단에 따라 건강보험 대상이 됩니다. 본인 부담금은 접수할 때 알려드립니다.</li>
+          <li>한약 탕제는 대부분 비급여입니다. 예외가 되는 경우는 진료 때 설명드립니다.</li>
+          <li>비급여 치료는 설명 전에 시작하지 않습니다. 설명을 듣고 거절하셔도 다른 진료에 영향이 없습니다.</li>
+          <li>실손보험 청구용 영수증과 진료 세부내역서는 수납 때 바로 받으실 수 있습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="intake">
+  <div class="wrap form-grid">
+    <aside>
+      <div class="head" style="margin-bottom:16px"><h2>첫 방문 문진표</h2></div>
+      <p>미리 쓰고 오시면 접수 대기 시간이 10분쯤 줄어듭니다. 쓰지 않고 오셔도 데스크에서 같은 내용을 쓰실 수 있습니다.</p>
+      <p>작성한 내용은 진료실에서 한의사가 처음 열어 봅니다. 입력 항목에 주민등록번호는 없습니다.</p>
+      <div class="note">임신 중이거나 가능성이 있으면 꼭 체크해 주세요. 쓰는 혈자리와 약재가 달라집니다.</div>
+    </aside>
+    <form class="f" id="intakeForm" novalidate>
+      <div class="row">
+        <div class="fld"><label for="nm">이름</label><input type="text" id="nm" autocomplete="name"></div>
+        <div class="fld"><label for="ph">연락처</label><input type="tel" id="ph" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="age">나이대</label><select id="age"><option>10대</option><option>20대</option><option selected>30대</option><option>40대</option><option>50대</option><option>60대 이상</option></select></div>
+        <div class="fld"><label for="dur">불편한 지 얼마나 되었나요</label><select id="dur"><option>1주 이내</option><option>한 달 이내</option><option>3개월 이내</option><option>1년 이내</option><option>1년 이상</option></select></div>
+      </div>
+      <div class="fld"><label for="main">가장 불편한 곳과 증상</label><textarea id="main" placeholder="예: 오른쪽 어깨가 아파서 팔을 들기 어렵습니다"></textarea></div>
+      <fieldset class="fld"><legend>수면</legend>
+        <div class="opts"><label><input type="radio" name="sl" checked><span>잘 잔다</span></label><label><input type="radio" name="sl"><span>잠들기 어렵다</span></label><label><input type="radio" name="sl"><span>자주 깬다</span></label><label><input type="radio" name="sl"><span>일찍 깬다</span></label></div></fieldset>
+      <fieldset class="fld"><legend>소화와 대변</legend>
+        <div class="opts"><label><input type="checkbox"><span>속이 더부룩하다</span></label><label><input type="checkbox"><span>속쓰림</span></label><label><input type="checkbox"><span>변비</span></label><label><input type="checkbox"><span>묽은 변</span></label><label><input type="checkbox"><span>불편 없음</span></label></div></fieldset>
+      <fieldset class="fld"><legend>해당되는 것 모두 고르세요</legend>
+        <div class="opts"><label><input type="checkbox"><span>임신 중 또는 가능성</span></label><label><input type="checkbox"><span>혈압약 복용</span></label><label><input type="checkbox"><span>당뇨약 복용</span></label><label><input type="checkbox"><span>혈액 응고 관련 약</span></label><label><input type="checkbox"><span>한약 알레르기 경험</span></label></div></fieldset>
+      <button class="btn" type="submit" style="width:100%">문진표 제출</button>
+      <p class="msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="visit" class="visit-sec">
+  <div class="wrap visit">
+    <div>
+      <div class="head" style="margin-bottom:20px"><h2>오시는 길과 진료시간</h2></div>
+      <table class="time-t">
+        <tbody>
+          <tr><th>월 · 화 · 금</th><td>09:30~18:30</td></tr>
+          <tr><th>수 · 목</th><td>09:30~20:00, 야간 진료</td></tr>
+          <tr><th>토요일</th><td>09:30~14:00, 점심시간 없음</td></tr>
+          <tr><th>점심시간</th><td>13:00~14:00 (평일)</td></tr>
+          <tr><th>휴진</th><td>일요일, 공휴일</td></tr>
+          <tr><th>주차</th><td>건물 지하 1~2층, 진료 시 2시간 무료</td></tr>
+        </tbody>
+      </table>
+      <div class="addr">
+        <p><b>서울 서초구 서운로18길 6, 3층</b></p>
+        <p style="color:var(--ink-2)">지하철 7호선 내방역 3번 출구에서 도보 5분, 1층에 편의점이 있는 건물입니다. 엘리베이터가 있고 3층 입구에 턱이 없습니다.</p>
+      </div>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 480 360" role="img" aria-label="청연한의원 약도. 내방역 3번 출구에서 큰길을 따라 걷다 편의점이 있는 건물 3층">
+        <rect width="480" height="360" fill="#eadfc6"/>
+        <path d="M0 150 H480" stroke="#fbf6ea" stroke-width="34"/><text x="330" y="132" font-size="13" fill="#66503f">서초대로</text>
+        <path d="M250 150 V360" stroke="#fbf6ea" stroke-width="22"/><text x="262" y="330" font-size="13" fill="#66503f">서운로</text>
+        <path d="M250 270 H480" stroke="#fbf6ea" stroke-width="18"/><text x="400" y="266" font-size="12" fill="#66503f">서운로18길</text>
+        <rect x="20" y="20" width="200" height="90" rx="3" fill="#d9c9a5"/><rect x="270" y="20" width="190" height="90" rx="3" fill="#d9c9a5"/>
+        <rect x="20" y="190" width="200" height="140" rx="3" fill="#d9c9a5"/>
+        <rect x="280" y="190" width="90" height="60" rx="3" fill="#d9c9a5"/>
+        <rect x="380" y="190" width="80" height="60" rx="3" fill="#d9c9a5"/>
+        <rect x="380" y="288" width="80" height="54" rx="3" fill="#8b3a2b"/>
+        <text x="420" y="313" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">청연한의원</text>
+        <text x="420" y="331" text-anchor="middle" font-size="11" fill="#f1e6d0">3층</text>
+        <circle cx="70" cy="150" r="14" fill="#6b7a3a"/><text x="70" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">7</text>
+        <text x="92" y="132" font-size="12" fill="#3a2a20">내방역 3번 출구</text>
+        <path d="M84 150 H250 V270 H380" fill="none" stroke="#8b3a2b" stroke-width="3.5" stroke-dasharray="8 6"/>
+        <text x="258" y="212" font-size="12" fill="#8b3a2b" font-weight="700">도보 5분</text>
+        <rect x="266" y="288" width="22" height="22" rx="3" fill="#3a2a20"/><text x="277" y="304" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">P</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">청연한의원</p>
+      <address>
+        상호 청연한의원 | 대표 윤서연<br>
+        사업자등록번호 305-91-00274<br>
+        서울 서초구 서운로18길 6, 3층<br>
+        전화 02-555-0173
+      </address>
+    </div>
+    <div>
+      <ul><li><a href="#">이용약관</a></li><li><a href="#">개인정보 처리방침</a></li></ul>
+    </div>
+    <p class="copy">© 2026 청연한의원</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=new Date().getDay();
+  var hrs={0:'휴진',1:'09:30~18:30',2:'09:30~18:30',3:'09:30~20:00',4:'09:30~20:00',5:'09:30~18:30',6:'09:30~14:00'};
+  document.getElementById('todayHrs').textContent=hrs[d];
+
+  var bg=document.getElementById('burger'),nav=document.getElementById('nav');
+  bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');}});
+
+  var CAT={
+    pain:{n:'통증 진료',doc:'박도현 원장',t:'침, 약침, 추나, 부항, 온열 치료',first:'통증이 시작된 동작과 시간대를 적어 오시면 도움이 됩니다.',fre:'주 2~3회, 4주 단위로 경과를 봅니다.',dl:'움직임을 제한하는 통증, 사고 후 남은 통증'},
+    gut:{n:'소화기 진료',doc:'이현우 원장',t:'침, 복부 뜸, 소화기 환제, 식사 지도',first:'최근 일주일 식사 시간과 먹은 것을 메모해 오세요.',fre:'2주에 한 번 방문하며 식사 기록을 함께 봅니다.',dl:'더부룩함, 속쓰림, 묽은 변, 변비'},
+    women:{n:'여성 진료',doc:'윤서연 원장',t:'침, 뜸, 맞춤 한약, 기초체온 기록 상담',first:'최근 세 달의 생리 시작일과 양, 통증 정도를 적어 오세요.',fre:'생리 주기에 맞춰 월 2~3회 방문합니다.',dl:'생리통, 불규칙한 주기, 임신 준비, 열감'},
+    sleep:{n:'수면 진료',doc:'이현우 원장',t:'침, 귀침, 수면 일지 상담, 필요 시 한약',first:'잠자리에 드는 시간과 깨는 시간을 일주일치 적어 오세요.',fre:'주 1~2회, 한 달 뒤 수면 일지를 비교합니다.',dl:'잠들기 어려움, 새벽 각성, 자도 피곤함'},
+    constitution:{n:'체질 진료',doc:'윤서연 원장',t:'체질 문진, 식이 상담, 필요 시 한약',first:'평소 즐겨 먹는 음식과 땀이 나는 상황을 떠올려 오세요.',fre:'2~4주 간격, 생활 기록을 보며 조정합니다.',dl:'손발이 참, 땀과 열감, 기운 없음'}
+  };
+  var order=['pain','gut','women','sleep','constitution'];
+  var SYM=[
+    ['허리나 무릎이 아프다',{pain:3}],
+    ['목과 어깨가 항상 뭉친다',{pain:3,constitution:1}],
+    ['두통이 자주 온다',{pain:2,sleep:1}],
+    ['밥 먹고 더부룩하다',{gut:3}],
+    ['속쓰림, 신물이 올라온다',{gut:3}],
+    ['변이 묽거나 변비가 반복된다',{gut:2,constitution:1}],
+    ['생리통이 심하다',{women:3}],
+    ['생리 주기가 불규칙하다',{women:3,constitution:1}],
+    ['갱년기 열감, 식은땀',{women:3,sleep:1}],
+    ['잠들기 어렵다',{sleep:3}],
+    ['자다가 자주 깬다',{sleep:3}],
+    ['충분히 자도 피곤하다',{constitution:2,sleep:1}],
+    ['손발이 차다',{constitution:3,women:1}],
+    ['땀이 많고 열이 오른다',{constitution:3}]
+  ];
+  var chips=document.getElementById('chips'),res=document.getElementById('result');
+  SYM.forEach(function(s,i){
+    var l=document.createElement('label');l.className='chip';
+    l.innerHTML='<input type="checkbox" value="'+i+'"><span>'+s[0]+'</span>';
+    chips.appendChild(l);
+  });
+  function show(){
+    var sc={pain:0,gut:0,women:0,sleep:0,constitution:0},n=0;
+    [].slice.call(chips.querySelectorAll('input:checked')).forEach(function(c){n++;var w=SYM[+c.value][1];for(var k in w)sc[k]+=w[k];});
+    if(!n){res.innerHTML='<p class="empty">불편한 곳을 고르면 이곳에 진료 분야와 담당 한의사, 치료 방법이 나옵니다.</p>';return;}
+    var rank=order.slice().sort(function(a,b){return sc[b]-sc[a]||order.indexOf(a)-order.indexOf(b)});
+    var top=rank[0],c=CAT[top];
+    var also=rank.slice(1).filter(function(k){return sc[k]>0}).map(function(k){return CAT[k].n}).join(', ');
+    res.innerHTML='<h3>'+c.n+'<span class="who">담당 <b>'+c.doc+'</b></span></h3>'+
+      '<ul><li><b>치료 방법</b><span>'+c.t+'</span></li><li><b>진료 횟수</b><span>'+c.fre+'</span></li><li><b>첫 방문 전</b><span>'+c.first+'</span></li></ul>'+
+      (also?'<p class="also">함께 살펴볼 분야: '+also+'. 첫 진료에서 같이 여쭙습니다.</p>':'')+
+      '<p class="fine">선택하신 '+n+'개 증상으로 정리한 안내입니다. 진단이 아닙니다.</p>';
+  }
+  chips.addEventListener('change',show);
+  document.getElementById('resetPick').onclick=function(){[].slice.call(chips.querySelectorAll('input')).forEach(function(c){c.checked=false});show();};
+  show();
+
+  var fi=document.getElementById('fieldIndex');
+  fi.innerHTML=order.map(function(k,i){var c=CAT[k];return '<div class="fr"><span class="no">0'+(i+1)+'</span><h3>'+c.n.replace(' 진료','')+'</h3><p>'+c.dl+'</p><p class="tx">'+c.t+' · '+c.doc+'</p></div>'}).join('');
+
+  document.getElementById('intakeForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var m=document.getElementById('formMsg');
+    if(!document.getElementById('nm').value.trim()||!document.getElementById('ph').value.trim()){m.textContent='이름과 연락처를 적어 주세요.';return;}
+    m.textContent='문진표가 접수되었습니다. 방문하실 때 한의사가 먼저 확인합니다.';
+  });
+})();
+</script>
+
+<div class="qm"><a href="tel:025550173" aria-label="전화 02-555-0173">전화</a><a href="#intake">문진표</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

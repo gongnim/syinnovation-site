@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>노바플로우 | 승인 요청과 알림, 문서 보관을 한 흐름으로</title>
+<meta name="description" content="노바플로우는 구매·계약·휴가 같은 승인 업무를 규칙대로 처리하는 업무 자동화 서비스입니다. 승인선, 알림, 문서 보관을 한 화면에서 설정하고 슬랙·팀즈·메일에서 바로 승인합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#fff; --bg2:#f5f6f8; --ink:#111827; --mut:#586376; --line:#e2e6ec; --line2:#cfd5de;
+  --blue:#2f54eb; --blue-d:#1d3fc4; --blue-l:#eef2ff; --ok:#0f7a52; --ok-l:#e3f4ec; --warn:#9a5a06; --warn-l:#fdf1dc; --err:#b3322a;
+  --r1:6px; --r2:10px; --r3:16px;
+  --sans:'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --num:'Space Grotesk','Pretendard Variable',Pretendard,system-ui,sans-serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:80px}
+body{font-family:var(--sans);font-size:16px;line-height:1.7;color:var(--ink);background:var(--bg);word-break:keep-all;-webkit-font-smoothing:antialiased}
+svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:4px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--num);font-weight:700;letter-spacing:-.025em;line-height:1.25}
+h1{font-size:clamp(30px,3.6vw,46px);line-height:1.22;letter-spacing:-.03em;font-weight:800}
+h2{font-size:clamp(26px,2.7vw,36px);font-weight:800}
+h3{font-size:20px}
+.num{font-family:var(--num);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:var(--r1);border:1px solid transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.btn-pri{background:var(--blue);color:#fff}
+.btn-pri:hover{background:var(--blue-d)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#2a3447}
+.btn-ghost{border-color:var(--line2);background:#fff}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-sm{min-height:38px;padding:0 16px;font-size:14px}
+section{padding:88px 0}
+.alt{background:var(--bg2)}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;height:68px;gap:40px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.03em}
+.nav{display:flex;gap:30px;flex:1}
+.nav a{text-decoration:none;font-size:15px;color:#2b3648;font-weight:500}
+.nav a:hover{color:var(--blue)}
+.hdr-r{display:flex;align-items:center;gap:18px}
+.hdr-r>a:first-child{font-size:15px;text-decoration:none;font-weight:500}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line2);border-radius:var(--r1);background:#fff;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:56px 0 0}
+.hero-top{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center}
+.hero-top p{font-size:16.5px;color:#364154;margin-bottom:28px}
+.hero-top .acts{display:flex;gap:10px;flex-wrap:wrap}
+.hero-top small{display:block;margin-top:14px;font-size:14px;color:var(--mut)}
+.stage{margin-top:64px;padding-bottom:0}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:-1px;position:relative;z-index:1}
+.tabs button{border:0;background:transparent;padding:14px 22px;font-weight:600;font-size:15.5px;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--blue)}
+.stage-in{animation:rise .8s .1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* app mock */
+.app-wrap{position:relative;margin:24px 0 40px;transition:transform .35s ease-out;transform-origin:50% 40%}
+.app-wrap:before,.app-wrap:after{content:"";position:absolute;bottom:-14px;height:70px;border:1px solid var(--line2);border-radius:0 0 16px 16px;background:#eef0f4}
+.app-wrap:before{left:2.5%;right:2.5%}
+.app-wrap:after{left:5%;right:5%;bottom:-27px;background:#e3e6ec}
+.app{position:relative;z-index:1;display:grid;grid-template-columns:212px 1fr;border:1px solid var(--line2);border-radius:var(--r3);background:#fff;overflow:hidden;box-shadow:0 36px 50px -36px rgba(13,22,36,.4);font-size:13px;line-height:1.5;color:#1c2638}
+.ap-side{background:#f7f8fa;border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:14px}
+.ap-ws{display:flex;gap:10px;align-items:center;padding:6px 8px}
+.ap-ws i{width:30px;height:30px;border-radius:7px;background:var(--ink);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px}
+.ap-ws b{display:block;font-size:13px;line-height:1.3}
+.ap-ws small{display:block;color:var(--mut);font-size:11.5px;line-height:1.3}
+.ap-nav{display:flex;flex-direction:column;gap:2px}
+.ap-nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:7px;text-decoration:none;color:#3a465b;font-size:13px;font-weight:500;pointer-events:none}
+.ap-nav a svg{width:16px;height:16px;flex:none}
+.ap-nav a[aria-current=true]{background:#fff;color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1px var(--line)}
+.ap-nav em{margin-left:auto;font-style:normal;background:var(--blue);color:#fff;border-radius:99px;font-size:11px;padding:0 7px;line-height:18px;font-weight:600}
+.ap-user{margin-top:auto;display:flex;gap:10px;align-items:center;padding:8px;border-top:1px solid var(--line)}
+.ap-user i{width:28px;height:28px;border-radius:50%;background:#d9e2f7;color:#173aae;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:12px}
+.ap-user b{display:block;font-size:12.5px;line-height:1.3}.ap-user small{font-size:11px;color:var(--mut);line-height:1.3;display:block}
+.ap-main{min-width:0;display:flex;flex-direction:column}
+.ap-top{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid var(--line);gap:12px}
+.ap-crumb{color:var(--mut);font-size:12.5px}.ap-crumb b{color:var(--ink);font-weight:600}.ap-crumb i{font-style:normal;margin:0 6px;color:#9aa4b4}
+.ap-top div:last-child{display:flex;gap:8px;align-items:center}
+.ap-search{border:1px solid var(--line);border-radius:7px;padding:5px 12px;color:#7b8699;font-size:12px;min-width:180px}
+.ap-btn{background:var(--ink);color:#fff;border-radius:7px;padding:5px 12px;font-size:12px;font-weight:600;white-space:nowrap}
+.panel{display:grid;min-height:482px}
+.panel[hidden]{display:none}
+.panel.on{animation:fade .3s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.p1{grid-template-columns:1fr 272px}
+.p2{grid-template-columns:292px 1fr}
+.p3{grid-template-columns:1fr 272px}
+.pane{padding:20px 22px;min-width:0}
+.pane+.pane{border-left:1px solid var(--line);background:#fbfbfc}
+.ph{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.ph h4{font-size:15.5px;letter-spacing:-.01em}
+.chip{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:1px 9px;font-size:11.5px;font-weight:600;line-height:20px;background:var(--bg2);color:#46526a;white-space:nowrap}
+.chip.ok{background:var(--ok-l);color:var(--ok)}.chip.wait{background:var(--blue-l);color:var(--blue-d)}.chip.warn{background:var(--warn-l);color:var(--warn)}
+.sub{color:var(--mut);font-size:12px;margin-bottom:12px}
+.flow{width:100%;height:auto;min-width:560px}
+.fl-wrap{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--r2);margin-top:10px}
+.strip div{padding:10px 14px}
+.strip div+div{border-left:1px solid var(--line)}
+.strip small{display:block;color:var(--mut);font-size:11.5px}
+.strip b{font-size:14px}
+.det h5{font-size:14px;margin-bottom:2px}
+.kv{margin:12px 0;border-top:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+.kv dt{color:var(--mut)}
+.tlm{list-style:none;margin:14px 0}
+.tlm li{position:relative;padding:0 0 14px 22px;font-size:12.5px;line-height:1.45}
+.tlm li:before{content:"";position:absolute;left:4px;top:5px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid var(--ok)}
+.tlm li:after{content:"";position:absolute;left:8px;top:16px;bottom:-2px;width:1px;background:var(--line2)}
+.tlm li:last-child:after{display:none}
+.tlm li.now:before{border-color:var(--blue);background:var(--blue)}
+.tlm li small{display:block;color:var(--mut);font-size:11.5px}
+.row-btn{display:flex;gap:8px}
+.row-btn span{flex:1;text-align:center;border-radius:7px;padding:7px 0;font-weight:600;font-size:12.5px;border:1px solid var(--line2);background:#fff}
+.row-btn span:first-child{background:var(--blue);color:#fff;border-color:var(--blue)}
+.rules{list-style:none;border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;background:#fff}
+.rules li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.45}
+.rules li:last-child{border-bottom:0}
+.rules li.sel{background:var(--blue-l);box-shadow:inset 3px 0 0 var(--blue)}
+.rules small{display:block;color:var(--mut);font-size:11.5px}
+.tg{flex:none;width:28px;height:16px;border-radius:99px;background:#c6cdd9;position:relative;margin-top:2px}
+.tg:after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .2s}
+.tg.on{background:var(--ok)}.tg.on:after{transform:translateX(12px)}
+.blk{border:1px solid var(--line);border-radius:var(--r2);background:#fff;margin-bottom:12px;overflow:hidden}
+.blk h6{font-size:11.5px;color:var(--mut);font-weight:600;padding:8px 14px;background:var(--bg2);border-bottom:1px solid var(--line);letter-spacing:0}
+.blk div{padding:10px 14px;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tok{border:1px solid var(--line2);border-radius:6px;padding:1px 8px;background:#fff;font-weight:600;font-size:12px;line-height:22px}
+.tok.b{background:var(--blue-l);border-color:#c7d2fe;color:var(--blue-d)}
+.msg{border:1px solid var(--line);border-radius:var(--r2);background:#fff;padding:12px 14px;display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:12.5px;line-height:1.5}
+.msg i{width:30px;height:30px;border-radius:7px;background:var(--blue);display:grid;place-items:center}
+.msg b{font-size:12.5px}.msg time{color:var(--mut);font-size:11px;margin-left:6px}
+.msg .bt{display:flex;gap:6px;margin-top:8px}
+.msg .bt span{border:1px solid var(--line2);border-radius:6px;padding:2px 10px;font-weight:600;font-size:12px}
+.msg .bt span:first-child{background:var(--blue);border-color:var(--blue);color:#fff}
+.fil{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.fil span{border:1px solid var(--line);border-radius:99px;padding:2px 12px;font-size:12px;font-weight:500}
+.fil span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dt{width:100%;border-collapse:collapse;font-size:12.5px}
+.dt th{text-align:left;font-weight:500;color:var(--mut);font-size:11.5px;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}
+.dt td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+.dt td b{font-weight:600}
+.dt tr.sel td{background:var(--blue-l)}
+.dt tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--blue);padding-left:10px}
+.paper{background:#fff;border:1px solid var(--line2);border-radius:4px;padding:16px 14px;font-size:11px;line-height:1.5;box-shadow:0 8px 16px -10px rgba(13,22,36,.3)}
+.paper h5{font-size:13px;margin-bottom:8px}
+.paper .ln{height:6px;border-radius:3px;background:#e7eaf0;margin:6px 0}
+.paper .fieldhl{background:var(--blue-l);border-radius:3px;padding:0 4px;color:var(--blue-d);font-weight:600}
+.paper table{width:100%;border-collapse:collapse;margin:8px 0}
+.paper td{border-top:1px solid var(--line);padding:4px 0}
+.paper td:last-child{text-align:right}
+.stamp{margin-top:12px;border:1.5px dashed var(--blue);color:var(--blue-d);border-radius:6px;padding:6px 8px;font-weight:600;text-align:center}
+
+.desc{display:grid;grid-template-columns:5fr 4fr 4fr;gap:48px;padding:40px 0 0;align-items:start}
+.desc h3{font-size:22px;font-weight:800;line-height:1.35}
+.desc p{color:#364154}
+.desc ul{list-style:none;border-top:1px solid var(--line2)}
+.desc li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.desc li b{display:block;font-weight:600}
+.desc li span{color:var(--mut);font-size:14px}
+
+/* common head */
+.hd{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:end;margin-bottom:56px}
+.hd p{color:var(--mut);font-size:16px}
+
+/* integrations */
+.int{border-top:2px solid var(--ink)}
+.int-r{display:grid;grid-template-columns:200px 1.4fr 1fr;gap:32px;padding:24px 0;border-bottom:1px solid var(--line2);align-items:start}
+.int-r h3{display:flex;gap:10px;align-items:center;font-size:17px}
+.int-r h3 svg{width:20px;height:20px;color:var(--blue);flex:none}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.tools span{border:1px solid var(--line2);border-radius:var(--r1);padding:3px 12px;font-weight:600;font-size:14px;background:#fff}
+.int-r p{color:var(--mut);font-size:14.5px;line-height:1.6}
+
+/* fit */
+.fit{display:grid;grid-template-columns:4fr 7fr;gap:72px;align-items:start}
+.fit .l .pic{display:block;width:100%;height:auto;margin-top:28px;border-radius:var(--r2);aspect-ratio:4/3;object-fit:cover}
+.ph-band{margin-bottom:40px}.ph-band img{display:block;width:100%;height:260px;object-fit:cover;object-position:50% 12%;border-radius:var(--r2)}
+.consult .l .pic{display:block;width:100%;height:auto;margin-top:32px;border-radius:var(--r2);aspect-ratio:16/9;object-fit:cover}
+.fit .l p{color:var(--mut);margin-top:16px;font-size:16px}
+.teams{list-style:none;border-top:2px solid var(--ink)}
+.teams li{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--line2)}
+.teams h3{font-size:19px}
+.teams h3 small{display:block;font-weight:500;color:var(--mut);font-size:13.5px;margin-top:2px;letter-spacing:0}
+.teams p{color:#364154}
+.teams .fl{margin-top:12px;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:var(--r1);font-size:14px;color:#2b3648}
+.teams .fl b{color:var(--blue-d);margin-right:6px}
+.notfit{margin-top:36px;border:1px solid var(--line2);border-radius:var(--r2);padding:24px 28px;background:#fff}
+.notfit h3{font-size:17px;margin-bottom:10px}
+.notfit ul{list-style:none}
+.notfit li{padding:6px 0 6px 18px;position:relative;font-size:15px;color:#364154}
+.notfit li:before{content:"";position:absolute;left:0;top:16px;width:8px;height:1.5px;background:var(--mut)}
+
+/* pricing */
+.pr-ctl{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:20px 0 28px;flex-wrap:wrap}
+.bill{display:inline-flex;border:1px solid var(--line2);border-radius:var(--r1);padding:3px;background:#fff}
+.bill button{border:0;background:transparent;padding:8px 20px;border-radius:4px;font-weight:600;font-size:14.5px;cursor:pointer;color:var(--mut)}
+.bill button[aria-pressed=true]{background:var(--ink);color:#fff}
+.bill small{font-weight:500;opacity:.85;margin-left:4px}
+.seats{flex:1;min-width:300px;max-width:560px}
+.seats label{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:8px}
+.seats output{font-family:var(--num);font-size:20px;line-height:1}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--line2)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--line2)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 1px var(--blue)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 1px var(--blue)}
+.reco{font-size:15.5px;margin-bottom:20px;padding:14px 18px;background:var(--blue-l);border-radius:var(--r1);color:#1b2f7a}
+.pt-wrap{overflow-x:auto}
+.pt{width:100%;min-width:900px;border-collapse:collapse;background:#fff;border:1px solid var(--line2)}
+.pt th,.pt td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14.5px}
+.pt thead th{padding-top:24px;padding-bottom:20px;border-bottom:1px solid var(--line2);font-weight:400}
+.pt tbody th{font-weight:500;color:var(--mut);width:17%;background:#fbfbfc}
+.pt th+th,.pt td+td{border-left:1px solid var(--line)}
+.pt .pn{font-size:18px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pt .pn em{font-style:normal;font-size:11.5px;font-weight:600;background:var(--blue);color:#fff;border-radius:3px;padding:0 7px;line-height:20px}
+.pt .pp{margin-top:10px;font-size:30px;line-height:1;font-weight:600}
+.pt .pp s{font-size:15px;color:var(--mut);font-weight:500;margin-right:6px}
+.pt .pp small{font-family:var(--sans);font-size:13px;color:var(--mut);font-weight:400}
+.pt .pt-t{margin-top:12px;font-size:13.5px;color:#364154;line-height:1.55}
+.pt .pt-t b{font-family:var(--num);font-size:16px}
+.pt col.rc{background:var(--blue-l)}
+.pt .rec{box-shadow:inset 0 3px 0 var(--blue)}
+.pt .y{color:var(--ok);font-weight:600}.pt .n{color:#9aa4b4}
+.pcards{display:none}
+.pc{border:1px solid var(--line2);border-radius:var(--r2);background:#fff;padding:20px;margin-bottom:12px}
+.pc.rec{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.pc h3{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pc h3 em{font-style:normal;font-size:11.5px;font-weight:600;background:var(--blue);color:#fff;border-radius:3px;padding:0 7px;line-height:20px}
+.pc .pp{font-size:28px;font-weight:600;margin:8px 0 4px}
+.pc .pp s{font-size:14px;color:var(--mut);margin-right:6px}
+.pc .pp small{font-family:var(--sans);font-size:13px;color:var(--mut);font-weight:400}
+.pc .pt-t{font-size:14px;color:#364154;margin-bottom:12px}
+.pc dl div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.pc dt{color:var(--mut)}
+.pc dd{text-align:right;font-weight:500}
+.pr-note{margin-top:16px;font-size:14px;color:var(--mut)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:4fr 7fr;gap:72px;align-items:start}
+.faq h2{}
+.fq{border-top:2px solid var(--ink)}
+.fq details{border-bottom:1px solid var(--line2)}
+.fq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:700;font-size:18px;position:relative;letter-spacing:-.015em}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary:after{content:"";position:absolute;right:6px;top:50%;width:10px;height:10px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.fq details[open] summary:after{transform:translateY(-20%) rotate(-135deg)}
+.fq summary:hover{color:var(--blue)}
+.fq .a{padding:0 40px 24px 0;color:#364154}
+.fq .a p+p{margin-top:10px}
+
+/* consult */
+.consult{background:var(--ink);color:#fff}
+.consult-g{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+.consult h2{color:#fff}
+.consult .l p{color:#b8c2d3;margin:18px 0 28px;font-size:17px}
+.consult ol{list-style:none;counter-reset:s;border-top:1px solid #34425a}
+.consult ol li{counter-increment:s;padding:14px 0 14px 40px;border-bottom:1px solid #34425a;position:relative;color:#dbe2ee;font-size:15.5px}
+.consult ol li:before{content:counter(s);position:absolute;left:0;top:14px;font-family:var(--num);font-weight:600;color:#8fb0ff}
+.fm{background:#fff;color:var(--ink);border-radius:var(--r3);padding:36px}
+.fm .g{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fm .full{grid-column:1/-1}
+.fld label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line2);border-radius:var(--r1);background:#fff}
+.fld textarea{min-height:96px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--blue)}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut)}
+.agree input{width:18px;height:18px;margin-top:4px;accent-color:var(--blue)}
+.fmsg{display:none;margin-top:14px;font-size:14.5px;font-weight:600;color:var(--ok)}.fmsg.on{display:block}
+
+footer{background:#fff;border-top:1px solid var(--line);padding:56px 0 100px;font-size:14px;color:var(--mut)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:48px}
+footer .logo{color:var(--ink);margin-bottom:14px}
+footer ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;color:var(--ink)}
+footer p{line-height:1.9}
+footer .cp{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px}
+
+@media (prefers-reduced-motion:reduce){.stage-in,.panel.on{animation:none}*{transition:none!important}}
+
+@media (max-width:1100px){
+  .app{grid-template-columns:1fr}
+  .ap-side{display:none}
+  .p1,.p2,.p3{grid-template-columns:1fr}
+  .pane+.pane{border-left:0;border-top:1px solid var(--line)}
+  .desc{grid-template-columns:1fr 1fr}
+  .desc h3{grid-column:1/-1}
+  .int-r{grid-template-columns:170px 1fr;gap:16px 28px}
+  .int-r p{grid-column:2}
+}
+@media (max-width:900px){
+  section{padding:76px 0}
+  .nav,.hdr-r{display:none}
+  .burger{display:block}
+  .hdr.open .nav{display:flex;position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px 24px}
+  .hdr.open .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .hdr.open .hdr-r{display:flex;position:absolute;left:0;right:0;top:calc(68px + var(--nh,250px));background:#fff;padding:16px 24px 20px;border-bottom:1px solid var(--line);justify-content:space-between}
+  .hdr.open .hdr-r .btn{flex:1}
+  .hero{padding-top:44px}
+  .hero-top,.hd,.fit,.faq,.consult-g{grid-template-columns:1fr;gap:28px}
+  .hd{margin-bottom:36px}
+  .teams li{grid-template-columns:1fr;gap:10px}
+  .pt-wrap{display:none}.pcards{display:block}
+  footer .wrap{grid-template-columns:1fr}
+  .stage{margin-top:40px}
+}
+@media (max-width:600px){
+  .ph-band img{height:200px}
+  .wrap{width:calc(100% - 40px)}
+  .tabs button{padding:12px 12px;font-size:14px;flex:1}
+  .desc{grid-template-columns:1fr;gap:24px}
+  .int-r{grid-template-columns:1fr}
+  .int-r p{grid-column:auto}
+  .fm{padding:24px 20px}
+  .fm .g{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr}
+  .strip div+div{border-left:0;border-top:1px solid var(--line)}
+  .pane{padding:16px}
+  .ap-search{display:none}
+  .dt .hide-s{display:none}
+  .pr-ctl{gap:18px}
+}
+.qm{position:fixed;right:16px;bottom:24px;z-index:50;display:grid;width:60px;background:#111827;color:#fff;border-radius:var(--r2);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18);}.qm a{display:grid;place-items:center;padding:13px 4px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;color:inherit;word-break:keep-all}.qm a+a{border-top:1px solid rgba(255,255,255,.28)}.qm a:hover{opacity:.82}@media(max-width:640px){.qm{display:none}}.qm a:last-child{background:#2f54eb}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-in" viewBox="0 0 20 20"><path d="M3 11l2.2-6.2a1 1 0 0 1 .95-.65h7.7a1 1 0 0 1 .95.65L17 11v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4Zm0 0h4l1 2h4l1-2h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-fl" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="3" width="5" height="4.5" rx="1"/><rect x="12.5" y="3" width="5" height="4.5" rx="1"/><rect x="7.5" y="12.5" width="5" height="4.5" rx="1"/><path d="M5 7.5V10h10V7.5M10 10v2.5"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 2.5h6.5L15.5 6.5v11H5z"/><path d="M11 2.5v4.5h4.5M7.5 11h5M7.5 14h5"/></g></symbol>
+    <symbol id="i-bell" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 14V9a5 5 0 0 1 10 0v5l1.5 1.5h-13z"/><path d="M8.2 17.5a2 2 0 0 0 3.6 0"/></g></symbol>
+    <symbol id="i-plug" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 2.5v4M13 2.5v4M4.5 6.5h11v3.5a5.5 5.5 0 0 1-11 0zM10 15.5v2"/></g></symbol>
+    <symbol id="i-gear" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="2.6"/><path d="M10 2.5v2.2M10 15.3v2.2M2.5 10h2.2M15.3 10h2.2M4.7 4.7l1.6 1.6M13.7 13.7l1.6 1.6M15.3 4.7l-1.6 1.6M6.3 13.7l-1.6 1.6"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 4.5h14v9H9.5L6 16.5v-3H3z"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="4.5" width="15" height="11" rx="1.5"/><path d="m3 6 7 5.5L17 6"/></g></symbol>
+    <symbol id="i-sign" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.5c2.5 0 3-5 5-5s1 3 3 3 2-4 4-4M3 18h14"/><path d="M13 3.5l3 3-6 6H7v-3z"/></g></symbol>
+    <symbol id="i-calc" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="4" y="2.5" width="12" height="15" rx="1.5"/><path d="M7 6h6M7 10h1M10 10h1M13 10h0M7 13.5h1M10 13.5h1M13 13.5h0" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-4 4 4 4M13 6l4 4-4 4M11.5 4 8.5 16"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="노바플로우 처음으로">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><circle cx="5" cy="13" r="3.2" fill="#111827"/><circle cx="21" cy="5.5" r="3.2" fill="#2f54eb"/><circle cx="21" cy="20.5" r="3.2" fill="#111827"/><path d="M8 13c5 0 5-7.5 10-7.5M8 13c5 0 5 7.5 10 7.5" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/></svg>
+      노바플로우
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#product">제품</a>
+      <a href="#integrations">연동</a>
+      <a href="#fit">이런 팀에</a>
+      <a href="#pricing">요금제</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <div class="hdr-r">
+      <a href="#">로그인</a>
+      <a class="btn btn-ink btn-sm" href="#consult">도입 상담</a>
+    </div>
+    <button class="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="product">
+  <div class="wrap">
+    <div class="hero-top">
+      <h1>승인 요청이 제때 도착하고 문서가 알아서 제자리에 들어갑니다</h1>
+      <div>
+        <p>노바플로우는 메신저와 메일, 전자서명 사이에서 사람이 손으로 옮기던 일을 정해 둔 규칙대로 처리합니다. 금액이 100만 원을 넘으면 팀장에게, 24시간 동안 응답이 없으면 대리 승인자에게 넘어갑니다.</p>
+        <div class="acts"><a class="btn btn-pri" href="#consult">30분 도입 상담</a><a class="btn btn-ghost" href="#pricing">요금제 보기</a></div>
+        <small>무료 플랜은 사용자 5명까지 계속 무료입니다.</small>
+      </div>
+    </div>
+
+    <div class="stage stage-in">
+      <div class="tabs" role="tablist" aria-label="제품 화면">
+        <button role="tab" id="tab-1" aria-selected="true" aria-controls="pn-1" data-i="0">승인 흐름</button>
+        <button role="tab" id="tab-2" aria-selected="false" aria-controls="pn-2" tabindex="-1" data-i="1">알림 규칙</button>
+        <button role="tab" id="tab-3" aria-selected="false" aria-controls="pn-3" tabindex="-1" data-i="2">문서 보관함</button>
+      </div>
+      <div class="app-wrap" id="appWrap"><div class="app" aria-label="노바플로우 제품 화면">
+        <aside class="ap-side" aria-hidden="true">
+          <div class="ap-ws"><i>총</i><div><b>총무운영팀</b><small>워크스페이스</small></div></div>
+          <nav class="ap-nav" id="apnav">
+            <a data-k="in"><svg><use href="#i-in"/></svg>요청함<em>4</em></a>
+            <a data-k="fl" aria-current="true"><svg><use href="#i-fl"/></svg>워크플로</a>
+            <a data-k="doc"><svg><use href="#i-doc"/></svg>문서 보관함</a>
+            <a data-k="bell"><svg><use href="#i-bell"/></svg>알림 규칙</a>
+            <a data-k="plug"><svg><use href="#i-plug"/></svg>연동</a>
+            <a data-k="gear"><svg><use href="#i-gear"/></svg>설정</a>
+          </nav>
+          <div class="ap-user"><i>서</i><div><b>박서연</b><small>팀장 · 승인자</small></div></div>
+        </aside>
+        <div class="ap-main">
+          <div class="ap-top" aria-hidden="true"><div class="ap-crumb"><span id="cr1">워크플로</span><i>/</i><b id="cr2">구매 요청 승인</b></div><div><span class="ap-search">요청, 문서 검색</span><span class="ap-btn">새 워크플로</span></div></div>
+
+          <div class="panel p1 on" id="pn-1" role="tabpanel" aria-labelledby="tab-1">
+            <div class="pane">
+              <div class="ph"><h4>구매 요청 승인</h4><span class="chip ok">운영 중</span></div>
+              <p class="sub">슬랙 /구매 명령 또는 요청 양식으로 접수 · 100만 원 초과 건은 재무팀장까지 승인</p>
+              <div class="fl-wrap">
+              <svg class="flow" viewBox="0 0 640 300" role="img" aria-label="요청 접수, 금액 확인 후 100만 원 이하는 팀장 승인, 초과는 팀장과 재무팀장 승인을 거쳐 발주서가 생성되는 승인 흐름도" font-family="Pretendard Variable, Pretendard, sans-serif">
+                <defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l6 3-6 3z" fill="#7b8699"/></marker><marker id="arg" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l6 3-6 3z" fill="#0f7a52"/></marker><marker id="arb" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l6 3-6 3z" fill="#2f54eb"/></marker></defs>
+                <g fill="none" stroke-width="1.8" stroke-linejoin="round">
+                  <path d="M96 150H136" stroke="#0f7a52" marker-end="url(#arg)"/>
+                  <path d="M232 150H252V232H272" stroke="#0f7a52" marker-end="url(#arg)"/>
+                  <path d="M232 150H252V68H272" stroke="#cfd5de" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+                  <path d="M368 232H408" stroke="#0f7a52" marker-end="url(#arg)"/>
+                  <path d="M504 232H592V178" stroke="#2f54eb" stroke-dasharray="4 4" marker-end="url(#arb)"/>
+                  <path d="M368 68H592V122" stroke="#cfd5de" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+                </g>
+                <g font-size="11" fill="#586376"><text x="246" y="110" text-anchor="end">100만 원 이하</text><text x="246" y="212" text-anchor="end" fill="#0f7a52" font-weight="600">초과</text></g>
+                <g font-size="13" font-weight="600" fill="#111827" text-anchor="start">
+                  <rect x="0" y="122" width="96" height="56" rx="9" fill="#fff" stroke="#0f7a52" stroke-width="1.5"/><text x="12" y="147">요청 접수</text><text x="12" y="165" font-size="10.5" font-weight="400" fill="#586376">양식 · 슬랙</text>
+                  <rect x="136" y="122" width="96" height="56" rx="9" fill="#fff" stroke="#0f7a52" stroke-width="1.5"/><text x="148" y="147">금액 확인</text><text x="148" y="165" font-size="10.5" font-weight="400" fill="#586376">조건 분기</text>
+                  <rect x="272" y="40" width="96" height="56" rx="9" fill="#f5f6f8" stroke="#cfd5de"/><text x="284" y="65" fill="#7b8699">팀장 승인</text><text x="284" y="83" font-size="10.5" font-weight="400" fill="#7b8699">거치지 않음</text>
+                  <rect x="272" y="204" width="96" height="56" rx="9" fill="#fff" stroke="#0f7a52" stroke-width="1.5"/><text x="284" y="229">팀장 승인</text><text x="284" y="247" font-size="10.5" font-weight="400" fill="#0f7a52">완료 09:40</text>
+                  <rect x="408" y="204" width="96" height="56" rx="9" fill="#eef2ff" stroke="#2f54eb" stroke-width="1.8"/><text x="420" y="229" fill="#1d3fc4">재무팀장 승인</text><text x="420" y="247" font-size="10.5" font-weight="400" fill="#1d3fc4">응답 대기 18시간</text>
+                  <rect x="544" y="122" width="96" height="56" rx="9" fill="#fff" stroke="#9aa4b4" stroke-dasharray="4 3"/><text x="556" y="147">발주서 생성</text><text x="556" y="165" font-size="10.5" font-weight="400" fill="#586376">PDF · 서명 요청</text>
+                </g>
+                <g><circle cx="86" cy="132" r="0"/></g>
+              </svg>
+              </div>
+              <div class="strip">
+                <div><small>승인선</small><b>2갈래</b></div>
+                <div><small>현재 단계</small><b>재무팀장 대기</b></div>
+                <div><small>다음 리마인드</small><b class="num">내일 09:00</b></div>
+              </div>
+            </div>
+            <div class="pane det">
+              <div class="ph"><h5>PR-2418 노트북 12대</h5></div>
+              <span class="chip wait">재무팀장 승인 대기</span>
+              <dl class="kv">
+                <div><dt>요청자</dt><dd>김하준 · IT운영</dd></div>
+                <div><dt>금액</dt><dd class="num">18,600,000원</dd></div>
+                <div><dt>적용 규칙</dt><dd>100만 원 초과</dd></div>
+              </dl>
+              <ul class="tlm">
+                <li>김하준 님이 요청<small>어제 17:20 · 슬랙 /구매</small></li>
+                <li>규칙 적용, 팀장 승인 요청<small>어제 17:20</small></li>
+                <li>박서연 팀장 승인<small>오늘 09:40</small></li>
+                <li class="now">재무팀장에게 요청<small>내일 09:00에 리마인드 예정</small></li>
+              </ul>
+              <div class="row-btn" aria-hidden="true"><span>승인</span><span>반려</span></div>
+            </div>
+          </div>
+
+          <div class="panel p2" id="pn-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+            <div class="pane">
+              <div class="ph"><h4>알림 규칙</h4><span class="chip">구매 요청 승인</span></div>
+              <p class="sub">5개 중 4개 사용 중</p>
+              <ul class="rules">
+                <li><span class="tg on"></span><div>요청이 도착하면 승인자에게 메신저 DM<small>즉시</small></div></li>
+                <li class="sel"><span class="tg on"></span><div><b>24시간 응답이 없으면 리마인드</b><small>근무시간 안에서만</small></div></li>
+                <li><span class="tg on"></span><div>72시간 응답이 없으면 대리 승인자에게 이관<small>휴가 일정 연동</small></div></li>
+                <li><span class="tg on"></span><div>반려되면 요청자에게 사유와 함께 알림<small>메신저 + 메일</small></div></li>
+                <li><span class="tg"></span><div>마감 3일 전 미결 요청을 주간 메일로 발송<small>매주 월요일 09:00</small></div></li>
+              </ul>
+            </div>
+            <div class="pane">
+              <div class="ph"><h4>24시간 응답이 없으면 리마인드</h4></div>
+              <p class="sub">저장하면 진행 중인 요청에도 바로 적용됩니다</p>
+              <div class="blk"><h6>언제</h6><div><span class="tok">승인 요청</span>이 <span class="tok b">대기 상태로 24시간</span>이 지났을 때</div></div>
+              <div class="blk"><h6>조건</h6><div><span class="tok">승인자 근무시간</span>이 <span class="tok b">평일 09:00~18:00</span>일 때만 · 아니면 다음 영업일 09:00으로 미룸</div></div>
+              <div class="blk"><h6>동작</h6><div><span class="tok b">메신저 DM</span> 보내기 → <span class="tok">현재 승인자</span></div></div>
+              <div class="msg" aria-hidden="true">
+                <i><svg width="18" height="18" viewBox="0 0 26 26" fill="none"><circle cx="5" cy="13" r="3.2" fill="#fff"/><circle cx="21" cy="5.5" r="3.2" fill="#fff"/><circle cx="21" cy="20.5" r="3.2" fill="#fff"/><path d="M8 13c5 0 5-7.5 10-7.5M8 13c5 0 5 7.5 10 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></i>
+                <div><b>노바플로우</b><time>내일 09:00</time><br>박서연 님, 구매 요청 PR-2418(노트북 12대, 18,600,000원)이 24시간째 승인 대기 중입니다.<div class="bt"><span>승인</span><span>반려</span><span>내용 보기</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel p3" id="pn-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+            <div class="pane">
+              <div class="ph"><h4>문서 보관함</h4><span class="chip">총 5건 표시</span></div>
+              <p class="sub">승인이 끝난 문서는 규칙에 지정한 폴더로 자동 이동합니다</p>
+              <div class="fil" aria-hidden="true"><span class="on">전체</span><span>발주서</span><span>계약서</span><span>증빙</span></div>
+              <table class="dt">
+                <thead><tr><th>문서</th><th class="hide-s">연결된 요청</th><th>상태</th><th class="hide-s">보관 위치</th></tr></thead>
+                <tbody>
+                  <tr class="sel"><td><b>발주서_PR-2418</b></td><td class="hide-s">구매 요청 PR-2418</td><td><span class="chip warn">서명 대기</span></td><td class="hide-s">/총무/2026/12</td></tr>
+                  <tr><td><b>계약서_보안업체_갱신</b></td><td class="hide-s">계약 CT-0391</td><td><span class="chip ok">서명 완료</span></td><td class="hide-s">/법무/계약</td></tr>
+                  <tr><td><b>견적서_사무가구</b></td><td class="hide-s">구매 요청 PR-2411</td><td><span class="chip">첨부됨</span></td><td class="hide-s">/총무/2026/12</td></tr>
+                  <tr><td><b>발주서_PR-2406</b></td><td class="hide-s">구매 요청 PR-2406</td><td><span class="chip ok">서명 완료</span></td><td class="hide-s">/총무/2026/11</td></tr>
+                  <tr><td><b>세금계산서_1124</b></td><td class="hide-s">구매 요청 PR-2406</td><td><span class="chip">첨부됨</span></td><td class="hide-s">/재무/증빙</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="pane">
+              <div class="paper" aria-hidden="true">
+                <h5>발주서 <span class="num" style="font-weight:500;color:#586376">PR-2418</span></h5>
+                <div>발주처 <span class="fieldhl">노트북 공급사</span></div>
+                <div>납품 요청일 <span class="fieldhl">2026-12-21</span></div>
+                <div class="ln" style="width:72%"></div>
+                <table><tr><td>노트북 14인치</td><td class="num">12대</td></tr><tr><td>단가</td><td class="num">1,550,000원</td></tr><tr><td><b>합계</b></td><td class="num"><span class="fieldhl">18,600,000원</span></td></tr></table>
+                <div class="ln" style="width:48%"></div>
+                <div class="stamp">재무팀장 승인 후 서명 요청 발송</div>
+              </div>
+              <p class="sub" style="margin-top:12px">파란 글자는 요청 값으로 자동 채워진 항목입니다.</p>
+            </div>
+          </div>
+        </div>
+      </div></div>
+
+      <div class="desc" id="desc" aria-live="polite">
+        <h3 id="d-h"></h3>
+        <p id="d-p"></p>
+        <ul id="d-ul"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="integrations">
+  <div class="wrap">
+    <div class="hd">
+      <h2>이미 쓰고 있는 도구에서 요청하고 승인합니다</h2>
+      <p>직원이 노바플로우 화면을 열지 않아도 됩니다. 요청은 메신저 명령어나 메일 링크로 들어오고, 승인 버튼은 알림 메시지 안에 있습니다.</p>
+    </div>
+    <div class="ph-band"><img src="/ai/photos/nova-saas/laptop.jpg" alt="노트북 화면에 열린 업무 현황 대시보드" width="1000" height="667"></div>
+    <div class="int">
+      <div class="int-r"><h3>메신저</h3><div class="tools"><span>Slack</span><span>Microsoft Teams</span><span>카카오워크</span></div><p>알림 메시지에서 승인과 반려를 누릅니다. 명령어로 요청을 올릴 수도 있습니다.</p></div>
+      <div class="int-r"><h3>메일·캘린더</h3><div class="tools"><span>Gmail</span><span>Outlook</span><span>Google 캘린더</span></div><p>메일 본문의 링크로 승인합니다. 캘린더의 휴가 일정을 읽어 대리 승인자를 정합니다.</p></div>
+      <div class="int-r"><h3>문서·저장소</h3><div class="tools"><span>Google Drive</span><span>OneDrive</span><span>Notion</span></div><p>승인이 끝난 문서를 지정한 폴더로 보내고, 폴더가 없으면 연도·월 단위로 만듭니다.</p></div>
+      <div class="int-r"><h3>전자서명</h3><div class="tools"><span>모두싸인</span><span>이폼사인</span></div><p>승인 직후 서명 요청을 보내고, 서명이 끝난 파일을 회수해 보관함에 넣습니다.</p></div>
+      <div class="int-r"><h3>회계·ERP</h3><div class="tools"><span>더존 Smart A</span><span>영림원</span></div><p>승인이 끝난 구매 건의 전표 초안을 보냅니다. 전표 확정은 회계 담당자가 합니다.</p></div>
+      <div class="int-r"><h3>API · Webhook</h3><div class="tools"><span>REST API</span><span>Webhook</span></div><p>위 목록에 없는 시스템은 HTTP 요청으로 연결합니다. 요청 값과 승인 결과를 그대로 넘길 수 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="fit">
+  <div class="wrap fit">
+    <div class="l">
+      <h2>이런 팀에 맞습니다</h2>
+      <p>한 달에 승인 건수가 수십 건을 넘고, 그 승인을 메신저 스레드와 엑셀로 쫓고 있다면 효과가 바로 보입니다.</p>
+      <img class="pic" src="/ai/photos/nova-saas/kanban.jpg" alt="태블릿에 띄운 업무 요청 보드" width="1000" height="667">
+    </div>
+    <div>
+      <ul class="teams">
+        <li><h3>총무·구매팀<small>직원 10~200명 회사</small></h3><div><p>구매 요청, 비품 신청, 법인카드 사용 사유서가 메신저와 엑셀에 흩어져 있고 누가 승인했는지 찾는 데 시간이 걸립니다.</p><div class="fl"><b>처음 만드는 흐름</b>금액 구간별 구매 승인, 승인 후 발주서 자동 생성</div></div></li>
+        <li><h3>영업운영팀<small>견적과 계약이 많은 팀</small></h3><div><p>할인율 승인, 견적서 발행 요청, 계약서 서명 회수를 영업 담당자가 직접 쫓고 있습니다.</p><div class="fl"><b>처음 만드는 흐름</b>할인율 20% 초과 시 본부장 승인, 견적서 PDF 생성, 전자서명 요청</div></div></li>
+        <li><h3>인사·노무<small>입퇴사와 증명서가 잦은 팀</small></h3><div><p>입사 서류 취합과 재직증명서 발급, 휴가 승인을 메일로 주고받습니다.</p><div class="fl"><b>처음 만드는 흐름</b>입사 확정 시 서류 요청 메일, 제출 확인, 보관함 폴더 생성</div></div></li>
+        <li><h3>지점이 여럿인 본사 운영팀<small>병원, 학원, 매장 운영</small></h3><div><p>지점에서 올라오는 비용 승인과 점검표를 지역 담당자가 모아 본사로 올립니다.</p><div class="fl"><b>처음 만드는 흐름</b>지점 요청, 지역 담당 승인, 본사 회계 확인</div></div></li>
+      </ul>
+      <div class="notfit">
+        <h3>아직 맞지 않을 수 있는 경우</h3>
+        <ul>
+          <li>결재선이 5단계를 넘고 직급별 합의와 회람이 꼭 필요하면 전자결재 시스템이 더 맞습니다.</li>
+          <li>승인이 한 달에 열 건 안팎이면 메신저 스레드로도 충분합니다.</li>
+          <li>외부 인터넷이 막힌 폐쇄망에는 설치할 수 없습니다.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <div class="hd">
+      <h2>사용자 수를 넣으면 청구 금액이 나옵니다</h2>
+      <p>요금은 사용자 수로만 정해집니다. 승인 건수 제한은 플랜마다 아래 표에 적혀 있습니다. 연 결제는 월 요금의 10개월분입니다.</p>
+    </div>
+    <div class="pr-ctl">
+      <div class="bill" role="group" aria-label="결제 주기">
+        <button type="button" data-b="m" aria-pressed="true">월 결제</button>
+        <button type="button" data-b="y" aria-pressed="false">연 결제<small class="num">2개월 무료</small></button>
+      </div>
+      <div class="seats">
+        <label for="seats">사용자 수 <output class="num" id="seatOut" for="seats">25명</output></label>
+        <input type="range" id="seats" min="1" max="300" value="25" aria-valuetext="25명">
+      </div>
+    </div>
+    <p class="reco" id="reco" aria-live="polite"></p>
+    <div class="pt-wrap"><table class="pt" id="pt"></table></div>
+    <div class="pcards" id="pcards"></div>
+    <p class="pr-note">표시 금액은 부가세 별도입니다. 연 결제 중에 사용자를 추가하면 남은 기간만큼 일할 계산합니다.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <h2>도입 전에 자주 묻는 것</h2>
+    <div class="fq">
+      <details open><summary>쓰고 있는 전자결재와 같이 쓸 수 있나요</summary><div class="a"><p>같이 쓰는 경우가 많습니다. 인사 발령이나 지출결의처럼 전자결재에 남겨야 하는 문서는 그대로 두고, 구매 요청처럼 가볍고 잦은 승인만 노바플로우로 옮기는 식입니다.</p></div></details>
+      <details><summary>승인선을 바꾸면 진행 중인 요청은 어떻게 되나요</summary><div class="a"><p>이미 올라간 요청은 올라갈 때의 규칙대로 끝까지 갑니다. 규칙을 바꾸고 나서 올라오는 요청부터 새 승인선을 따릅니다. 진행 중인 요청에도 바꾼 규칙을 적용하려면 요청 화면에서 건별로 다시 시작할 수 있습니다.</p></div></details>
+      <details><summary>데이터는 어디에 저장되나요</summary><div class="a"><p>서울 리전에 저장하고 저장 시 암호화합니다. 문서 원본은 연동한 저장소(구글 드라이브, 원드라이브)에 두고 노바플로우에는 위치와 상태만 남기도록 설정할 수 있습니다.</p></div></details>
+      <details><summary>무료 플랜에서 유료로 바꾸면 만든 흐름은 유지되나요</summary><div class="a"><p>유지됩니다. 플랜을 바꿔도 워크플로, 알림 규칙, 보관함 문서는 그대로 이어지고 결제 주기만 새로 시작합니다.</p></div></details>
+      <details><summary>도입하는 데 얼마나 걸리나요</summary><div class="a"><p>구매 승인처럼 단계가 단순한 흐름은 상담 당일에 만들 수 있습니다. 여러 팀을 묶는 도입이라면 팀마다 흐름을 하나씩 늘려 가는 방식을 권합니다. 한꺼번에 옮기면 규칙이 서로 부딪칩니다.</p></div></details>
+      <details><summary>해지하면 데이터는 어떻게 가져가나요</summary><div class="a"><p>해지 후 30일 동안 워크플로 정의와 승인 이력을 CSV와 JSON으로 내려받을 수 있습니다. 보관함 문서는 연동한 저장소에 그대로 남아 있습니다.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="consult" id="consult">
+  <div class="wrap consult-g">
+    <div class="l">
+      <h2>30분 동안 승인 흐름 하나를 같이 만듭니다</h2>
+      <p>화면을 공유하면서 지금 쓰는 요청 양식을 노바플로우 워크플로로 옮겨 봅니다. 상담이 끝날 때 만든 흐름은 무료 플랜에 그대로 남겨 드립니다.</p>
+      <ol>
+        <li>요청 양식이나 엑셀 한 장을 준비해 주세요</li>
+        <li>승인선과 금액 기준을 화면에서 같이 정합니다</li>
+        <li>끝나면 요금제와 도입 순서를 안내합니다</li>
+      </ol>
+      <img class="pic" src="/ai/photos/nova-saas/tablet.jpg" alt="책상 위 태블릿에 열린 현황 화면" width="1000" height="668">
+    </div>
+    <form class="fm" id="consultForm" novalidate>
+      <div class="g">
+        <div class="fld"><label for="d-n">이름</label><input id="d-n" autocomplete="name"></div>
+        <div class="fld"><label for="d-m">회사 메일</label><input id="d-m" type="email" autocomplete="email" placeholder="name@company.co.kr"></div>
+        <div class="fld"><label for="d-c">회사명</label><input id="d-c" autocomplete="organization"></div>
+        <div class="fld"><label for="d-s">직원 수</label><select id="d-s"><option>10명 미만</option><option>10~50명</option><option selected>50~200명</option><option>200~500명</option><option>500명 이상</option></select></div>
+        <div class="fld full"><label for="d-t">지금 요청·승인을 처리하는 방법</label><input id="d-t" placeholder="예) 메신저 DM과 엑셀, 메일"></div>
+        <div class="fld full"><label for="d-w">희망 시간</label><select id="d-w"><option>평일 오전 10~12시</option><option>평일 오후 2~5시</option><option>시간 협의</option></select></div>
+        <label class="agree full"><input type="checkbox"><span>상담 일정 안내를 위한 개인정보 수집·이용에 동의합니다.</span></label>
+        <div class="full"><button class="btn btn-pri" type="submit">상담 신청하기</button><p class="fmsg" id="dmsg" role="status">신청이 접수되었습니다. 확인 후 영업일 1일 안에 연락드립니다.</p></div>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><svg width="24" height="24" viewBox="0 0 26 26" fill="none" aria-hidden="true"><circle cx="5" cy="13" r="3.2" fill="#111827"/><circle cx="21" cy="5.5" r="3.2" fill="#2f54eb"/><circle cx="21" cy="20.5" r="3.2" fill="#111827"/><path d="M8 13c5 0 5-7.5 10-7.5M8 13c5 0 5 7.5 10 7.5" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/></svg>노바플로우</a>
+      <ul><li><a href="#">이용약관</a></li><li><a href="#">개인정보 처리방침</a></li><li><a href="#">보안 안내</a></li></ul>
+    </div>
+    <p>노바플로우 주식회사 · 대표 최도윤 · 사업자등록번호 234-56-78901<br>서울 성동구 아차산로17길 22, 5층 · 전화 02-555-0231 · hello@novaflow.example<br>상담 평일 10:00~18:00 (점심 12:00~13:00)</p>
+    <p class="cp">© 노바플로우 주식회사. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="qm" role="group" aria-label="빠른 문의"><a href="tel:0255550231">전화</a><a href="#consult">상담<br>신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* 모바일 메뉴 */
+  var hdr=$('#hdr'),burger=$('.burger');
+  burger.addEventListener('click',function(){
+    var o=hdr.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+    if(o)hdr.style.setProperty('--nh',$('#nav').offsetHeight+'px');
+  });
+  $$('#nav a').forEach(function(a){a.addEventListener('click',function(){hdr.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+  /* 제품 화면 탭 */
+  var DESC=[
+    {k:'fl',c1:'워크플로',c2:'구매 요청 승인',h:'금액과 부서에 따라 승인선이 알아서 갈라집니다',p:'조건은 화면에서 끌어다 놓아 만듭니다. 승인선을 바꿔도 이미 올라간 요청은 올라갈 때의 규칙대로 끝까지 갑니다.',l:[['조건 분기','금액, 부서, 요청 유형, 요청자 직급'],['병렬 승인','여러 명 모두 또는 한 명만 승인해도 통과'],['대리 승인자','휴가 일정과 연동해 자리를 비운 승인자를 건너뜀']]},
+    {k:'bell',c1:'알림 규칙',c2:'구매 요청 승인',h:'기다리는 사람 대신 노바플로우가 챙깁니다',p:'승인자가 놓치기 쉬운 요청을 시간 기준으로 다시 알립니다. 근무시간 밖에는 보내지 않고 다음 영업일 아침으로 미룹니다.',l:[['채널 선택','메신저 DM, 그룹 채널, 메일 중에서 단계마다 지정'],['템플릿','요청 번호와 금액 같은 값을 문장에 끼워 넣기'],['이관','정해 둔 시간이 지나면 대리 승인자에게 넘김']]},
+    {k:'doc',c1:'문서 보관함',c2:'발주서·계약서',h:'승인이 끝나면 문서가 정해진 폴더로 들어갑니다',p:'요청에 적힌 값으로 발주서 필드를 채우고, 전자서명이 끝난 파일을 회수해 연도와 월별 폴더에 넣습니다.',l:[['필드 자동 채움','금액, 납품일, 발주처를 양식에서 가져옴'],['서명본 회수','전자서명 완료 후 파일을 자동으로 보관'],['보관 기한','기한이 지난 문서는 삭제 승인 요청을 따로 보냄']]}
+  ];
+  var tabs=$$('.tabs [role=tab]'),panels=[$('#pn-1'),$('#pn-2'),$('#pn-3')],cur=0;
+  function show(i){
+    cur=i;
+    tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+    panels.forEach(function(p,j){p.hidden=j!==i;p.classList.toggle('on',j===i)});
+    var d=DESC[i];
+    $$('#apnav a').forEach(function(a){if(a.dataset.k===d.k)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+    $('#cr1').textContent=d.c1;$('#cr2').textContent=d.c2;
+    $('#d-h').textContent=d.h;$('#d-p').textContent=d.p;
+    $('#d-ul').innerHTML=d.l.map(function(x){return '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>'}).join('');
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(i)});
+    t.addEventListener('keydown',function(e){
+      var n=-1;
+      if(e.key==='ArrowRight')n=(i+1)%3;else if(e.key==='ArrowLeft')n=(i+2)%3;else if(e.key==='Home')n=0;else if(e.key==='End')n=2;
+      if(n>-1){e.preventDefault();show(n);tabs[n].focus()}
+    });
+  });
+  show(0);
+
+  /* 제품 화면 창: 마우스에 따라 살짝 기울기 */
+  var aw=$('#appWrap');
+  if(window.matchMedia&&matchMedia('(hover:hover) and (min-width:1101px) and (prefers-reduced-motion:no-preference)').matches){
+    aw.addEventListener('pointermove',function(e){var r=aw.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;aw.style.transform='perspective(2000px) rotateY('+(x*4).toFixed(2)+'deg) rotateX('+(-y*3).toFixed(2)+'deg)'});
+    aw.addEventListener('pointerleave',function(){aw.style.transform=''});
+  }
+
+  /* 요금제 */
+  var PLANS=[
+    {id:'st',n:'스타터',m:0,y:0,min:1,max:5,
+      f:['최대 5명','3개','월 100건','2단계','기본 3개','메신저 1개 연결','1GB','이메일 계정','없음','도움말 문서']},
+    {id:'tm',n:'팀',m:9000,y:7500,min:5,max:100,
+      f:['5~100명','30개','월 3,000건','5단계','직접 설정','기본 연동 전체','100GB','Google·Microsoft 계정','90일','메일, 영업일 1일 내 답변']},
+    {id:'bz',n:'비즈니스',m:18000,y:15000,min:20,max:300,
+      f:['20명 이상','무제한','무제한','10단계','직접 설정','전체 연동 + API','1TB, 보관 정책 설정','SSO(SAML)','1년','채팅, 영업시간 4시간 내 · 온보딩 2회']},
+    {id:'en',n:'엔터프라이즈',m:null,y:null,min:300,max:Infinity,
+      f:['300명 이상','무제한','무제한','협의','직접 설정','전체 연동 + 맞춤 개발','협의','SSO + SCIM','5년','전담 담당자']}
+  ];
+  var ROWS=['사용자','워크플로','승인 건수','승인 단계','알림 규칙','연동','문서 보관','로그인 방식','감사 로그','지원'];
+  var bill='m',seats=25;
+  function won(n){return n.toLocaleString('ko-KR')+'원'}
+  function rec(){return seats<=5?'st':seats>=300?'en':seats<=100?'tm':'bz'}
+  function calc(p){
+    if(p.m===null)return {price:'별도 견적',sub:'',tot:'300명 이상이면 사용자 수와 계약 기간에 맞춰 견적을 드립니다.'};
+    var u=bill==='y'?p.y:p.m,eff=Math.max(p.min,Math.min(p.max,seats)),
+        per=u===0?'<span class="num">0원</span>':(bill==='y'?'<s class="num">'+p.m.toLocaleString('ko-KR')+'</s>':'')+'<span class="num">'+u.toLocaleString('ko-KR')+'원</span>',
+        t,note='';
+    if(p.id==='st'){t=seats>5?'<b>'+seats+'명</b>은 스타터 범위(5명)를 넘습니다':'<b>0원</b> 계속 무료'}
+    else{
+      var mo=u*eff;
+      t=bill==='y'?'<b class="num">연 '+won(mo*12)+'</b><br>월 환산 '+won(mo):'<b class="num">월 '+won(mo)+'</b>';
+      if(seats<p.min)note='<br>최소 '+p.min+'명 기준입니다';
+      if(seats>p.max)note='<br>최대 '+p.max+'명까지입니다';
+      t=(seats<p.min||seats>p.max?'':seats+'명 기준<br>')+t+note;
+    }
+    return {price:per,sub:'사용자 1명 · 월',tot:t};
+  }
+  function render(){
+    var r=rec(),h='<colgroup><col style="width:17%"><col><col><col><col></colgroup><thead><tr><th></th>';
+    PLANS.forEach(function(p){var c=calc(p);h+='<th scope="col" class="'+(p.id===r?'rec':'')+'"><div class="pn">'+p.n+(p.id===r?'<em>추천</em>':'')+'</div><div class="pp">'+c.price+(c.sub?' <small>/ '+c.sub+'</small>':'')+'</div><div class="pt-t">'+c.tot+'</div></th>'});
+    h+='</tr></thead><tbody>';
+    ROWS.forEach(function(rw,i){h+='<tr><th scope="row">'+rw+'</th>';PLANS.forEach(function(p){var v=p.f[i];h+='<td'+(p.id===r?' style="background:#f5f7ff"':'')+'>'+(v==='없음'?'<span class="n">없음</span>':v)+'</td>'});h+='</tr>'});
+    $('#pt').innerHTML=h+'</tbody>';
+    var cs='';
+    PLANS.forEach(function(p){var c=calc(p);cs+='<div class="pc'+(p.id===r?' rec':'')+'"><h3>'+p.n+(p.id===r?'<em>추천</em>':'')+'</h3><div class="pp">'+c.price+(c.sub?' <small>/ '+c.sub+'</small>':'')+'</div><div class="pt-t">'+c.tot+'</div><dl>'+ROWS.map(function(rw,i){return '<div><dt>'+rw+'</dt><dd>'+p.f[i]+'</dd></div>'}).join('')+'</dl></div>'});
+    $('#pcards').innerHTML=cs;
+    var nm=PLANS.filter(function(p){return p.id===r})[0].n,msg;
+    if(r==='st')msg=seats+'명이면 스타터로 시작할 수 있습니다. 워크플로 3개까지 무료입니다.';
+    else if(r==='tm')msg=seats+'명 기준으로는 팀 플랜이 가장 저렴합니다. SSO나 1년 치 감사 로그가 필요하면 비즈니스를 보세요.';
+    else if(r==='bz')msg=seats+'명이면 팀 플랜의 상한(100명)을 넘어 비즈니스 플랜부터 가능합니다.';
+    else msg=seats+'명 이상은 엔터프라이즈로 별도 견적을 드립니다.';
+    $('#reco').textContent=msg;
+  }
+  $$('.bill button').forEach(function(b){b.addEventListener('click',function(){bill=b.dataset.b;$$('.bill button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});render()})});
+  var rg=$('#seats');
+  rg.addEventListener('input',function(){seats=+rg.value;$('#seatOut').textContent=seats+'명';rg.setAttribute('aria-valuetext',seats+'명');render()});
+  render();
+
+  /* 폼 */
+  $('#consultForm').addEventListener('submit',function(e){e.preventDefault();$('#dmsg').classList.add('on')});
+})();
+</script>
+</body>
+</html>

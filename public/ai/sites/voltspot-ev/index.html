@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>볼트스팟 | 전기차 충전소 지도 · 충전 요금 계산 · 파트너 모집</title>
+<meta name="description" content="볼트스팟은 급속, 완속 전기차 충전소의 위치와 사용 가능한 충전기, kWh당 요금을 지도 한 장에서 보여줍니다. 충전 요금 계산기와 충전소 부지 파트너 모집.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#101418; --p1:#161c22; --p2:#1d252c; --line:#2b353d; --ink:#e8f0f2; --mute:#9db0b8; --lime:#b8ff3c; --on:#101418;
+  --r:10px; --wrap:1240px;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --disp:'Barlow','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.72 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2{font-weight:900;letter-spacing:-.025em;line-height:1.22}
+h3{font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.num{font-family:var(--disp);font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);color:var(--on);padding:10px 14px;z-index:99;font-weight:700}
+.skip:focus{left:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:2px solid var(--lime);border-radius:8px;background:var(--lime);color:var(--on);font:900 15px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.btn:hover{background:transparent;color:var(--lime)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#56646d}
+.btn.ghost:hover{border-color:var(--lime);color:var(--lime)}
+
+.hd{position:sticky;top:0;z-index:60;background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.hd .in{display:flex;align-items:center;gap:32px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 var(--disp);letter-spacing:.03em}
+.logo small{font:500 14px/1 var(--sans);letter-spacing:-.01em;color:var(--mute)}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{font-size:14.5px;font-weight:500;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent;color:#cfdce1}
+.nav a:hover{border-color:var(--lime);color:#fff}
+.hd .btn{min-height:42px;padding:0 18px;font-size:14px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:2px solid #56646d;background:none;border-radius:8px;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);max-height:780px;position:relative;overflow:hidden}
+.hero-t{display:flex;flex-direction:column;justify-content:center;padding:56px 24px 56px max(24px,calc((100vw - var(--wrap))/2 + 24px));position:relative;z-index:2}
+.hero h1{font-size:44px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{margin-top:20px;max-width:430px;color:var(--mute);font-size:16px}
+.hero .act{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.hero-p{position:relative;overflow:hidden}
+.hero-p img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;filter:brightness(.86)}
+.hero-p:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,rgba(16,20,24,0) 28%)}
+@media (prefers-reduced-motion:no-preference){
+  .hero-p img{animation:zoom 1.4s cubic-bezier(.2,.7,.2,1) both}
+  .hero-t>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero-t>*:nth-child(2){animation-delay:.08s}.hero-t>*:nth-child(3){animation-delay:.16s}
+  @keyframes zoom{from{transform:scale(1.08);opacity:0}to{transform:none;opacity:1}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+.sec{padding:88px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:28px;flex-wrap:wrap}
+.sh h2{font-size:34px}
+.sh p{max-width:430px;color:var(--mute);font-size:15px}
+
+/* map UI */
+.mapui{display:grid;grid-template-columns:280px minmax(0,1fr) 304px;grid-template-areas:"filters map card" "list map card";grid-template-rows:auto minmax(0,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--p1)}
+.filters{grid-area:filters;padding:14px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.search{width:100%;min-height:44px;border:1px solid #3a4650;background:var(--bg);border-radius:8px;padding:0 12px}
+.search:focus-visible{outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{min-height:36px;padding:0 12px;border:1px solid #3a4650;background:var(--bg);border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;transition:background .15s,border-color .15s}
+.chip:hover{border-color:var(--lime)}
+.chip[aria-pressed=true]{background:var(--lime);color:var(--on);border-color:var(--lime);font-weight:700}
+.list{grid-area:list;overflow:auto;border-right:1px solid var(--line);max-height:370px}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;width:100%;text-align:left;padding:12px 14px;background:none;border:0;border-bottom:1px solid var(--line);border-left:4px solid transparent;cursor:pointer;transition:background .15s}
+.li:hover{background:var(--p2)}
+.li[aria-pressed=true]{background:var(--p2);border-left-color:var(--lime)}
+.li b{font-weight:700;font-size:14.5px}
+.li small{color:var(--mute);font-size:12.5px;grid-column:1}
+.li .av{grid-row:1/3;grid-column:2;align-self:center;text-align:right;font:700 15px/1.1 var(--disp);color:var(--lime)}
+.li .av.no{color:var(--mute)}
+.li .av span{display:block;font:500 11px/1.2 var(--sans);color:var(--mute);margin-top:2px}
+.empty{padding:20px 14px;color:var(--mute);font-size:14px}
+.map{grid-area:map;position:relative;overflow:auto;background:#141a20}
+.map .in{position:relative;min-width:520px;aspect-ratio:700/600}
+.map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pin{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;border:3px solid #0b0f12;background:var(--lime);color:var(--on);font:800 15px/1 var(--disp);cursor:pointer;display:grid;place-items:center;box-shadow:0 3px 0 rgba(0,0,0,.4);transition:transform .15s,box-shadow .15s}
+.pin:hover{transform:translate(-50%,-54%)}
+.pin.full{background:#2a343c;color:var(--ink);border-color:#56646d}
+.pin.off{background:#0b0f12;color:#9db0b8;border-color:#56646d}
+.pin[aria-pressed=true]{width:46px;height:46px;font-size:18px;z-index:3;box-shadow:0 0 0 6px rgba(184,255,60,.25),0 4px 0 rgba(0,0,0,.4)}
+.pin.dim{display:none}
+.pin .nm{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:4px;white-space:nowrap;font:700 11.5px/1.2 var(--sans);color:#d9e5e9;text-shadow:0 1px 2px #000,0 0 4px #000;pointer-events:none}
+.cardcol{grid-area:card;padding:16px;border-left:1px solid var(--line);perspective:900px;background:var(--p1)}
+.card{background:var(--p2);border:1px solid #3a4650;border-radius:12px;padding:18px;transition:transform .25s ease-out,box-shadow .25s;transform-style:preserve-3d}
+.card.tilt{box-shadow:0 18px 32px -16px rgba(0,0,0,.7)}
+.card h3{font-size:19px}
+.card .ad{margin-top:4px;color:var(--mute);font-size:13.5px}
+.chg{margin-top:14px;border-top:1px solid #3a4650}
+.chg div{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:6px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.chg .ty{font:700 14px/1 var(--disp);padding:4px 0;text-align:center;border-radius:4px;background:var(--bg);border:1px solid #3a4650}
+.chg .kw{color:var(--mute);font-size:12px;white-space:nowrap}
+.chg .stt{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13px}
+.chg .stt i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:block}
+.chg .stt.u i{background:transparent;border:2px solid #9db0b8}
+.chg .stt.u{color:var(--mute);font-weight:500}
+.chg .stt.x i{background:#56646d;border-radius:1px}
+.chg .stt.x{color:#788a93;font-weight:500}
+.price{margin-top:14px;font-size:13.5px;color:var(--mute)}
+.price b{font:700 22px/1 var(--disp);color:var(--ink)}
+.card .btn{width:100%;margin-top:14px;min-height:44px;font-size:14px}
+
+/* calc */
+.calc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ctl{padding:28px;background:var(--p1)}
+.ctl fieldset{border:0;padding:0;margin:0 0 24px}
+.ctl legend{font-size:14px;font-weight:700;margin-bottom:10px;padding:0;color:var(--mute)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg label{position:relative;display:block;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:block;padding:12px 10px;border:1px solid #3a4650;border-radius:8px;background:var(--bg);text-align:center;font-weight:700;font-size:15px;transition:background .15s,border-color .15s}
+.seg span small{display:block;font:500 12px/1.4 var(--sans);color:var(--mute);margin-top:2px}
+.seg label:hover span{border-color:var(--lime)}
+.seg input:checked+span{background:var(--lime);border-color:var(--lime);color:var(--on)}
+.seg input:checked+span small{color:#2c3a10}
+.seg input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.kwrow{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:16px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--lime);min-height:44px}
+.numin{display:flex;align-items:center;gap:6px}
+.numin input{width:84px;min-height:46px;background:var(--bg);border:1px solid #3a4650;border-radius:8px;padding:0 10px;font:700 18px/1 var(--disp);text-align:right}
+.quick{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.res{padding:28px;background:var(--bg);display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--line)}
+.res .lb{font-size:14px;color:var(--mute)}
+.res .big{font:800 60px/1 var(--disp);color:var(--lime);margin-top:6px}
+.res .big small{font:700 24px/1 var(--sans);margin-left:4px;color:var(--ink)}
+.res dl{margin-top:22px;border-top:1px solid var(--line)}
+.res dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.res dt{color:var(--mute)}
+.res dd{font-weight:700}
+.res .tip{margin-top:14px;font-size:13px;color:var(--mute)}
+.rate{margin-top:20px;overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--p1)}
+.rate table{width:100%;border-collapse:collapse;min-width:560px;font-size:14.5px}
+.rate th,.rate td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.rate thead th{font-weight:500;color:var(--mute);font-size:13px;white-space:nowrap}
+.rate tbody tr:last-child th,.rate tbody tr:last-child td{border-bottom:0}
+.rate tbody th{font-weight:700;white-space:nowrap}
+.rate tbody th small{color:var(--mute);font-weight:400;margin-left:6px}
+.rate td{font:700 17px/1.2 var(--disp)}
+.rate td.on{background:var(--lime);color:var(--on)}
+.rate .cap{padding:10px 16px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+
+/* how */
+.how{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
+.how .ph{position:relative;padding-bottom:64px}
+.how .ph .a{border-radius:14px;overflow:hidden;aspect-ratio:4/3}
+.how .ph .b{position:absolute;right:-24px;bottom:0;width:52%;border-radius:12px;overflow:hidden;aspect-ratio:3/2;border:6px solid var(--bg)}
+.how img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.how .ph div:hover img{transform:scale(1.03)}
+.how ol{margin-top:22px;border-top:1px solid var(--line)}
+.how li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.how li .num{font-size:28px;font-weight:800;color:var(--lime);line-height:1.1}
+.how li h3{font-size:17px}
+.how li p{font-size:14.5px;color:var(--mute);margin-top:2px}
+.how h2{font-size:34px}
+
+/* partner */
+.partner{background:var(--p1);border-top:1px solid var(--line)}
+.partner .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.partner h2{font-size:34px}
+.partner .lead{margin-top:14px;color:var(--mute);max-width:430px}
+.partner ul{margin-top:24px;border-top:1px solid var(--line)}
+.partner li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.partner li b{color:var(--lime);font-weight:700}
+.partner .grid>div:first-child{display:flex;flex-direction:column;align-self:stretch}
+.partner .ph{margin-top:28px;border-radius:12px;overflow:hidden;flex:1;min-height:220px;position:relative}
+.partner .ph img{position:absolute;inset:0}
+.partner .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.partner .ph:hover img{transform:scale(1.03)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.w{grid-column:1/-1}
+label.l{font-size:13.5px;font-weight:500;color:var(--mute)}
+input.i,select,textarea{background:var(--bg);border:1px solid #3a4650;border-radius:8px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.radio{display:flex;gap:8px}
+.radio label{flex:1;position:relative}
+.radio input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.radio span{display:block;text-align:center;padding:12px 8px;border:1px solid #3a4650;border-radius:8px;background:var(--bg);font-size:14.5px;font-weight:500}
+.radio input:checked+span{background:var(--lime);color:var(--on);border-color:var(--lime);font-weight:700}
+.radio input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.formmsg{grid-column:1/-1;min-height:28px;font-weight:500}
+.formmsg:not(:empty){padding:12px 14px;background:var(--bg);border-left:6px solid var(--lime)}
+
+.foot{background:#0b0f12;color:#8ea1a9;padding:40px 0 88px;font-size:13.5px;line-height:1.9}
+.foot .in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot b{color:#fff;font-weight:500}
+.foot a{color:#cfdce1}
+.foot .links{display:flex;gap:18px}
+
+@media (max-width:1180px){
+  .mapui{grid-template-columns:minmax(0,1fr);grid-template-areas:"filters" "map" "card" "list";grid-template-rows:auto}
+  .filters{border-right:0}
+  .list{border-right:0;max-height:none}
+  .cardcol{border-left:0;border-top:1px solid var(--line)}
+  .list{border-top:1px solid var(--line)}
+  .card{max-width:520px}
+  .nav{gap:18px}
+}
+@media (max-width:1000px){
+  .calc{grid-template-columns:minmax(0,1fr)}
+  .res{border-left:0;border-top:1px solid var(--line)}
+  .how,.partner .grid{grid-template-columns:minmax(0,1fr);gap:40px}
+  .partner .ph{flex:none;aspect-ratio:16/10}
+  .how .ph .b{right:0}
+}
+@media (max-width:860px){
+  .nav,.hd .btn.top{display:none}
+  .burger{display:block}
+  .nav.open{display:flex;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;background:var(--bg);border-bottom:2px solid var(--lime);padding:8px 24px 16px}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .hero{grid-template-columns:minmax(0,1fr);max-height:none;min-height:0}
+  .hero-p{aspect-ratio:4/3;order:-1}
+  .hero-p:after{background:linear-gradient(0deg,var(--bg) 0,rgba(16,20,24,0) 30%)}
+  .hero-t{padding:8px 24px 48px}
+  .hero h1{font-size:32px}
+  .sec{padding:60px 0}
+  .sh h2,.how h2,.partner h2{font-size:28px}
+  .ctl,.res{padding:20px}
+  .res .big{font-size:48px}
+  form{grid-template-columns:minmax(0,1fr)}
+  .kwrow{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .hero .act .btn{flex:1 1 100%}
+  .seg span{font-size:14px;padding:10px 4px}
+  .partner li{grid-template-columns:80px 1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="볼트스팟 처음으로">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#b8ff3c"/><path d="M17 4L8 17h6l-1 9 9-13h-6z" fill="#101418"/></svg>
+      VOLTSPOT <small>볼트스팟</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#map">충전소 찾기</a>
+      <a href="#fare">요금 계산</a>
+      <a href="#how">이용 방법</a>
+      <a href="#partner">파트너 모집</a>
+    </nav>
+    <a class="btn top" href="#partner">파트너 문의</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-t">
+    <h1>충전기가 비어 있는지,<br>얼마인지 <em>보고</em> 갑니다</h1>
+    <p>급속과 완속 충전소의 위치, 지금 쓸 수 있는 충전기, kWh당 요금을 지도 한 장에서 확인합니다.</p>
+    <div class="act">
+      <a class="btn" href="#map">충전소 찾기</a>
+      <a class="btn ghost" href="#fare">요금 계산</a>
+    </div>
+  </div>
+  <div class="hero-p">
+    <img src="/ai/photos/voltspot-ev/hero.jpg" alt="주차장 충전 기둥에 연결된 회색 전기차" width="1000" height="750">
+  </div>
+</section>
+
+<section class="sec" id="map" aria-labelledby="h-map" style="padding-top:72px">
+  <div class="wrap">
+    <div class="sh">
+      <h2 id="h-map">충전소 지도</h2>
+      <p>핀 안의 숫자는 지금 쓸 수 있는 충전기 수입니다. 핀이나 목록을 누르면 충전기 종류와 요금이 나옵니다.</p>
+    </div>
+    <div class="mapui">
+      <div class="filters">
+        <label class="l" for="q" style="position:absolute;left:-999px">충전소 검색</label>
+        <input class="search" id="q" type="search" placeholder="충전소 이름이나 도로명 검색" autocomplete="off">
+        <div class="chips" id="chips" role="group" aria-label="충전기 종류 필터"></div>
+      </div>
+      <div class="list" id="list" role="list"></div>
+      <div class="map"><div class="in" id="mapin">
+        <svg id="mapsvg" viewBox="0 0 700 600" preserveAspectRatio="none" role="img" aria-label="충전소 위치를 표시한 도로 지도"></svg>
+      </div></div>
+      <div class="cardcol"><div class="card" id="card" aria-live="polite"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fare" aria-labelledby="h-fare" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sh">
+      <h2 id="h-fare">충전 요금 계산</h2>
+      <p>충전기 종류, 충전량, 시간대를 고르면 요금과 걸리는 시간을 바로 계산합니다. 단가는 아래 표와 같습니다.</p>
+    </div>
+    <div class="calc">
+      <div class="ctl">
+        <fieldset>
+          <legend>충전기 종류</legend>
+          <div class="seg" id="seg-type"></div>
+        </fieldset>
+        <fieldset>
+          <legend>충전량</legend>
+          <div class="kwrow">
+            <input type="range" id="kr" min="5" max="100" step="1" value="40" aria-label="충전량 슬라이더 (kWh)">
+            <div class="numin"><input id="kn" type="number" min="5" max="100" value="40" inputmode="numeric" aria-label="충전량 입력 (kWh)"><span>kWh</span></div>
+          </div>
+          <div class="quick" id="quick"></div>
+        </fieldset>
+        <fieldset style="margin-bottom:0">
+          <legend>시간대</legend>
+          <div class="seg" id="seg-time"></div>
+        </fieldset>
+      </div>
+      <div class="res" aria-live="polite">
+        <div class="lb">예상 충전 요금</div>
+        <div class="big num" id="r-total">0<small>원</small></div>
+        <dl>
+          <div><dt>적용 단가</dt><dd id="r-rate"></dd></div>
+          <div><dt>계산</dt><dd id="r-eq"></dd></div>
+          <div><dt>예상 소요 시간</dt><dd id="r-time"></dd></div>
+        </dl>
+        <p class="tip">소요 시간은 충전기 출력 기준 계산값입니다. 차량이 받을 수 있는 출력과 배터리 상태에 따라 길어질 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="rate" role="region" aria-label="충전 단가표" tabindex="0">
+      <table id="rate"></table>
+      <div class="cap">단위 원/kWh, 부가세 포함. 단가표 값은 시안 기준입니다.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how" aria-labelledby="h-how">
+  <div class="wrap how">
+    <div class="ph">
+      <div class="a"><img src="/ai/photos/voltspot-ev/plug.jpg" alt="전기차 충전구에 꽂힌 파란색 충전 커넥터" width="1000" height="667" loading="lazy"></div>
+      <div class="b"><img src="/ai/photos/voltspot-ev/wall.jpg" alt="벽면 충전기에 걸린 파란색 케이블 두 개" width="1000" height="678" loading="lazy"></div>
+    </div>
+    <div>
+      <h2 id="h-how">이용 방법</h2>
+      <ol>
+        <li><span class="num">01</span><div><h3>지도에서 충전소를 고릅니다</h3><p>쓸 수 있는 충전기 수와 종류, 단가를 보고 정합니다.</p></div></li>
+        <li><span class="num">02</span><div><h3>커넥터를 꽂습니다</h3><p>차량 충전구 규격에 맞는 충전기를 씁니다. 급속은 DC콤보 커넥터입니다.</p></div></li>
+        <li><span class="num">03</span><div><h3>인증하고 충전을 시작합니다</h3><p>회원 카드를 태그하거나 앱에서 충전기 번호를 선택합니다.</p></div></li>
+        <li><span class="num">04</span><div><h3>종료하면 바로 결제됩니다</h3><p>충전량과 시간대별 단가로 계산한 금액이 등록한 카드로 청구됩니다.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="partner sec" id="partner" aria-labelledby="h-pt">
+  <div class="wrap grid">
+    <div>
+      <h2 id="h-pt">파트너 모집</h2>
+      <p class="lead">주차장이나 상가, 아파트 단지에 충전기를 놓고 싶은 곳을 찾습니다. 설치와 운영은 볼트스팟이 맡습니다.</p>
+      <ul>
+        <li><b>대상 부지</b><span>상가와 건물 주차장, 공영 주차장, 아파트 단지, 기업 사옥</span></li>
+        <li><b>설치와 운영</b><span>충전기 설치, 유지보수, 이용자 결제와 고객 응대는 볼트스팟이 맡습니다.</span></li>
+        <li><b>수익 배분</b><span>충전 이용 요금을 부지 제공자와 나눕니다. 비율은 부지 조건에 맞춰 협의합니다.</span></li>
+        <li><b>확인 사항</b><span>주차 가능 대수와 전기 인입 여부를 알려 주시면 가능한 충전기 종류를 안내합니다.</span></li>
+      </ul>
+      <div class="ph"><img src="/ai/photos/voltspot-ev/garage.jpg" alt="지하 주차장 벽면 충전기에 연결된 흰색 전기차" width="1000" height="667" loading="lazy"></div>
+    </div>
+    <form id="form" novalidate>
+      <div class="f"><label class="l" for="p1">담당자 이름</label><input class="i" id="p1" autocomplete="name" required></div>
+      <div class="f"><label class="l" for="p2">연락처</label><input class="i" id="p2" type="tel" autocomplete="tel" required></div>
+      <div class="f"><label class="l" for="p3">부지 종류</label>
+        <select id="p3"><option>상가, 건물 주차장</option><option>공영 주차장</option><option>아파트 단지</option><option>기업 사옥</option><option>그 밖의 부지</option></select></div>
+      <div class="f"><label class="l" for="p4">주차 가능 대수</label><input class="i" id="p4" type="number" min="1" inputmode="numeric"></div>
+      <div class="f w"><label class="l" for="p5">부지 위치</label><input class="i" id="p5" placeholder="시, 구와 도로명까지 적어 주세요"></div>
+      <div class="f w"><span class="l" id="pl6" style="font-size:13.5px;font-weight:500;color:var(--mute)">전기 인입</span>
+        <div class="radio" role="radiogroup" aria-labelledby="pl6">
+          <label><input type="radio" name="power" value="있음" checked><span>인입 있음</span></label>
+          <label><input type="radio" name="power" value="없음"><span>인입 없음</span></label>
+          <label><input type="radio" name="power" value="모름"><span>잘 모르겠음</span></label>
+        </div></div>
+      <div class="f w"><label class="l" for="p7">전달할 내용</label><textarea id="p7"></textarea></div>
+      <div class="f w"><button class="btn" type="submit">파트너 신청하기</button></div>
+      <p class="formmsg" id="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap in">
+    <div>
+      <b>(주)볼트스팟</b> 대표 정이현<br>
+      사업자등록번호 307-88-01924<br>
+      서울 성동구 한울로 58길 14, 5층<br>
+      전화 02-555-0161 · 팩스 02-555-0162
+    </div>
+    <div>
+      <div class="links"><a href="#" onclick="return false">이용약관</a><a href="#" onclick="return false"><b>개인정보 처리방침</b></a></div>
+      <div>© VOLTSPOT Co., Ltd.</div>
+    </div>
+  </div>
+</footer>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#b8ff3c"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var f=function(n){return Math.round(n).toLocaleString('ko-KR')};
+
+  /* ---- rates (원/kWh) ---- */
+  var T={slow:{n:'완속',kw:7,sub:'7kW',r:[185,232,258]},fast:{n:'급속',kw:50,sub:'50kW',r:[274,312,338]},ultra:{n:'초급속',kw:150,sub:'150kW',r:[307,349,377]}};
+  var TM=[{n:'심야',s:'23시~09시'},{n:'주간',s:'09시~18시'},{n:'저녁',s:'18시~23시'}];
+  var KEYS=['slow','fast','ultra'];
+
+  /* ---- stations ---- */
+  var S=[
+    {id:1,n:'한울 허브',a:'한울로 112',h:'24시간',x:36,y:47,c:[['ultra','DC콤보','u'],['ultra','DC콤보','a'],['slow','AC 5핀','a'],['slow','AC 5핀','a']]},
+    {id:2,n:'새빛공원 주차장',a:'새빛로 40',h:'06:00 ~ 23:00',x:55,y:17,c:[['fast','DC콤보','a'],['slow','AC 5핀','a'],['slow','AC 5핀','u'],['slow','AC 5핀','a'],['slow','AC 5핀','a'],['slow','AC 5핀','x']]},
+    {id:3,n:'온누리 쇼핑센터',a:'온누리대로 301',h:'10:00 ~ 22:00',x:78,y:44,c:[['ultra','DC콤보','u'],['ultra','DC콤보','u']]},
+    {id:4,n:'여울천 공영주차장',a:'여울길 9',h:'24시간',x:68,y:76,c:[['slow','AC 5핀','a'],['slow','AC 5핀','a'],['slow','AC 5핀','a'],['slow','AC 5핀','u'],['slow','AC 5핀','a'],['slow','AC 5핀','a'],['slow','AC 5핀','u'],['slow','AC 5핀','a']]},
+    {id:5,n:'가람역 환승주차장',a:'가람로 77',h:'05:00 ~ 24:00',x:20,y:70,c:[['fast','DC콤보','a'],['fast','DC콤보','u'],['fast','DC콤보','a'],['slow','AC 5핀','a'],['slow','AC 5핀','u']]},
+    {id:6,n:'새벽 물류단지',a:'새벽로 220',h:'24시간',x:88,y:15,c:[['ultra','DC콤보','a'],['ultra','DC콤보','a'],['ultra','DC콤보','u'],['ultra','DC콤보','x']]},
+    {id:7,n:'한울 아파트 상가',a:'한울로 8길 21',h:'24시간',x:12,y:27,c:[['slow','AC 5핀','u'],['slow','AC 5핀','u'],['slow','AC 5핀','u'],['slow','AC 5핀','u']]},
+    {id:8,n:'가람로 휴게소',a:'가람로 190',h:'24시간',x:58,y:52,c:[['fast','DC콤보','x'],['fast','DC콤보','x']]}
+  ];
+  S.forEach(function(s){
+    s.av=s.c.filter(function(c){return c[2]==='a'}).length;
+    s.types=[];s.c.forEach(function(c){if(s.types.indexOf(c[0])<0)s.types.push(c[0])});
+  });
+  var ST={a:['stt','이용 가능'],u:['stt u','사용 중'],x:['stt x','점검 중']};
+
+  var sel=1,flt='all',avOnly=false,query='';
+  var chips=$('chips');
+  var CH=[['all','전체'],['ultra','초급속'],['fast','급속'],['slow','완속'],['av','이용 가능만']];
+  CH.forEach(function(c){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c[1];b.dataset.k=c[0];
+    b.addEventListener('click',function(){
+      if(c[0]==='av')avOnly=!avOnly;else flt=c[0];
+      draw();
+    });
+    chips.appendChild(b);
+  });
+  $('q').addEventListener('input',function(){query=this.value.trim();draw()});
+
+  /* ---- map drawing ---- */
+  (function(){
+    var s='<rect width="700" height="600" fill="#141a20"/>';
+    for(var x=0;x<700;x+=70)for(var y=0;y<600;y+=60){
+      var skip=(x>=280&&x<=450&&y<=120)||(Math.abs(x+35-250)<28)||(Math.abs(y+30-300)<30)||(y>=500&&x>=420);
+      if(!skip)s+='<rect x="'+(x+8)+'" y="'+(y+8)+'" width="54" height="44" rx="3" fill="#19222a"/>';
+    }
+    s+='<rect x="286" y="18" width="176" height="112" rx="10" fill="#16301f"/>';
+    s+='<path d="M700 410C610 420 560 470 500 520C460 556 430 580 400 600" fill="none" stroke="#123541" stroke-width="46" stroke-linecap="round"/>';
+    s+='<path d="M0 540L700 120" stroke="#2c3740" stroke-width="16"/>';
+    s+='<path d="M0 150H700M0 450H420" stroke="#252f37" stroke-width="9"/>';
+    s+='<path d="M0 300H700" stroke="#33404a" stroke-width="28"/><path d="M0 300H700" stroke="#55646f" stroke-width="2" stroke-dasharray="14 12"/>';
+    s+='<path d="M250 0V600" stroke="#2f3b44" stroke-width="20"/><path d="M500 0V430" stroke="#2a343c" stroke-width="14"/>';
+    s+='<g font-family="Noto Sans KR,sans-serif" font-size="12" fill="#8ea1a9" font-weight="500">';
+    s+='<text x="40" y="294">온누리대로</text><text x="545" y="294">온누리대로</text>';
+    s+='<text x="244" y="560" transform="rotate(-90 244 560)">한울로</text>';
+    s+='<text x="590" y="214" transform="rotate(-31 590 214)">가람로</text>';
+    s+='<text x="320" y="78" fill="#6fa77f" font-size="13">새빛공원</text>';
+    s+='<text x="560" y="540" fill="#4f8fa4" font-size="13" transform="rotate(-38 560 540)">여울천</text></g>';
+    $('mapsvg').innerHTML=s;
+  })();
+
+  var mapin=$('mapin');
+  S.forEach(function(st){
+    var b=document.createElement('button');b.type='button';b.className='pin';
+    b.style.left=st.x+'%';b.style.top=st.y+'%';
+    b.addEventListener('click',function(){sel=st.id;draw()});
+    mapin.appendChild(b);st.pin=b;
+  });
+
+  function match(s){
+    if(flt!=='all'&&s.types.indexOf(flt)<0)return false;
+    if(avOnly&&s.av===0)return false;
+    if(query&&(s.n+' '+s.a).indexOf(query)<0)return false;
+    return true;
+  }
+  function draw(){
+    Array.prototype.forEach.call(chips.children,function(b){
+      var k=b.dataset.k,on=k==='av'?avOnly:flt===k;b.setAttribute('aria-pressed',on);
+    });
+    var list=$('list'),html='',vis=S.filter(match);
+    if(vis.length&&vis.indexOf(S.filter(function(s){return s.id===sel})[0])<0)sel=vis[0].id;
+    vis.forEach(function(s){
+      var sm=T[s.types[0]];
+      html+='<button type="button" class="li" role="listitem" data-id="'+s.id+'" aria-pressed="'+(s.id===sel)+'"><b>'+s.n+'</b><small>'+s.a+' · '+s.types.map(function(t){return T[t].n}).join(' ')+'</small><span class="av'+(s.av?'':' no')+' num">'+s.av+'/'+s.c.length+'<span>'+(s.av?'이용 가능':'만차')+'</span></span></button>';
+    });
+    list.innerHTML=html||'<div class="empty">조건에 맞는 충전소가 없습니다.</div>';
+    S.forEach(function(s){
+      var shown=match(s),pin=s.pin;
+      pin.classList.toggle('dim',!shown);
+      var allx=s.c.every(function(c){return c[2]==='x'});
+      pin.className='pin'+(shown?'':' dim')+(allx?' off':(s.av?'':' full'));
+      pin.textContent=allx?'×':s.av;
+      pin.setAttribute('aria-pressed',s.id===sel);
+      pin.setAttribute('aria-label',s.n+', 이용 가능 '+s.av+'기, 전체 '+s.c.length+'기');
+      if(s.id===sel){var nm=document.createElement('span');nm.className='nm';nm.textContent=s.n;pin.appendChild(nm)}
+    });
+    card();
+  }
+  $('list').addEventListener('click',function(e){var b=e.target.closest('.li');if(b){sel=+b.dataset.id;draw();var li=$('list').querySelector('[data-id="'+sel+'"]');if(li)li.focus()}});
+
+  function card(){
+    var s=S.filter(function(x){return x.id===sel})[0],c=$('card');
+    if(!s){c.innerHTML='<h3>충전소 없음</h3><p class="ad">필터를 바꿔 주세요.</p>';return}
+    var rows=s.c.map(function(x){var t=T[x[0]],st=ST[x[2]];return '<div><span class="ty">'+t.n+'</span><span class="kw">'+t.sub+' '+x[1]+'</span><span class="'+st[0]+'"><i></i>'+st[1]+'</span></div>'}).join('');
+    var pr=s.types.map(function(k){return T[k].n+' <b class="num">'+T[k].r[1]+'</b>'}).join(' · ');
+    c.innerHTML='<h3>'+s.n+'</h3><p class="ad">서울 성동구 '+s.a+' · '+s.h+'</p><div class="chg">'+rows+'</div><p class="price">주간 단가(원/kWh)<br>'+pr+'</p><button type="button" class="btn" id="tofare" data-t="'+s.types[s.types.length>1?1:0]+'">이 충전기로 요금 계산</button>';
+    $('tofare').addEventListener('click',function(){
+      setType(this.dataset.t);document.getElementById('fare').scrollIntoView();
+    });
+  }
+
+  /* mouse tilt on station card (fine pointers only) */
+  var cd=$('card'),col=cd.parentNode;
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(fine){
+    col.addEventListener('mousemove',function(e){
+      var r=cd.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      cd.style.transform='rotateY('+(x*6).toFixed(2)+'deg) rotateX('+(-y*5).toFixed(2)+'deg)';cd.classList.add('tilt');
+    });
+    col.addEventListener('mouseleave',function(){cd.style.transform='';cd.classList.remove('tilt')});
+  }
+
+  /* ---- calculator ---- */
+  var type='fast',time=1,kwh=40;
+  var h0=new Date().getHours();time=(h0>=23||h0<9)?0:(h0>=18?2:1);
+  var st=$('seg-type'),sm=$('seg-time');
+  KEYS.forEach(function(k){
+    st.insertAdjacentHTML('beforeend','<label><input type="radio" name="ct" value="'+k+'"><span>'+T[k].n+'<small>'+T[k].sub+'</small></span></label>');
+  });
+  TM.forEach(function(t,i){
+    sm.insertAdjacentHTML('beforeend','<label><input type="radio" name="tm" value="'+i+'"><span>'+t.n+'<small>'+t.s+'</small></span></label>');
+  });
+  [20,40,60,80].forEach(function(v){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=v+' kWh';b.addEventListener('click',function(){kwh=v;calc()});$('quick').appendChild(b);
+  });
+  st.addEventListener('change',function(e){type=e.target.value;calc()});
+  sm.addEventListener('change',function(e){time=+e.target.value;calc()});
+  $('kr').addEventListener('input',function(){kwh=+this.value;calc()});
+  $('kn').addEventListener('input',function(){var v=+this.value;if(v>=1){kwh=Math.min(300,v);calc(true)}});
+  $('kn').addEventListener('blur',function(){kwh=Math.max(5,Math.min(100,kwh||5));calc()});
+  function setType(t){type=t;calc()}
+
+  var rt=$('rate'),h='<thead><tr><th scope="col">충전기 종류</th>';
+  TM.forEach(function(t){h+='<th scope="col">'+t.n+' <span style="font-weight:400">'+t.s+'</span></th>'});
+  h+='</tr></thead><tbody>';
+  KEYS.forEach(function(k){h+='<tr><th scope="row">'+T[k].n+'<small>'+T[k].sub+'</small></th>';T[k].r.forEach(function(v,i){h+='<td data-k="'+k+'" data-i="'+i+'">'+v+'</td>'});h+='</tr>'});
+  rt.innerHTML=h+'</tbody>';
+
+  function calc(fromInput){
+    Array.prototype.forEach.call(document.querySelectorAll('[name=ct]'),function(r){r.checked=r.value===type});
+    Array.prototype.forEach.call(document.querySelectorAll('[name=tm]'),function(r){r.checked=+r.value===time});
+    $('kr').value=Math.min(100,Math.max(5,kwh));
+    if(!fromInput)$('kn').value=kwh;
+    var rate=T[type].r[time],total=kwh*rate,mins=Math.round(kwh/(T[type].kw*.9)*60);
+    $('r-total').innerHTML=f(total)+'<small>원</small>';
+    $('r-rate').textContent=T[type].n+' '+TM[time].n+' '+rate+'원/kWh';
+    $('r-eq').textContent=kwh+' kWh × '+rate+'원';
+    $('r-time').textContent=mins>=60?'약 '+Math.floor(mins/60)+'시간 '+(mins%60?(mins%60)+'분':''):'약 '+mins+'분';
+    Array.prototype.forEach.call(rt.querySelectorAll('td'),function(td){td.classList.toggle('on',td.dataset.k===type&&+td.dataset.i===time)});
+  }
+  calc();draw();
+
+  /* ---- form / menu ---- */
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=$('p1').value.trim()&&$('p2').value.trim();
+    $('formmsg').textContent=ok?'파트너 신청이 접수되었습니다. 확인 후 연락드리겠습니다.':'담당자 이름과 연락처를 입력해 주세요.';
+    if(ok)this.reset();
+  });
+  var bg=$('burger'),nav=$('nav');
+  bg.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}});
+})();
+</script>
+</body>
+</html>

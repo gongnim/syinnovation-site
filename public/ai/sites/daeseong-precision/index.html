@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>대성정밀 | CNC 선삭·밀링·연삭 정밀 부품 가공, 견적 문의</title>
+<meta name="description" content="대성정밀은 CNC 선삭, 머시닝센터 밀링, 원통·평면 연삭으로 정밀 부품을 가공합니다. 가공 공차와 소재 표, 보유 설비, 수입검사부터 출하검사까지의 품질 관리, 납기 기준과 견적 문의를 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --graphite:#111827;--ink:#111827;--muted:#4b5563;
+  --steel:#e5e7eb;--steel2:#d5d9df;--paper:#f3f4f6;--white:#fff;--line:#c2c7cf;
+  --teal:#f59e0b;--teal-d:#d98904;--teal-l:#fde7bd;--teal-on-dark:#f5b335;--amber-t:#92400e;
+  --r1:2px;--r2:4px;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --head:'Saira Condensed','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --mono:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --pad:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto;scroll-padding-top:72px}
+body{margin:0;background:var(--steel);color:var(--ink);font:400 16px/1.72 var(--sans);word-break:keep-all;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{font-family:var(--head);margin:0;letter-spacing:-.02em}
+h1{font-weight:700;font-size:clamp(28px,3.3vw,44px);line-height:1.22}
+h2{font-weight:700;font-size:clamp(24px,2.5vw,34px);line-height:1.28}
+h3{font-weight:600;font-size:18px;line-height:1.4}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.mono{font-variant-numeric:tabular-nums}
+td.m,.res dd.big,.steps .n,.flow li::before{font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #111827;outline-offset:2px}
+.dark :focus-visible,.top :focus-visible{outline-color:var(--teal-on-dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border:1.5px solid var(--teal);background:var(--teal);color:#111827;font:600 15px/1 var(--sans);text-decoration:none;border-radius:var(--r1);cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--teal-d)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:var(--graphite);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo svg{width:34px;height:34px;flex:none}
+.logo b{display:block;font-family:var(--head);font-size:20px;line-height:1.1;letter-spacing:-.02em;font-weight:700}
+.logo small{display:block;font:500 10.5px/1.2 var(--sans);letter-spacing:.14em;color:#aeb6c2;margin-top:3px}
+.nav{display:flex;gap:30px;align-items:center}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;color:#e3e7ec;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:#fff;border-color:var(--teal-on-dark)}
+.top .btn{background:var(--teal);color:#111827;border-color:var(--teal);min-height:40px;padding:0 18px;font-size:14px}
+.top .btn:hover{background:#fbbf24}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;padding:0}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{background:var(--paper);border-bottom:1px solid var(--line);padding:clamp(36px,5vw,72px) 0 0}
+.hero .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,4vw,64px);align-items:center}
+.hero p.lead{margin-top:20px;font-size:16px;color:var(--muted);max-width:30em}
+.hero .acts{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.dwgbox{border:1.5px solid var(--graphite);background:#fbfcfc;overflow-x:auto;margin-bottom:40px}
+.dwgbox svg{display:block;width:100%;min-width:560px;height:auto}
+.dwg text{font-family:var(--sans)}
+.dwg .ko{font-family:var(--sans)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 36px;margin-top:clamp(32px,4vw,56px);border-top:1px solid var(--line);padding:16px 0 18px;font-size:14px}
+.facts div{display:flex;gap:10px;align-items:baseline}
+.facts dt{color:var(--muted);font-weight:500}
+.facts dd{margin:0;font-weight:600}
+
+.hero-ph{margin:0}
+.hero-ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 50%;border:1.5px solid var(--graphite)}
+.strip3{display:grid;grid-template-columns:1.7fr 1fr 1.15fr;gap:12px;margin-bottom:36px;align-items:end}
+.strip3 img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.strip3 img:nth-child(2){aspect-ratio:3/4}
+.strip3 img:nth-child(3){aspect-ratio:1/1}
+.strip3 img.tall{object-position:50% 45%}
+.q .shop{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%;margin-top:24px}
+/* sections */
+section{padding:clamp(48px,6vw,84px) 0}
+.split{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.split>div:first-child{position:static;top:96px}
+.split h2+p{margin-top:16px;color:var(--muted);font-size:15px}
+.tblwrap{overflow-x:auto;border-top:2px solid var(--graphite)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+caption{text-align:left;font-weight:600;font-size:16px;padding:0 0 10px}
+th,td{text-align:left;padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
+th{font-weight:600;font-size:14px;color:var(--muted);white-space:nowrap;background:transparent}
+td.m{font-size:14.5px;white-space:nowrap;font-weight:500}
+th.m{font-size:14px;white-space:nowrap}
+tbody th{color:var(--ink);font-size:15px;white-space:nowrap}
+.tb2{margin-top:48px}
+.cap-sub{margin:0 0 10px;font:600 17px/1.4 var(--sans)}
+.tnote{margin-top:12px;font-size:14px;color:var(--muted)}
+
+/* equipment */
+.eq{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 20px}
+.chips button{min-height:42px;padding:0 18px;border:1.5px solid var(--line);background:var(--white);font:500 15px/1 var(--sans);cursor:pointer;border-radius:var(--r1);color:var(--ink)}
+.chips button:hover{border-color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--graphite);border-color:var(--graphite);color:#fff}
+.eq tr[hidden]{display:none}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 9px;background:var(--teal-l);color:var(--amber-t);border-radius:2px;white-space:nowrap}
+#eqCount{font-size:14px;color:var(--muted);margin-bottom:8px}
+
+/* quality */
+.dark{background:var(--graphite);color:#eceff3}
+.dark h2{color:#fff}
+.dark .lead{color:#aeb6c2;margin-top:16px;max-width:26em;font-size:15px}
+.q{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.q>div:first-child{position:static;top:96px}
+.docs{margin-top:32px;border:1px solid #374151;padding:20px}
+.docs h3{font-size:15px;color:#fff}
+.docs ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px;color:#cbd2db}
+.docs li{padding:4px 0 4px 14px;position:relative}
+.docs li::before{content:"";position:absolute;left:0;top:.95em;width:6px;height:1.5px;background:var(--teal-on-dark)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:1.5px;background:#374151}
+.steps li{display:grid;grid-template-columns:48px 1fr;gap:24px;padding:0 0 36px;position:relative}
+.steps li:last-child{padding-bottom:0}
+.steps .n{width:48px;height:48px;border:1.5px solid var(--teal-on-dark);background:var(--graphite);display:flex;align-items:center;justify-content:center;font:600 16px var(--sans);color:var(--teal-on-dark);position:relative;z-index:1}
+.steps h3{color:#fff;font-size:20px;margin-top:8px}
+.steps p{margin-top:6px;color:#cbd2db;font-size:15px;max-width:44em}
+.steps .rec{margin-top:10px;font-size:14px;color:var(--teal-on-dark)}
+
+/* lead time */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);margin:40px 0 56px;counter-reset:f}
+.flow li{list-style:none;position:relative;padding:20px 20px 24px 20px;background:var(--white);border:1px solid var(--line);margin-right:-1px;counter-increment:f}
+.flow li::before{content:counter(f);display:block;font:600 13px var(--sans);color:var(--amber-t);margin-bottom:10px}
+.flow li h3{font-size:16px}
+.flow li p{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.6}
+.flow li::after{content:"";position:absolute;right:-9px;top:50%;width:16px;height:16px;background:var(--white);border-top:1px solid var(--line);border-right:1px solid var(--line);transform:translateY(-50%) rotate(45deg);z-index:2}
+.flow li:last-child::after{display:none}
+.flow ol,.flow{padding:0}
+
+/* quote */
+.qt{background:var(--white);border-top:1px solid var(--line)}
+.qgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.guide{background:var(--steel);border:1px solid var(--line);padding:28px}
+.guide h3{font-size:20px}
+.guide .row{margin-top:20px}
+.fl{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+select,input[type=text],input[type=tel],input[type=email],input[type=date],textarea{width:100%;min-height:46px;padding:0 12px;border:1.5px solid #a9b1b5;background:#fff;color:var(--ink);font:400 16px var(--sans);border-radius:var(--r1)}
+textarea{padding:10px 12px;min-height:110px;resize:vertical;line-height:1.6}
+select:focus,input:focus,textarea:focus{border-color:var(--ink)}
+.res{margin-top:24px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--teal);padding:20px 22px}
+.res dl{margin:0;display:grid;grid-template-columns:112px 1fr;gap:10px 16px;font-size:15px}
+.res dt{color:var(--muted);font-weight:500}
+.res dd{margin:0;font-weight:500}
+.res dd.big{font:600 22px/1.3 var(--sans)}
+.res .btn{margin-top:18px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px 16px}
+.formgrid .full{grid-column:1/-1}
+.drop{border:1.5px dashed #8b959a;background:var(--paper);padding:18px;font-size:14px;color:var(--muted)}
+.drop input{margin-top:10px;font:400 14px var(--sans);width:100%}
+.drop ul{margin:8px 0 0;padding-left:18px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:#111827;flex:none}
+.msg{margin-top:12px;font-size:14px;color:var(--amber-t);font-weight:600;min-height:22px}
+form .btn{min-height:50px;width:100%}
+
+/* location */
+.loc{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:stretch;margin-top:40px}
+.map{border:1.5px solid var(--graphite);background:#e8ebec;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.info dl{margin:0;display:grid;grid-template-columns:96px 1fr;gap:14px 16px;font-size:16px}
+.info dt{color:var(--muted);font-weight:600;font-size:15px}
+.info dd{margin:0}
+.info h3{font-size:22px;margin-bottom:20px}
+footer{background:var(--graphite);color:#b9c0ca;padding:44px 0 88px;font-size:14px;line-height:1.9}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:28px}
+footer b{display:block;color:#fff;font-size:18px;margin-bottom:6px}
+footer a{color:#e3e7ec;margin-left:20px}
+footer .cp{color:#9aa3af;display:block;margin-top:10px}
+
+
+.qk{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--graphite);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 18px;border-radius:var(--r2);box-shadow:0 8px 22px rgba(17,24,39,.35);transition:background-color .15s}
+.qk:hover{background:#1f2a44}
+@media (max-width:620px){.qk{display:none}}
+@media (prefers-reduced-motion:reduce){
+  
+}
+@media (max-width:1040px){
+  .hero .grid,.split,.q,.qgrid,.loc{grid-template-columns:minmax(0,1fr)}
+  .split>div:first-child,.q>div:first-child{position:static}
+  .flow{grid-template-columns:1fr 1fr 1fr}
+  .flow li{margin-bottom:-1px}
+  .flow li::after{display:none}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav{position:absolute;left:0;right:0;top:64px;background:var(--graphite);border-top:1px solid #374151;flex-direction:column;align-items:stretch;gap:0;padding:6px var(--pad) 20px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid #374151;font-size:17px}
+  .top .btn.hd{display:none}
+}
+@media (max-width:620px){
+  .tblwrap table{min-width:540px}
+  .flow{grid-template-columns:1fr 1fr}
+  .formgrid{grid-template-columns:1fr}
+  .steps li{grid-template-columns:40px 1fr;gap:16px}
+  .steps .n{width:40px;height:40px;font-size:14px}
+  .steps::before{left:19px}
+  .res dl{grid-template-columns:78px 1fr}
+  .info dl{grid-template-columns:80px 1fr}
+  footer .wrap{grid-template-columns:1fr}
+  footer a{margin:0 20px 0 0}
+  .guide{padding:20px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="대성정밀 처음으로">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect x=".75" y=".75" width="32.5" height="32.5" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M6 12h6v-3h8v3h8v10h-8v3h-8v-3H6z" fill="#fff"/><path d="M4 17h26" stroke="#111827" stroke-width="1.2" stroke-dasharray="4 2"/></svg>
+      <span><b>대성정밀</b><small>DAESEONG PRECISION</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#capability">가공 능력</a>
+      <a href="#equipment">보유 설비</a>
+      <a href="#quality">품질 관리</a>
+      <a href="#leadtime">납기</a>
+      <a href="#visit">찾아오시는 길</a>
+    </nav>
+    <a class="btn hd" href="#quote">견적 문의</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h1>도면의 공차를<br>그대로 가공합니다</h1>
+        <p class="lead">CNC 선삭, 머시닝센터 밀링, 원통·평면 연삭을 한 공장에서 이어서 가공합니다. 시제품 몇 개부터 반복 양산까지 도면과 수량을 받아 공정을 정하고, 가공한 부품은 측정 성적서와 함께 납품합니다.</p>
+        <div class="acts">
+          <a class="btn" href="#quote">견적 문의</a>
+          <a class="btn line" href="#capability">공차와 소재 표 보기</a>
+        </div>
+      </div>
+      <figure class="hero-ph"><img src="/ai/photos/daeseong-precision/hero.jpg" alt="엔드밀이 절삭유를 맞으며 금속 판재에 구멍을 뚫는 모습" width="1000" height="673"></figure>
+    </div>
+    <dl class="facts">
+      <div><dt>가공 공정</dt><dd>선삭 · 밀링 · 연삭</dd></div>
+      <div><dt>일반 가공 공차</dt><dd class="mono">±0.01 mm</dd></div>
+      <div><dt>연삭 가공 공차</dt><dd class="mono">±0.003 mm</dd></div>
+      <div><dt>접수 도면 형식</dt><dd>PDF · DWG · DXF · STEP</dd></div>
+    </dl>
+  </div>
+</div>
+
+<section id="capability">
+  <div class="wrap split">
+    <div>
+      <h2>가공 능력</h2>
+      <p>아래 값은 일반적으로 안정되게 가공하는 범위입니다. 더 좁은 공차나 표에 없는 소재는 도면을 보고 가능 여부를 회신합니다.</p>
+    </div>
+    <div>
+<div class="dwgbox" tabindex="0" role="img" aria-label="스텝 샤프트 도면. 외경 24 h7, 18 f7, 14 g6, 10 h6 네 단과 전체 길이 130mm, 일반공차 ISO 2768-m">
+        <svg class="dwg" viewBox="0 0 640 470" aria-hidden="true">
+          <defs>
+            <marker id="ar" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="8" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#111827"/></marker>
+            <pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e3e7e8" stroke-width=".6"/></pattern>
+          </defs>
+          <rect x="1" y="1" width="638" height="468" fill="url(#gr)"/>
+          <rect x="8" y="8" width="624" height="454" fill="none" stroke="#111827" stroke-width="1.4"/>
+          <path d="M50 190H588" stroke="#111827" stroke-width=".8" stroke-dasharray="16 3 2 3"/>
+          <path d="M70 150L75 145H170V156H330V164H470V171H555L560 176V204L555 209H470V216H330V224H170V235H75L70 230Z" fill="#fbfcfc" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+          <g class="fadein">
+            <path d="M75 145V235M555 171V209" stroke="#111827" stroke-width="1"/>
+            <rect x="250" y="155" width="12" height="8" fill="#fbfcfc"/><path d="M250 156V162H262V156M250 224V218H262V224" fill="none" stroke="#111827" stroke-width="1.8"/>
+            <path d="M560 181H384L376 190L384 199H560" fill="none" stroke="#111827" stroke-width="1" stroke-dasharray="7 4"/>
+            <!-- diameter callouts -->
+            <g stroke="#111827" stroke-width=".9" fill="none"><path d="M120 120V145"/><path d="M232 120V156"/><path d="M400 120V164"/><path d="M515 120V171"/></g>
+            <g fill="#111827" font-size="13" text-anchor="middle"><text x="120" y="82">Ø24 h7</text><text x="232" y="82">Ø18 f7</text><text x="400" y="82">Ø14 g6</text><text x="515" y="82">Ø10 h6</text></g>
+            <g fill="#4b5563" font-size="10.5" text-anchor="middle"><text x="120" y="100">0 / -0.021</text><text x="232" y="100">-0.016 / -0.034</text><text x="400" y="100">-0.006 / -0.017</text><text x="515" y="100">0 / -0.009</text></g>
+            <!-- length dims -->
+            <g stroke="#111827" stroke-width=".8" fill="none"><path d="M170 238V278M330 227V278M470 219V278M70 233V316M560 211V316"/></g>
+            <g stroke="#111827" stroke-width="1" fill="none"><path d="M70 272H170" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M170 272H330" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M330 272H470" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M470 272H560" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M70 310H560" marker-start="url(#ar)" marker-end="url(#ar)"/></g>
+            <g fill="#111827" font-size="12" text-anchor="middle"><text x="120" y="266">27</text><text x="250" y="266">42</text><text x="400" y="266">37</text><text x="515" y="266">24</text><text x="315" y="304">130</text></g>
+            <!-- notes -->
+            <g class="ko" fill="#111827" font-size="12.5"><text x="24" y="352" class="ko">주기</text>
+              <text x="24" y="376" class="ko">1. 단위는 mm</text><text x="24" y="396" class="ko">2. 지시 없는 모서리 C0.3 면취</text><text x="24" y="416" class="ko">3. 열처리, 표면처리 없음</text><text x="24" y="436" class="ko">4. 날카로운 모서리 및 버 제거</text></g>
+            <!-- title block -->
+            <g stroke="#111827" stroke-width="1" fill="none"><rect x="340" y="340" width="284" height="114"/><path d="M340 363H624M340 386H624M340 409H624M340 432H624M416 340V454"/></g>
+            <g class="ko" fill="#4b5563" font-size="12"><text x="350" y="357" class="ko">품명</text><text x="350" y="380" class="ko">재질</text><text x="350" y="403" class="ko">도번</text><text x="350" y="426" class="ko">일반공차</text><text x="350" y="448" class="ko">표면조도</text></g>
+            <g class="ko" fill="#111827" font-size="13"><text x="426" y="357" class="ko">스텝 샤프트</text><text x="426" y="380">SUS303</text><text x="426" y="403">DS-2041-A</text><text x="426" y="426">ISO 2768-m</text><text x="426" y="448">Ra 0.8 (Ø14, Ø10 면)</text></g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="tblwrap">
+        <table>
+          <caption>공정별 가공 범위와 공차</caption>
+          <thead><tr><th>공정</th><th>가공 범위</th><th class="m">일반 공차</th><th class="m">표면조도 Ra</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">CNC 선삭</th><td>외경 Ø3 ~ Ø300 mm<br>길이 최대 500 mm</td><td class="m">±0.01 mm</td><td class="m">0.8 ~ 1.6 μm</td></tr>
+            <tr><th scope="row">스위스 타입 선삭</th><td>봉재 Ø32 mm 이하<br>길이 최대 150 mm</td><td class="m">±0.005 mm</td><td class="m">0.8 μm</td></tr>
+            <tr><th scope="row">밀링 (3축·4축)</th><td>600 × 400 × 400 mm 이내<br>4축은 회전 테이블 사용</td><td class="m">±0.01 mm</td><td class="m">1.6 μm</td></tr>
+            <tr><th scope="row">원통 연삭</th><td>외경 Ø5 ~ Ø150 mm<br>길이 최대 400 mm</td><td class="m">±0.003 mm</td><td class="m">0.4 μm</td></tr>
+            <tr><th scope="row">평면 연삭</th><td>400 × 200 mm 이내<br>두께 2 mm 이상</td><td class="m">평행도 0.005 mm</td><td class="m">0.4 μm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tnote">공차는 소재와 형상, 길이 대 직경 비율에 따라 달라집니다. 길이가 직경의 10배를 넘는 축은 지지 방법을 도면 검토 때 별도로 확인합니다.</p>
+
+      <div class="tblwrap tb2">
+        <table>
+          <caption>가공 가능 소재</caption>
+          <thead><tr><th>소재</th><th>규격</th><th>가공 시 참고</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">탄소강</th><td class="m">S45C</td><td>조질, 고주파 열처리는 외주 후 연삭으로 마무리합니다.</td></tr>
+            <tr><th scope="row">합금강</th><td class="m">SCM440</td><td>열처리 전후 치수 변화를 고려해 연삭 여유를 남깁니다.</td></tr>
+            <tr><th scope="row">스테인리스강</th><td class="m">SUS303 · SUS304 · SUS316</td><td>SUS303은 쾌삭강이라 표면이 안정적입니다. 304와 316은 가공 경화로 절삭 속도를 낮춥니다.</td></tr>
+            <tr><th scope="row">알루미늄 합금</th><td class="m">A6061-T6 · A7075-T6</td><td>아노다이징은 외주이며 도막 두께만큼 치수가 늘어납니다.</td></tr>
+            <tr><th scope="row">황동 · 구리</th><td class="m">C3604 · C1100</td><td>C3604는 쾌삭 황동으로 버가 적습니다.</td></tr>
+            <tr><th scope="row">엔지니어링 플라스틱</th><td class="m">POM · MC 나일론</td><td>온도와 흡습으로 치수가 변하므로 측정 환경을 성적서에 적습니다.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="equipment" class="eq">
+  <div class="wrap">
+    <div class="strip3">
+      <img class="tall" src="/ai/photos/daeseong-precision/mill.jpg" alt="가공 중인 금속 블록과 밀링 헤드" width="1000" height="920">
+      <img src="/ai/photos/daeseong-precision/tool.jpg" alt="척에 물린 공구와 냉각 호스" width="1000" height="667">
+      <img src="/ai/photos/daeseong-precision/coolant.jpg" alt="절삭유가 튀는 가공 현장" width="1000" height="667">
+    </div>
+    <h2>보유 설비</h2>
+    <p style="margin-top:14px;color:var(--muted);max-width:38em;font-size:15px">공정을 누르면 해당 설비만 보입니다. 측정 장비는 가공 설비와 별도로 항온 측정실에 둡니다.</p>
+    <div class="chips" role="group" aria-label="공정별 설비 보기" id="chips">
+      <button type="button" aria-pressed="true" data-f="all">전체</button>
+      <button type="button" aria-pressed="false" data-f="turn">선삭</button>
+      <button type="button" aria-pressed="false" data-f="mill">밀링</button>
+      <button type="button" aria-pressed="false" data-f="grind">연삭</button>
+      <button type="button" aria-pressed="false" data-f="meas">측정</button>
+    </div>
+    <p id="eqCount" aria-live="polite"></p>
+    <div class="tblwrap">
+      <table id="eqTable">
+        <thead><tr><th>공정</th><th>설비</th><th>주요 사양</th><th>주로 하는 가공</th></tr></thead>
+        <tbody>
+          <tr data-p="turn"><td><span class="tag">선삭</span></td><th scope="row">CNC 선삭 센터 (라이브 툴)</th><td>최대 가공 Ø65 mm, 척 8인치, C축 제어</td><td>축 부품에 키홈, 측면 구멍을 한 번에 가공</td></tr>
+          <tr data-p="turn"><td><span class="tag">선삭</span></td><th scope="row">CNC 선반</th><td>최대 가공 Ø300 mm, 척 12인치</td><td>플랜지, 풀리, 큰 외경의 단품</td></tr>
+          <tr data-p="turn"><td><span class="tag">선삭</span></td><th scope="row">스위스 타입 자동선반</th><td>봉재 Ø32 mm 이하, 가이드 부시 방식</td><td>가늘고 긴 핀, 샤프트 반복 생산</td></tr>
+          <tr data-p="mill"><td><span class="tag">밀링</span></td><th scope="row">수직 머시닝센터 (3축)</th><td>테이블 800 × 450 mm, 공구 24개 매거진</td><td>하우징, 브래킷, 판재 포켓 가공</td></tr>
+          <tr data-p="mill"><td><span class="tag">밀링</span></td><th scope="row">4축 머시닝센터</th><td>회전 테이블 장착, 이동 600 × 400 × 400 mm</td><td>원주 방향 구멍, 캠 형상, 다면 가공</td></tr>
+          <tr data-p="grind"><td><span class="tag">연삭</span></td><th scope="row">원통 연삭기</th><td>외경 Ø150 mm, 센터 간 400 mm</td><td>축 외경, 베어링 안착부 마무리</td></tr>
+          <tr data-p="grind"><td><span class="tag">연삭</span></td><th scope="row">평면 연삭기</th><td>마그네틱 척 400 × 200 mm</td><td>플레이트, 게이지, 평행도가 필요한 면</td></tr>
+          <tr data-p="grind"><td><span class="tag">연삭</span></td><th scope="row">센터리스 연삭기</th><td>외경 Ø3 ~ Ø40 mm 봉재</td><td>핀 종류의 외경 연속 연삭</td></tr>
+          <tr data-p="meas"><td><span class="tag">측정</span></td><th scope="row">3차원 측정기</th><td>측정 범위 700 × 800 × 600 mm</td><td>위치도, 직각도 등 형상 공차 측정</td></tr>
+          <tr data-p="meas"><td><span class="tag">측정</span></td><th scope="row">표면조도 측정기</th><td>Ra, Rz 측정</td><td>연삭면, 선삭면 거칠기 확인</td></tr>
+          <tr data-p="meas"><td><span class="tag">측정</span></td><th scope="row">투영기 · 마이크로미터 · 핀게이지</th><td>마이크로미터 0.001 mm 단위, 핀게이지 세트</td><td>현장 치수 확인, 내경·나사 검사</td></tr>
+          <tr data-p="meas"><td><span class="tag">측정</span></td><th scope="row">록웰 경도계</th><td>HRC, HRB 스케일</td><td>소재와 열처리 후 경도 확인</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="quality" class="dark">
+  <div class="wrap q">
+    <div>
+      <h2>품질 관리</h2>
+      <p class="lead">소재가 들어오는 날부터 부품이 나가는 날까지 다섯 번 확인하고, 단계마다 기록을 남깁니다.</p>
+      <div class="docs">
+        <h3>요청하시면 첨부하는 서류</h3>
+        <ul><li>치수 검사 성적서</li><li>소재 성적서 (밀시트) 사본</li><li>3차원 측정 데이터</li><li>표면처리 외주 성적서</li></ul>
+      </div>
+      <img class="shop" src="/ai/photos/daeseong-precision/floor.jpg" alt="가공 설비가 놓인 작업장 바닥" width="1000" height="1500">
+    </div>
+    <ol class="steps">
+      <li><span class="n">1</span><div><h3>수입검사</h3><p>소재가 들어오면 밀시트의 재질과 열처리 조건을 주문서와 대조하고, 외경과 길이를 측정합니다. 필요한 소재는 경도도 확인합니다.</p><p class="rec">기록 | 수입검사 기록서</p></div></li>
+      <li><span class="n">2</span><div><h3>초품검사</h3><p>가공 조건을 정한 뒤 첫 가공품 한 개를 도면의 모든 치수에 대해 측정합니다. 승인된 뒤에 연속 가공으로 넘어갑니다.</p><p class="rec">기록 | 초품 측정 성적서</p></div></li>
+      <li><span class="n">3</span><div><h3>공정검사</h3><p>가공하는 동안 정해진 수량마다 공차가 좁은 핵심 치수를 측정하고, 공구가 닳은 만큼 보정값을 조정합니다. 측정 간격은 도면의 요구 공차에 맞춰 정합니다.</p><p class="rec">기록 | 공정검사 일지</p></div></li>
+      <li><span class="n">4</span><div><h3>최종검사</h3><p>가공이 끝난 부품의 치수와 외관을 확인합니다. 버, 흠집, 눌림을 눈으로 보고, 형상 공차는 3차원 측정기로 측정합니다.</p><p class="rec">기록 | 최종검사 성적서</p></div></li>
+      <li><span class="n">5</span><div><h3>출하검사</h3><p>수량과 로트 라벨, 포장 상태를 주문서와 대조하고 성적서를 첨부합니다. 부적합품은 별도 구역에 격리해 재작업하거나 폐기하며 납품 수량에 섞이지 않게 합니다.</p><p class="rec">기록 | 출하검사 기록서, 부적합 처리 기록</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="leadtime">
+  <div class="wrap">
+    <h2>납기 프로세스</h2>
+    <ol class="flow">
+      <li><h3>견적 문의</h3><p>도면, 소재, 수량, 희망 납기를 보내 주십시오.</p></li>
+      <li><h3>도면 검토와 견적</h3><p>공차와 가공 순서를 확인하고 단가와 납기를 회신합니다.</p></li>
+      <li><h3>발주와 소재 수배</h3><p>발주서를 받으면 소재를 확보하고 입고 일정을 알립니다.</p></li>
+      <li><h3>가공과 검사</h3><p>선삭, 밀링, 연삭 순으로 가공하며 단계마다 검사합니다.</p></li>
+      <li><h3>출하와 납품</h3><p>포장 후 택배, 화물, 직접 납품 중 선택한 방법으로 보냅니다.</p></li>
+    </ol>
+    <div class="split">
+      <div>
+        <h3 style="font-size:20px">수량별 납기 기준</h3>
+        <p style="margin-top:12px;color:var(--muted);font-size:15px">영업일 기준이며 발주 확정과 소재 입고 후 가공을 시작한 날부터 셉니다.</p>
+      </div>
+      <div>
+        <div class="tblwrap">
+          <table>
+            <thead><tr><th>수량</th><th class="m">가공 기간</th><th class="m">견적 회신</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1 ~ 10개 (시제품)</th><td class="m">5 ~ 7일</td><td class="m">1일 이내</td><td>단순 형상 기준입니다.</td></tr>
+              <tr><th scope="row">11 ~ 100개</th><td class="m">7 ~ 10일</td><td class="m">1일 이내</td><td>초품 승인 후 연속 가공합니다.</td></tr>
+              <tr><th scope="row">101 ~ 1,000개</th><td class="m">10 ~ 15일</td><td class="m">2일 이내</td><td>분할 납품이 가능합니다.</td></tr>
+              <tr><th scope="row">1,001개 이상</th><td class="m">협의</td><td class="m">2 ~ 3일</td><td>월별 납품 계획을 함께 정합니다.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tnote">열처리는 2 ~ 3일, 도금과 아노다이징은 3 ~ 5일이 더해집니다. 소재를 보내 주시면 소재 수배 기간이 줄어듭니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="qt">
+  <div class="wrap">
+    <h2>견적 문의</h2>
+    <p style="margin-top:14px;color:var(--muted);max-width:40em;font-size:15px">왼쪽에서 소재와 수량을 고르면 납기와 회신 일정을 안내하고, 같은 내용이 문의서에 입력됩니다. 금액은 도면을 확인한 뒤 알려 드립니다.</p>
+    <div class="qgrid" style="margin-top:36px">
+      <div class="guide">
+        <h3>소재와 수량으로 보는 안내</h3>
+        <div class="row"><label class="fl" for="gMat">소재</label><select id="gMat"></select></div>
+        <div class="row"><label class="fl" for="gQty">수량</label><select id="gQty"></select></div>
+        <div class="res" aria-live="polite">
+          <dl>
+            <dt>가공 기간</dt><dd class="big" id="rDays">-</dd>
+            <dt>견적 회신</dt><dd id="rReply">-</dd>
+            <dt>소재 참고</dt><dd id="rNote">-</dd>
+            <dt>함께 알려 주실 것</dt><dd id="rAsk">-</dd>
+          </dl>
+          <a class="btn line" href="#qForm" id="fillBtn">이 조건으로 문의서 작성</a>
+        </div>
+      </div>
+
+      <form id="qForm"  novalidate>
+        <div class="formgrid">
+          <div><label class="fl" for="fCo">회사명</label><input type="text" id="fCo" autocomplete="organization" required></div>
+          <div><label class="fl" for="fNm">담당자</label><input type="text" id="fNm" autocomplete="name" required></div>
+          <div><label class="fl" for="fTel">연락처</label><input type="tel" id="fTel" autocomplete="tel" placeholder="031-000-0000" required></div>
+          <div><label class="fl" for="fMail">이메일</label><input type="email" id="fMail" autocomplete="email" required></div>
+          <div><label class="fl" for="fMat">소재</label><select id="fMat"></select></div>
+          <div><label class="fl" for="fQty">수량</label><select id="fQty"></select></div>
+          <div><label class="fl" for="fDue">희망 납기일</label><input type="date" id="fDue"></div>
+          <div><label class="fl" for="fSurf">후처리</label><select id="fSurf"><option>없음</option><option>열처리</option><option>도금</option><option>아노다이징</option><option>기타 (요청란에 기재)</option></select></div>
+          <div class="full"><label class="fl" for="fMemo">요청 사항</label><textarea id="fMemo" placeholder="공차가 좁은 부위, 측정 성적서 필요 여부, 납품 장소 등"></textarea></div>
+          <div class="full drop">
+            <b style="color:var(--ink)">도면 첨부</b>
+            <ul>
+              <li>PDF, DWG, DXF, STEP, IGES 파일. 압축 파일(zip)로 묶어도 됩니다.</li>
+              <li>파일 하나에 20MB까지. 이보다 크면 이메일 quote@daeseong-precision.example 로 보내 주십시오.</li>
+              <li>도면은 견적과 가공에만 사용하고 비밀유지계약(NDA)도 체결할 수 있습니다.</li>
+            </ul>
+            <label class="sr" for="fFile" style="position:absolute;left:-9999px">도면 파일 선택</label>
+            <input type="file" id="fFile" multiple accept=".pdf,.dwg,.dxf,.step,.stp,.igs,.iges,.zip">
+            <ul id="fList" style="color:var(--ink)"></ul>
+          </div>
+          <div class="full"><label class="chk"><input type="checkbox" id="fAgree"><span>견적 회신을 위한 개인정보(회사명, 담당자, 연락처, 이메일) 수집에 동의합니다. 회신이 끝나면 3개월 안에 파기합니다.</span></label></div>
+          <div class="full"><button class="btn" type="submit">견적 문의 보내기</button><p class="msg" id="qMsg" role="status"></p></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <h2>찾아오시는 길</h2>
+    <div class="loc">
+      <div class="map">
+        <svg viewBox="0 0 640 440" role="img" aria-label="대성정밀 약도. 고속도로 IC에서 정밀로를 따라 직진하면 첫 교차로 지나 왼쪽 건물">
+          <rect width="640" height="440" fill="#e8ebec"/>
+          <g fill="#d3d9db"><rect x="20" y="20" width="170" height="110"/><rect x="215" y="20" width="170" height="110"/><rect x="20" y="170" width="170" height="90"/><rect x="215" y="170" width="170" height="90"/><rect x="20" y="300" width="170" height="120"/><rect x="215" y="300" width="170" height="120"/></g>
+          <rect x="440" y="20" width="180" height="400" fill="#cfe0d4"/>
+          <text x="530" y="230" text-anchor="middle" font-size="15" font-weight="600" fill="#2f5a3f" font-family="Noto Sans KR,sans-serif">하천 공원</text>
+          <g stroke="#fff" stroke-width="24" fill="none"><path d="M0 150H640"/><path d="M0 280H640"/><path d="M202 0V440"/><path d="M412 0V440"/></g>
+          <g stroke="#9aa3a8" stroke-width="1" stroke-dasharray="8 8" fill="none"><path d="M0 150H640"/><path d="M0 280H640"/></g>
+          <rect x="215" y="170" width="170" height="90" fill="#111827"/>
+          <path d="M232 245V205h14v10h14v-10h14v10h14v-10h14v10h14v-10h14v10h14v30z" fill="#6f7c83" opacity=".5"/>
+          <text x="300" y="206" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Noto Sans KR,sans-serif">대성정밀</text>
+          <text x="300" y="228" text-anchor="middle" font-size="13" fill="#cbd2db" font-family="Noto Sans KR,sans-serif">정밀로47번길 12</text>
+          <g font-family="Noto Sans KR,sans-serif" font-size="14" fill="#4b5563"><text x="14" y="145">산단로</text><text x="60" y="271">정밀로</text><text x="418" y="60" transform="rotate(90 418 60)">정밀로47번길</text></g>
+          <g transform="translate(24 280)"><circle r="16" fill="#f59e0b"/><text y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#111827" font-family="Noto Sans KR,sans-serif">IC</text></g>
+          <text x="22" y="320" font-size="13" fill="#111827" font-family="Noto Sans KR,sans-serif" font-weight="600">고속도로 IC</text>
+          <path d="M44 280H202V262" stroke="#b45309" stroke-width="3.5" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>
+          <path d="M202 280H300V262" stroke="#b45309" stroke-width="3.5" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>
+          <g transform="translate(300 288)"><rect x="-44" y="-12" width="88" height="24" rx="2" fill="#fff" stroke="#b45309"/><text y="5" text-anchor="middle" font-size="13" font-weight="600" fill="#7c2d12" font-family="Noto Sans KR,sans-serif">화물 하차장</text></g>
+        </svg>
+      </div>
+      <div class="info">
+        <h3>경기도 안산시 단원구 정밀로47번길 12</h3>
+        <dl>
+          <dt>전화</dt><dd><a href="tel:0315550142">031-555-0142</a> (견적, 납기)</dd>
+          <dt>팩스</dt><dd>031-555-0143</dd>
+          <dt>이메일</dt><dd>quote@daeseong-precision.example</dd>
+          <dt>근무 시간</dt><dd>평일 08:30 ~ 18:00<br>토요일, 일요일, 공휴일 휴무</dd>
+          <dt>승용차</dt><dd>고속도로 IC에서 정밀로를 따라 직진 5분. 첫 번째 교차로를 지나면 왼쪽에 있는 건물입니다.</dd>
+          <dt>대중교통</dt><dd>지하철역에서 마을버스 5번을 타고 '정밀로 입구'에서 내려 도보 4분입니다.</dd>
+          <dt>화물 하차</dt><dd>건물 오른쪽 하차장을 이용해 주십시오. 5톤 차량까지 진입할 수 있습니다.</dd>
+          <dt>방문 전</dt><dd>공장 내부는 안전 구역이 있어 방문 전에 전화로 시간을 정해 주십시오.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>대성정밀</b>
+      상호 대성정밀 주식회사 | 대표 이정호 | 사업자등록번호 128-81-00467<br>
+      경기도 안산시 단원구 정밀로47번길 12 | 전화 031-555-0142 | 팩스 031-555-0143<br>
+      이메일 quote@daeseong-precision.example
+      <span class="cp">&copy; 2026 Daeseong Precision Co., Ltd. All rights reserved.</span>
+    </div>
+    <div><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* menu */
+  var burger=$('#burger'),nav=$('#nav');
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  $$('a',nav).forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+  /* equipment filter */
+  var rows=$$('#eqTable tbody tr'),chips=$$('#chips button');
+  function filt(f){
+    var n=0;
+    rows.forEach(function(r){var s=f==='all'||r.dataset.p===f;r.hidden=!s;if(s)n++});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.f===f)});
+    $('#eqCount').textContent=(f==='all'?'전체 ':$('[data-f='+f+']').textContent+' ')+n+'종';
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){filt(c.dataset.f)})});
+  filt('all');
+
+  /* quote guide */
+  var MAT=[
+    {n:'S45C (탄소강)',add:0,note:'열처리를 하면 2~3일이 더해지고 연삭 여유를 남깁니다.'},
+    {n:'SCM440 (합금강)',add:1,note:'소재 수배에 하루가 더 걸릴 수 있습니다. 열처리 전후 치수 변화를 고려합니다.'},
+    {n:'SUS303 (스테인리스)',add:0,note:'쾌삭강이라 표면이 안정적입니다.'},
+    {n:'SUS304 (스테인리스)',add:1,note:'가공 경화 때문에 절삭 속도를 낮춰 가공 시간이 늘어납니다.'},
+    {n:'SUS316 (스테인리스)',add:1,note:'가공 경화가 있고 소재 수배에 하루가 더 걸릴 수 있습니다.'},
+    {n:'A6061-T6 (알루미늄)',add:0,note:'아노다이징을 하면 3~5일이 더해지고 도막 두께만큼 치수가 늘어납니다.'},
+    {n:'A7075-T6 (알루미늄)',add:1,note:'소재 수배에 하루가 더 걸릴 수 있습니다. 아노다이징은 3~5일이 더해집니다.'},
+    {n:'C3604 (황동)',add:0,note:'쾌삭 황동으로 버가 적습니다.'},
+    {n:'POM (플라스틱)',add:0,note:'온도에 따라 치수가 변합니다. 측정 온도 조건을 성적서에 적습니다.'},
+    {n:'MC 나일론 (플라스틱)',add:0,note:'흡습으로 치수가 변합니다. 공차를 완화할 수 있는지 협의합니다.'},
+    {n:'기타 · 미정',add:null,note:'소재를 도면에서 확인한 뒤 가공 가능 여부를 회신합니다.'}
+  ];
+  var QTY=[
+    {n:'1 ~ 10개 (시제품)',lo:5,hi:7,reply:'도면 접수 후 영업일 1일 이내',ask:'공차가 좁은 부위, 시제품 후 양산 계획'},
+    {n:'11 ~ 100개',lo:7,hi:10,reply:'도면 접수 후 영업일 1일 이내',ask:'초품 승인 담당자, 납품 장소'},
+    {n:'101 ~ 1,000개',lo:10,hi:15,reply:'도면 접수 후 영업일 2일 이내',ask:'분할 납품 일정, 성적서 필요 여부'},
+    {n:'1,001개 이상',lo:null,hi:null,reply:'도면 접수 후 영업일 2~3일 이내',ask:'월별 납품 계획, 연간 예상 수량'}
+  ];
+  function fill(sel,arr){arr.forEach(function(a,i){var o=document.createElement('option');o.value=i;o.textContent=a.n;sel.appendChild(o)})}
+  var gMat=$('#gMat'),gQty=$('#gQty'),fMat=$('#fMat'),fQty=$('#fQty');
+  [gMat,fMat].forEach(function(s){fill(s,MAT)});[gQty,fQty].forEach(function(s){fill(s,QTY)});
+  gMat.value=3;gQty.value=0;fMat.value=3;fQty.value=0;
+  function guide(){
+    var m=MAT[gMat.value],q=QTY[gQty.value],d;
+    if(q.lo===null||m.add===null)d='도면 확인 후 협의';else d='영업일 '+(q.lo+m.add)+' ~ '+(q.hi+m.add)+'일';
+    $('#rDays').textContent=d;$('#rReply').textContent=q.reply;$('#rNote').textContent=m.note;
+    $('#rAsk').textContent=q.ask+', 후처리(열처리·도금·아노다이징) 여부';
+  }
+  gMat.addEventListener('change',guide);gQty.addEventListener('change',guide);guide();
+  $('#fillBtn').addEventListener('click',function(){fMat.value=gMat.value;fQty.value=gQty.value});
+
+  /* form */
+  var fFile=$('#fFile');
+  fFile.addEventListener('change',function(){
+    var l=$('#fList');l.innerHTML='';
+    Array.prototype.forEach.call(fFile.files,function(f){var li=document.createElement('li');li.textContent=f.name+' ('+(f.size/1048576<0.1?'0.1MB 미만':(f.size/1048576).toFixed(1)+'MB')+')';l.appendChild(li)});
+  });
+  $('#qForm').addEventListener('submit',function(e){e.preventDefault();$('#qMsg').textContent='견적 문의가 접수되었습니다. 영업일 1일 이내에 회신드립니다.'});
+
+})();
+</script>
+<a class="qk" href="tel:0315550142" aria-label="전화 문의 031-555-0142">전화 문의</a>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

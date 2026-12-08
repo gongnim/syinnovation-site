@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>모아 클리닉 | 피부과·에스테틱</title>
+<meta name="description" content="모아 클리닉은 첫 방문에 상담과 피부 기록 시간을 따로 잡는 피부과·에스테틱 클리닉입니다. 서울 서초구, 평일 10시부터 19시까지 진료합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css">
+<style>
+:root{--bg:#e4ece6;--bg2:#d6e2d9;--paper:#f3f7f4;--ink:#213a2e;--mut:#4d6256;--acc:#5a8f6b;--accd:#3b6b4d;--line:rgba(33,58,46,.16);--serif:'Spoqa Han Sans Neo','Malgun Gothic',system-ui,sans-serif;--sans:'Spoqa Han Sans Neo','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}ul{list-style:none}
+:focus-visible{outline:3px solid var(--accd);outline-offset:3px}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.3}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;border-radius:6px;background:var(--accd);color:#fff;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--accd);transition:background .2s,transform .15s}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.logo small{font:500 13px var(--sans);color:var(--mut);letter-spacing:0}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a:not(.btn){padding:8px 14px;font-weight:500;font-size:15px;text-decoration:none;color:var(--ink);background:linear-gradient(var(--accd),var(--accd)) 14px calc(100% - 4px)/0 2px no-repeat;transition:background-size .25s}
+.nav a:not(.btn):hover{background-size:calc(100% - 28px) 2px}
+.nav .btn{margin-left:10px;padding:9px 18px}
+.mb{display:none;width:44px;height:44px;border:1.5px solid var(--ink);border-radius:6px;align-items:center;justify-content:center}
+.mb span,.mb span::before,.mb span::after{display:block;width:18px;height:2px;background:var(--ink);position:relative;content:""}
+.mb span::before{position:absolute;top:-6px}.mb span::after{position:absolute;top:6px}
+@media(max-width:820px){.mb{display:flex}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:8px 24px 20px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav a:not(.btn){padding:14px 0;font-size:17px;border-bottom:1px solid var(--line);background:none}.nav .btn{margin:14px 0 0;padding:14px}.logo small{display:none}}
+
+/* hero + finder */
+.hero{padding:36px 0 48px}
+.hero-g{display:grid;grid-template-columns:8fr 4fr;gap:48px;align-items:stretch}
+.hero h1{font-size:clamp(28px,2.9vw,40px);line-height:1.3}
+.hero .sub{margin-top:14px;color:var(--mut);max-width:34em}
+.ask{margin-top:20px;font-weight:700;font-size:15px}
+.concerns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cc{padding:9px 16px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line);font-weight:500;font-size:15px;transition:background .2s,border-color .2s,color .2s}
+.cc:hover{border-color:var(--accd)}
+.cc[aria-pressed=true]{background:var(--accd);color:#fff;border-color:var(--accd)}
+.sw{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font-size:14.5px;cursor:pointer;user-select:none;position:relative}
+.sw input{position:absolute;opacity:0;width:44px;height:26px;margin:0;cursor:pointer}
+.sw .tg{width:44px;height:26px;border-radius:99px;background:#a9b9ae;position:relative;transition:background .2s;flex:none}
+.sw .tg::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked+.tg{background:var(--accd)}.sw input:checked+.tg::after{transform:translateX(18px)}
+.sw input:focus-visible+.tg{outline:3px solid var(--accd);outline-offset:3px}
+.res{margin-top:22px;border-top:1.5px solid var(--ink)}
+.res-h{padding:14px 0 8px}
+.res-h h3{font-size:19px;line-height:1.4}
+.res-h p{color:var(--mut);font-size:14.5px;margin-top:2px;line-height:1.6}
+.pg{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}
+.pg h4{font:700 16px/1.5 var(--sans);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pg h4 .gt{font-size:12px;font-weight:500;color:var(--accd);border:1px solid var(--acc);padding:0 8px;border-radius:99px;line-height:1.6}
+.pg p{grid-column:1;color:var(--mut);font-size:14.5px;line-height:1.6}
+.pg .mt{grid-row:1/3;grid-column:2;text-align:right;font-size:14px;color:var(--ink);white-space:nowrap;line-height:1.7}
+.pg .mt span{display:block;color:var(--mut)}
+.res-f{padding-top:14px;border-top:1px solid var(--line)}
+.ph{position:relative;overflow:hidden;border-radius:6px;background:var(--bg2);min-height:340px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.025)}
+.hero .ph img{object-position:72% 50%}
+@media(max-width:960px){.hero-g{grid-template-columns:1fr;gap:28px}.hero .ph{order:-1;min-height:0;aspect-ratio:3/2}}
+@media(max-width:520px){.pg{grid-template-columns:1fr}.pg .mt{grid-row:auto;grid-column:1;text-align:left}.pg .mt span{display:inline;margin-left:8px}}
+
+/* hours band */
+.band{background:var(--ink);color:#e4ece6}
+.band .wrap{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:12px 32px;padding:18px 0;font-size:14.5px;line-height:1.5}
+.band b{display:block;font-weight:700;color:#fff;font-size:15px}
+@media(max-width:820px){.band .wrap{grid-template-columns:1fr 1fr}}
+
+.sec{padding:84px 0}
+.sec.alt{background:var(--paper)}
+.sec-h{max-width:34em;margin-bottom:34px}
+.sec-h p{color:var(--mut);margin-top:10px}
+
+/* flow */
+.flow-g{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.flow-g .ph{min-height:520px}
+.steps{counter-reset:s;border-top:1.5px solid var(--ink)}
+.st{display:grid;grid-template-columns:44px 1fr;gap:6px 14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.st::before{counter-increment:s;content:counter(s);font:600 20px/1.3 var(--serif);color:var(--accd)}
+.st h3{font-size:19px;line-height:1.4}
+.st p{grid-column:2;color:var(--mut);font-size:15.5px}
+.st .where{grid-column:2;font-size:13.5px;color:var(--accd);font-weight:700}
+@media(max-width:860px){.flow-g{grid-template-columns:1fr;gap:28px}.flow-g .ph{min-height:0;aspect-ratio:4/3}}
+
+/* price */
+.pr-g{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+caption{text-align:left;font:600 19px var(--serif);padding-bottom:12px}
+th,td{padding:13px 0;border-top:1px solid var(--line);text-align:left;font-weight:400;vertical-align:top}
+tr:first-of-type th,tr:first-of-type td{border-top:1.5px solid var(--ink)}
+td:last-child,th+td+td{text-align:right;white-space:nowrap;font-weight:700}
+td.n{color:var(--mut);font-size:14px}
+.pr-note{margin-top:14px;font-size:14px;color:var(--mut)}
+.room{display:grid;gap:14px}
+.room .ph{min-height:0;aspect-ratio:3/2}
+.room p{font-size:15px;color:var(--mut)}
+@media(max-width:860px){.pr-g{grid-template-columns:1fr;gap:34px}}
+
+/* checklist */
+.chk-g{display:grid;grid-template-columns:4fr 8fr;gap:56px;align-items:start}
+.ring-w{margin-top:28px;display:flex;align-items:center;gap:20px}
+.ring{width:96px;height:96px;flex:none;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .tr{stroke:var(--bg2)}.ring .pr{stroke:var(--accd);stroke-linecap:round;stroke-dasharray:327;stroke-dashoffset:327;transition:stroke-dashoffset .5s}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:600 20px var(--serif)}
+.ring-w p{font-weight:500;font-size:15px;line-height:1.55}
+.items{border-top:1.5px solid var(--ink)}
+.it{display:flex;gap:14px;align-items:flex-start;padding:16px 4px;border-bottom:1px solid var(--line);cursor:pointer;text-align:left;width:100%;transition:background .2s}
+.it:hover{background:rgba(90,143,107,.1)}
+.it .bx{flex:none;width:24px;height:24px;border-radius:5px;border:2px solid var(--accd);display:grid;place-items:center;margin-top:2px;transition:background .2s}
+.it .bx svg{width:14px;stroke:#fff;fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.it[aria-checked=true] .bx{background:var(--accd)}.it[aria-checked=true] .bx svg{opacity:1}
+.it b{display:block;font-size:16.5px;font-weight:700}
+.it[aria-checked=true] b{color:var(--mut);text-decoration:line-through;text-decoration-thickness:1px}
+.it .d{display:block;font-size:14.5px;color:var(--mut);line-height:1.6}
+@media(max-width:860px){.chk-g{grid-template-columns:1fr;gap:28px}}
+
+/* faq */
+.faq-g{display:grid;grid-template-columns:4fr 8fr;gap:56px;align-items:start}
+.ac{border-bottom:1px solid var(--line)}.ac:first-child{border-top:1.5px solid var(--ink)}
+.ac button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;text-align:left;font:700 17px/1.5 var(--sans);transition:color .2s}
+.ac button:hover{color:var(--accd)}
+.ac .pm{flex:none;width:20px;height:20px;position:relative}
+.ac .pm::before,.ac .pm::after{content:"";position:absolute;left:3px;right:3px;top:9px;height:2px;background:var(--ink);transition:transform .25s}
+.ac .pm::after{transform:rotate(90deg)}
+.ac.open .pm::after{transform:rotate(0)}
+.ac .bd{display:none}.ac.open .bd{display:block}
+.ac .bd p{padding:0 40px 20px 0;color:var(--mut)}
+@media(max-width:860px){.faq-g{grid-template-columns:1fr;gap:24px}}
+
+/* booking */
+.book{background:var(--ink);color:#e4ece6}
+.book h2{color:#fff}.book .sec-h p{color:#b9cbbf}
+.bk-g{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.info{display:grid;gap:0;font-size:15.5px;border-top:1px solid rgba(255,255,255,.25)}
+.info div{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.info dt{width:60px;flex:none;color:#9fc1ad;font-weight:700;font-size:14px}
+.info dd{font-weight:500}
+.sum{margin-top:24px;padding:18px 20px;border-radius:6px;background:rgba(255,255,255,.07);font-size:15px;line-height:1.7}
+.sum b{display:block;color:#fff;margin-bottom:4px}
+.bf{background:var(--paper);color:var(--ink);padding:30px;border-radius:8px;display:grid;gap:20px;position:relative}
+.bf .l{font-weight:700;font-size:14.5px;display:grid;gap:8px}
+.days,.times{display:flex;flex-wrap:wrap;gap:8px}
+.dch{min-width:58px;padding:8px 6px;border-radius:6px;background:#fff;border:1.5px solid var(--line);text-align:center;font-weight:700;line-height:1.35;font-size:16px;transition:border-color .2s,background .2s}
+.dch small{display:block;font-size:12px;color:var(--mut);font-weight:500}
+.dch:hover{border-color:var(--accd)}
+.dch[aria-pressed=true]{background:var(--accd);color:#fff;border-color:var(--accd)}.dch[aria-pressed=true] small{color:#dcebe1}
+.tch{padding:8px 14px;border-radius:6px;background:#fff;font-weight:500;font-size:15px;border:1.5px solid var(--line);transition:border-color .2s,background .2s}
+.tch:hover:not(:disabled){border-color:var(--accd)}
+.tch[aria-pressed=true]{background:var(--accd);color:#fff;border-color:var(--accd)}
+.tch:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.bf input[type=text],.bf input[type=tel],.bf select,.bf textarea{width:100%;padding:12px 14px;border-radius:6px;border:1.5px solid var(--line);background:#fff;font-weight:400}
+.bf input:focus,.bf select:focus,.bf textarea:focus{outline:none;border-color:var(--accd);box-shadow:0 0 0 3px rgba(59,107,77,.2)}
+.bf textarea{min-height:80px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.r2{grid-template-columns:1fr}.bf{padding:20px}}
+.err{color:#a63d1c;font-weight:700;font-size:14px;min-height:1.4em}
+.ok{position:absolute;inset:0;background:var(--paper);border-radius:8px;display:none;place-items:center;text-align:center;padding:30px;z-index:3}
+.ok.on{display:grid}
+.ok h3{font-size:22px;line-height:1.5}
+.ok p{color:var(--mut);margin-top:8px}
+@media(max-width:860px){.bk-g{grid-template-columns:1fr;gap:30px}}
+footer{background:#182b21;color:#a9bdb0;padding:34px 0 80px;font-size:13.5px;line-height:1.9}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#e4ece6;font-family:var(--serif);font-size:17px}
+footer a{text-decoration:none;margin-right:14px}footer a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001s!important;transition-duration:.001s!important}}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:8px;overflow:hidden;background:#3b6b4d;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:#fff;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(255,255,255,.3)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="모아 클리닉 처음으로">모아 클리닉<small>피부과 · 에스테틱</small></a>
+    <button class="mb" id="mb" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴"><a href="#top">프로그램</a><a href="#flow">진료 흐름</a><a href="#price">비용 안내</a><a href="#check">방문 전 준비</a><a href="#faq">질문</a><a href="#book" class="btn">상담 예약</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <h1>시술보다 먼저, 피부 이야기를 듣습니다</h1>
+      <p class="sub">첫 방문에는 상담과 피부 기록 시간을 따로 잡습니다. 하고 싶은 시술이 정해져 있지 않아도 됩니다. 지금 피부 상태를 같이 보고, 필요한 만큼만 권해 드립니다.</p>
+      <p class="ask" id="askL">요즘 신경 쓰이는 곳을 골라 주세요</p>
+      <div class="concerns" id="cc" role="group" aria-labelledby="askL"></div>
+      <label class="sw"><input type="checkbox" id="gentle"><span class="tg" aria-hidden="true"></span>피부가 쉽게 붉어져요. 자극이 적은 순서로 볼게요</label>
+      <div class="res" id="res" aria-live="polite"></div>
+    </div>
+    <div class="ph"><img src="/ai/photos/moa-clinic/hero.jpg" alt="케어실에서 환자 얼굴을 살피며 이야기하는 에스테티션" width="1000" height="667"></div>
+  </div>
+</section>
+
+<div class="band"><div class="wrap">
+  <div><b>평일 10:00 – 19:00</b>점심 13:00 – 14:00</div>
+  <div><b>토요일 10:00 – 15:00</b>예약 우선</div>
+  <div><b>일요일 · 공휴일</b>휴진</div>
+  <div><b>02-555-0142</b>서울 서초구 나루터로 12길 8, 3층</div>
+</div></div>
+
+<section class="sec" id="flow">
+  <div class="wrap flow-g">
+    <div class="ph"><img src="/ai/photos/moa-clinic/consult.jpg" alt="태블릿으로 피부 사진을 보여 주며 설명하는 의료진" width="1000" height="1500"></div>
+    <div>
+      <div class="sec-h"><h2>첫 방문은 이렇게 진행됩니다</h2><p>하루에 받을 수 있는 시술 수보다, 설명을 충분히 듣고 고르는 시간을 먼저 잡았습니다. 첫 방문은 보통 한 시간쯤 걸립니다.</p></div>
+      <div class="steps">
+        <div class="st"><h3>문진표와 피부 기록</h3><p>복용 중인 약, 바르는 제품, 지난 시술 이력을 적습니다. 같은 조명에서 얼굴 사진을 찍어 두면 다음 방문 때 비교할 수 있습니다.</p><span class="where">상담실</span></div>
+        <div class="st"><h3>의료진과 피부 확인</h3><p>고민이 되는 부위를 함께 보면서 원인으로 의심되는 것과 지금 하지 않아도 되는 것을 구분해 드립니다.</p><span class="where">진료실</span></div>
+        <div class="st"><h3>선택지와 비용 설명</h3><p>가능한 방법을 두세 가지로 줄여 순서, 간격, 비용, 불편한 점을 말씀드립니다. 그날 결정하지 않고 돌아가셔도 됩니다.</p><span class="where">상담실</span></div>
+        <div class="st"><h3>케어와 사후 안내</h3><p>케어를 받으신 경우 집에서 지켜야 할 것과 다음 방문 시기를 종이로 드립니다. 이상이 느껴지면 연락할 번호도 적어 둡니다.</p><span class="where">케어실</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="price">
+  <div class="wrap pr-g">
+    <div>
+      <table>
+        <caption>비급여 케어 비용 안내</caption>
+        <tbody>
+          <tr><th scope="row">상담 · 피부 기록</th><td class="n">약 40분</td><td>20,000원</td></tr>
+          <tr><th scope="row">진정 LED 케어</th><td class="n">약 30분</td><td>40,000원</td></tr>
+          <tr><th scope="row">모공 · 피지 스케일링</th><td class="n">약 40분</td><td>55,000원</td></tr>
+          <tr><th scope="row">수분 장벽 케어</th><td class="n">약 40분</td><td>60,000원</td></tr>
+          <tr><th scope="row">톤 케어 토닝</th><td class="n">약 40분</td><td>70,000원</td></tr>
+          <tr><th scope="row">탄력 고주파 케어</th><td class="n">약 50분</td><td>120,000원</td></tr>
+        </tbody>
+      </table>
+      <p class="pr-note">부가세 포함 금액입니다. 같은 날 케어를 받으시면 상담비 20,000원은 케어 비용에서 제하고 계산합니다. 시술 항목은 진료 후 별도로 안내합니다.</p>
+    </div>
+    <div class="room">
+      <h2>케어실은 한 번에 한 분씩</h2>
+      <div class="ph"><img src="/ai/photos/moa-clinic/room.jpg" alt="흰 침구와 장비가 놓인 케어실" width="1000" height="1500" style="object-position:50% 70%"></div>
+      <p>베드마다 침구와 기구를 한 분이 쓰고 나면 바꿉니다. 케어실에서 이야기하는 내용은 옆 베드에 들리지 않습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="check">
+  <div class="wrap chk-g">
+    <div>
+      <h2>오시기 전에 챙겨 주세요</h2>
+      <p class="sec-h" style="margin:12px 0 0;color:var(--mut)">항목을 눌러 체크해 보세요. 모두 하지 못해도 진료는 받으실 수 있습니다.</p>
+      <div class="ring-w"><div class="ring" id="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="tr" cx="60" cy="60" r="52"/><circle class="pr" id="pr" cx="60" cy="60" r="52"/></svg><b id="pc">0/5</b></div><p id="rmsg">아직 체크한 항목이 없습니다.</p></div>
+    </div>
+    <div class="items" id="items" role="group" aria-label="방문 전 준비 항목"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="faq">
+  <div class="wrap faq-g">
+    <div><h2>자주 묻는 질문</h2><p style="color:var(--mut);margin-top:10px">여기 없는 질문은 예약 메모에 적어 주시면 상담 때 먼저 답해 드립니다.</p></div>
+    <div id="acs"></div>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap">
+    <div class="sec-h"><h2>상담 예약</h2><p>날짜와 시간을 고르고 연락처를 남겨 주시면 확인 전화를 드립니다. 급한 문의는 전화로 해 주세요.</p></div>
+    <div class="bk-g">
+      <div>
+        <dl class="info"><div><dt>주소</dt><dd>서울 서초구 나루터로 12길 8, 3층</dd></div><div><dt>전화</dt><dd>02-555-0142</dd></div><div><dt>주차</dt><dd>건물 지하 주차장 이용, 진료 후 2시간 지원</dd></div><div><dt>진료</dt><dd>피부과 의사 진료, 에스테티션 케어</dd></div></dl>
+        <div class="sum" id="sum" aria-live="polite"><b>선택한 내용</b><span id="sumT"></span></div>
+      </div>
+      <form class="bf" id="bf" novalidate>
+        <div class="l"><span>방문 날짜</span><div class="days" id="days" role="group" aria-label="날짜"></div></div>
+        <div class="l"><span>시간</span><div class="times" id="times" role="group" aria-label="시간"></div></div>
+        <div class="r2"><label class="l">관심 있는 고민<select id="bc"></select></label>
+        <label class="sw" style="margin:0;align-self:end;padding-bottom:10px"><input type="checkbox" id="first" checked><span class="tg" aria-hidden="true"></span>처음 방문이에요</label></div>
+        <div class="r2"><label class="l">이름<input type="text" id="bn" autocomplete="name"></label><label class="l">연락처<input type="tel" id="bp" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></label></div>
+        <label class="l">전하고 싶은 말 (선택)<textarea id="bm" placeholder="궁금한 점이나 복용 중인 약이 있다면 적어 주세요."></textarea></label>
+        <div class="err" id="berr" role="alert"></div>
+        <button type="submit" class="btn" style="padding:15px 24px;font-size:16px">상담 예약 요청하기</button>
+        <div class="ok" id="ok" aria-live="polite"><div><h3 id="okT"></h3><p>확인 후 연락드리겠습니다.</p><button type="button" class="btn ghost" id="okR" style="margin-top:20px">다시 선택하기</button></div></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <div><b>모아 클리닉</b><br>대표 한서윤 · 사업자등록번호 321-54-98760<br>서울 서초구 나루터로 12길 8, 3층 · 02-555-0142</div>
+  <div><a href="#">이용약관</a><a href="#">개인정보 처리방침</a><br>© 2026 모아 클리닉</div>
+</div></footer>
+
+<script>
+(function(){
+'use strict';
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+
+/* mobile menu */
+const mb=$('#mb'),nav=$('#nav');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('a',nav).forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+
+/* finder */
+const P={
+acne:{n:'여드름 자국',t:'붉은 자국과 패인 자국은 접근이 다릅니다',d:'지금 올라오는 여드름이 있는지, 자국만 남았는지부터 구분합니다.',l:[
+['진정 LED 케어','붉은 기운이 올라온 시기에 피부를 먼저 가라앉히는 케어입니다.','약 30분','1~2주마다',1],
+['모공 · 피지 스케일링','막힌 모공과 피지를 부드럽게 정리합니다. 염증이 심한 날에는 미루고 다른 케어를 권합니다.','약 40분','2~4주마다',0],
+['자국 상담','패인 자국은 깊이와 범위를 확인한 뒤 방법을 정합니다. 첫 방문에는 상담과 기록까지만 하기도 합니다.','약 40분','4주 이상 간격',0]]},
+dry:{n:'건조 · 당김',t:'겉만 촉촉한지, 속이 마른 건지부터 봅니다',d:'세안 후 당김이 어느 시간대에 심한지 알려 주시면 도움이 됩니다.',l:[
+['수분 장벽 케어','각질을 억지로 벗기지 않고 보습막을 채우는 데 집중합니다. 처음 오신 분께 가장 먼저 권하는 프로그램입니다.','약 40분','2주마다',1],
+['보습 앰플 마사지','건조한 부위에 앰플을 얹고 천천히 흡수시킵니다. 받은 뒤 바로 일상으로 돌아갈 수 있습니다.','약 30분','1주 이상 간격',1],
+['각질 부드럽게 정리','묵은 각질만 가볍게 걷어 냅니다. 피부 상태에 따라 횟수를 줄여 안내합니다.','약 30분','2~3주마다',0]]},
+red:{n:'홍조 · 민감',t:'자극을 줄이는 것이 먼저입니다',d:'붉어지는 때가 언제인지(온도, 식사, 화장품)를 같이 기록해 봅니다.',l:[
+['진정 LED 케어','열감과 붉은 기운을 가라앉히는 케어입니다. 처음에는 짧은 간격으로 반응을 확인합니다.','약 30분','1~2주마다',1],
+['장벽 회복 팩 관리','자극 후 예민해진 피부에 차갑게 팩을 올려 쉬게 합니다.','약 35분','1~2주마다',1],
+['홍조 진료 상담','붉은 원인이 혈관인지 염증인지에 따라 접근이 달라 진료실에서 먼저 확인합니다.','약 20분','필요할 때',1]]},
+spot:{n:'잡티 · 색소',t:'원인이 자외선인지 자극인지부터 가립니다',d:'잡티는 종류에 따라 맞는 방법이 달라서, 시술 전에 꼭 진료로 구분합니다.',l:[
+['톤 케어 토닝','연한 색소를 여러 번에 나눠 정리하는 방식입니다. 가능 여부는 진료 후 결정합니다.','약 40분','2주마다',0],
+['비타민 이온 관리','칙칙함이 신경 쓰일 때 부담 없이 받을 수 있는 순한 관리입니다.','약 40분','2~3주마다',1],
+['자외선 차단 생활 상담','바르는 양, 덧바르는 시간 등 생활 습관을 점검합니다. 케어와 함께 가장 중요해서 따로 시간을 잡습니다.','약 15분','방문 때마다',1]]},
+pore:{n:'모공 · 탄력',t:'모공은 줄이기보다 정돈하는 쪽으로 봅니다',d:'유분이 많은 부위와 처짐이 신경 쓰이는 부위를 따로 짚어 봅니다.',l:[
+['모공 정돈 필링','피지 마개를 부드럽게 풀어 내고 결을 정리합니다. 당일엔 가벼운 건조감이 있을 수 있습니다.','약 40분','3주마다',0],
+['탄력 고주파 케어','피부 깊은 곳에 열을 전달하는 장비를 쓰는 케어입니다. 적합 여부는 진료 후 안내합니다.','약 50분','4주 이상 간격',0],
+['수분 모공 팩','민감한 날에는 시술 대신 시원한 팩으로 모공 주변을 가라앉힙니다.','약 30분','1~2주마다',1]]},
+dull:{n:'칙칙한 톤',t:'수분과 각질 상태를 먼저 맞춥니다',d:'톤은 건조함과 각질에 크게 좌우되어서 순서를 지켜 접근합니다.',l:[
+['광채 케어','각질을 정리하고 수분을 채워 표면을 고르게 다듬는 프로그램입니다.','약 50분','3주마다',0],
+['수분 비타민 케어','건조한 계절에 부담 없이 받을 수 있는 순한 케어입니다.','약 40분','2주마다',1],
+['각질 부드럽게 정리','거칠어진 결을 가볍게 정리해 다음 케어가 잘 스며들게 합니다.','약 30분','2~3주마다',0]]}
+};
+const keys=Object.keys(P);let cur='dry';
+const cc=$('#cc'),res=$('#res'),gentle=$('#gentle');
+keys.forEach(k=>{const b=document.createElement('button');b.type='button';b.className='cc';b.textContent=P[k].n;b.setAttribute('aria-pressed',k===cur);b.dataset.k=k;b.addEventListener('click',()=>pick(k));cc.appendChild(b)});
+function pick(k){cur=k;$$('.cc').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));render();$('#bc').value=k;sumUpdate()}
+function render(){const d=P[cur];let l=d.l.slice();if(gentle.checked)l.sort((a,b)=>b[4]-a[4]);
+res.innerHTML='<div class="res-h"><h3>'+d.n+': '+d.t+'</h3><p>'+d.d+'</p></div>'+l.map(x=>'<article class="pg"><h4>'+x[0]+(x[4]?'<span class="gt">자극 적은 편</span>':'')+'</h4><p>'+x[1]+'</p><div class="mt">'+x[2]+'<span>'+x[3]+'</span></div></article>').join('')+'<div class="res-f"><a href="#book" class="btn">이 고민으로 상담 예약</a></div>'}
+gentle.addEventListener('change',render);
+render();
+
+/* checklist */
+const CK=[['복용 중인 약과 바르는 제품을 메모해 오기','약 이름을 정확히 몰라도 사진으로 찍어 오시면 됩니다.'],['지난 시술 이력 떠올려 보기','마지막으로 받은 시술의 종류와 시기를 알려 주세요.'],['예약 시간 10분 전 도착하기','문진표를 쓰는 시간이 필요합니다.'],['화장은 그대로 오셔도 됩니다','진료 전에 클렌징해 드립니다.'],['궁금한 점이나 걱정되는 부분을 적어 오기','진료실에서 잊지 않도록 휴대폰 메모도 좋습니다.']];
+const items=$('#items'),pr=$('#pr'),pc=$('#pc'),rmsg=$('#rmsg');
+CK.forEach(c=>{const b=document.createElement('button');b.type='button';b.className='it';b.setAttribute('role','checkbox');b.setAttribute('aria-checked','false');b.innerHTML='<span class="bx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.6"/></svg></span><span><b>'+c[0]+'</b><span class="d">'+c[1]+'</span></span>';b.addEventListener('click',()=>{b.setAttribute('aria-checked',b.getAttribute('aria-checked')!=='true');ckUp()});items.appendChild(b)});
+function ckUp(){const n=$$('.it[aria-checked=true]').length,t=CK.length;pr.style.strokeDashoffset=327*(1-n/t);pc.textContent=n+'/'+t;rmsg.textContent=n===0?'아직 체크한 항목이 없습니다.':n===t?'준비가 끝났습니다. 그대로 오시면 됩니다.':(t-n)+'가지 남았습니다. 건너뛰셔도 괜찮습니다.'}
+ckUp();
+
+/* faq */
+const FQ=[['처음인데 상담만 받아도 되나요?','네. 첫 방문은 상담과 피부 기록까지만 하는 분도 많습니다. 상담비는 20,000원이고, 같은 날 케어를 받으시면 케어 비용에서 제합니다.'],['당일에 바로 시술을 받을 수 있나요?','상담 후 의료진이 가능하다고 판단하고 동의하신 경우에만 진행합니다. 일정이 빠듯하면 다른 날로 나눠 안내합니다.'],['임신 중이거나 수유 중인데 괜찮을까요?','받을 수 있는 케어와 피해야 하는 케어가 달라서 예약 메모나 문진표에 꼭 적어 주세요. 진료실에서 먼저 확인합니다.'],['케어를 받고 바로 일정이 있어도 될까요?','프로그램마다 붉은기나 건조감이 남는 정도가 다릅니다. 중요한 약속이 있으면 상담 때 말씀해 주시면 날짜를 조정합니다.'],['비용은 언제 알 수 있나요?','케어를 정하기 전, 상담실에서 항목별 비용을 먼저 설명드립니다. 설명을 듣고 결정하지 않으셔도 추가 비용은 없습니다.']];
+const acs=$('#acs');
+FQ.forEach((f,i)=>{const d=document.createElement('div');d.className='ac';d.innerHTML='<h3><button type="button" aria-expanded="false" aria-controls="a'+i+'"><span>'+f[0]+'</span><span class="pm" aria-hidden="true"></span></button></h3><div class="bd" id="a'+i+'" role="region"><p>'+f[1]+'</p></div>';const b=$('button',d);b.addEventListener('click',()=>{const o=!d.classList.contains('open');$$('.ac',acs).forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded','false')});if(o){d.classList.add('open');b.setAttribute('aria-expanded','true')}});acs.appendChild(d)});
+$('.ac button',acs).click();
+
+/* booking */
+const days=$('#days'),times=$('#times'),bc=$('#bc');let selD=null,selT=null;
+const o0=document.createElement('option');o0.value='';o0.textContent='아직 모르겠어요';bc.appendChild(o0);
+keys.forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=P[k].n;bc.appendChild(o)});
+bc.value='';
+const WD=['일','월','화','수','목','금','토'];
+const dl=[];const t0=new Date();t0.setHours(0,0,0,0);for(let i=1;dl.length<8;i++){const d=new Date(t0);d.setDate(t0.getDate()+i);if(d.getDay()!==0)dl.push(d)}
+dl.forEach(d=>{const b=document.createElement('button');b.type='button';b.className='dch';b.setAttribute('aria-pressed','false');b.innerHTML='<small>'+WD[d.getDay()]+'</small>'+d.getDate();b.setAttribute('aria-label',(d.getMonth()+1)+'월 '+d.getDate()+'일 '+WD[d.getDay()]+'요일');b.addEventListener('click',()=>{selD=d;$$('.dch').forEach(x=>x.setAttribute('aria-pressed',x===b));selT=null;buildTimes();sumUpdate()});days.appendChild(b)});
+function buildTimes(){times.innerHTML='';if(!selD){times.innerHTML='<span style="color:var(--mut);font-size:14px">먼저 날짜를 골라 주세요.</span>';return}
+const sat=selD.getDay()===6,end=sat?14.5:18.5;let idx=0;for(let h=10;h<=end;h+=.5){if(h>=13&&h<14)continue;idx++;const hh=Math.floor(h),mm=h%1?'30':'00',label=hh+':'+mm,b=document.createElement('button');b.type='button';b.className='tch';b.textContent=label;b.setAttribute('aria-pressed','false');const full=((selD.getDate()*7+idx*13)%5===0);if(full){b.disabled=true;b.title='마감'}b.addEventListener('click',()=>{selT=label;$$('.tch').forEach(x=>x.setAttribute('aria-pressed',x===b));sumUpdate()});times.appendChild(b)}}
+buildTimes();
+const sumT=$('#sumT'),first=$('#first');
+function sumUpdate(){const parts=[];parts.push(selD?(selD.getMonth()+1)+'월 '+selD.getDate()+'일 ('+WD[selD.getDay()]+')':'날짜를 고르는 중');parts.push(selT||'시간을 고르는 중');parts.push(bc.value?P[bc.value].n+' 상담':'고민 미정');parts.push(first.checked?'첫 방문 · 상담 시간 따로 배정':'재방문');sumT.innerHTML=parts.join('<br>')}
+bc.addEventListener('change',sumUpdate);first.addEventListener('change',sumUpdate);sumUpdate();
+const bf=$('#bf'),ok=$('#ok');
+bf.addEventListener('submit',e=>{e.preventDefault();const er=$('#berr'),n=$('#bn').value.trim(),p=$('#bp').value.replace(/\D/g,'');
+if(!selD){er.textContent='방문 날짜를 골라 주세요.';return}
+if(!selT){er.textContent='시간을 골라 주세요.';return}if(!n){er.textContent='이름을 적어 주세요.';$('#bn').focus();return}if(p.length<9){er.textContent='연락처를 숫자로 9자리 이상 적어 주세요.';$('#bp').focus();return}
+er.textContent='';$('#okT').innerHTML=n+'님, '+(selD.getMonth()+1)+'월 '+selD.getDate()+'일 '+selT+'<br>예약 요청이 접수되었습니다';ok.classList.add('on')});
+$('#okR').addEventListener('click',()=>{ok.classList.remove('on');bf.reset();selD=selT=null;$$('.dch').forEach(x=>x.setAttribute('aria-pressed','false'));buildTimes();bc.value='';first.checked=true;sumUpdate()});
+})();
+</script>
+<div class="qm"><a href="tel:025550142" aria-label="전화 02-555-0142">전화</a><a href="#book">예약</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#d4ff3a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

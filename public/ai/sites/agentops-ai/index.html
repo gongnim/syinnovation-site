@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>에이전트옵스 | 업무 에이전트를 만들고, 승인 단계를 직접 정합니다</title>
+<meta name="description" content="에이전트옵스는 ERP, 메일, 메신저를 연결해 발주 확인·세금계산서 대조 같은 반복 업무를 에이전트 워크플로로 만드는 플랫폼입니다. 쓰기 작업 앞에 승인 단계를 두고, 모든 실행을 감사 로그로 남깁니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#f6f6f3; --paper:#fff; --ink:#111; --mut:#5a5a55; --line:#dcdcd5; --line2:#c4c4bc;
+  --blue:#1f4fff; --blue-d:#1739c2; --blue-l:#e8edff; --red:#b42318;
+  --r:8px; --r-s:4px;
+  --sans:'Pretendard Variable',Pretendard,'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --serif:'Instrument Serif','Times New Roman',serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);font-size:16px;line-height:1.7;color:var(--ink);background:var(--bg);word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-weight:700;letter-spacing:-.03em;line-height:1.25}
+h1{font-size:clamp(30px,3.4vw,46px)}
+h2{font-size:clamp(25px,2.4vw,34px)}
+h3{font-size:17px;letter-spacing:-.01em}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:var(--r);border:1px solid transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.btn:active{transform:translateY(1px)}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#2c2c2a}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--blue-d)}
+.btn-line{border-color:var(--line2);background:transparent}.btn-line:hover{border-color:var(--ink)}
+.btn-sm{min-height:36px;padding:0 14px;font-size:13.5px}
+section{padding:96px 0}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;height:64px;gap:36px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:26px;height:26px}
+.logo b{font-family:var(--serif);font-weight:400;font-size:27px;letter-spacing:-.005em;line-height:1}
+.logo small{font-size:12.5px;color:var(--mut);padding-left:10px;border-left:1px solid var(--line2);line-height:1}
+.nav{display:flex;gap:28px;flex:1}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;color:#2d2d2a;padding:6px 0;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1.5px no-repeat;transition:background-size .2s}
+.nav a:hover{background-size:100% 1.5px}
+.lang{font-size:12.5px;color:var(--mut);letter-spacing:.02em}.lang b{color:var(--ink)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line2);border-radius:var(--r);background:var(--bg);cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:48px 0 72px}
+.hero-top{display:grid;grid-template-columns:7fr 4fr;gap:48px;align-items:end;margin-bottom:36px}
+.hero-top p{color:#3b3b37;font-size:16.5px;max-width:560px;margin-top:16px}
+.hero-top .acts{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.hero-note{font-size:13px;color:var(--mut);line-height:1.6;border-left:1px solid var(--line2);padding-left:16px;justify-self:end;max-width:300px}
+.hero-note b{color:var(--ink);font-weight:600}
+.enter{animation:enter .7s cubic-bezier(.2,.7,.2,1) both}
+.enter.d2{animation-delay:.12s}
+@keyframes enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* editor */
+.ed{position:relative;border:1px solid var(--line2);border-radius:var(--r);background:var(--paper);box-shadow:0 1px 0 #fff inset,0 24px 40px -28px rgba(17,17,17,.35),0 2px 0 -1px var(--line2);font-size:13px;line-height:1.5}
+.ed:before{content:"";position:absolute;left:14px;right:14px;bottom:-9px;height:9px;border:1px solid var(--line2);border-top:0;border-radius:0 0 var(--r) var(--r);background:#ececE7}
+.ed-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.ed-title{display:flex;align-items:center;gap:10px;min-width:0}
+.ed-title b{font-size:14px;font-weight:650}
+.tag{display:inline-block;font-size:11.5px;line-height:18px;padding:0 7px;border-radius:var(--r-s);background:#eeeeE9;color:#47473f;font-weight:500;white-space:nowrap}
+.tag.blue{background:var(--blue-l);color:var(--blue-d)}
+.ed-hint{color:var(--mut);font-size:12px}
+.ed-act{display:flex;gap:8px}
+.ed-body{display:grid;grid-template-columns:minmax(0,1fr) 312px;min-height:560px}
+.ed-main{display:flex;flex-direction:column;min-width:0;border-radius:0 0 0 var(--r)}
+.canvas{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px 56px;padding:40px 40px 48px;background:#fafaf8;flex:0 0 auto}
+.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.wires path{fill:none;stroke:#bdbdb4;stroke-width:1.5;transition:stroke .3s}
+.wires path.on{stroke:var(--blue);stroke-width:2}
+.node{position:relative;z-index:1;text-align:left;background:var(--paper);border:1px solid var(--line2);border-radius:var(--r);padding:12px 14px 12px;cursor:pointer;display:block;width:100%;max-width:236px;justify-self:center;transition:border-color .15s,box-shadow .15s,background-color .2s}
+.node:hover{border-color:var(--ink)}
+.node:before,.node:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1.5px solid var(--line2);top:calc(50% - 4.5px)}
+.node:before{left:-5px}.node:after{right:-5px}
+.node .k{display:block;font-size:11.5px;color:var(--mut);font-weight:500}
+.node .t{display:block;font-size:14.5px;font-weight:650;letter-spacing:-.015em;line-height:1.35;margin-top:1px}
+.node .s{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.node .st{position:absolute;right:10px;top:10px;font-size:11px;font-weight:600;color:var(--mut)}
+.node[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-l)}
+.node.run{background:var(--blue-l);border-color:var(--blue)}
+.node.run .st{color:var(--blue-d)}
+.node.wait{border-color:var(--blue);border-style:dashed;background:var(--blue-l)}
+.node.wait .st{color:var(--blue-d)}
+.node.done{border-color:var(--ink)}
+.node.done .st{color:var(--ink)}
+.node.skip .st,.node.stop .st{color:var(--red)}
+.node.skip{border-color:var(--line2)}
+.ask{position:absolute;z-index:3;right:16px;bottom:-92px;width:288px;background:var(--paper);border:1px solid var(--ink);border-radius:var(--r);padding:14px;box-shadow:0 18px 30px -12px rgba(17,17,17,.4),0 0 0 4px rgba(31,79,255,.08);transform:rotate(-1.2deg)}
+.ask[hidden]{display:none}
+.ask h4{font-size:13.5px;font-weight:650;margin-bottom:2px}
+.ask p{font-size:12.5px;color:#3b3b37;margin-bottom:10px}
+.ask div{display:flex;gap:8px}
+.ask .btn{flex:1}
+.log{flex:1;border-top:1px solid var(--line);display:flex;flex-direction:column;min-height:176px}
+.log-h{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mut)}
+.log-h b{color:var(--ink);font-weight:650}
+.log ol{list-style:none;padding:8px 14px 12px;max-height:196px;overflow:auto;font-variant-numeric:tabular-nums}
+.log li{display:grid;grid-template-columns:64px 52px 1fr;gap:10px;padding:3px 0;font-size:12.5px;line-height:1.55}
+.log li time{color:var(--mut)}
+.log li i{font-style:normal;color:var(--mut);font-size:11.5px}
+.log li.warn span{color:var(--red)}
+.log li.ok span{font-weight:600}
+.log .empty{display:block;color:var(--mut);padding:8px 0}
+.ed-side{border-left:1px solid var(--line);background:#fcfcfb;padding:16px 18px 20px;min-width:0;border-radius:0 0 var(--r) 0}
+.ed-side .kk{font-size:11.5px;color:var(--mut);font-weight:500}
+.ed-side h3{font-size:16px;margin:2px 0 14px}
+.fld{display:block;margin-bottom:12px}
+.fld>span{display:block;font-size:12px;font-weight:600;margin-bottom:4px;color:#2c2c28}
+.fld select,.fld input[type=text],.fld textarea{width:100%;border:1px solid var(--line2);border-radius:var(--r-s);background:var(--paper);padding:7px 9px;font-size:13px;line-height:1.5}
+.fld textarea{resize:vertical;min-height:72px}
+.fld select:hover,.fld textarea:hover{border-color:var(--ink)}
+.fix{border:1px solid var(--line);border-radius:var(--r-s);padding:7px 9px;background:#f3f3ef;font-size:13px;color:#3b3b37}
+.tog{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:13px;cursor:pointer}
+.tog input{position:absolute;opacity:0;width:1px;height:1px}
+.tog i{width:32px;height:18px;border-radius:9px;background:var(--line2);position:relative;flex:none;transition:background-color .15s}
+.tog i:after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .15s}
+.tog input:checked+i{background:var(--blue)}
+.tog input:checked+i:after{transform:translateX(14px)}
+.tog input:focus-visible+i{outline:3px solid var(--blue);outline-offset:2px}
+.ed-side .note{font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+
+/* use cases */
+.cases{background:var(--paper);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:4fr 8fr;gap:56px;align-items:start}
+.split>div:first-child p{color:var(--mut);margin-top:14px;max-width:340px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 0}
+.chip{border:1px solid var(--line2);background:transparent;border-radius:var(--r-s);padding:5px 12px;font-size:13.5px;font-weight:500;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-size:12.5px;font-weight:600;color:var(--mut);padding:0 14px 10px 0;border-bottom:1.5px solid var(--ink);white-space:nowrap}
+td{padding:14px 14px 14px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
+td:first-child{font-weight:650;white-space:nowrap}
+td small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px;font-weight:400;white-space:normal}
+tr[hidden]{display:none}
+.stepdots{display:inline-flex;gap:3px;vertical-align:middle;margin-right:8px}
+.stepdots i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--ink)}
+.stepdots i.f{background:var(--ink)}
+
+/* rules */
+.rules .wrap{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.rules h2{max-width:420px}
+.rules .lead{margin-top:16px;color:#3b3b37;max-width:420px}
+.rl{list-style:none;border-top:1.5px solid var(--ink)}
+.rl li{display:grid;grid-template-columns:56px 1fr;gap:6px 12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rl .n{font-family:var(--serif);font-size:32px;line-height:1;color:var(--blue)}
+.rl b{font-size:16px;font-weight:650;letter-spacing:-.01em;display:block}
+.rl p{grid-column:2;color:#45453f;font-size:15px}
+
+/* audit */
+.audit{background:var(--paper);border-block:1px solid var(--line)}
+.audit .head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:28px;flex-wrap:wrap}
+.audit .head p{color:var(--mut);max-width:440px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.tools .grow{flex:1}
+.tools input[type=search],.tools select{border:1px solid var(--line2);border-radius:var(--r);background:var(--paper);padding:0 12px;min-height:38px;font-size:14px}
+.tools input[type=search]{min-width:220px}
+.tools input:hover,.tools select:hover{border-color:var(--ink)}
+.cnt{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.tbl-wrap{border:1px solid var(--line2);border-radius:var(--r);overflow:auto;max-height:520px}
+.tbl-wrap table{font-size:13.5px;font-variant-numeric:tabular-nums;min-width:820px}
+.tbl-wrap th{position:sticky;top:0;background:#f1f1ed;padding:10px 14px;border-bottom:1px solid var(--line2)}
+.tbl-wrap td{padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl-wrap td:first-child{font-weight:400}
+.tbl-wrap tr:last-child td{border-bottom:0}
+.tbl-wrap tr.new td{background:var(--blue-l)}
+.res{font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.res:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.res.w:before{background:var(--blue)}
+.res.w{color:var(--blue-d)}
+.res.x{color:var(--red)}.res.x:before{background:var(--red)}
+.nomatch{padding:28px;text-align:center;color:var(--mut)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:6fr 5fr;gap:72px;align-items:start}
+.steps{list-style:none;margin-top:24px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li:before{content:counter(s);font-family:var(--serif);font-size:26px;line-height:1.1;color:var(--blue)}
+.steps b{display:block;font-weight:650}
+.steps span{color:var(--mut);font-size:14.5px}
+form{background:var(--paper);border:1px solid var(--line2);border-radius:var(--r);padding:24px}
+form .fld{margin-bottom:14px}
+form .fld span{font-size:13px}
+form .fld input,form .fld textarea,form .fld select{padding:10px 12px;font-size:15px}
+form .btn{width:100%}
+.sent{display:none;margin-top:12px;font-size:14px;color:var(--blue-d);font-weight:600}
+.sent.on{display:block}
+
+/* footer */
+footer{background:var(--ink);color:#d9d9d3;padding:48px 0 88px;font-size:13.5px;line-height:1.8}
+footer .wrap{display:grid;grid-template-columns:5fr 4fr 3fr;gap:40px}
+footer b{color:#fff;font-weight:600}
+footer .logo b{font-size:28px}
+footer .logo{margin-bottom:12px}
+footer a{color:#d9d9d3;text-underline-offset:3px}
+footer small{display:block;margin-top:22px;color:#9a9a92;font-size:12.5px}
+.quick{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;flex-direction:column;gap:8px}
+.quick a{display:flex;align-items:center;justify-content:center;min-width:56px;min-height:44px;padding:0 14px;background:var(--paper);border:1px solid var(--ink);border-radius:var(--r);font-size:13px;font-weight:600;text-decoration:none;box-shadow:0 8px 18px -10px rgba(0,0,0,.4);transition:background-color .15s,color .15s}
+.quick a:first-child{background:var(--blue);border-color:var(--blue);color:#fff}
+.quick a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+@media(max-width:1100px){
+  .ed-body{grid-template-columns:minmax(0,1fr) 270px}
+  .canvas{padding:36px 28px 48px;gap:60px 36px}
+}
+@media(max-width:900px){
+  section{padding:64px 0}
+  .nav,.hdr .btn,.lang{display:none}
+  .burger{display:block}
+  .nav.open{display:flex;position:absolute;left:0;right:0;top:64px;background:var(--bg);flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid var(--line)}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .hero-top,.split,.rules .wrap,.contact .wrap,footer .wrap{grid-template-columns:1fr;gap:28px}
+  .hero-note{justify-self:start}
+  .ed-body{grid-template-columns:1fr}
+  .ed-side{border-left:0;border-top:1px solid var(--line);border-radius:0 0 var(--r) var(--r)}
+  .canvas{grid-template-columns:1fr;gap:34px;padding:28px 20px 28px}
+  .node{max-width:none}
+  .ask{position:static;grid-column:1/-1;width:auto;transform:none}
+  .ed-main{border-radius:0}
+  .hero{padding-top:28px}
+  /* cases table stacked */
+  .cases table,.cases tbody,.cases tr,.cases td{display:block}
+  .cases thead{display:none}
+  .cases tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  .cases td{border:0;padding:2px 0;white-space:normal}
+  .cases td[data-l]:before{content:attr(data-l) "  ";color:var(--mut);font-size:12.5px;font-weight:500}
+  .cases td:first-child{font-size:16px}
+  .log li{grid-template-columns:58px 1fr}
+  .log li i{display:none}
+  .quick{display:none}
+}
+@media(max-width:1320px){.quick{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="에이전트옵스 처음으로">
+      <svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><circle cx="6" cy="7" r="3.2" fill="#111"/><circle cx="20" cy="19" r="3.2" fill="#1f4fff"/><path d="M6 10.2v4.3c0 2 1.2 3 3 3H16.8" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <b>AgentOps</b><small>에이전트옵스</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#product">제품</a><a href="#cases">사용 사례</a><a href="#rules">승인 규칙</a><a href="#audit">감사 로그</a><a href="#contact">도입 절차</a>
+    </nav>
+    <span class="lang"><b>KO</b> / EN</span>
+    <a class="btn btn-ink btn-sm" href="#contact">도입 문의</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="product">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="enter">
+        <h1>에이전트가 처리하고,<br>승인은 담당자가 누릅니다</h1>
+        <p>에이전트옵스는 ERP, 메일, 메신저를 연결해 발주 확인이나 세금계산서 대조 같은 반복 업무를 흐름으로 만드는 플랫폼입니다. 쓰기 작업 앞에는 승인 단계를 넣고, 모든 실행은 감사 로그에 남습니다.</p>
+        <div class="acts"><a class="btn btn-blue" href="#contact">도입 문의</a><a class="btn btn-line" href="#cases">사용 사례 보기</a></div>
+      </div>
+      <p class="hero-note enter d2"><b>아래 편집기는 실제로 동작합니다.</b><br>노드를 누르면 설정이 바뀌고, 실행을 누르면 단계별로 진행됩니다. 승인 기준 금액을 바꿔 보세요.</p>
+    </div>
+
+    <div class="ed enter d2" id="editor">
+      <div class="ed-bar">
+        <div class="ed-title"><b>발주 확인</b><span class="tag">초안 v7</span><span class="tag blue" id="runTag">대기</span></div>
+        <div class="ed-act">
+          <button class="btn btn-line btn-sm" id="btnReset" type="button">처음으로</button>
+          <button class="btn btn-blue btn-sm" id="btnRun" type="button">실행</button>
+        </div>
+      </div>
+      <div class="ed-body">
+        <div class="ed-main">
+          <div class="canvas" id="canvas">
+            <svg class="wires" id="wires" aria-hidden="true"></svg>
+            <div class="ask" id="ask" hidden role="alertdialog" aria-labelledby="askT">
+              <h4 id="askT">승인 요청</h4>
+              <p id="askP"></p>
+              <div><button class="btn btn-ink btn-sm" id="btnOk" type="button">승인</button><button class="btn btn-line btn-sm" id="btnNo" type="button">반려</button></div>
+            </div>
+          </div>
+          <div class="log" aria-live="polite">
+            <div class="log-h"><b>실행 로그</b><span id="logCnt">0줄</span></div>
+            <ol id="logList"><li class="empty"><span class="empty">실행을 누르면 단계별 기록이 여기에 쌓입니다</span></li></ol>
+          </div>
+        </div>
+        <aside class="ed-side" id="panel" aria-label="노드 설정"></aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap split">
+    <div>
+      <h2>어떤 업무를 어디까지 맡기는지, 표로 정합니다</h2>
+      <p>업무마다 연결할 시스템과 승인 단계를 먼저 정하고, 에이전트는 그 범위 안에서만 움직입니다.</p>
+      <div class="chips" role="group" aria-label="부서 필터">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-f="구매" aria-pressed="false">구매</button>
+        <button class="chip" type="button" data-f="재무" aria-pressed="false">재무</button>
+        <button class="chip" type="button" data-f="인사" aria-pressed="false">인사</button>
+        <button class="chip" type="button" data-f="고객지원" aria-pressed="false">고객지원</button>
+      </div>
+    </div>
+    <div>
+      <table id="caseTbl">
+        <thead><tr><th>업무</th><th>연결 시스템</th><th>승인 단계</th><th>에이전트가 하는 일</th></tr></thead>
+        <tbody>
+          <tr data-d="구매"><td data-l="업무">발주서 접수<small>구매</small></td><td data-l="연결">메일, ERP 구매 모듈</td><td data-l="승인"><span class="stepdots"><i class="f"></i><i></i></span>팀장 1회</td><td data-l="하는 일">첨부 발주서를 읽고 품목 단가를 대조한 뒤 발주를 등록합니다</td></tr>
+          <tr data-d="재무"><td data-l="업무">세금계산서 대조<small>재무</small></td><td data-l="연결">ERP 회계 모듈, 전자세금계산서</td><td data-l="승인"><span class="stepdots"><i class="f"></i><i class="f"></i></span>담당자, 팀장</td><td data-l="하는 일">매입 전표와 계산서를 맞춰 보고 불일치 건을 목록으로 올립니다</td></tr>
+          <tr data-d="인사"><td data-l="업무">휴가 신청 확인<small>인사</small></td><td data-l="연결">그룹웨어, 근태 시스템</td><td data-l="승인"><span class="stepdots"><i class="f"></i><i></i></span>부서 팀장</td><td data-l="하는 일">잔여 연차와 팀 일정을 확인하고 근태 기록 수정안을 만듭니다</td></tr>
+          <tr data-d="고객지원"><td data-l="업무">문의 분류와 배정<small>고객지원</small></td><td data-l="연결">문의 접수함, 메신저</td><td data-l="승인"><span class="stepdots"><i></i><i></i></span>없음</td><td data-l="하는 일">내용을 읽고 담당 팀에 배정합니다. 환불 요청은 팀장에게 넘깁니다</td></tr>
+          <tr data-d="인사"><td data-l="업무">입사 서류 점검<small>인사</small></td><td data-l="연결">메일, 문서 보관함</td><td data-l="승인"><span class="stepdots"><i></i><i></i></span>없음</td><td data-l="하는 일">제출 서류의 누락과 서명 여부를 확인해 신규 입사자에게 안내합니다</td></tr>
+          <tr data-d="구매"><td data-l="업무">견적 비교표 작성<small>구매</small></td><td data-l="연결">메일, 스프레드시트</td><td data-l="승인"><span class="stepdots"><i class="f"></i><i></i></span>담당자 확인</td><td data-l="하는 일">공급사 견적 회신을 한 표로 모으고 조건 차이를 표시합니다</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="rules" id="rules">
+  <div class="wrap">
+    <div>
+      <h2>쓰기 작업 앞에는 항상 승인 단계가 있습니다</h2>
+      <p class="lead">읽기만 하는 도구는 승인 없이 돌아갑니다. 시스템에 값을 쓰거나 밖으로 보내는 도구는 규칙에 따라 담당자의 승인을 거쳐야 실행됩니다.</p>
+    </div>
+    <ol class="rl">
+      <li><span class="n">1</span><b>도구마다 읽기 또는 쓰기 권한을 지정합니다</b><p>에이전트는 연결된 계정이 가진 권한 안에서만 동작하고, 쓰기 도구는 워크플로에서 승인 노드 뒤에만 놓을 수 있습니다.</p></li>
+      <li><span class="n">2</span><b>승인이 필요한 조건을 직접 정합니다</b><p>금액 기준, 거래처, 요청 시간대로 조건을 걸 수 있습니다. 기준 미만이면 승인 노드를 건너뛰고 로그에 건너뛴 이유가 남습니다.</p></li>
+      <li><span class="n">3</span><b>승인 요청은 쓰던 메신저와 메일로 갑니다</b><p>승인자는 별도 화면에 들어가지 않고 요청 카드에서 승인이나 반려를 누릅니다. 응답 기한이 지나면 대리 승인자에게 넘어갑니다.</p></li>
+      <li><span class="n">4</span><b>반려하면 그 자리에서 멈춥니다</b><p>반려된 실행은 이후 노드를 실행하지 않고, 반려 사유와 함께 요청자에게 돌아갑니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="audit" id="audit">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>누가 무엇을 승인했는지 한 줄씩 남습니다</h2>
+      </div>
+      <p>에이전트의 모든 쓰기 작업은 대상, 승인자, 결과와 함께 기록됩니다. 위 편집기에서 실행한 기록도 이 표 맨 위에 쌓입니다.</p>
+    </div>
+    <div class="tools">
+      <div class="chips" role="group" aria-label="결과 필터">
+        <button class="chip" type="button" data-r="all" aria-pressed="true">전체</button>
+        <button class="chip" type="button" data-r="성공" aria-pressed="false">성공</button>
+        <button class="chip" type="button" data-r="승인 대기" aria-pressed="false">승인 대기</button>
+        <button class="chip" type="button" data-r="반려" aria-pressed="false">반려</button>
+        <button class="chip" type="button" data-r="차단" aria-pressed="false">차단</button>
+      </div>
+      <span class="grow"></span>
+      <label><span style="position:absolute;left:-9999px">에이전트 선택</span><select id="agSel"><option value="all">모든 에이전트</option></select></label>
+      <label><span style="position:absolute;left:-9999px">로그 검색</span><input type="search" id="q" placeholder="대상이나 승인자 검색"></label>
+      <button class="btn btn-line btn-sm" id="btnCsv" type="button">CSV 저장</button>
+    </div>
+    <div class="tbl-wrap" tabindex="0" aria-label="감사 로그 표">
+      <table id="auditTbl">
+        <thead><tr><th>시각</th><th>에이전트</th><th>동작</th><th>대상</th><th>승인자</th><th>결과</th></tr></thead>
+        <tbody id="auditBody"></tbody>
+      </table>
+      <div class="nomatch" id="noMatch" hidden>조건에 맞는 기록이 없습니다</div>
+    </div>
+    <p class="cnt" style="margin-top:10px" id="auditCnt"></p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>업무 한 건으로 시작합니다</h2>
+      <ol class="steps">
+        <li><div><b>사전 상담</b><span>자동화하려는 업무와 쓰는 시스템을 듣고, 연결이 가능한지 먼저 확인합니다.</span></div></li>
+        <li><div><b>업무 한 건 선정</b><span>발주 확인처럼 규칙이 분명한 업무 하나를 골라 워크플로로 옮깁니다.</span></div></li>
+        <li><div><b>승인선 설계</b><span>어느 단계에 누가 승인하는지, 기준 금액은 얼마인지 함께 정합니다.</span></div></li>
+        <li><div><b>시험 운영 후 확대</b><span>승인 로그를 확인하면서 한 업무씩 늘려 갑니다.</span></div></li>
+      </ol>
+    </div>
+    <form id="cf" novalidate>
+      <label class="fld"><span>회사명</span><input type="text" name="co" autocomplete="organization" required></label>
+      <label class="fld"><span>담당자 이름과 연락처</span><input type="text" name="ct" autocomplete="off" required></label>
+      <label class="fld"><span>자동화하려는 업무</span><textarea name="job" rows="4" placeholder="예: 매일 오전 메일로 들어오는 발주서를 ERP에 입력합니다"></textarea></label>
+      <button class="btn btn-ink" type="submit">상담 신청</button>
+      <p class="sent" id="sent" role="status">문의가 접수되었습니다. 확인 후 연락드리겠습니다.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><circle cx="6" cy="7" r="3.2" fill="#fff"/><circle cx="20" cy="19" r="3.2" fill="#6f8dff"/><path d="M6 10.2v4.3c0 2 1.2 3 3 3H16.8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg><b style="color:#fff">AgentOps</b></a>
+      에이전트옵스 주식회사<br>대표 한도윤<br>사업자등록번호 318-81-02746
+    </div>
+    <div>
+      서울 성동구 아차산로 17길 48 3층<br>
+      전화 02-555-0173 · 평일 09:30~18:00<br>
+      문의 hello@agentops.example
+    </div>
+    <div>
+      <a href="#">이용약관</a><br><a href="#"><b>개인정보 처리방침</b></a><br><a href="#">보안 백서 받기</a>
+    </div>
+  </div>
+  <div class="wrap"><small>최근 업데이트 2026.12.04 · 2026 AgentOps Inc.</small></div>
+</footer>
+
+<div class="quick"><a href="#contact">문의</a><a href="#top">위로</a></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+/* nav */
+var burger=$('#burger'),nav=$('#nav');
+burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('a',nav).forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)})});
+
+/* ---------- editor ---------- */
+var PO={no:'PO-2412-0087',vendor:'한결금속',total:3720000};
+var cfg={box:'발주접수',cond:'첨부가 PDF·엑셀인 메일',model:'문서 전용',instr:'수량이나 단가가 비어 있으면 추정하지 않고 담당자에게 확인을 요청한다',weak:true,tol:'3%',who:'구매팀장',min:'300만 원',due:'4시간',via:'메신저',dup:true,tpl:'접수 확인',cc:true};
+var MIN={'300만 원':3000000,'500만 원':5000000,'1,000만 원':10000000};
+var NODES=[
+ {id:'n1',kind:'트리거',title:'메일 수신',sub:function(){return cfg.box+' 편지함'},
+  f:[{k:'box',l:'편지함',t:'sel',o:['발주접수','견적요청']},{k:'cond',l:'수신 조건',t:'sel',o:['첨부가 PDF·엑셀인 메일','제목에 "발주"가 들어간 메일']}],
+  note:'새 메일이 오면 이 워크플로가 시작됩니다.'},
+ {id:'n2',kind:'에이전트',title:'발주서 읽기',sub:function(){return '거래처, 품목, 수량, 단가 추출'},
+  f:[{k:'model',l:'모델',t:'sel',o:['문서 전용','범용']},{k:'instr',l:'지침',t:'area'},{k:'weak',l:'근거가 약한 항목에 표시',t:'tog'}],
+  note:'읽은 값은 다음 노드로 넘어가기 전에 원문 위치와 함께 저장됩니다.'},
+ {id:'n3',kind:'도구 · 읽기',title:'단가 대조',sub:function(){return '허용 오차 '+cfg.tol},
+  f:[{k:'_src',l:'연결',t:'fix',v:'ERP 품목 마스터 (읽기 전용)'},{k:'tol',l:'허용 오차',t:'sel',o:['0%','3%','5%']}],
+  note:'읽기 도구라 승인 없이 실행됩니다. 이번 발주서에서 브래킷 단가가 마스터보다 2.4% 높습니다.'},
+ {id:'n4',kind:'승인',title:'구매팀장 승인',sub:function(){return cfg.min+' 이상 · '+cfg.who},
+  f:[{k:'who',l:'승인자',t:'sel',o:['구매팀장','재무팀장']},{k:'min',l:'승인이 필요한 금액',t:'sel',o:['300만 원','500만 원','1,000만 원']},{k:'due',l:'응답 기한',t:'sel',o:['4시간','당일 18시','24시간']},{k:'via',l:'요청 채널',t:'sel',o:['메신저','메일']}],
+  note:'이번 발주 합계는 3,720,000원입니다. 기준을 500만 원으로 올리면 이 단계는 건너뜁니다.'},
+ {id:'n5',kind:'도구 · 쓰기',title:'ERP 발주 등록',sub:function(){return '구매 모듈에 발주서 생성'},
+  f:[{k:'_perm',l:'권한',t:'fix',v:'쓰기 (승인 노드 뒤에서만)'},{k:'dup',l:'같은 발주번호 중복 확인',t:'tog'}],
+  note:'쓰기 도구입니다. 승인 노드 앞으로 옮길 수 없습니다.'},
+ {id:'n6',kind:'도구 · 쓰기',title:'공급사 회신',sub:function(){return cfg.tpl+' 메일 발송'},
+  f:[{k:'tpl',l:'메일 양식',t:'sel',o:['접수 확인','납기 문의']},{k:'cc',l:'구매팀 참조',t:'tog'}],
+  note:'외부로 나가는 메일이라 등록이 끝난 뒤에만 보냅니다.'}
+];
+var CONN=[['n1','n2'],['n2','n3'],['n3','n4'],['n4','n5'],['n5','n6']];
+var sel='n4',runId=0,running=false,approveResolve=null;
+var canvas=$('#canvas'),svg=$('#wires'),panel=$('#panel');
+var nodeEl={};
+NODES.forEach(function(n){
+  var b=document.createElement('button');b.type='button';b.className='node';b.id=n.id;b.setAttribute('aria-pressed',n.id===sel);
+  b.innerHTML='<span class="k"></span><span class="t"></span><span class="s"></span><span class="st"></span>';
+  canvas.insertBefore(b,$('#ask'));nodeEl[n.id]=b;
+  b.addEventListener('click',function(){select(n.id)});
+});
+function refreshNodes(){NODES.forEach(function(n){var e=nodeEl[n.id];$('.k',e).textContent=n.kind;$('.t',e).textContent=n.title;$('.s',e).textContent=n.sub()})}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function select(id){
+  sel=id;NODES.forEach(function(n){nodeEl[n.id].setAttribute('aria-pressed',n.id===id)});
+  var n=NODES.filter(function(x){return x.id===id})[0],h='<div class="kk">'+esc(n.kind)+'</div><h3>'+esc(n.title)+'</h3>';
+  n.f.forEach(function(f){
+    var id2='f_'+f.k;
+    if(f.t==='sel'){h+='<label class="fld"><span>'+f.l+'</span><select data-k="'+f.k+'">'+f.o.map(function(o){return '<option'+(o===cfg[f.k]?' selected':'')+'>'+esc(o)+'</option>'}).join('')+'</select></label>'}
+    else if(f.t==='area'){h+='<label class="fld"><span>'+f.l+'</span><textarea data-k="'+f.k+'" rows="4">'+esc(cfg[f.k])+'</textarea></label>'}
+    else if(f.t==='tog'){h+='<label class="tog"><input type="checkbox" data-k="'+f.k+'"'+(cfg[f.k]?' checked':'')+'><i></i>'+f.l+'</label>'}
+    else{h+='<div class="fld"><span>'+f.l+'</span><div class="fix">'+esc(f.v)+'</div></div>'}
+  });
+  h+='<p class="note">'+esc(n.note)+'</p>';
+  panel.innerHTML=h;
+  $$('[data-k]',panel).forEach(function(el){
+    var ev=el.type==='checkbox'?'change':(el.tagName==='SELECT'?'change':'input');
+    el.addEventListener(ev,function(){cfg[el.dataset.k]=el.type==='checkbox'?el.checked:el.value;refreshNodes();draw()});
+  });
+}
+refreshNodes();select(sel);
+
+/* wires */
+function rel(el){var c=canvas.getBoundingClientRect(),r=el.getBoundingClientRect();return{l:r.left-c.left,r:r.right-c.left,t:r.top-c.top,b:r.bottom-c.top,cx:(r.left+r.right)/2-c.left,cy:(r.top+r.bottom)/2-c.top}}
+function draw(){
+  var cr=canvas.getBoundingClientRect();svg.setAttribute('viewBox','0 0 '+cr.width+' '+cr.height);
+  var h='';
+  CONN.forEach(function(c,i){
+    var a=rel(nodeEl[c[0]]),b=rel(nodeEl[c[1]]),d;
+    if(b.l>a.r-2&&Math.abs(b.cy-a.cy)<40){var m=(b.l-a.r)/2;d='M'+a.r+' '+a.cy+' C'+(a.r+m)+' '+a.cy+' '+(b.l-m)+' '+b.cy+' '+b.l+' '+b.cy}
+    else if(Math.abs(b.cx-a.cx)<6){d='M'+a.cx+' '+a.b+' V'+b.t}
+    else{var my=(a.b+b.t)/2,rr=14,s=b.cx<a.cx?-1:1;d='M'+a.cx+' '+a.b+' V'+(my-rr)+' Q'+a.cx+' '+my+' '+(a.cx+s*rr)+' '+my+' H'+(b.cx-s*rr)+' Q'+b.cx+' '+my+' '+b.cx+' '+(my+rr)+' V'+b.t}
+    h+='<path id="w'+i+'" d="'+d+'" class="'+(svg.dataset['on'+i]?'on':'')+'"/>';
+  });
+  svg.innerHTML=h;
+}
+window.addEventListener('resize',draw);
+if(window.ResizeObserver)new ResizeObserver(draw).observe(canvas);
+draw();
+
+/* run */
+var logList=$('#logList'),logCnt=$('#logCnt'),runTag=$('#runTag'),btnRun=$('#btnRun'),ask=$('#ask');
+var lines=0;
+function pad(n){return n<10?'0'+n:''+n}
+function now(){var d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
+function log(who,msg,cls){
+  if(!lines)logList.innerHTML='';
+  var li=document.createElement('li');li.className=cls||'';li.innerHTML='<time>'+now()+'</time><i>'+who+'</i><span>'+esc(msg)+'</span>';
+  logList.appendChild(li);logList.scrollTop=logList.scrollHeight;lines++;logCnt.textContent=lines+'줄';
+}
+function setSt(id,cls,label){var e=nodeEl[id];e.classList.remove('run','wait','done','skip','stop');if(cls)e.classList.add(cls);$('.st',e).textContent=label||''}
+function wire(i,on){svg.dataset['on'+i]=on?'1':'';var p=$('#w'+i);if(p)p.setAttribute('class',on?'on':'')}
+function clearRun(){
+  runId++;running=false;approveResolve=null;ask.hidden=true;
+  NODES.forEach(function(n){setSt(n.id,'','')});CONN.forEach(function(c,i){wire(i,false)});
+  lines=0;logCnt.textContent='0줄';logList.innerHTML='<li class="empty"><span class="empty">실행을 누르면 단계별 기록이 여기에 쌓입니다</span></li>';
+  runTag.textContent='대기';btnRun.disabled=false;btnRun.textContent='실행';
+}
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function won(n){return n.toLocaleString('ko-KR')+'원'}
+async function run(){
+  if(running)return;clearRun();var my=++runId;running=true;btnRun.disabled=true;btnRun.textContent='실행 중';runTag.textContent='실행 중';
+  var alive=function(){return my===runId};
+  var audit=[];
+  async function step(i,fn){
+    var n=NODES[i];setSt(n.id,'run','실행 중');if(i>0)wire(i-1,true);
+    await sleep(750);if(!alive())return false;
+    var r=await fn(n);if(!alive())return false;
+    if(r==='stop')return false;
+    if(r!=='skip')setSt(n.id,'done','완료');
+    return true;
+  }
+  if(!await step(0,function(){log('n1','메일 수신: "[발주] 12월 3주차 부자재", 첨부 1건 ('+PO.no+'.pdf)');}))return;
+  if(!await step(1,function(){log('n2','발주서 읽기: 거래처 '+PO.vendor+', 품목 3건, 합계 '+won(PO.total));if(cfg.weak)log('n2','브래킷 단가 항목에 근거 약함 표시','warn');}))return;
+  if(!await step(2,function(){log('n3','단가 대조: 허용 오차 '+cfg.tol+', 브래킷 +2.4%');if(cfg.tol==='0%')log('n3','허용 범위 초과, 승인 요청에 함께 표시','warn');else log('n3','허용 범위 이내')}))return;
+  var needs=PO.total>=MIN[cfg.min];
+  if(!await step(3,async function(n){
+    if(!needs){log('n4','승인 생략: 합계 '+won(PO.total)+'이 기준 '+cfg.min+' 미만');setSt(n.id,'skip','건너뜀');audit.push(['승인 생략','-','성공']);return 'skip'}
+    log('n4','승인 요청 전송: '+cfg.who+', '+cfg.via+', 응답 기한 '+cfg.due);
+    setSt(n.id,'wait','승인 대기');
+    $('#askP').textContent=PO.vendor+' 발주 '+PO.no+', 합계 '+won(PO.total)+'(3개 품목). '+cfg.who+'의 '+cfg.via+'로 도착한 요청입니다.';
+    ask.hidden=false;runTag.textContent='승인 대기';draw();
+    $('#btnOk').focus({preventScroll:true});
+    var ok=await new Promise(function(res){approveResolve=res});
+    ask.hidden=true;if(!alive())return 'stop';
+    runTag.textContent='실행 중';
+    if(!ok){log('n4','반려: '+cfg.who+'. 이후 노드를 실행하지 않음','warn');setSt(n.id,'stop','반려');runTag.textContent='반려로 종료';running=false;btnRun.disabled=false;btnRun.textContent='다시 실행';audit.push(['승인 요청',cfg.who,'반려']);flush(audit);return 'stop'}
+    log('n4','승인: '+cfg.who,'ok');audit.push(['승인 요청',cfg.who,'성공']);
+  }))return;
+  if(!await step(4,function(){if(cfg.dup)log('n5','중복 확인: 같은 발주번호 없음');log('n5','ERP 발주 등록: '+PO.no+' 생성','ok');audit.push(['ERP 발주 등록',cfg.who,'성공']);}))return;
+  if(!await step(5,function(){log('n6','공급사 회신 발송: '+cfg.tpl+' 양식'+(cfg.cc?', 구매팀 참조':''),'ok');audit.push(['공급사 회신','-','성공']);}))return;
+  log('end','실행 완료. 감사 로그에 '+audit.length+'건 기록','ok');
+  runTag.textContent='완료';running=false;btnRun.disabled=false;btnRun.textContent='다시 실행';flush(audit);
+}
+function flush(a){a.slice().reverse().forEach(function(x){addAudit({t:'방금',a:'발주 확인',act:x[0],tg:PO.no+' ('+PO.vendor+')',ap:x[1],r:x[2],fresh:true})});applyAudit()}
+btnRun.addEventListener('click',run);
+$('#btnReset').addEventListener('click',clearRun);
+$('#btnOk').addEventListener('click',function(){if(approveResolve){var f=approveResolve;approveResolve=null;f(true)}});
+$('#btnNo').addEventListener('click',function(){if(approveResolve){var f=approveResolve;approveResolve=null;f(false)}});
+
+/* ---------- cases filter ---------- */
+$$('.chips[aria-label="부서 필터"] .chip').forEach(function(c){
+  c.addEventListener('click',function(){
+    $$('.chips[aria-label="부서 필터"] .chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)});
+    var f=c.dataset.f;$$('#caseTbl tbody tr').forEach(function(tr){tr.hidden=!(f==='all'||tr.dataset.d===f)});
+  });
+});
+
+/* ---------- audit ---------- */
+var ROWS=[
+ ['12-08 10:41','세금계산서 대조','매입 전표 생성','한빛물류 11월분','이○○ 재무팀장','성공'],
+ ['12-08 10:12','발주 확인','ERP 발주 등록','PO-2412-0079 (대성부품)','박○○ 구매팀장','성공'],
+ ['12-08 09:57','문의 분류','담당 팀 배정','문의 #8842','-','성공'],
+ ['12-08 09:30','휴가 신청 확인','근태 기록 수정','김○○ 연차 2일','최○○ 팀장','승인 대기'],
+ ['12-07 17:48','발주 확인','공급사 회신','PO-2412-0071 (우진산업)','-','성공'],
+ ['12-07 16:20','계약서 사전 분류','외부 공유 링크 생성','납품계약 초안','법무팀','차단'],
+ ['12-07 15:03','발주 확인','ERP 발주 등록','PO-2412-0068 (세광테크)','박○○ 구매팀장','반려'],
+ ['12-07 11:26','세금계산서 대조','불일치 알림','3건','-','성공'],
+ ['12-06 14:15','입사 서류 점검','누락 안내 메일','신규 입사자 2명','-','성공'],
+ ['12-06 09:09','문의 분류','환불 요청 전달','문의 #8790','정○○ 팀장','승인 대기'],
+ ['12-05 18:02','발주 확인','ERP 발주 등록','PO-2412-0060 (대성부품)','박○○ 구매팀장','성공'],
+ ['12-05 13:40','휴가 신청 확인','근태 기록 수정','이○○ 반차','최○○ 팀장','성공']
+].map(function(r){return{t:r[0],a:r[1],act:r[2],tg:r[3],ap:r[4],r:r[5]}});
+var rf='all',af='all',qs='';
+function addAudit(o){ROWS.unshift(o)}
+var agents=[];ROWS.forEach(function(r){if(agents.indexOf(r.a)<0)agents.push(r.a)});
+var agSel=$('#agSel');agents.forEach(function(a){var o=document.createElement('option');o.value=a;o.textContent=a;agSel.appendChild(o)});
+function resCls(r){return r==='승인 대기'?'w':(r==='반려'||r==='차단'?'x':'')}
+function applyAudit(){
+  var body=$('#auditBody'),h='',n=0;
+  ROWS.forEach(function(r){
+    if(rf!=='all'&&r.r!==rf)return;if(af!=='all'&&r.a!==af)return;
+    if(qs&&(r.tg+' '+r.ap+' '+r.act).toLowerCase().indexOf(qs)<0)return;
+    n++;h+='<tr'+(r.fresh?' class="new"':'')+'><td>'+esc(r.t)+'</td><td>'+esc(r.a)+'</td><td>'+esc(r.act)+'</td><td>'+esc(r.tg)+'</td><td>'+esc(r.ap)+'</td><td><span class="res '+resCls(r.r)+'">'+esc(r.r)+'</span></td></tr>';
+  });
+  body.innerHTML=h;$('#noMatch').hidden=n>0;
+  $('#auditCnt').textContent='전체 '+ROWS.length+'건 중 '+n+'건 표시';
+}
+$$('.chips[aria-label="결과 필터"] .chip').forEach(function(c){c.addEventListener('click',function(){
+  $$('.chips[aria-label="결과 필터"] .chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)});rf=c.dataset.r;applyAudit()})});
+agSel.addEventListener('change',function(){af=agSel.value;applyAudit()});
+$('#q').addEventListener('input',function(e){qs=e.target.value.trim().toLowerCase();applyAudit()});
+$('#btnCsv').addEventListener('click',function(){
+  var csv='﻿시각,에이전트,동작,대상,승인자,결과\n'+ROWS.map(function(r){return [r.t,r.a,r.act,r.tg,r.ap,r.r].map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')}).join('\n');
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='audit-log.csv';document.body.appendChild(a);a.click();a.remove();
+});
+applyAudit();
+
+/* form */
+$('#cf').addEventListener('submit',function(e){e.preventDefault();$('#sent').classList.add('on')});
+})();
+</script>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#1f4fff"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

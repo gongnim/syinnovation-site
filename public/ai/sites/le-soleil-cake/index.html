@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>르 소레 | 주문 제작 케이크, 마포 동교동 케이크 공방</title>
+<meta name="description" content="르 소레는 주문받은 케이크만 만드는 마포 동교동 케이크 공방입니다. 맛 다섯 가지, 사이즈별 가격, 제작 순서, 주문서, 픽업 안내를 확인하세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap">
+<style>
+:root{--bg:#fde8ef;--bg2:#fff5f8;--bg3:#f9d3e0;--ink:#4a2b35;--mut:#785560;--pink:#e86a92;--pinkd:#b02e5c;--line:rgba(74,43,53,.22);--head:'Jua','Gowun Dodum','Malgun Gothic',sans-serif;--sans:'Gowun Dodum','Noto Sans KR','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;padding-top:68px}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--pinkd);outline-offset:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.3}
+h2{font-size:clamp(28px,3.2vw,38px)}
+h3{font-size:22px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:100}
+.skip:focus{left:8px}
+
+header.top{position:fixed;inset:0 0 auto 0;height:68px;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font:400 26px/1 var(--head);color:var(--ink)}
+.logo small{font-size:12px;color:var(--mut);margin-left:2px}
+nav.main{display:flex;align-items:center;gap:2px}
+nav.main a{padding:8px 14px;text-decoration:none;font-size:16px;border-radius:999px;transition:background .2s}
+nav.main a:hover{background:var(--bg3)}
+nav.main a.btn{margin-left:8px;background:var(--ink);color:var(--bg);padding:9px 20px}
+nav.main a.btn:hover{background:var(--pinkd)}
+.burger{display:none;width:44px;height:44px}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:var(--ink);margin:auto;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+@media(max-width:900px){
+  .burger{display:block}
+  nav.main{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:8px 24px 20px;border-bottom:1px solid var(--line)}
+  nav.main.open{display:flex}
+  nav.main a{padding:13px 8px;min-height:44px;border-radius:8px}
+  nav.main a.btn{margin:10px 0 0;text-align:center}
+}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--bg);transition:background .2s,color .2s,border-color .2s,transform .15s}
+.btn:hover{background:var(--pinkd);border-color:var(--pinkd)}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* hero */
+.hero{padding:44px 0 56px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(32px,3.6vw,46px);line-height:1.25}
+.hero h1 em{font-style:normal;color:var(--pinkd)}
+.lead{margin-top:16px;color:var(--mut);max-width:470px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(3,170px);gap:10px;perspective:1200px}
+.mosaic figure{overflow:hidden;border-radius:16px;background:var(--bg3);transform-style:preserve-3d;transition:transform .25s ease-out}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.m1{grid-column:1/3;grid-row:1/4}
+.m2{grid-column:3/5;grid-row:1/3}
+.m3{grid-column:5/7;grid-row:1/2}
+.m4{grid-column:5/7;grid-row:2/4}
+.m5{grid-column:3/5;grid-row:3/4}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.mosaic{grid-template-rows:repeat(3,110px)}}
+
+.facts{background:var(--ink);color:var(--bg)}
+.facts ul{display:flex;flex-wrap:wrap;gap:8px 56px;padding:18px 0}
+.facts li{font-size:14px;color:#f3cfdb}
+.facts b{display:block;font-size:16px;color:var(--bg)}
+@media(max-width:760px){.facts ul{flex-direction:column;gap:12px}}
+
+section.s{padding:76px 0}
+.alt{background:var(--bg2)}
+.sec-head{margin-bottom:30px;max-width:640px}
+.sec-head p{margin-top:10px;color:var(--mut)}
+
+/* flavors */
+.flav{display:grid;grid-template-columns:48px minmax(0,1fr) 150px auto;gap:14px 24px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line)}
+.flavs{border-top:2px solid var(--ink)}
+.flav .no{font:400 26px var(--head);color:var(--pinkd)}
+.flav h3{margin-bottom:2px}
+.flav p{color:var(--mut);font-size:15px;max-width:640px}
+.flav .meta{text-align:right}
+.flav .from{display:block;font-size:13px;color:var(--mut)}
+.flav strong{font:400 24px var(--head)}
+@media(max-width:860px){.flav{grid-template-columns:36px 1fr;}.flav .meta{grid-column:2;text-align:left}.flav .pick{grid-column:2;justify-self:start}}
+
+/* price */
+.tbl-wrap{overflow-x:auto;background:#fff;border-radius:16px;border:1px solid var(--line)}
+table.pt{width:100%;border-collapse:collapse;min-width:620px}
+table.pt th,table.pt td{padding:14px 16px;text-align:center;border-bottom:1px solid var(--line)}
+table.pt thead th{background:var(--bg3);font-weight:700;line-height:1.35}
+table.pt thead th small{display:block;font-weight:400;font-size:12.5px;color:var(--mut)}
+table.pt tbody th{text-align:left;font:400 18px var(--head)}
+table.pt tr:last-child th,table.pt tr:last-child td{border-bottom:0}
+table.pt td button{padding:6px 14px;border-radius:999px;font-variant-numeric:tabular-nums;border:1.5px solid transparent;transition:background .2s,border-color .2s}
+table.pt td button:hover{background:var(--pink);color:#2e1620;border-color:var(--pink)}
+.notes{display:block;margin-top:26px;border-bottom:1px solid var(--line)}
+.notes li{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;font-size:15px;color:var(--mut);padding:14px 0;border-top:1px solid var(--line)}
+.notes b{display:block;color:var(--ink);font-size:16px}
+@media(max-width:760px){.notes li{grid-template-columns:1fr;gap:2px}}
+
+/* flow */
+.flow{background:var(--ink);color:var(--bg)}
+.flow .sec-head p{color:#f3cfdb}
+.flow-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:start}
+.steps{display:block;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:8px;border-top:2px solid var(--pink);padding:18px 0 22px}
+.steps li::before{content:counter(s);grid-row:1/3;font:400 34px/1.1 var(--head);color:var(--pink)}
+.steps p{margin-top:6px;color:#f3cfdb;font-size:15px}
+.rules{display:grid;grid-template-columns:1fr;gap:36px;padding-left:40px;border-left:1px solid rgba(253,232,239,.3)}
+.rules dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin-top:10px;font-size:15px}
+.rules dt{font-weight:700}
+.rules dd{color:#f3cfdb}
+.rules ul{margin-top:10px;font-size:15px;color:#f3cfdb}
+.rules li{padding:4px 0 4px 16px;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:6px;border-radius:50%;background:var(--pink)}
+@media(max-width:860px){.flow-grid{grid-template-columns:1fr;gap:40px}.rules{padding-left:0;border-left:0;border-top:1px solid rgba(253,232,239,.3);padding-top:32px}}
+
+/* order */
+.order-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:44px;align-items:start}
+fieldset{border:0;margin-bottom:28px}
+legend{font:400 22px var(--head);margin-bottom:10px;padding:0}
+legend span{font:400 13px var(--sans);color:var(--mut);margin-left:10px}
+.opts{display:grid;gap:10px}
+.opts.c2{grid-template-columns:1fr 1fr}.opts.c3{grid-template-columns:repeat(3,1fr)}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0}
+.opt label{display:block;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:#fff;cursor:pointer;line-height:1.4;transition:border-color .2s,background .2s}
+.opt label small{display:block;font-size:13px;color:var(--mut)}
+.opt label:hover{border-color:var(--pink)}
+.opt input:checked+label{border-color:var(--ink);background:var(--bg3)}
+.opt input:focus-visible+label{outline:3px solid var(--pinkd);outline-offset:2px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
+.field input,.field select{width:100%;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:16px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--ink)}
+.field input:disabled{background:#f5dde5;opacity:.7}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hint{font-size:14px;color:var(--mut);margin-top:8px;min-height:1.3em}
+.hint.err{color:var(--pinkd);font-weight:700}
+.receipt{background:#fff;border-radius:16px;border:1px solid var(--line);overflow:hidden;align-self:start}
+.receipt .ph{height:140px}
+.receipt .ph img{width:100%;height:100%;object-fit:cover}
+.receipt .in{padding:24px}
+.receipt h3{margin-bottom:8px}
+#lines li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+#lines li b{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lt{margin:16px 0 4px;min-height:64px;display:grid;place-items:center;border-radius:12px;background:var(--bg2);border:1px dashed var(--line);padding:8px;text-align:center}
+.lt span{font:400 18px var(--head);padding:6px 16px;border-radius:8px}
+.lt .plate{background:var(--ink);color:var(--bg);transform:rotate(-2deg)}
+.lt .pen{color:var(--ink)}
+.lt small{font-size:13px;color:var(--mut)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 4px}
+.sum b{font:400 28px var(--head)}
+.when{font-size:14px;color:var(--mut);margin-bottom:14px}
+.receipt .btn{width:100%}
+.order-msg{margin-top:10px;font-size:14px;font-weight:700;color:var(--pinkd);min-height:1.4em}
+@media(max-width:900px){.order-grid{grid-template-columns:1fr}.opts.c3{grid-template-columns:1fr}}
+@media(max-width:520px){.opts.c2,.row2{grid-template-columns:1fr}}
+
+/* pickup */
+.pick-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:44px;align-items:start}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.map svg{display:block;width:100%;height:auto}
+.info h3{margin:0 0 8px}
+.info h3:not(:first-child){margin-top:26px}
+.info table{width:100%;border-collapse:collapse;font-size:15px}
+.info th,.info td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);font-weight:400;vertical-align:top}
+.info th{width:76px;font-weight:700}
+.info td.off{color:var(--mut)}
+.info ul li{padding:5px 0;font-size:15px}
+
+footer{background:var(--ink);color:#f3cfdb;padding:44px 0 90px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}
+footer .n{display:block;font:400 22px var(--head);color:var(--bg);margin-bottom:6px}
+.legal{margin-top:24px;padding-top:16px;border-top:1px solid rgba(253,232,239,.25);display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+.legal a{color:var(--bg)}
+@media(max-width:700px){footer .cols{grid-template-columns:1fr}.pick-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.pick-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:16px;overflow:hidden;background:#4a2b35;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:#fde8ef;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(253,232,239,.25)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">본문으로 건너뛰기</a>
+<header class="top">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="르 소레 처음으로"><b>르 소레</b><small>Le Soleil · 주문 제작 케이크</small></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+    <nav class="main" id="nav" aria-label="주 메뉴">
+      <a href="#cakes">케이크</a>
+      <a href="#price">가격표</a>
+      <a href="#flow">제작 순서</a>
+      <a href="#pickup">픽업 안내</a>
+      <a href="#order" class="btn">주문서 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>픽업하는 날 아침에<br><em>크림을 올립니다</em></h1>
+      <p class="lead">르 소레는 주문받은 케이크만 만듭니다. 시트는 전날 굽고, 생크림 샌딩과 레터링은 픽업 당일 오전에 끝냅니다. 사이즈와 맛, 문구를 주문서에 적어 주세요. 미니 10cm부터 3호 21cm까지 만듭니다.</p>
+      <div class="cta">
+        <a class="btn" href="#order">주문서 쓰기</a>
+        <a class="btn line" href="#price">사이즈별 가격 보기</a>
+      </div>
+    </div>
+    <div class="mosaic" id="mosaic">
+      <figure class="m1"><img src="/ai/photos/le-soleil-cake/stand.jpg" alt="노란 풍선 사이 케이크 스탠드에 올린 알록달록한 케이크" width="1000" height="1506"></figure>
+      <figure class="m2"><img src="/ai/photos/le-soleil-cake/sparkler.jpg" alt="양손으로 든 케이크 위에서 불꽃 초가 타고 있다" width="1000" height="661"></figure>
+      <figure class="m3"><img src="/ai/photos/le-soleil-cake/candles.jpg" alt="초콜릿 케이크 위에 꽂은 글자 모양 초" width="1000" height="641"></figure>
+      <figure class="m4"><img src="/ai/photos/le-soleil-cake/choc5.jpg" alt="초콜릿 크림과 딸기, 견과류를 올린 초콜릿 케이크" width="1000" height="667" style="object-position:35% 50%"></figure>
+      <figure class="m5"><img src="/ai/photos/le-soleil-cake/friends.jpg" alt="케이크에 불꽃 초를 꽂고 웃는 사람들" width="1000" height="667"></figure>
+    </div>
+  </div>
+</div>
+<div class="facts">
+  <div class="wrap">
+    <ul>
+      <li><b>수요일부터 일요일 11:00~19:00</b>월요일, 화요일은 쉽니다</li>
+      <li><b>픽업 3일 전까지 주문</b>3호는 5일 전까지 받습니다</li>
+      <li><b>서울 마포구 동교로 38길 14</b>1층 매장에서 직접 픽업합니다</li>
+    </ul>
+  </div>
+</div>
+
+<section class="s" id="cakes">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>다섯 가지 맛, 모두 같은 틀에서 굽습니다</h2>
+      <p>시트 두 장 사이에 크림과 속재료를 한 겹 넣는 구성이 기본입니다. 맛마다 시트 반죽과 크림 배합이 따로 있고, 사이즈는 어떤 맛이든 네 가지 중에서 고릅니다.</p>
+    </div>
+    <div class="flavs">
+      <article class="flav">
+        <span class="no">01</span>
+        <div><h3>딸기 생크림</h3><p>유지방 38% 생크림에 설탕을 8%만 넣어 휘핑합니다. 시트 사이에 딸기를 반으로 잘라 한 줄 깔았습니다. 딸기 철이 끝나면 샤인머스켓이나 복숭아로 바뀌고, 주문 확인 때 어떤 과일인지 알려드립니다.</p></div>
+        <div class="meta"><span class="from">미니 기준</span><strong>22,000원</strong></div>
+        <button class="btn line pick" data-f="0" type="button">이 케이크로 주문</button>
+      </article>
+      <article class="flav">
+        <span class="no">02</span>
+        <div><h3>얼그레이 시폰</h3><p>홍차 잎을 우유에 하룻밤 우려서 반죽과 크림에 모두 넣습니다. 시폰이라 포크가 걸리지 않을 만큼 가볍고, 냉장 보관하면 이틀째까지 촉촉합니다. 위에는 오렌지 슬라이스가 올라갑니다.</p></div>
+        <div class="meta"><span class="from">미니 기준</span><strong>20,000원</strong></div>
+        <button class="btn line pick" data-f="1" type="button">이 케이크로 주문</button>
+      </article>
+      <article class="flav">
+        <span class="no">03</span>
+        <div><h3>초코 가나슈</h3><p>카카오 64% 초콜릿으로 가나슈를 만들어 시트 사이에 바르고 윗면에 흘립니다. 시트에는 커피 시럽을 먹여 단맛을 눌렀습니다. 단 케이크를 싫어하는 분들이 가장 자주 고르는 맛입니다.</p></div>
+        <div class="meta"><span class="from">미니 기준</span><strong>24,000원</strong></div>
+        <button class="btn line pick" data-f="2" type="button">이 케이크로 주문</button>
+      </article>
+      <article class="flav">
+        <span class="no">04</span>
+        <div><h3>말차 팥</h3><p>말차 시트 사이에 직접 삶은 팥앙금과 말차 크림을 넣습니다. 팥은 설탕을 줄여 삶아서 단맛이 약하고, 윗면에는 밤조림이 올라갑니다. 말차는 쓴맛이 남도록 진하게 배합했습니다.</p></div>
+        <div class="meta"><span class="from">미니 기준</span><strong>24,000원</strong></div>
+        <button class="btn line pick" data-f="3" type="button">이 케이크로 주문</button>
+      </article>
+      <article class="flav">
+        <span class="no">05</span>
+        <div><h3>레몬 요거트</h3><p>그릭 요거트 크림과 레몬 커드를 번갈아 쌓습니다. 신맛이 분명해서 크림이 느끼한 케이크를 못 드시는 분께 맞습니다. 윗면에는 레몬 껍질을 갈아 올립니다.</p></div>
+        <div class="meta"><span class="from">미니 기준</span><strong>22,000원</strong></div>
+        <button class="btn line pick" data-f="4" type="button">이 케이크로 주문</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>사이즈별 가격</h2>
+      <p>가격을 누르면 그 맛과 사이즈가 아래 주문서에 바로 들어갑니다. 레터링과 토퍼 같은 추가 항목은 주문서에서 더해집니다.</p>
+    </div>
+    <div class="tbl-wrap"><table class="pt" id="ptable"></table></div>
+    <ul class="notes">
+      <li><b>초는 5개까지 무료</b>길이 6cm 초를 기본으로 넣고, 더 필요하면 한 세트(5개)에 1,000원입니다.</li>
+      <li><b>문구는 14자까지</b>한글과 숫자는 한 글자로 셉니다. 영문 필기체와 이름 약자는 가능하고 그림은 그리지 못합니다.</li>
+      <li><b>알레르기 정보</b>모든 케이크에 계란, 우유, 밀이 들어갑니다. 말차 팥에는 대두, 초코 가나슈에는 견과류 시설을 함께 씁니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="s flow" id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>주문부터 픽업까지 세 단계</h2>
+      <p>케이크 한 판을 만드는 데 이틀이 걸립니다. 그래서 주문은 픽업 날짜에서 거꾸로 센 마감일이 있습니다.</p>
+    </div>
+    <div class="flow-grid">
+    <ol class="steps">
+      <li><h3>주문</h3><p>주문서를 보내시면 영업일 기준 하루 안에 문자로 확정 여부와 입금 계좌를 알려드립니다. 입금이 확인되면 그 날짜에 제작 자리가 잡힙니다. 하루에 만드는 케이크는 열두 판까지입니다.</p></li>
+      <li><h3>제작</h3><p>픽업 전날 시트를 굽고 식힙니다. 당일 오전 7시부터 크림을 올리고, 레터링은 마지막에 합니다. 완성되면 사진을 문자로 보내드리니 문구가 틀렸다면 그때 말씀해 주세요.</p></li>
+      <li><h3>픽업</h3><p>약속한 시간에 매장으로 오시면 박스에 담아 드립니다. 이동이 한 시간 넘게 걸리면 보냉백을 챙겨 가세요. 약속 시간에서 한 시간이 넘으면 냉장고로 옮기고 연락드립니다.</p></li>
+    </ol>
+    <div class="rules">
+      <div>
+        <h3>주문 마감일</h3>
+        <dl>
+          <dt>미니 · 1호 · 2호</dt><dd>픽업 3일 전 19시까지</dd>
+          <dt>3호</dt><dd>픽업 5일 전 19시까지</dd>
+          <dt>12월 23~25일</dt><dd>12월 15일에 마감합니다</dd>
+          <dt>당일 주문</dt><dd>받지 않습니다</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>변경과 취소</h3>
+        <ul>
+          <li>픽업 3일 전까지는 전액 환불합니다.</li>
+          <li>픽업 2일 전에는 50%를 환불합니다.</li>
+          <li>전날과 당일에는 이미 시트를 구워서 환불이 안 됩니다. 날짜 변경은 한 번 가능합니다.</li>
+          <li>문구와 사이즈 변경은 픽업 3일 전까지 문자로 받습니다.</li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="order">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>주문서</h2>
+      <p>맛, 사이즈, 문구를 고르면 오른쪽 영수증에 금액이 바로 계산됩니다.</p>
+    </div>
+    <form class="order-grid" id="orderForm" novalidate>
+      <div>
+        <fieldset>
+          <legend>맛<span>한 가지</span></legend>
+          <div class="opts c2" id="optFlavor"></div>
+        </fieldset>
+        <fieldset>
+          <legend>사이즈<span>지름과 인원은 대략입니다</span></legend>
+          <div class="opts c2" id="optSize"></div>
+        </fieldset>
+        <fieldset>
+          <legend>레터링</legend>
+          <div class="opts c3" id="optLetter">
+            <div class="opt"><input type="radio" name="letter" id="l0" value="none" checked><label for="l0">없음<small>0원</small></label></div>
+            <div class="opt"><input type="radio" name="letter" id="l1" value="pen"><label for="l1">초코펜으로 쓰기<small>+2,000원</small></label></div>
+            <div class="opt"><input type="radio" name="letter" id="l2" value="plate"><label for="l2">초콜릿 플레이트<small>+3,000원</small></label></div>
+          </div>
+          <div class="field" style="margin-top:14px">
+            <label for="txt">문구 <span id="cnt" style="margin-left:4px;font-weight:400">0/14</span></label>
+            <input id="txt" type="text" maxlength="14" placeholder="예: 서윤아 생일 축하해" disabled autocomplete="off">
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>추가<span>중복 선택 가능</span></legend>
+          <div class="opts c2">
+            <div class="opt"><input type="checkbox" name="ex" id="x0" value="1000"><label for="x0">초 한 세트 더<small>+1,000원 (5개)</small></label></div>
+            <div class="opt"><input type="checkbox" name="ex" id="x1" value="1500"><label for="x1">보냉백<small>+1,500원 (이동 1시간 이상)</small></label></div>
+            <div class="opt"><input type="checkbox" name="ex" id="x2" value="3000"><label for="x2">나무 토퍼<small>+3,000원 (문구 8자 이내)</small></label></div>
+          </div>
+        </fieldset>
+        <fieldset style="margin-bottom:0">
+          <legend>픽업 일시와 연락처</legend>
+          <div class="row2">
+            <div class="field"><label for="dt">픽업 날짜</label><input type="date" id="dt"></div>
+            <div class="field"><label for="tm">픽업 시간</label><select id="tm"></select></div>
+          </div>
+          <p class="hint" id="dtHint" aria-live="polite"></p>
+          <div class="row2" style="margin-top:12px">
+            <div class="field"><label for="nm">주문자 이름</label><input id="nm" type="text" autocomplete="name"></div>
+            <div class="field"><label for="ph">연락처</label><input id="ph" type="tel" placeholder="010-0000-0000" autocomplete="tel"></div>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="receipt" aria-label="주문 금액">
+        <div class="ph"><img src="/ai/photos/le-soleil-cake/birthday.jpg" alt="흐릿한 풍선 앞에 줄지어 선 글자 모양 초" width="1000" height="630"></div>
+        <div class="in">
+          <h3>주문 내역</h3>
+          <ul id="lines"></ul>
+          <div class="lt" id="lt" aria-live="polite"><small>레터링을 고르면 문구가 여기에 보입니다</small></div>
+          <div class="sum"><span>합계</span><b id="total">0</b></div>
+          <p class="when" id="when"></p>
+          <button class="btn" type="submit">주문서 보내기</button>
+          <p class="order-msg" id="orderMsg" role="status"></p>
+        </div>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="s alt" id="pickup">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>픽업 안내</h2>
+      <p>택배와 퀵 배송은 하지 않습니다. 케이크는 매장에서 직접 받아 가시고, 대리인이 오셔도 주문자 이름과 연락처 뒷자리만 말씀하시면 됩니다.</p>
+    </div>
+    <div class="pick-grid">
+      <div class="map">
+        <svg viewBox="0 0 600 440" role="img" aria-label="르 소레 약도. 동교 사거리에서 동교로 38길로 들어와 왼쪽 세 번째 건물 1층">
+          <rect width="600" height="440" fill="#f9dfe8"/>
+          <g fill="#f1c6d6"><rect x="20" y="20" width="200" height="130" rx="6"/><rect x="250" y="20" width="150" height="130" rx="6"/><rect x="430" y="20" width="150" height="130" rx="6"/><rect x="20" y="200" width="150" height="100" rx="6"/><rect x="200" y="200" width="120" height="100" rx="6"/><rect x="350" y="200" width="230" height="100" rx="6"/><rect x="20" y="350" width="260" height="70" rx="6"/><rect x="310" y="350" width="270" height="70" rx="6"/></g>
+          <g fill="#c9d9a4"><rect x="430" y="40" width="130" height="90" rx="6"/></g>
+          <text x="495" y="92" text-anchor="middle" font-size="15" fill="#4c5f2b" font-family="Gowun Dodum,sans-serif">동교 어린이공원</text>
+          <g fill="#fff8fa"><rect x="0" y="162" width="600" height="26"/><rect x="226" y="0" width="18" height="440"/><rect x="0" y="312" width="600" height="26"/></g>
+          <text x="60" y="180" font-size="14" fill="#6b4553" font-family="Gowun Dodum,sans-serif">동교로</text>
+          <text x="60" y="330" font-size="14" fill="#6b4553" font-family="Gowun Dodum,sans-serif">동교로 38길</text>
+          <circle cx="235" cy="175" r="22" fill="none" stroke="#6b4553" stroke-dasharray="3 4"/>
+          <text x="262" y="268" font-size="14" fill="#6b4553" font-family="Gowun Dodum,sans-serif">동교 사거리 정류장</text>
+          <path d="M235 175V325H355" fill="none" stroke="#b02e5c" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <rect x="350" y="338" width="64" height="48" rx="4" fill="#b02e5c"/>
+          <path d="M382 338v-16" stroke="#b02e5c" stroke-width="3"/>
+          <circle cx="382" cy="312" r="14" fill="#fff8fa" stroke="#b02e5c" stroke-width="3"/>
+          <circle cx="382" cy="312" r="5" fill="#b02e5c"/>
+          <text x="382" y="410" text-anchor="middle" font-size="16" font-weight="700" fill="#4a2b35" font-family="Jua,sans-serif">르 소레</text>
+          <rect x="450" y="338" width="110" height="26" rx="13" fill="#4a2b35"/>
+          <text x="505" y="356" text-anchor="middle" font-size="13" fill="#fff5f8" font-family="Gowun Dodum,sans-serif">공영주차장</text>
+          <rect x="24" y="24" width="44" height="26" rx="4" fill="#fff8fa" stroke="#4a2b35" stroke-width="1.2"/>
+          <text x="46" y="42" text-anchor="middle" font-size="13" fill="#4a2b35" font-family="Gowun Dodum,sans-serif">북</text>
+        </svg>
+      </div>
+      <div class="info">
+        <h3>영업시간</h3>
+        <table>
+          <tr><th>수~금</th><td>11:00 ~ 19:00 (픽업은 18:30까지)</td></tr>
+          <tr><th>토 · 일</th><td>11:00 ~ 18:00 (픽업은 17:30까지)</td></tr>
+          <tr><th>월 · 화</th><td class="off">정기 휴무</td></tr>
+          <tr><th>공휴일</th><td>월·화가 아니면 영업합니다. 설과 추석 당일은 쉽니다.</td></tr>
+        </table>
+        <h3>오시는 길</h3>
+        <ul>
+          <li>서울 마포구 동교로 38길 14, 1층 (동교 사거리 정류장에서 걸어서 3분)</li>
+          <li>사거리에서 동교로 38길로 들어와 왼쪽 세 번째 건물입니다. 파란 차양이 있는 약국 옆 골목입니다.</li>
+          <li>가게 앞은 주정차 단속 구간입니다. 건너편 공영주차장은 30분까지 무료이고, 케이크 수령 영수증을 보여 주시면 1시간을 더 드립니다.</li>
+          <li>전화 02-3144-0821 (영업 시간 안에만 받습니다)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b class="n">르 소레</b>
+        상호 르 소레 &nbsp;|&nbsp; 대표 한서윤<br>
+        사업자등록번호 483-17-02196 &nbsp;|&nbsp; 통신판매업 신고 제2026-서울마포-0412호<br>
+        서울 마포구 동교로 38길 14, 1층
+      </div>
+      <div>
+        전화 02-3144-0821<br>
+        영업 수~금 11:00~19:00, 토·일 11:00~18:00<br>
+        월·화 휴무
+      </div>
+    </div>
+    <div class="legal">
+      <a href="#" data-x>이용약관</a><a href="#" data-x>개인정보 처리방침</a>
+      <span>© 2026 Le Soleil. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document;
+  var FL=[
+    {n:'딸기 생크림',p:[22000,38000,48000,62000]},
+    {n:'얼그레이 시폰',p:[20000,34000,44000,56000]},
+    {n:'초코 가나슈',p:[24000,40000,52000,66000]},
+    {n:'말차 팥',p:[24000,40000,52000,66000]},
+    {n:'레몬 요거트',p:[22000,36000,46000,59000]}
+  ];
+  var SZ=[
+    {n:'미니',cm:10,pp:'1~2인',lead:3},
+    {n:'1호',cm:15,pp:'2~3인',lead:3},
+    {n:'2호',cm:18,pp:'4~5인',lead:3},
+    {n:'3호',cm:21,pp:'6~8인',lead:5}
+  ];
+  var LT={none:{n:'',p:0},pen:{n:'초코펜 레터링',p:2000},plate:{n:'초콜릿 플레이트',p:3000}};
+  var DOW=['일','월','화','수','목','금','토'];
+  var st={f:0,s:1,l:'none',txt:''};
+  function won(n){return n.toLocaleString('ko-KR')}
+  function $(i){return d.getElementById(i)}
+
+  var h='<thead><tr><th scope="col">맛</th>';
+  SZ.forEach(function(z){h+='<th scope="col">'+z.n+'<small>지름 '+z.cm+'cm · '+z.pp+'</small></th>'});
+  h+='</tr></thead><tbody>';
+  FL.forEach(function(f,i){
+    h+='<tr><th scope="row">'+f.n+'</th>';
+    f.p.forEach(function(p,j){h+='<td><button type="button" data-f="'+i+'" data-s="'+j+'" aria-label="'+f.n+' '+SZ[j].n+' '+won(p)+'원 주문서에 담기">'+won(p)+'</button></td>'});
+    h+='</tr>';
+  });
+  $('ptable').innerHTML=h+'</tbody>';
+
+  $('optFlavor').innerHTML=FL.map(function(f,i){
+    return '<div class="opt"><input type="radio" name="flavor" id="f'+i+'" value="'+i+'"'+(i===0?' checked':'')+'><label for="f'+i+'">'+f.n+'<small>미니 '+won(f.p[0])+'원부터</small></label></div>';
+  }).join('');
+  $('optSize').innerHTML=SZ.map(function(z,i){
+    return '<div class="opt"><input type="radio" name="size" id="s'+i+'" value="'+i+'"'+(i===1?' checked':'')+'><label for="s'+i+'">'+z.n+' · 지름 '+z.cm+'cm<small>'+z.pp+' · 픽업 '+z.lead+'일 전까지 주문</small></label></div>';
+  }).join('');
+  var tms='';
+  for(var m=11*60;m<=18*60+30;m+=30){var hh=Math.floor(m/60),mm=m%60;var t=('0'+hh).slice(-2)+':'+('0'+mm).slice(-2);tms+='<option value="'+t+'">'+t+'</option>'}
+  $('tm').innerHTML=tms;$('tm').value='15:00';
+
+  function iso(dt){return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2)}
+  function earliest(){
+    var dt=new Date();dt.setHours(0,0,0,0);dt.setDate(dt.getDate()+SZ[st.s].lead);
+    while(dt.getDay()===1||dt.getDay()===2)dt.setDate(dt.getDate()+1);
+    return dt;
+  }
+  function fmt(dt){return (dt.getMonth()+1)+'월 '+dt.getDate()+'일('+DOW[dt.getDay()]+')'}
+
+  function dateCheck(){
+    var v=$('dt').value,hint=$('dtHint'),e=earliest();
+    $('dt').min=iso(new Date(new Date().setDate(new Date().getDate()+SZ[st.s].lead)));
+    hint.className='hint';
+    if(!v){hint.textContent=SZ[st.s].n+'은 '+SZ[st.s].lead+'일 전까지 주문받습니다. 가장 빠른 픽업일은 '+fmt(e)+'입니다.';return null}
+    var p=v.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);
+    if(dt<e&&dt.getDay()!==1&&dt.getDay()!==2){hint.className='hint err';hint.textContent='이 날짜는 마감됐습니다. '+SZ[st.s].n+'의 가장 빠른 픽업일은 '+fmt(e)+'입니다.';return null}
+    if(dt.getDay()===1||dt.getDay()===2){hint.className='hint err';hint.textContent=DOW[dt.getDay()]+'요일은 휴무라 픽업할 수 없습니다. 수요일부터 일요일 중에 골라 주세요.';return null}
+    var wk=dt.getDay()===0||dt.getDay()===6;
+    if(wk&&$('tm').value>'17:30'){hint.className='hint err';hint.textContent='주말 픽업은 17:30까지입니다. 시간을 앞당겨 주세요.';return null}
+    hint.textContent='';return dt;
+  }
+
+  function render(){
+    var f=FL[st.f],z=SZ[st.s],base=f.p[st.s];
+    var lines=[['<span>'+f.n+' '+z.n+'<br><small style="color:var(--mut)">지름 '+z.cm+'cm</small></span>',won(base)+'원']];
+    var tot=base;
+    if(st.l!=='none'){var lp=LT[st.l].p;tot+=lp;lines.push(['<span>'+LT[st.l].n+'</span>',won(lp)+'원'])}
+    d.querySelectorAll('input[name=ex]:checked').forEach(function(c){
+      var v=+c.value;tot+=v;lines.push(['<span>'+c.nextElementSibling.childNodes[0].textContent+'</span>',won(v)+'원']);
+    });
+    $('lines').innerHTML=lines.map(function(l){return '<li>'+l[0]+'<b>'+l[1]+'</b></li>'}).join('');
+    $('total').textContent=won(tot)+'원';
+    var dt=dateCheck();
+    $('when').textContent=dt?'픽업 '+fmt(dt)+' '+$('tm').value:'픽업 날짜를 고르면 여기에 표시됩니다.';
+
+    var lt=$('lt'),t=st.txt.trim();
+    if(st.l==='none')lt.innerHTML='<small>레터링을 고르면 문구가 여기에 보입니다</small>';
+    else if(!t)lt.innerHTML='<small>문구를 적으면 여기에 보입니다</small>';
+    else{var s=d.createElement('span');s.className=st.l;s.textContent=t;lt.innerHTML='';lt.appendChild(s)}
+  }
+
+  function setLetter(v){
+    st.l=v;var on=v!=='none';$('txt').disabled=!on;
+    if(!on){$('txt').value='';st.txt='';$('cnt').textContent='0/14'}
+  }
+
+  d.addEventListener('change',function(e){
+    var t=e.target;
+    if(t.name==='flavor')st.f=+t.value;
+    else if(t.name==='size')st.s=+t.value;
+    else if(t.name==='letter')setLetter(t.value);
+    render();
+  });
+  $('txt').addEventListener('input',function(){st.txt=this.value;$('cnt').textContent=this.value.length+'/14';render()});
+  $('dt').addEventListener('input',render);$('tm').addEventListener('change',render);
+
+  function choose(f,s){
+    st.f=f;if(s!=null)st.s=s;
+    $('f'+st.f).checked=true;$('s'+st.s).checked=true;render();
+    $('order').scrollIntoView();
+  }
+  d.querySelectorAll('.pick').forEach(function(b){b.addEventListener('click',function(){choose(+b.dataset.f,0)})});
+  $('ptable').addEventListener('click',function(e){var b=e.target.closest('button[data-f]');if(b)choose(+b.dataset.f,+b.dataset.s)});
+
+  $('orderForm').addEventListener('submit',function(e){
+    e.preventDefault();var m=$('orderMsg');
+    if(!dateCheck()||!$('dt').value){m.textContent='픽업 날짜를 확인해 주세요.';$('dt').focus();return}
+    if(!$('nm').value.trim()){m.textContent='주문자 이름을 적어 주세요.';$('nm').focus();return}
+    if($('ph').value.replace(/\D/g,'').length<9){m.textContent='연락처를 숫자로 9자리 이상 적어 주세요.';$('ph').focus();return}
+    m.textContent='주문서가 접수되었습니다. 영업일 기준 하루 안에 문자로 확정 여부와 입금 계좌를 알려드립니다.';
+  });
+
+  var bg=$('burger'),nv=$('nav');
+  bg.addEventListener('click',function(){var o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  nv.addEventListener('click',function(e){if(e.target.tagName==='A'){nv.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nv.classList.contains('open')){nv.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}});
+  d.querySelectorAll('[data-x]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+
+  /* mosaic tilts slightly toward the pointer */
+  var mo=$('mosaic');
+  if(matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&innerWidth>900){
+    mo.addEventListener('pointermove',function(e){var r=mo.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;mo.style.transform='rotateY('+(x*4).toFixed(2)+'deg) rotateX('+(-y*4).toFixed(2)+'deg)'});
+    mo.addEventListener('pointerleave',function(){mo.style.transform=''});
+    mo.style.transition='transform .25s ease-out';
+  }
+
+  render();
+})();
+</script>
+<div class="qm"><a href="tel:0231440821" aria-label="전화 02-3144-0821">전화</a><a href="#order">주문</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

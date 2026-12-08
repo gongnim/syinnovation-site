@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>모던기어 | 스마트워치 비교 쇼핑몰</title>
+<meta name="description" content="스마트워치 8종을 화면, 배터리, 방수, 무게 순으로 표에서 비교하고 주문합니다. 5만원 이상 무료배송.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* shop common layout (themes set variables) */
+[hidden]{display:none!important}
+html.lock{overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+.ov{position:fixed;inset:0;background:rgba(10,12,10,.55);z-index:80}
+.ov[hidden],.panel[hidden]{display:none}
+.panel{position:fixed;z-index:90;background:var(--panel,#fff);color:var(--panel-ink,#111);overflow:auto}
+.x{background:none;color:inherit;border:1px solid var(--line-strong,var(--line));padding:6px 12px;border-radius:var(--r);font-size:13px;min-height:36px;flex:none}.x:hover{background:var(--line)}
+.cart{top:0;right:0;bottom:0;width:min(440px,100%);padding:20px 22px;display:flex;flex-direction:column;gap:14px}
+.cart-head{display:flex;justify-content:space-between;align-items:center}
+.cart-head h2,.co-top h2{font-size:20px;margin:0;font-family:var(--head)}
+.cart-free p{margin:0 0 8px;font-size:14px}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.lines{list-style:none;margin:0;padding:0;flex:1;min-height:0;overflow:auto}
+.lines li,#co-lines li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}
+.lines img,#co-lines img{width:64px;height:80px;object-fit:cover;border-radius:var(--r-s,4px);background:var(--line)}
+.li-t{display:flex;flex-direction:column;gap:3px;font-size:14px;min-width:0}.li-t b{font-weight:600}.li-t span{opacity:.75;font-size:13px}.li-t .li-n{opacity:1;color:var(--note,inherit);font-weight:600}
+.li-p{font-weight:600;font-size:14px;white-space:nowrap}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.qty button{width:36px;height:36px;background:none;border:0;font-size:16px}
+.qty button:hover{background:var(--line)}
+.qty output,.qty input{min-width:36px;text-align:center;font-weight:600;font-size:14px}
+.qty.sm{margin-top:6px;align-self:flex-start}.qty.sm button{width:32px;height:32px}
+.del{background:none;border:0;padding:4px 0;text-align:left;font-size:12px;text-decoration:underline;opacity:.7;align-self:flex-start}
+.cart-empty{text-align:center;margin:40px 0;opacity:.75}
+.cart-foot{display:flex;flex-direction:column;gap:8px}
+.sum{margin:0 0 6px;display:flex;flex-direction:column;gap:6px;font-size:14px}.sum div{display:flex;justify-content:space-between}.sum dt,.sum dd{margin:0}
+.sum .tot{font-size:17px;font-weight:700;padding-top:8px;border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:var(--r);border:1px solid var(--ink-btn,currentColor);background:transparent;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
+.btn.go{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.go:hover{filter:brightness(1.06)}.btn:active{transform:translateY(1px)}
+.btn.ghost:hover{background:var(--line)}
+.co{inset:0;padding:22px clamp(16px,4vw,56px) 40px}
+.co-top{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto 14px}
+.steps{display:flex;gap:6px;list-style:none;margin:0 auto 22px;padding:0;max-width:1080px;font-size:14px}
+.steps li{flex:1;padding:10px 0;border-bottom:3px solid var(--line);opacity:.6}
+.steps li.on{opacity:1;border-color:var(--accent);font-weight:700}.steps li.past{opacity:1}
+.co-body{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:40px;max-width:1080px;margin:0 auto;align-items:start}
+.co-body:has(.co-sum[hidden]){grid-template-columns:minmax(0,640px)}
+.stepbox{display:flex;flex-direction:column;gap:14px}
+.stepbox[hidden],.co-sum[hidden]{display:none}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.fld input,.fld select{height:44px;padding:0 12px;border:1px solid var(--line-strong,var(--line));border-radius:var(--r);background:var(--field,#fff);color:inherit;font:inherit;font-weight:400}
+.fld input:focus-visible,.fld select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.fld input[aria-invalid]{border-color:#c2331f}
+.err{font-style:normal;font-size:13px;color:var(--err,#c2331f);font-weight:500;min-height:0}
+.pay{border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:12px}.pay legend{font-weight:700;padding:0 6px}
+.pay label,.chk{display:flex;gap:10px;align-items:center;font-size:15px}
+.note{font-size:14px;opacity:.8;margin:0}
+.nav{display:flex;gap:10px;justify-content:space-between;margin-top:6px}
+.co-sum{border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}.co-sum h3{margin:0 0 4px;font-size:16px}
+#co-lines{list-style:none;margin:0;padding:0}
+.done h3{font-size:24px;margin:0;font-family:var(--head)}.done .ono{font-size:16px}.done p{margin:0;line-height:1.7}
+.qty-field{display:flex;align-items:center;gap:12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pd{position:fixed;z-index:90;inset:0;margin:auto;width:min(960px,calc(100% - 24px));height:fit-content;max-height:calc(100% - 24px);overflow:auto;background:var(--panel,#fff);color:var(--panel-ink,#111)}
+.pd[hidden]{display:none}
+@media(max-width:860px){.co-body{grid-template-columns:1fr}.co-body:has(.co-sum[hidden]){grid-template-columns:1fr}.row2{grid-template-columns:1fr}.co-sum{order:-1}}
+@media(max-width:520px){.cart{padding:16px}.lines li{grid-template-columns:56px 1fr auto}.lines img,#co-lines img{width:56px;height:70px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.qk{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:10px 18px;border-radius:var(--r);box-shadow:0 8px 22px rgba(15,23,42,.3);transition:background-color .15s}
+.qk:hover{background:var(--accent-d)}
+@media(max-width:600px){.qk{display:none}}
+
+:root{--bg:#eef2f7;--ink:#0f172a;--accent:#00b8d9;--accent-ink:#04222b;--accent-d:#00788f;--line:#d6deea;--line-strong:#b4c0d2;--panel:#fff;--panel-ink:#0f172a;--field:#fff;--r:8px;--r-s:6px;--head:'Sora','Noto Sans KR','Malgun Gothic',sans-serif;--note:#00788f;--ink-btn:#0f172a;--mut:#4b5a72;--best:#d9f4fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.7 'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;margin:0}
+:focus-visible{outline:2px solid var(--accent-d);outline-offset:2px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+.top .wrap{display:flex;align-items:center;gap:32px;height:62px}
+.logo{font-family:var(--head);font-weight:700;font-size:21px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:20px;height:20px;border-radius:6px;background:var(--ink);position:relative;display:inline-block}
+.logo i::after{content:'';position:absolute;inset:5px;border:2px solid var(--accent);border-radius:3px}
+.top nav{display:flex;gap:26px;margin-left:12px}
+.top nav a{text-decoration:none;font-weight:500;font-size:15px;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .15s}
+.top nav a:hover{border-color:var(--accent)}
+.cartbtn{margin-left:auto;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:var(--r);height:40px;padding:0 16px;font-weight:600}
+.cartbtn [data-cart-count]{background:var(--accent);color:var(--accent-ink);border-radius:20px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;padding:0 6px;font-weight:700}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line-strong);height:40px;padding:0 12px;border-radius:var(--r)}
+/* hero */
+.hero{padding:44px 0 28px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:40px;line-height:1.25;margin-bottom:14px}
+.hero p{margin:0 0 22px;max-width:460px;font-size:16px;color:var(--mut)}
+.quick{display:flex;gap:8px;flex-wrap:wrap}
+.chip{height:40px;padding:0 16px;border-radius:40px;border:1px solid var(--line-strong);background:#fff;font-weight:500;font-size:14px;transition:background .15s,border-color .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hero p.hfacts{margin:22px 0 0;font-size:13px;color:var(--mut)}
+.stage{perspective:1200px;position:relative;height:380px}
+.stage .back,.stage .front{position:absolute;border-radius:14px;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.stage img{width:100%;height:100%;object-fit:cover}
+.stage .front{left:0;top:18px;width:68%;height:340px;transform:rotateY(10deg) rotateX(2deg);box-shadow:0 30px 40px -18px rgba(15,23,42,.45);z-index:2}
+.stage .back{right:0;top:0;width:52%;height:300px;transform:rotateY(-12deg) translateZ(-60px);box-shadow:0 20px 30px -16px rgba(15,23,42,.3)}
+.stage:hover .front{transform:rotateY(2deg) rotateX(0)}.stage:hover .back{transform:rotateY(-4deg) translateZ(-30px)}
+/* list */
+section.s{padding:34px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:16px}
+.sh h2{font-size:28px}.sh p{margin:0;color:var(--mut);font-size:14px}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.th,.tr{display:grid;grid-template-columns:88px minmax(170px,1.6fr) 84px 84px 70px 70px 80px 110px 88px 92px;gap:10px;align-items:center;padding:0 20px}
+.th{height:48px;font-size:13px;color:var(--mut);background:#f7f9fc;border-bottom:1px solid var(--line);font-weight:500}
+.th button{background:none;border:0;padding:6px 0;text-align:left;font:inherit;color:inherit;display:flex;gap:4px;align-items:center}
+.th button:hover{color:var(--ink)}
+.th button[aria-sort=ascending]::after{content:'↑'}.th button[aria-sort=descending]::after{content:'↓'}
+.th button[aria-sort]{color:var(--ink);font-weight:700}
+.tbl ul{list-style:none;margin:0;padding:0}
+.tr{padding-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line);transition:background .15s;font-size:14px}
+.tr:last-child{border-bottom:0}
+.tr:hover{background:#f7fbfd}
+.tr .th-img{perspective:500px}
+.tr .th-img img{width:72px;height:72px;object-fit:cover;border-radius:10px;transition:transform .3s}
+.tr:hover .th-img img{transform:rotateY(-10deg) scale(1.04)}
+.tr .nm b{display:block;font-family:var(--head);font-size:16px}
+.tr .nm span{font-size:12px;color:var(--mut)}
+.tr .num{font-variant-numeric:tabular-nums}
+.tr .price{font-family:var(--head);font-weight:700;font-size:16px}
+.tr .cmp{display:flex;gap:6px;align-items:center;font-size:13px;cursor:pointer}
+.tr .cmp input{width:18px;height:18px;accent-color:var(--ink)}
+.tr .btn{min-height:38px;padding:0 14px;font-size:14px}
+.th .lbl{display:none}
+.none{padding:30px;text-align:center;color:var(--mut)}
+/* compare */
+.cmpbox{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table.cmp{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+table.cmp th,table.cmp td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+table.cmp thead th{vertical-align:bottom;padding-top:18px;border-bottom:2px solid var(--ink);font-weight:500;width:22%}
+table.cmp thead th:first-child{width:12%}
+table.cmp thead img{width:84px;height:84px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+table.cmp thead b{display:block;font-family:var(--head);font-size:16px}
+table.cmp tbody th{font-weight:500;color:var(--mut);font-size:13px;white-space:nowrap}
+table.cmp td.best{background:var(--best);font-weight:700;box-shadow:inset 3px 0 0 var(--accent)}
+table.cmp td.pr{font-family:var(--head);font-size:17px;font-weight:700}
+table.cmp tfoot td{border:0;padding-top:16px}
+.rm{background:none;border:0;padding:0;font-size:12px;color:var(--mut);text-decoration:underline}
+.hint{margin:10px 2px 0;font-size:13px;color:var(--mut)}
+.hint b{background:var(--best);padding:1px 8px;border-radius:4px;color:var(--ink);font-weight:500}
+/* guide */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cols div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.cols h3{font-size:17px;margin-bottom:8px}
+.cols ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px;color:var(--mut)}
+footer{background:var(--ink);color:#c7d1e1;padding:40px 0 72px;font-size:13px;line-height:1.9;margin-top:34px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:40px}
+footer b{font-family:var(--head);font-size:18px;color:#fff}footer p{margin:0}
+footer a{margin-right:16px}
+/* detail */
+.pd{border-radius:14px}
+.pd .in{display:grid;grid-template-columns:5fr 6fr}
+.pd .pic{background:#f1f5fa}
+.pd .pic img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.pd .inf{padding:28px 30px;display:flex;flex-direction:column;gap:14px}
+.pd .xrow{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.pd h2{font-size:26px}
+.pd .price{font-family:var(--head);font-size:26px;font-weight:700}
+.pd .desc{margin:0;font-size:14.5px;color:var(--mut)}
+.mini{width:100%;border-collapse:collapse;font-size:14px}.mini th,.mini td{padding:7px 0;border-bottom:1px solid var(--line);text-align:left}.mini th{font-weight:400;color:var(--mut);width:90px}
+.opt{border:0;padding:0;margin:0}.opt legend{padding:0;width:100%;float:left}.opt legend+*{clear:both}
+.opt h4{margin:0 0 8px;font-size:14px;display:flex;justify-content:space-between;gap:10px}.opt h4 span{font-weight:400;color:var(--mut);font-size:13px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg span{display:flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:1px solid var(--line-strong);border-radius:var(--r);font-size:14px;transition:background .15s}
+.seg input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seg input:focus-visible+span{outline:2px solid var(--accent-d);outline-offset:2px}
+.seg i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.3)}
+.buy{display:flex;gap:10px;flex-wrap:wrap}.buy .btn{flex:1;min-width:120px}
+.btn.go{color:var(--accent-ink)}
+@media(max-width:1100px){
+ .th{display:none}
+ .tr{grid-template-columns:76px 1fr auto;grid-template-areas:"img nm price" "img sp sp" "img act act";gap:4px 12px;padding:14px 16px}
+ .tr .th-img{grid-area:img;align-self:start}.tr .nm{grid-area:nm}.tr .price{grid-area:price}
+ .tr .sp{display:inline}.tr>.num{display:none}
+ .tr .specs{grid-area:sp;display:flex;gap:6px 14px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+ .tr .actions{grid-area:act;display:flex;gap:12px;align-items:center;margin-top:6px}
+}
+@media(min-width:1101px){.tr .specs,.tr .actions{display:contents}}
+@media(max-width:860px){
+ .top nav{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:6px 20px 14px;border-bottom:1px solid var(--line);margin:0}
+ .top nav.open{display:flex}.top nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+ .burger{display:block}.cartbtn{margin-left:0}.top .wrap{gap:10px}
+ .hero .wrap{grid-template-columns:1fr;gap:26px}.hero h1{font-size:30px}.hero{padding-top:26px}
+ .stage{height:260px}.stage .front{height:230px;width:70%}.stage .back{height:190px}
+ .cols,footer .wrap{grid-template-columns:1fr}
+ .pd .in{grid-template-columns:1fr}.pd .pic img{min-height:0;aspect-ratio:4/3}.pd .inf{padding:20px 18px}
+ .sh{flex-direction:column;align-items:start;gap:4px}
+}
+@media(max-width:600px){table.cmp{min-width:0;font-size:12.5px}table.cmp th,table.cmp td{padding:9px 7px}table.cmp thead th{width:auto}table.cmp thead th:first-child{width:56px}table.cmp thead img{width:52px;height:52px}table.cmp thead b{font-size:13px}table.cmp td.pr{font-size:13.5px}.rm{font-size:11px}table.cmp tbody th{white-space:normal}table.cmp tfoot .btn{padding:0 10px;min-height:36px}}
+@media(max-width:520px){.hero h1{font-size:27px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#top"><i></i>모던기어</a>
+  <nav id="nav" aria-label="주 메뉴"><a href="#list">스마트워치</a><a href="#compare">비교하기</a><a href="#guide">배송·AS</a></nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">메뉴</button>
+  <button class="cartbtn" data-cart-open aria-label="장바구니 열기">장바구니 <span data-cart-count hidden>0</span></button>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>스마트워치 8종을<br>한 표에서 비교하고 고르세요</h1>
+   <p>화면 크기, 배터리, 방수, 무게를 같은 기준으로 나란히 놓았습니다. 어떻게 쓸지만 정하면 아래 표가 알아서 좁혀 줍니다.</p>
+   <div class="quick" role="group" aria-label="용도로 고르기">
+    <button class="chip" type="button" data-use="all" aria-pressed="true">전체 8종</button>
+    <button class="chip" type="button" data-use="러닝" aria-pressed="false">러닝</button>
+    <button class="chip" type="button" data-use="업무" aria-pressed="false">업무</button>
+    <button class="chip" type="button" data-use="일상" aria-pressed="false">일상</button>
+   </div>
+   <p class="hfacts">99,000원부터 · 5만원 이상 무료배송</p>
+  </div>
+  <div class="stage" aria-hidden="false">
+   <div class="back"><img src="/ai/photos/shop-gadget/wrist.jpg" alt="손목에 찬 흰색 화면의 스마트워치" width="1000" height="667"></div>
+   <div class="front"><img src="/ai/photos/shop-gadget/hero.jpg" alt="검은 직물 위에 놓인 검정 스마트워치" width="1000" height="667" style="object-position:35% 50%"></div>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="list">
+ <div class="wrap">
+  <div class="sh"><h2>스마트워치 전체</h2><p id="count"></p></div>
+  <div class="tbl">
+   <div class="th" role="row"><span></span><span>제품</span>
+    <button type="button" data-k="screen">화면</button><button type="button" data-k="bat">배터리</button><button type="button" data-k="atm">방수</button><button type="button" data-k="g">무게</button><span>GPS</span><button type="button" data-k="price">가격</button><span>비교</span><span></span></div>
+   <ul id="rows"></ul>
+   <p class="none" id="none" hidden>이 용도의 제품이 없습니다.</p>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="compare">
+ <div class="wrap">
+  <div class="sh"><h2>선택한 제품 비교</h2><p>위 표에서 비교에 체크한 제품 2~4개를 나란히 봅니다.</p></div>
+  <div class="cmpbox" id="cmpbox"></div>
+  <p class="hint"><b>강조 칸</b>은 비교한 제품 중 해당 항목이 가장 앞선 값입니다.</p>
+ </div>
+</section>
+
+<section class="s" id="guide">
+ <div class="wrap">
+  <div class="sh"><h2>배송과 AS</h2></div>
+  <div class="cols">
+   <div><h3>배송</h3><ul><li>5만원 이상 무료, 미만은 3,000원</li><li>평일 15시 이전 결제 시 당일 출고</li><li>제주·도서 산간은 3,000원 추가</li></ul></div>
+   <div><h3>교환과 반품</h3><ul><li>수령 후 7일 이내, 개봉 전 상품</li><li>개봉 후에는 초기 불량만 교환</li><li>충전기와 스트랩 구성품은 모두 함께 반송</li></ul></div>
+   <div><h3>AS</h3><ul><li>제품 보증 1년</li><li>접수는 고객센터 02-555-0138, 평일 10:00 ~ 17:00</li><li>스트랩과 충전기는 소모품이라 보증에서 제외</li></ul></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div><b>모던기어</b>
+   <p>상호 모던기어(주) · 대표 이도현 · 사업자등록번호 318-81-47205<br>통신판매업 신고 제2026-서울성동-0963호<br>서울 성동구 아차산로 17길 4층 · 고객센터 02-555-0138 · 평일 10:00 ~ 17:00<br>© 모던기어</p></div>
+  <p><a href="#">이용약관</a><a href="#">개인정보 처리방침</a><a href="#guide">반품 안내</a></p>
+ </div>
+</footer>
+
+<div class="pd" id="pd" role="dialog" aria-modal="true" aria-labelledby="pd-name" hidden></div>
+
+<script>
+/* shop common: cart, panels, checkout */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const Shop=(function(){
+  let cfg,items=[],stack=[],lastFocus=null;
+  const KEY=()=>'cart-'+cfg.key;
+  function load(){try{items=JSON.parse(sessionStorage.getItem(KEY())||'[]')}catch(e){items=[]}}
+  function save(){try{sessionStorage.setItem(KEY(),JSON.stringify(items))}catch(e){}}
+  function totals(){
+    const sum=items.reduce((a,i)=>a+i.price*i.qty,0), cnt=items.reduce((a,i)=>a+i.qty,0);
+    const free=cfg.shipFree?cfg.shipFree(items,sum):sum>=cfg.free;
+    const ship=sum===0?0:(free?0:cfg.fee);
+    return {sum,cnt,ship,total:sum+ship,free,remain:Math.max(0,cfg.free-sum)};
+  }
+  function add(it){
+    const k=it.id+'|'+(it.opt||'');
+    const f=items.find(x=>x.key===k);
+    if(f)f.qty=Math.min(99,f.qty+it.qty);else items.push(Object.assign({key:k},it));
+    save();render();
+  }
+  function setQty(k,q){const i=items.find(x=>x.key===k);if(!i)return;if(q<=0)items=items.filter(x=>x.key!==k);else i.qty=Math.min(99,q);save();render();}
+  function mount(c){
+    cfg=c;load();
+    const host=document.createElement('div');
+    host.innerHTML=`
+<div class="ov" id="ov" hidden></div>
+<aside class="panel cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-t" hidden>
+  <div class="cart-head"><h2 id="cart-t">장바구니 <span id="cart-n"></span></h2><button type="button" class="x" data-close aria-label="장바구니 닫기">닫기</button></div>
+  <div class="cart-free"><p id="free-msg"></p><div class="bar" aria-hidden="true"><i id="free-bar"></i></div></div>
+  <ul class="lines" id="lines"></ul>
+  <p class="cart-empty" id="cart-empty">장바구니가 비어 있습니다.</p>
+  <div class="cart-foot" id="cart-foot">
+    <dl class="sum"><div><dt>상품 금액</dt><dd id="s-sum"></dd></div><div><dt>배송비</dt><dd id="s-ship"></dd></div><div class="tot"><dt>결제 예정 금액</dt><dd id="s-tot"></dd></div></dl>
+    <button type="button" class="btn go" id="to-co">주문하기</button>
+    <button type="button" class="btn ghost" data-close>쇼핑 계속하기</button>
+  </div>
+</aside>
+<section class="panel co" id="co" role="dialog" aria-modal="true" aria-labelledby="co-t" hidden>
+  <div class="co-top"><h2 id="co-t">주문</h2><button type="button" class="x" data-close aria-label="주문 닫기">닫기</button></div>
+  <ol class="steps" id="steps"><li data-s="1">배송 정보</li><li data-s="2">결제</li><li data-s="3">완료</li></ol>
+  <div class="co-body">
+    <div class="co-main">
+      <form id="f1" class="stepbox" novalidate>
+        <div class="row2"><label class="fld">받는 분<input name="name" autocomplete="name" required><em class="err" role="alert"></em></label>
+        <label class="fld">연락처<input name="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required><em class="err" role="alert"></em></label></div>
+        <label class="fld">주소<input name="addr" autocomplete="street-address" placeholder="도로명 주소" required><em class="err" role="alert"></em></label>
+        <label class="fld">상세 주소<input name="addr2" autocomplete="address-line2"></label>
+        <label class="fld">배송 메모<select name="memo"><option>문 앞에 놓아 주세요</option><option>경비실에 맡겨 주세요</option><option>배송 전에 연락해 주세요</option><option>택배함에 넣어 주세요</option></select></label>
+        <div class="nav"><button type="button" class="btn ghost" data-back-cart>장바구니로</button><button type="submit" class="btn go">결제 단계로</button></div>
+      </form>
+      <form id="f2" class="stepbox" novalidate hidden>
+        <fieldset class="pay"><legend>결제 수단</legend>
+          <label><input type="radio" name="pay" value="카드" checked> 신용·체크카드</label>
+          <label><input type="radio" name="pay" value="계좌이체"> 실시간 계좌이체</label>
+          <label><input type="radio" name="pay" value="무통장"> 무통장 입금</label>
+        </fieldset>
+        <label class="chk"><input type="checkbox" name="agree" required> 주문 내용을 확인했으며 이용약관과 개인정보 수집에 동의합니다.</label><em class="err" id="agree-err" role="alert"></em>
+        <p class="note" id="pay-note"></p>
+        <div class="nav"><button type="button" class="btn ghost" data-back1>이전</button><button type="submit" class="btn go" id="pay-btn">결제하기</button></div>
+      </form>
+      <div id="f3" class="stepbox done" hidden>
+        <h3>주문이 접수되었습니다</h3>
+        <p id="done-msg"></p>
+        <p class="ono">주문번호 <b id="ono"></b></p>
+        <button type="button" class="btn go" data-close>쇼핑 계속하기</button>
+      </div>
+    </div>
+    <aside class="co-sum" aria-label="주문 요약"><h3>주문 상품</h3><ul id="co-lines"></ul>
+      <dl class="sum"><div><dt>상품 금액</dt><dd id="c-sum"></dd></div><div><dt>배송비</dt><dd id="c-ship"></dd></div><div class="tot"><dt>결제 금액</dt><dd id="c-tot"></dd></div></dl>
+    </aside>
+  </div>
+</section>`;
+    document.body.append(...host.children);
+    document.addEventListener('click',e=>{
+      const t=e.target.closest('[data-cart-open]');if(t){e.preventDefault();open('#cart',t);return}
+      if(e.target.closest('[data-close]')||e.target.id==='ov'){close();return}
+      const b=e.target.closest('[data-act]');
+      if(b&&b.closest('#cart')){const k=b.closest('li').dataset.k,it=items.find(x=>x.key===k);
+        if(b.dataset.act==='inc')setQty(k,it.qty+1);else if(b.dataset.act==='dec')setQty(k,it.qty-1);else if(b.dataset.act==='del')setQty(k,0);}
+    });
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape'&&stack.length){close();}
+      else if(e.key==='Tab'&&stack.length){const p=stack[stack.length-1];const f=$$('a[href],button:not([disabled]),input:not([disabled]),select,textarea,[tabindex]:not([tabindex="-1"])',p).filter(x=>x.offsetParent!==null);
+        if(!f.length)return;const a=f[0],z=f[f.length-1];
+        if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+    });
+    $('#to-co').onclick=()=>{if(!items.length)return;stepTo(1);open('#co');};
+    $('[data-back-cart]').onclick=()=>open('#cart');
+    $('[data-back1]').onclick=()=>stepTo(1);
+    $('#f1').addEventListener('submit',e=>{e.preventDefault();if(validate1())stepTo(2)});
+    $('#f2').addEventListener('submit',e=>{e.preventDefault();
+      const ag=$('#f2 [name=agree]');const er=$('#agree-err');
+      if(!ag.checked){er.textContent='동의가 필요합니다';ag.focus();return}er.textContent='';finish();});
+    $$('#f2 [name=pay]').forEach(r=>r.addEventListener('change',payNote));
+    $('#f2 [name=agree]').addEventListener('change',()=>{$('#agree-err').textContent=''});
+    render();
+  }
+  function validate1(){
+    const f=$('#f1');let ok=true,first=null;
+    [['name',v=>v.trim().length>=2,'받는 분 이름을 입력해 주세요'],['tel',v=>/^01\d-?\d{3,4}-?\d{4}$/.test(v.trim()),'휴대전화 번호를 확인해 주세요'],['addr',v=>v.trim().length>=6,'주소를 입력해 주세요']].forEach(([n,fn,m])=>{
+      const el=f.elements[n],er=el.parentElement.querySelector('.err');
+      if(!fn(el.value)){ok=false;er.textContent=m;el.setAttribute('aria-invalid','true');first=first||el}else{er.textContent='';el.removeAttribute('aria-invalid')}});
+    if(first)first.focus();return ok;
+  }
+  function payNote(){
+    const v=$('#f2 [name=pay]:checked').value;
+    $('#pay-note').textContent=v==='무통장'?'주문 후 안내되는 계좌로 입금해 주세요. 입금 확인 후 출고합니다.':(v==='계좌이체'?'은행 앱 인증 창으로 이동합니다.':'카드 정보는 결제 단계에서 입력합니다.');
+  }
+  function stepTo(n){
+    $$('#steps li').forEach(li=>{const s=+li.dataset.s;li.classList.toggle('on',s===n);li.classList.toggle('past',s<n);if(s===n)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current')});
+    ['f1','f2','f3'].forEach((id,i)=>$('#'+id).hidden=(i+1!==n));
+    $('.co-sum').hidden=(n===3);
+    if(n===2)payNote();
+    const first=$('#f'+n+' input,#f'+n+' button');if(first&&n!==3)first.focus();
+    $('#co').scrollTop=0;
+  }
+  function finish(){
+    const t=totals(),d=new Date(),p=n=>String(n).padStart(2,'0');
+    const no=cfg.prefix+'-'+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+String(Math.floor(1000+Math.random()*8999));
+    $('#ono').textContent=no;
+    const nm=$('#f1').elements.name.value.trim();
+    $('#done-msg').innerHTML=esc(nm)+'님, 주문하신 상품 '+t.cnt+'개 ('+won(t.total)+')이 접수되었습니다.<br>'+(cfg.doneNote?cfg.doneNote(items):'확인 후 연락드리겠습니다.');
+    items=[];save();render();stepTo(3);
+  }
+  function open(sel,opener){
+    const p=$(sel);if(!p)return;
+    if(!stack.length)lastFocus=opener||document.activeElement;
+    stack.forEach(x=>x.hidden=true);stack=[p];
+    p.hidden=false;$('#ov').hidden=false;document.documentElement.classList.add('lock');
+    if(sel==='#co')render();
+    const f=$('[data-close],input,button',p);if(f&&sel!=='#co')f.focus();
+  }
+  function close(){
+    stack.forEach(x=>x.hidden=true);stack=[];$('#ov').hidden=true;document.documentElement.classList.remove('lock');
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  function line(i,ctl){
+    return `<li data-k="${esc(i.key)}"><img src="${i.img}" alt="" width="64" height="80"><div class="li-t"><b>${esc(i.name)}</b>${i.opt?`<span>${esc(i.opt)}</span>`:''}${i.note?`<span class="li-n">${esc(i.note)}</span>`:''}${ctl?`<div class="qty sm"><button type="button" data-act="dec" aria-label="수량 줄이기">-</button><output aria-label="수량">${i.qty}</output><button type="button" data-act="inc" aria-label="수량 늘리기">+</button></div><button type="button" class="del" data-act="del">삭제</button>`:`<span>수량 ${i.qty}</span>`}</div><div class="li-p">${won(i.price*i.qty)}</div></li>`;
+  }
+  function render(){
+    if(!cfg)return;
+    const t=totals();
+    $$('[data-cart-count]').forEach(e=>{e.textContent=t.cnt;e.hidden=t.cnt===0});
+    $('#cart-n').textContent=t.cnt?'('+t.cnt+')':'';
+    $('#lines').innerHTML=items.map(i=>line(i,true)).join('');
+    $('#cart-empty').hidden=items.length>0;$('#cart-foot').hidden=!items.length;$('.cart-free').hidden=!items.length;
+    const fm=cfg.freeMsg?cfg.freeMsg(t,items):(t.free?'무료배송이 적용됩니다':won(t.remain)+' 더 담으면 무료배송');
+    $('#free-msg').textContent=fm;$('#free-bar').style.width=(t.free?100:Math.min(100,t.sum/cfg.free*100))+'%';
+    $('#s-sum').textContent=won(t.sum);$('#s-ship').textContent=t.ship?won(t.ship):'무료';$('#s-tot').textContent=won(t.total);
+    $('#co-lines').innerHTML=items.map(i=>line(i,false)).join('');
+    $('#c-sum').textContent=won(t.sum);$('#c-ship').textContent=t.ship?won(t.ship):'무료';$('#c-tot').textContent=won(t.total);
+    if(cfg.onRender)cfg.onRender(t,items);
+  }
+  function bindQty(root,min=1){
+    const o=$('output',root),inc=$('[data-q="+"]',root),dec=$('[data-q="-"]',root);
+    const get=()=>+o.textContent;const set=v=>{o.textContent=Math.max(min,Math.min(99,v))};
+    inc.onclick=()=>set(get()+1);dec.onclick=()=>set(get()-1);return {get,set};
+  }
+  return {mount,add,open,close,totals,bindQty,get items(){return items}};
+})();
+
+const P=[
+ {id:'p1',n:'모던 런 S1',screen:1.9,bat:5,atm:5,g:36,gps:'내장',call:'가능',use:'러닝',price:189000,desc:'GPS가 내장돼 있어 폰 없이 달릴 수 있고, 시작 화면에서 바로 러닝을 기록합니다.',strap:[['블랙','#1b1f25'],['그레이','#8d96a3']]},
+ {id:'p2',n:'모던 워크 W2',screen:1.7,bat:7,atm:3,g:32,gps:'폰 연동',call:'가능',use:'업무',price:149000,desc:'알림 확인과 블루투스 통화가 되는 업무용 모델로, 손목에서 바로 일정을 확인합니다.',strap:[['블랙','#1b1f25'],['네이비','#25334d']]},
+ {id:'p3',n:'모던 라이트 L1',screen:1.7,bat:6,atm:3,g:30,gps:'폰 연동',call:'불가',use:'일상',price:129000,desc:'30g의 가벼운 본체에 라운드 스트랩을 달았습니다. 걸음 수와 수면 기록 위주의 모델입니다.',strap:[['핑크','#e7b9c2'],['화이트','#eef0f2']]},
+ {id:'p4',n:'모던 핏 F3',screen:1.6,bat:10,atm:5,g:28,gps:'폰 연동',call:'불가',use:'일상',price:99000,desc:'가장 가볍고 값이 낮은 입문 모델입니다. 10일 동안 충전 없이 걸음 수와 심박을 기록합니다.',strap:[['블랙','#1b1f25'],['세이지','#9bb0a4']]},
+ {id:'p5',n:'모던 나이트 N1',screen:1.5,bat:14,atm:5,g:41,gps:'폰 연동',call:'불가',use:'일상',price:119000,desc:'화면이 항상 켜져 있어 밤에도 시간이 큰 숫자로 보입니다. 배터리는 한 번 충전으로 14일 갑니다.',strap:[['블랙','#1b1f25']]},
+ {id:'p6',n:'모던 클래식 C1',screen:1.8,bat:4,atm:5,g:44,gps:'내장',call:'가능',use:'업무',price:249000,desc:'스틸 케이스에 아날로그 시계 화면을 넣은 모델입니다. 양복 소매 아래에서도 시계처럼 보입니다.',strap:[['블랙','#1b1f25'],['실버 메시','#b7bec8']]},
+ {id:'p7',n:'모던 프로 P2',screen:1.9,bat:3,atm:5,g:38,gps:'내장',call:'가능',use:'러닝',price:219000,desc:'밝은 큰 화면과 GPS를 갖춘 운동용 모델입니다. 화면이 밝아 야외 햇빛 아래에서도 잘 보입니다.',strap:[['미드나잇 블루','#1f2a44'],['블랙','#1b1f25']]},
+ {id:'p8',n:'모던 에어 A1',screen:1.8,bat:8,atm:3,g:29,gps:'폰 연동',call:'가능',use:'일상',price:109000,desc:'29g의 가벼운 본체로 통화와 알림을 받는 일상용 모델입니다. 큰 화면에 글자가 크게 보입니다.',strap:[['블랙','#1b1f25'],['그레이','#8d96a3']]}
+];
+const st={use:'all',key:null,dir:1,cmp:['p1','p2','p6']};
+const nm=n=>n.toLocaleString('ko-KR');
+function rows(){
+  let a=P.filter(p=>st.use==='all'||p.use===st.use);
+  if(st.key)a.sort((x,y)=>(x[st.key]-y[st.key])*st.dir);
+  $('#rows').innerHTML=a.map(p=>`<li class="tr"><div class="th-img"><img src="/ai/photos/shop-gadget/${p.id}.jpg" alt="${esc(p.n)}" width="72" height="72" loading="lazy"></div>
+   <div class="nm"><b>${esc(p.n)}</b><span>${p.use} · 통화 ${p.call}</span></div>
+   <div class="specs"><span class="num">${p.screen}인치</span><span class="num">${p.bat}일</span><span class="num">${p.atm}ATM</span><span class="num">${p.g}g</span><span>${p.gps}</span></div>
+   <div class="price">${won(p.price)}</div>
+   <div class="actions"><label class="cmp"><input type="checkbox" data-c="${p.id}" ${st.cmp.includes(p.id)?'checked':''}> 비교</label><button class="btn go" type="button" data-open="${p.id}">담기</button></div></li>`).join('');
+  $('#count').textContent='총 '+a.length+'개';$('#none').hidden=a.length>0;
+  $$('.th [data-k]').forEach(b=>{if(b.dataset.k===st.key)b.setAttribute('aria-sort',st.dir>0?'ascending':'descending');else b.removeAttribute('aria-sort')});
+}
+function cmp(){
+  const a=st.cmp.map(id=>P.find(p=>p.id===id));
+  if(a.length<2){$('#cmpbox').innerHTML='<p class="none">비교할 제품을 2개 이상 체크해 주세요.</p>';return}
+  const best=(k,lo)=>{const v=a.map(p=>p[k]);return lo?Math.min(...v):Math.max(...v)};
+  const bs={screen:best('screen'),bat:best('bat'),atm:best('atm'),g:best('g',1),price:best('price',1)};
+  const row=(l,f,k,fmt)=>`<tr><th scope="row">${l}</th>${a.map(p=>`<td class="${k&&p[k]===bs[k]?'best':''}${k==='price'?' pr':''}">${fmt?fmt(p):p[f]}</td>`).join('')}</tr>`;
+  $('#cmpbox').innerHTML=`<table class="cmp"><thead><tr><th></th>${a.map(p=>`<th scope="col"><img src="/ai/photos/shop-gadget/${p.id}.jpg" alt="" width="84" height="84"><b>${esc(p.n)}</b><button class="rm" type="button" data-rm="${p.id}">비교에서 빼기</button></th>`).join('')}</tr></thead><tbody>
+  ${row('화면 크기','screen','screen',p=>p.screen+'인치')}${row('배터리','bat','bat',p=>p.bat+'일')}${row('방수','atm','atm',p=>p.atm+'ATM')}${row('무게','g','g',p=>p.g+'g')}
+  ${row('GPS','gps',null)}${row('블루투스 통화','call',null)}${row('용도','use',null)}${row('가격','price','price',p=>won(p.price))}</tbody>
+  <tfoot><tr><td></td>${a.map(p=>`<td><button class="btn go" type="button" data-open="${p.id}">담기</button></td>`).join('')}</tr></tfoot></table>`;
+}
+$('#rows').addEventListener('change',e=>{
+  const id=e.target.dataset.c;if(!id)return;
+  if(e.target.checked){if(st.cmp.length>=4){e.target.checked=false;$('#count').textContent='비교는 최대 4개까지 가능합니다';return}st.cmp.push(id)}else st.cmp=st.cmp.filter(x=>x!==id);
+  $('#count').textContent='총 '+P.filter(p=>st.use==='all'||p.use===st.use).length+'개';cmp();
+});
+$('#cmpbox').addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){st.cmp=st.cmp.filter(x=>x!==r.dataset.rm);rows();cmp()}});
+$$('.th [data-k]').forEach(b=>b.onclick=()=>{if(st.key===b.dataset.k)st.dir=-st.dir;else{st.key=b.dataset.k;st.dir=1}rows()});
+$$('.chip').forEach(c=>c.onclick=()=>{st.use=c.dataset.use;$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));rows();location.hash='#list'});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openPd(b.dataset.open,b)});
+function openPd(id,opener){
+  const p=P.find(x=>x.id===id),el=$('#pd');
+  el.innerHTML=`<div class="in"><div class="pic"><img src="/ai/photos/shop-gadget/${p.id}.jpg" alt="${esc(p.n)}" width="720" height="900"></div>
+  <form class="inf" id="pf"><div class="xrow"><h2 id="pd-name">${esc(p.n)}</h2><button type="button" class="x" data-close aria-label="상세 닫기">닫기</button></div>
+  <div class="price" id="pp"></div><p class="desc">${esc(p.desc)}</p>
+  <table class="mini"><tr><th>화면</th><td>${p.screen}인치</td></tr><tr><th>배터리</th><td>${p.bat}일</td></tr><tr><th>방수 · 무게</th><td>${p.atm}ATM · ${p.g}g</td></tr><tr><th>GPS · 통화</th><td>${p.gps} · ${p.call}</td></tr></table>
+  <fieldset class="opt"><legend><h4>케이스 크기 <span>44mm는 10,000원 추가</span></h4></legend><div class="seg"><label><input type="radio" name="cs" value="40mm" checked><span>40mm</span></label><label><input type="radio" name="cs" value="44mm"><span>44mm</span></label></div></fieldset>
+  <fieldset class="opt"><legend><h4>스트랩 색상</h4></legend><div class="seg">${p.strap.map((c,i)=>`<label><input type="radio" name="sc" value="${c[0]}" ${i===0?'checked':''}><span><i style="background:${c[1]}"></i>${c[0]}</span></label>`).join('')}</div></fieldset>
+  <div class="qty-field"><span style="font-size:14px;font-weight:700">수량</span><div class="qty" id="q"><button type="button" data-q="-" aria-label="수량 줄이기">-</button><output>1</output><button type="button" data-q="+" aria-label="수량 늘리기">+</button></div></div>
+  <div class="buy"><button type="submit" class="btn go">장바구니 담기</button><button type="button" class="btn ghost" id="now">바로 구매</button></div></form></div>`;
+  const q=Shop.bindQty($('#q'));
+  const unit=()=>p.price+($('input[name=cs]:checked',el).value==='44mm'?10000:0);
+  const upd=()=>{$('#pp').textContent=won(unit()*q.get())};
+  el.onchange=upd;$('#q').addEventListener('click',upd);upd();
+  const put=()=>Shop.add({id:p.id,name:p.n,opt:$('input[name=cs]:checked',el).value+' · '+$('input[name=sc]:checked',el).value,price:unit(),qty:q.get(),img:'/ai/photos/shop-gadget/'+p.id+'.jpg'});
+  $('#pf').onsubmit=e=>{e.preventDefault();put();Shop.open('#cart',opener)};
+  $('#now').onclick=()=>{put();Shop.open('#cart',opener);$('#to-co').click()};
+  Shop.open('#pd',opener);
+}
+Shop.mount({key:'gadget',free:50000,fee:3000,prefix:'MG',doneNote:()=>'평일 15시 이전 결제 건은 오늘 출고합니다. 운송장 번호는 출고 후 문자로 보내드립니다.'});
+$('#burger').onclick=e=>{const o=$('#nav').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
+$$('#nav a').forEach(a=>a.onclick=()=>{$('#nav').classList.remove('open');$('#burger').setAttribute('aria-expanded','false')});
+rows();cmp();
+</script>
+<a class="qk" href="tel:025550138" aria-label="고객센터 전화 02-555-0138">고객센터</a>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

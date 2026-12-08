@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>모노로그 MONOLOGUE | 26 겨울 컬렉션</title>
+<meta name="description" content="모노로그는 코튼 티셔츠, 린넨 셔츠, 메리노 니트를 한 가지 색씩 천천히 늘려 가는 서울 성수의 의류 브랜드입니다. 70,000원 이상 구매하면 배송비가 없습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#111;--g:#6a6a6a;--line:#e4e4e4;--soft:#f4f4f2;--serif:'Bodoni Moda','Noto Sans KR',Georgia,serif;--w:1320px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;font-weight:400;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7;word-break:keep-all}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid #111;outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 32px}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:30}
+.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:68px}
+.hd nav{display:flex;gap:28px;font-size:14px}
+.hd nav a{text-decoration:none;position:relative;padding:4px 0}
+.hd nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:#111;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.hd nav a:hover::after{transform:scaleX(1)}
+.logo{font-family:var(--serif);font-size:26px;letter-spacing:.28em;text-decoration:none;padding-left:.28em}
+.rt{display:flex;justify-content:flex-end;gap:20px;align-items:center;font-size:14px}
+.rt button{background:none;border:0;padding:6px 0;border-bottom:1px solid transparent}
+.rt button:hover{border-color:#111}
+.burger{display:none}
+.hero{padding:40px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:48px;line-height:1.15;letter-spacing:-.01em}
+.hero p{margin:20px 0 28px;color:#333;max-width:26em}
+.btn{display:inline-block;background:#111;color:#fff;border:1px solid #111;padding:13px 30px;font-size:14px;text-decoration:none;letter-spacing:.02em;transition:background-color .15s,color .15s,transform .15s}
+.btn:hover{background:#fff;color:#111}
+.btn:active{transform:translateY(1px)}
+.btn.o{background:#fff;color:#111}
+.btn.o:hover{background:#111;color:#fff}
+.hp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hp div{overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
+.hp div:last-child{margin-top:64px}
+.hp img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.hp div:hover img{transform:scale(1.025)}
+.cap{font-size:13px;color:var(--g);margin-top:10px}
+h2{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.2}
+.shop{padding:24px 0 72px;border-top:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px 24px;padding:24px 0 28px}
+.cats{display:flex;gap:24px;flex-wrap:wrap}
+.cats button{background:none;border:0;padding:4px 0;font-size:15px;color:var(--g);border-bottom:1px solid transparent}
+.cats button:hover{color:#111}
+.cats button[aria-pressed=true]{color:#111;border-color:#111}
+.sort{font-size:14px;color:var(--g)}
+.sort select{border:0;border-bottom:1px solid #111;background:none;padding:2px 20px 2px 4px;border-radius:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+.pc{width:100%;text-align:left;background:none;border:0;padding:0}
+.pc{display:flex;flex-direction:column}
+.pc .im{aspect-ratio:4/5;overflow:hidden;background:var(--soft);position:relative}
+.pc.wide{grid-column:span 2}
+.pc.wide .im{aspect-ratio:auto;flex:1;min-height:240px}
+.pc img{object-fit:cover;transition:transform .5s;position:absolute;inset:0;width:100%;height:100%}
+.pc:hover img{transform:scale(1.03)}
+.pc .nm{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:15px}
+.pc .col{color:var(--g);font-size:13px}
+.pc .pr{white-space:nowrap}
+.pc .quick{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;color:#111;text-align:center;font-size:13px;padding:9px;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}
+.pc:hover .quick,.pc:focus-visible .quick{opacity:1;transform:none}
+.show .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.show{padding:72px 0;background:var(--soft)}
+.show img{width:100%;aspect-ratio:3/2;height:auto;object-fit:cover}
+.show dl{display:grid;grid-template-columns:96px 1fr;gap:10px 16px;margin:24px 0;font-size:15px}
+.show dt{color:var(--g)}
+.info{padding:64px 0}
+.info .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:10px}
+.info p{color:#333}
+footer{border-top:1px solid var(--line);padding:40px 0 72px;font-size:13px;color:var(--g);line-height:1.9}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:32px}
+footer b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:.2em;color:#111;margin-bottom:8px}
+footer .l{display:flex;gap:16px;margin-top:10px}
+/* panels */
+dialog{margin:0 0 0 auto;height:100vh;height:100dvh;max-height:none;border:0;padding:0;background:#fff;color:#111;width:min(460px,100vw);max-width:100vw}
+dialog.wide{width:min(900px,100vw)}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+dialog[open]{animation:slide .28s ease-out}
+@keyframes slide{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:0 24px;height:68px;border-bottom:1px solid var(--line)}
+.dh h3{font-family:var(--serif);font-weight:400;font-size:22px}
+.x{background:none;border:0;font-size:24px;width:40px;height:40px}
+.panel{display:flex;flex-direction:column;height:calc(100% - 68px)}
+.pd{display:grid;grid-template-columns:1fr 1fr;height:calc(100% - 68px)}
+.pd .im{background:var(--soft);position:relative;overflow:hidden}
+.pd .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pd .tx{padding:28px;overflow:auto;display:flex;flex-direction:column;gap:18px}
+.pd h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.25}
+.pd .pr{font-size:18px}
+.pd .ds{color:#333}
+.lab{font-size:13px;color:var(--g);margin-bottom:8px;display:flex;justify-content:space-between}
+.sz{display:flex;gap:8px;flex-wrap:wrap}
+.sz button{min-width:52px;height:44px;border:1px solid var(--line);background:#fff;padding:0 14px}
+.sz button:hover{border-color:#111}
+.sz button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+.sz2{width:100%;border-collapse:collapse;font-size:13px;color:var(--g)}
+.sz2 th,.sz2 td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:center;font-weight:400}
+.sz2 th:first-child,.sz2 td:first-child{text-align:left}
+.qty{display:inline-flex;border:1px solid var(--line);align-items:center}
+.qty button{width:40px;height:40px;border:0;background:none;font-size:18px}
+.qty button:hover{background:var(--soft)}
+.qty output{min-width:32px;text-align:center}
+.err{color:#b00020;font-size:13px;min-height:20px}
+.clist{flex:1;overflow:auto;padding:0 24px}
+.ci{display:grid;grid-template-columns:88px 1fr auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ci .t{width:88px;height:110px;overflow:hidden;background:var(--soft)}
+.ci img{width:100%;height:100%;object-fit:cover}
+.ci h4{font-weight:400;font-size:15px}
+.ci small{display:block;color:var(--g);font-size:13px}
+.ci .r{text-align:right;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
+.rm{background:none;border:0;border-bottom:1px solid var(--g);color:var(--g);font-size:12px;padding:0}
+.csum{border-top:1px solid #111;padding:18px 24px 24px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.csum .r{display:flex;justify-content:space-between}
+.csum .t{font-size:17px;padding-top:6px}
+.csum small{color:var(--g)}
+.empty{padding:64px 24px;text-align:center;color:var(--g)}
+.form{flex:1;overflow:auto;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--g)}
+.form input,.form select{border:0;border-bottom:1px solid #111;padding:8px 2px;font-size:15px;background:none;border-radius:0}
+.form .pay{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:#111}
+.form .pay label{flex-direction:row;gap:6px;color:#111;align-items:center}
+.done{padding:64px 24px;text-align:center}
+.done h3{font-family:var(--serif);font-weight:400;font-size:26px;margin-bottom:10px}
+.done p{color:var(--g)}
+.mnav{display:none}
+.qk{position:fixed;right:20px;bottom:20px;z-index:40;background:#fff;color:#111;border:1px solid #111;text-decoration:none;font-size:13px;padding:10px 18px;transition:background-color .15s,color .15s}
+.qk:hover{background:#111;color:#fff}
+@media(max-width:600px){.qk{display:none}}
+@media(max-width:900px){
+ .wrap{padding:0 20px}
+ .hd{grid-template-columns:44px 1fr auto;height:60px}
+ .hd nav{display:none}.burger{display:block;background:none;border:0;font-size:22px;text-align:left}
+ .logo{font-size:20px;text-align:center}
+ .mnav.on{display:flex;flex-direction:column;padding:4px 20px 12px;border-top:1px solid var(--line)}
+ .mnav a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+ .hero .wrap,.show .wrap,footer .wrap{grid-template-columns:1fr;gap:28px}
+ .hero h1{font-size:34px}
+ .hp div:last-child{margin-top:32px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:28px 12px}
+ .pc .nm{flex-direction:column;gap:0;font-size:14px}
+ .info .wrap{grid-template-columns:1fr;gap:28px}
+ .pd{grid-template-columns:1fr;grid-template-rows:260px 1fr}
+ h2{font-size:28px}
+ .pc .quick{display:none}.pc.wide .im{aspect-ratio:3/2;flex:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <nav aria-label="주요 메뉴"><a href="#shop" data-cat="전체">상품</a><a href="#shop" data-cat="상의">상의</a><a href="#shop" data-cat="아우터">아우터</a><a href="#showroom">쇼룸</a><a href="#info">배송·교환</a></nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기">≡</button>
+  <a class="logo" href="#top" aria-label="모노로그 홈">MONOLOGUE</a>
+  <div class="rt"><button id="openCart" aria-label="장바구니 열기">장바구니 (<span id="cnt">0</span>)</button></div>
+ </div>
+ <nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="#shop" data-cat="전체">상품</a><a href="#shop" data-cat="상의">상의</a><a href="#shop" data-cat="아우터">아우터</a><a href="#showroom">쇼룸</a><a href="#info">배송·교환</a></nav>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>26 Winter<br>Collection</h1>
+   <p>코튼 티셔츠, 린넨 셔츠, 메리노 니트. 한 번 만든 모양은 색만 바꿔 다음 계절에도 다시 만듭니다. 이번 겨울에는 니트를 세 가지 색으로 냈습니다.</p>
+   <a class="btn" href="#shop">컬렉션 보기</a>
+  </div>
+  <div class="hp">
+   <div><img src="/ai/photos/monologue-fashion/9594692.jpg" alt="행거에 걸린 세이지 색 코튼 티셔츠" width="667" height="1000"></div>
+   <div><img src="/ai/photos/monologue-fashion/8989864.jpg" alt="창가 행거에 걸린 니트와 롱 카디건" width="667" height="1000"></div>
+  </div>
+ </div>
+</section>
+
+<section class="shop" id="shop">
+ <div class="wrap">
+  <div class="sh">
+   <div class="cats" id="cats" role="group" aria-label="카테고리"></div>
+   <label class="sort">정렬 <select id="sort"><option value="rec">추천순</option><option value="lo">낮은 가격순</option><option value="hi">높은 가격순</option></select></label>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="show" id="showroom">
+ <div class="wrap">
+  <img src="/ai/photos/monologue-fashion/8581033.jpg" alt="코트를 만져 보는 손과 행거" width="1000" height="667">
+  <div>
+   <h2>Showroom</h2>
+   <dl><dt>주소</dt><dd>서울 성동구 아차산로9길 31, 2층</dd><dt>운영</dt><dd>수~일 12:00~19:00, 월·화 휴무</dd><dt>전화</dt><dd>02-555-0238</dd></dl>
+   <p style="color:#333;max-width:30em">온라인에 올린 상품은 전 사이즈를 입어 볼 수 있습니다. 쇼룸에서 입어 보고 주문하셔도 되고, 그 자리에서 가져가실 수도 있습니다.</p>
+  </div>
+ </div>
+</section>
+
+<section class="info" id="info">
+ <div class="wrap">
+  <div><h3>배송</h3><p>70,000원 이상 구매하면 무료, 미만은 3,000원입니다. 결제 후 영업일 기준 1~2일 안에 출고하고, 제주와 도서 지역은 3,000원이 더 붙습니다.</p></div>
+  <div><h3>교환·반품</h3><p>받으신 날부터 7일 안에 신청하세요. 입거나 세탁한 옷은 받을 수 없고, 택에 붙은 라벨이 있어야 합니다. 단순 변심 반품은 왕복 택배비 6,000원을 받습니다.</p></div>
+  <div><h3>관리</h3><p>니트는 손빨래하거나 울 코스로 세탁하고 눕혀서 말려 주세요. 셔츠는 30도 이하 물에서 세탁하면 형태가 오래 갑니다.</p></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <b>MONOLOGUE</b>
+   모노로그 컴퍼니 · 대표 윤서진<br>
+   사업자등록번호 318-81-07429 · 통신판매업 신고 제2026-서울성동-1184호<br>
+   서울 성동구 아차산로9길 31, 2층
+   <div class="l"><a href="#">이용약관</a><a href="#">개인정보 처리방침</a><a href="#info">배송·교환 안내</a></div>
+  </div>
+  <div>고객센터 02-555-0238<br>평일 10:00~17:00 (점심 12:30~13:30), 주말·공휴일 휴무<br>help@monologue.example<br>© 2026 Monologue</div>
+ </div>
+</footer>
+
+<dialog class="wide" id="pdlg" aria-labelledby="pdName">
+ <div class="dh"><h3>상품 정보</h3><button class="x" data-close aria-label="닫기">×</button></div>
+ <div class="pd">
+  <div class="im"><img id="pdImg" alt="" width="667" height="1000"></div>
+  <div class="tx">
+   <div><h3 id="pdName"></h3><div class="pr" id="pdPr"></div></div>
+   <p class="ds" id="pdDesc"></p>
+   <div><div class="lab"><span>색상</span><span id="cl"></span></div><div class="sz" id="cls" role="group" aria-label="색상 선택"></div></div>
+   <div><div class="lab"><span>사이즈</span><span id="szHint"></span></div><div class="sz" id="szs" role="group" aria-label="사이즈 선택"></div><div class="err" id="szErr" role="alert"></div></div>
+   <table class="sz2"><tr><th>cm</th><th>어깨</th><th>가슴</th><th>총장</th></tr><tr><td>S</td><td>43</td><td>52</td><td>66</td></tr><tr><td>M</td><td>45</td><td>55</td><td>68</td></tr><tr><td>L</td><td>47</td><td>58</td><td>70</td></tr></table>
+   <div><div class="lab">수량</div><div class="qty"><button id="pq-" aria-label="수량 줄이기">−</button><output id="pq" aria-live="polite">1</output><button id="pq+" aria-label="수량 늘리기">+</button></div></div>
+   <dl style="display:grid;grid-template-columns:64px 1fr;gap:4px 12px;font-size:13px;color:var(--g)"><dt>소재</dt><dd id="pdMat"></dd><dt>배송</dt><dd>결제 후 1~2영업일 출고</dd></dl>
+   <button class="btn" id="pdAdd" style="margin-top:auto">장바구니에 담기</button>
+  </div>
+ </div>
+</dialog>
+
+<dialog id="cdlg" aria-labelledby="cT">
+ <div class="dh"><h3 id="cT">장바구니</h3><button class="x" data-close aria-label="닫기">×</button></div>
+ <div class="panel" id="cview"></div>
+</dialog>
+
+<a class="qk" href="tel:025550238" aria-label="고객센터 전화 02-555-0238">고객센터</a>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+<script>
+(function(){
+var P=[
+{id:1,n:'코튼 티셔츠',col:'세이지',cat:'상의',p:49000,img:'9594692',pos:'50% 40%',mat:'코튼 100%, 중량 220g',d:'두께가 있는 20수 코튼으로 짰습니다. 목 둘레가 늘어나지 않게 이중 봉제했습니다.'},
+{id:2,n:'코튼 티셔츠',col:'화이트',cat:'상의',p:49000,img:'7319172',pos:'40% 60%',mat:'코튼 100%, 중량 220g',d:'두께가 있는 20수 코튼으로 짰습니다. 속옷이 비치지 않는 흰색입니다.'},
+{id:3,n:'린넨 셔츠',cols:['탠','그레이지'],cat:'셔츠',p:89000,img:'7671168',pos:'50% 50%',mat:'린넨 100%',d:'세탁할수록 부드러워지는 프렌치 린넨입니다. 가슴 주머니가 하나 있습니다.'},
+{id:4,n:'박시 오버셔츠',col:'그레이지',cat:'셔츠',p:99000,img:'7671167',pos:'18% 50%',mat:'코튼 70%, 울 30%',d:'셔츠보다 두껍고 재킷보다 가벼워 환절기에 겉옷으로 입습니다. 어깨를 내려 재단했습니다.'},
+{id:5,n:'메리노 니트',cols:['올리브','러스트','크림'],cat:'니트',p:129000,img:'5706273',pos:'70% 70%',wide:1,mat:'메리노 울 100%',d:'가는 메리노 실로 촘촘하게 짰습니다. 목이 따갑지 않고 한겨울에 안에 티셔츠만 입어도 됩니다.'},
+{id:6,n:'포플린 셔츠',cols:['네이비','화이트'],cat:'셔츠',p:79000,img:'14585234',pos:'50% 30%',mat:'코튼 100%',d:'빳빳한 포플린이라 단추를 모두 채워 입어도 어깨선이 처지지 않습니다.'},
+{id:7,n:'울 코트',col:'카멜',cat:'아우터',p:289000,img:'8581033',pos:'60% 60%',mat:'울 80%, 캐시미어 20%',d:'무릎 위로 오는 길이의 싱글 코트입니다. 안감은 큐프라이고 안주머니가 두 개 있습니다.'},
+{id:8,n:'롱 카디건',col:'토프',cat:'니트',p:149000,img:'8989864',pos:'60% 50%',mat:'울 60%, 코튼 40%',d:'단추 없이 앞을 여미는 긴 카디건입니다. 허리끈이 달려 있어 묶어 입을 수 있습니다.'}
+];
+var CATS=['전체','상의','셔츠','니트','아우터'];
+var FREE=70000,FEE=3000;
+var cart=[],cat='전체',sortBy='rec',cur=null,sz='',cl='',qty=1,step=0;
+var $=function(s){return document.querySelector(s)};
+var won=function(n){return n.toLocaleString('ko-KR')+'원'};
+var src=function(p){return '/ai/photos/monologue-fashion/'+p.img+'.jpg'};
+var pOf=function(id){return P.find(function(x){return x.id===id})};
+function cname(p){return p.cols?p.cols.join(' · '):p.col}
+function renderCats(){$('#cats').innerHTML=CATS.map(function(c){return '<button aria-pressed="'+(c===cat)+'" data-c="'+c+'">'+c+'</button>'}).join('')}
+function renderGrid(){
+ var l=P.filter(function(p){return cat==='전체'||p.cat===cat});
+ if(sortBy==='lo')l.sort(function(a,b){return a.p-b.p});if(sortBy==='hi')l.sort(function(a,b){return b.p-a.p});
+ $('#grid').innerHTML=l.map(function(p){return '<button class="pc'+(p.wide?' wide':'')+'" data-open="'+p.id+'"><div class="im"><img src="'+src(p)+'" alt="'+p.n+' '+cname(p)+'" loading="lazy" width="500" height="625" style="object-position:'+p.pos+'"><span class="quick">사이즈 선택</span></div><div class="nm"><span>'+p.n+' <span class="col">'+cname(p)+'</span></span><span class="pr">'+won(p.p)+'</span></div></button>'}).join('');
+}
+function openDetail(id){
+ cur=pOf(+id);sz='';qty=1;cl=cur.cols?cur.cols[0]:cur.col;
+ var i=$('#pdImg');i.src=src(cur);i.alt=cur.n+' '+cname(cur);i.style.objectPosition=cur.pos;
+ $('#pdName').textContent=cur.n;$('#pdPr').textContent=won(cur.p);$('#pdDesc').textContent=cur.d;$('#pdMat').textContent=cur.mat;
+ drawDetail();$('#pdlg').showModal();
+}
+function drawDetail(){
+ $('#cls').innerHTML=cur.cols?cur.cols.map(function(c){return '<button aria-pressed="'+(c===cl)+'" data-cl="'+c+'">'+c+'</button>'}).join(''):'<span style="font-size:15px">'+cur.col+'</span>';
+ $('#cl').textContent=cl;
+ $('#szs').innerHTML=['S','M','L'].map(function(s){return '<button aria-pressed="'+(s===sz)+'" data-sz="'+s+'">'+s+'</button>'}).join('');
+ $('#pq').textContent=qty;$('#szErr').textContent='';
+}
+function sub(){return cart.reduce(function(s,i){return s+pOf(i.p).p*i.q},0)}
+function fee(s){return s===0||s>=FREE?0:FEE}
+function sync(){$('#cnt').textContent=cart.reduce(function(s,i){return s+i.q},0);if($('#cdlg').open&&step===0)drawCart()}
+function drawCart(){
+ step=0;$('#cT').textContent='장바구니';var v=$('#cview');
+ if(!cart.length){v.innerHTML='<div class="empty">장바구니가 비어 있습니다.<br><button class="btn o" style="margin-top:20px" data-close>쇼핑 계속하기</button></div>';return}
+ var s=sub(),f=fee(s);
+ v.innerHTML='<div class="clist">'+cart.map(function(i,ix){var p=pOf(i.p);return '<div class="ci"><div class="t"><img src="'+src(p)+'" alt="" style="object-position:'+p.pos+'"></div><div><h4>'+p.n+'</h4><small>'+i.c+' / '+i.s+'</small><div class="qty" style="margin-top:10px"><button data-dec="'+ix+'" aria-label="'+p.n+' 수량 줄이기">−</button><output>'+i.q+'</output><button data-inc="'+ix+'" aria-label="'+p.n+' 수량 늘리기">+</button></div></div><div class="r"><span>'+won(p.p*i.q)+'</span><button class="rm" data-rm="'+ix+'">삭제</button></div></div>'}).join('')+'</div>'+
+ '<div class="csum"><div class="r"><span>상품 금액</span><span>'+won(s)+'</span></div><div class="r"><span>배송비</span><span>'+(f?won(f):'무료')+'</span></div>'+(f?'<small>'+won(FREE-s)+' 더 담으면 배송비가 없습니다</small>':'')+'<div class="r t"><span>합계</span><span>'+won(s+f)+'</span></div><button class="btn" data-next>주문하기</button></div>';
+}
+function drawForm(){
+ step=1;$('#cT').textContent='주문 정보';var s=sub(),f=fee(s);
+ $('#cview').innerHTML='<form class="form" id="oform" novalidate><label>받는 분<input name="n" autocomplete="name"></label><label>연락처<input name="t" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></label><label>주소<input name="a" autocomplete="street-address"></label><label>상세 주소<input name="a2"></label><div><div class="lab">결제 방법</div><div class="pay"><label><input type="radio" name="p" checked>카드</label><label><input type="radio" name="p">계좌이체</label><label><input type="radio" name="p">간편결제</label></div></div><div class="err" id="oerr" role="alert"></div></form><div class="csum"><div class="r t"><span>결제 금액</span><span>'+won(s+f)+'</span></div><div style="display:flex;gap:8px"><button class="btn o" data-back style="flex:1">이전</button><button class="btn" data-pay style="flex:2">결제하기</button></div></div>';
+}
+function drawDone(){
+ step=2;$('#cT').textContent='주문 완료';
+ $('#cview').innerHTML='<div class="done"><h3>주문이 접수되었습니다</h3><p>주문번호 MN'+Math.floor(100000+Math.random()*900000)+'<br>1~2영업일 안에 출고하고 송장번호를 문자로 보내 드립니다.</p><button class="btn" style="margin-top:24px" data-close>쇼핑 계속하기</button></div>';
+ cart=[];$('#cnt').textContent=0;
+}
+function openCart(){drawCart();$('#cdlg').showModal()}
+document.addEventListener('click',function(e){
+ var t=e.target.closest('button,a');if(!t)return;var d=t.dataset;
+ if(d.c){cat=d.c;renderCats();renderGrid();return}
+ if(d.cat){cat=d.cat;renderCats();renderGrid();$('#mnav').classList.remove('on');return}
+ if(d.open){openDetail(d.open);return}
+ if(d.sz){sz=d.sz;drawDetail();return}
+ if(d.cl){cl=d.cl;drawDetail();return}
+ if(t.id==='pq+'){qty=Math.min(10,qty+1);drawDetail();return}
+ if(t.id==='pq-'){qty=Math.max(1,qty-1);drawDetail();return}
+ if(t.id==='pdAdd'){
+  if(!sz){$('#szErr').textContent='사이즈를 선택해 주세요.';return}
+  var f=cart.find(function(i){return i.p===cur.id&&i.s===sz&&i.c===cl});if(f)f.q=Math.min(10,f.q+qty);else cart.push({p:cur.id,s:sz,c:cl,q:qty});
+  $('#pdlg').close();$('#cnt').textContent=cart.reduce(function(s,i){return s+i.q},0);openCart();return}
+ if(d.inc){cart[+d.inc].q=Math.min(10,cart[+d.inc].q+1);sync();return}
+ if(d.dec){cart[+d.dec].q=Math.max(1,cart[+d.dec].q-1);sync();return}
+ if(d.rm){cart.splice(+d.rm,1);sync();return}
+ if(d.next!==undefined){drawForm();return}
+ if(d.back!==undefined){drawCart();return}
+ if(d.pay!==undefined){var f=$('#oform');var m='';if(!f.n.value.trim())m='받는 분 이름을 입력해 주세요.';else if(!/^[0-9\-\s]{9,13}$/.test(f.t.value.trim()))m='연락처를 숫자로 입력해 주세요.';else if(!f.a.value.trim())m='배송 주소를 입력해 주세요.';
+  if(m){$('#oerr').textContent=m;return}drawDone();return}
+ if(t.hasAttribute('data-close')){var dl=t.closest('dialog');if(dl)dl.close();return}
+ if(t.id==='openCart'){openCart();return}
+ if(t.id==='burger'){var n=$('#mnav'),on=n.classList.toggle('on');t.setAttribute('aria-expanded',on);return}
+});
+$('#sort').addEventListener('change',function(e){sortBy=e.target.value;renderGrid()});
+['#pdlg','#cdlg'].forEach(function(s){var d=$(s);d.addEventListener('click',function(e){if(e.target===d)d.close()})});
+renderCats();renderGrid();
+})();
+</script>
+</body>
+</html>

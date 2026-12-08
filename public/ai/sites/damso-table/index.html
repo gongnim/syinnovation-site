@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>담소밥상 | 북촌 골목 안 돌솥밥 한식당, 코스와 룸 예약</title>
+<meta name="description" content="담소밥상은 북촌 골목 안 2층에서 돌솥밥 한 상과 코스를 내는 한식당입니다. 코스 메뉴와 가격, 룸 안내, 예약, 영업시간과 오시는 길을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#1e3a34;--bg2:#17302a;--bg3:#274840;--ink:#f0ebe0;--mut:#c4cdc4;--gold:#d9a35b;--paper:#f0ebe0;--dk:#14241f;--line:rgba(240,235,224,.22);--serif:'Nanum Myeongjo','Noto Serif KR',Georgia,serif;--sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;padding-top:68px}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.3}
+h1,h2{letter-spacing:-.02em}
+.mini h2{letter-spacing:0}
+h2{font-size:clamp(26px,3vw,34px)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--dk);padding:10px 14px;z-index:100}
+.skip:focus{left:8px}
+
+.hd{position:fixed;inset:0 0 auto 0;height:68px;z-index:50;background:var(--bg2);border-bottom:1px solid var(--line)}
+.hd .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:800 22px/1 var(--serif);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{font:800 15px/1 var(--serif);font-style:normal;width:30px;height:30px;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;border-radius:50%}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{padding:8px 13px;text-decoration:none;font-size:15px;border-radius:4px;transition:background .2s}
+.nav a:hover{background:var(--bg3)}
+.nav a.btn{margin-left:8px;background:var(--gold);color:var(--dk);font-weight:700;padding:9px 18px}
+.nav a.btn:hover{background:#e6b877}
+.burger{display:none;width:44px;height:44px}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:var(--ink);margin:auto;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+@media(max-width:900px){
+  .burger{display:block}
+  .nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg2);padding:8px 24px 20px;border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+  .nav a{padding:13px 4px;min-height:44px}
+  .nav a.btn{margin:10px 0 0;text-align:center}
+}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:4px;font-weight:700;text-decoration:none;border:1.5px solid var(--gold);background:var(--gold);color:var(--dk);transition:background .2s,color .2s,transform .15s}
+.btn:hover{background:#e6b877}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--gold);color:var(--dk)}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:stretch}
+.hero h1{font-size:clamp(28px,2.9vw,38px)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lead{margin-top:16px;color:var(--mut)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.facts{margin-top:28px;border-top:1px solid var(--line)}
+.facts div{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.facts b{display:block;color:var(--ink);font-size:15px}
+.hero-ph{border-radius:6px;overflow:hidden;min-height:480px;position:relative;background:#14241f}
+.hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mini{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:24px 22px;align-self:start}
+.mini h2{font-size:21px;margin-bottom:4px}
+.mini h3{font:700 15px var(--sans);color:var(--gold);margin:16px 0 4px}
+.mini li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mini li span:last-child{font-variant-numeric:tabular-nums}
+.mini a{display:inline-block;margin-top:14px;font-size:14px;color:var(--gold)}
+@media(max-width:1000px){.hero .wrap{grid-template-columns:1fr 1fr}.hero-ph{grid-column:1/-1;grid-row:1;min-height:300px}.hero .wrap>div:first-child{grid-row:2}.mini{grid-row:2}}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr}.mini{grid-row:auto}.hero-ph{min-height:240px}}
+
+section.s{padding:76px 0}
+.alt{background:var(--bg2)}
+.head{margin-bottom:28px;max-width:640px}
+.head p{margin-top:10px;color:var(--mut)}
+
+/* course */
+.meal-switch{display:flex;gap:8px;margin-bottom:22px}
+.meal-switch button{padding:9px 20px;border:1.5px solid var(--gold);border-radius:999px;font-size:15px;transition:background .2s,color .2s}
+.meal-switch button:hover{background:var(--bg3)}
+.meal-switch button[aria-pressed=true]{background:var(--gold);color:var(--dk);font-weight:700}
+.course-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px;align-items:start}
+.tabs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.tabs button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;text-align:left;padding:18px 14px;border-bottom:1px solid var(--line);font:700 19px var(--serif);transition:background .2s}
+.tabs button span{font:500 15px var(--sans);color:var(--mut)}
+.tabs button:hover{background:var(--bg3)}
+.tabs button[aria-selected=true]{background:var(--gold);color:var(--dk)}
+.tabs button[aria-selected=true] span{color:var(--dk)}
+.panel{display:none;background:var(--bg3);border-radius:6px;padding:30px 32px}
+.panel.on{display:block}
+.price{font:800 36px var(--serif);color:var(--gold)}
+.price small{font:400 14px var(--sans);color:var(--mut);margin-left:6px}
+.desc{margin-top:6px;color:var(--mut)}
+.dishes{margin-top:18px;border-top:1px solid var(--line)}
+.dishes li{padding:11px 0;border-bottom:1px solid var(--line)}
+.dishes b{font-weight:700}
+.dishes span{display:block;font-size:14px;color:var(--mut)}
+.panel .note{margin-top:14px;font-size:14px;color:var(--mut)}
+@media(max-width:900px){.course-grid{grid-template-columns:1fr}.tabs button{padding:15px 12px}}
+
+/* season */
+.season{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.season-ph{border-radius:6px;overflow:hidden;aspect-ratio:4/5;max-height:560px}
+.season-ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.season-ph:hover img{transform:scale(1.03)}
+.menu-list{margin-top:6px;border-top:1px solid var(--line)}
+.menu-list li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu-list b{font:700 18px var(--serif)}
+.menu-list .p{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:700}
+.menu-list .d{grid-column:1/-1;font-size:14.5px;color:var(--mut)}
+@media(max-width:900px){.season{grid-template-columns:1fr}.season-ph{aspect-ratio:16/10}}
+
+/* rooms */
+.rooms-top{height:260px;border-radius:6px;overflow:hidden;margin-bottom:36px}
+.rooms-top img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.room-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:14px;color:var(--gold);border-bottom:2px solid var(--gold)}
+tbody td:first-child{font:700 17px var(--serif);white-space:nowrap}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+.plan{background:var(--paper);color:#2a2420;border-radius:6px;padding:18px}
+.plan svg{display:block;width:100%;height:auto}
+.plan p{font-size:13px;color:#5f5348;margin-top:10px}
+@media(max-width:900px){.room-grid{grid-template-columns:1fr}.rooms-top{height:180px}}
+
+/* reserve */
+.resv{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
+.resv dl{margin-top:26px;border-top:1px solid var(--line)}
+.resv dt{font-weight:700;color:var(--gold);padding-top:14px}
+.resv dd{padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--mut);font-size:15px}
+.resv-ph{margin-top:26px;border-radius:6px;overflow:hidden;height:240px}
+.resv-ph img{width:100%;height:100%;object-fit:cover}
+.f{background:var(--bg3);border-radius:6px;padding:30px;display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld label,.fld legend,.fld .lb{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+fieldset{border:0}
+.f input[type=text],.f input[type=tel],.f input[type=date],.f select,.f textarea,.f input:not([type]){width:100%;padding:11px 12px;border:1.5px solid rgba(240,235,224,.35);border-radius:4px;background:var(--bg);color:var(--ink);font-size:16px;color-scheme:dark}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--gold)}
+.f textarea{min-height:80px;resize:vertical}
+.stepper{display:flex;align-items:center;border:1.5px solid rgba(240,235,224,.35);border-radius:4px;background:var(--bg);width:fit-content}
+.stepper button{width:44px;height:44px;font-size:20px}
+.stepper button:hover{background:var(--bg3)}
+.stepper output{min-width:56px;text-align:center;font-weight:700}
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rooms label{display:block;margin:0;cursor:pointer;position:relative;border:1.5px solid rgba(240,235,224,.35);border-radius:4px;transition:background .2s,border-color .2s}
+.rooms input{position:absolute;opacity:0}
+.rooms label b,.rooms label span{display:block;padding-inline:14px}
+.rooms label b{padding-top:10px;font:700 16px var(--serif)}
+.rooms label span{padding-bottom:10px;font-size:13px;font-weight:400;color:var(--mut)}
+.rooms label:hover{background:var(--bg)}
+.rooms label:has(input:checked){border-color:var(--gold);background:var(--bg)}
+.rooms label:has(input:checked) b{color:var(--gold)}
+.rooms label:has(input:disabled){opacity:.4;cursor:not-allowed}
+.rooms label:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.hint{font-size:14px;color:var(--mut);margin-top:8px;min-height:1.4em}
+.hint.warn{color:#f0b27a;font-weight:700}
+.est{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);color:var(--mut)}
+.est b{font:800 24px var(--serif);color:var(--gold)}
+.f .btn{width:100%}
+.demo-msg{font-size:14px;font-weight:700;color:var(--gold);min-height:1.4em}
+@media(max-width:900px){.resv{grid-template-columns:1fr}}
+@media(max-width:520px){.row,.rooms{grid-template-columns:1fr}}
+
+/* visit */
+.info-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours{border-top:1px solid var(--line)}
+.map{background:var(--paper);border-radius:6px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.addr{margin-top:16px}
+.addr p{color:var(--mut);font-size:15px}
+.addr b{color:var(--ink);font-size:17px}
+@media(max-width:900px){.info-grid{grid-template-columns:1fr}}
+
+footer{background:var(--dk);padding:44px 0 90px;font-size:14px;color:var(--mut)}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+.brand{font:800 20px var(--serif);color:var(--ink);margin-bottom:8px}
+address{font-style:normal}
+footer ul{display:flex;gap:16px;margin-bottom:8px}
+footer a{color:var(--ink)}
+.copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;font-size:13px}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:6px;overflow:hidden;background:#d9a35b;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:#14241f;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(20,36,31,.25)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="담소밥상 처음으로"><i>담</i>담소밥상</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#course">코스 메뉴</a>
+      <a href="#season">겨울 메뉴</a>
+      <a href="#rooms">룸 안내</a>
+      <a href="#visit">영업시간</a>
+      <a class="btn" href="#reserve">예약하기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>북촌 골목 안,<br>한 상 가득<br><em>천천히</em> 드시는 밥</h1>
+      <p class="lead">밥은 돌솥에 짓고, 장은 매년 직접 담급니다. 점심은 한 시간 반, 저녁은 두 시간 안팎으로 코스가 나갑니다.</p>
+      <div class="cta">
+        <a class="btn" href="#reserve">날짜와 인원으로 예약</a>
+        <a class="btn ghost" href="#course">코스 메뉴 보기</a>
+      </div>
+      <div class="facts">
+        <div><b>매주 월요일 휴무</b>브레이크타임 15:00~17:30</div>
+        <div><b>룸 3개</b>4명부터 16명까지</div>
+      </div>
+    </div>
+    <div class="hero-ph"><img src="/ai/photos/damso-table/hero.jpg" alt="나무 상 위에 구이, 된장찌개, 반찬 접시가 차려진 한 상" width="1000" height="662"></div>
+    <div class="mini">
+      <h2>코스 한눈에</h2>
+      <h3>점심 11:30~15:00</h3>
+      <ul>
+        <li><span>담소 한상</span><span>38,000원</span></li>
+        <li><span>정갈 한상</span><span>55,000원</span></li>
+        <li><span>궁중 한상</span><span>78,000원</span></li>
+      </ul>
+      <h3>저녁 17:30~22:00</h3>
+      <ul>
+        <li><span>담소 코스</span><span>68,000원</span></li>
+        <li><span>정찬 코스</span><span>98,000원</span></li>
+        <li><span>궁중 코스</span><span>138,000원</span></li>
+      </ul>
+      <a href="#course">코스 구성 자세히 보기</a>
+    </div>
+  </div>
+</section>
+
+<section id="course" class="s alt">
+  <div class="wrap">
+    <div class="head">
+      <h2>코스는 세 가지, 점심과 저녁이 다릅니다</h2>
+      <p>점심은 한 상씩 나가고, 저녁은 순서대로 나갑니다. 모든 코스에 돌솥밥과 숭늉이 들어갑니다. 룸은 일행 모두 같은 코스로 주문해야 합니다.</p>
+    </div>
+    <div class="meal-switch" role="group" aria-label="식사 시간 선택">
+      <button type="button" id="mLunch" aria-pressed="true">점심 11:30~15:00</button>
+      <button type="button" id="mDinner" aria-pressed="false">저녁 17:30~22:00</button>
+    </div>
+    <div class="course-grid">
+      <div class="tabs" role="tablist" aria-label="코스 선택" id="courseTabs"></div>
+      <div id="coursePanels"></div>
+    </div>
+  </div>
+</section>
+
+<section id="season" class="s">
+  <div class="wrap season">
+    <div class="season-ph"><img src="/ai/photos/damso-table/stew.jpg" alt="뚝배기에 끓는 찌개와 수저가 놓인 어두운 나무 식탁" width="1000" height="1333"></div>
+    <div>
+      <div class="head" style="margin-bottom:20px">
+        <h2>12월부터 2월까지 굴, 매생이, 시래기</h2>
+        <p>코스에 한 접시씩 더하거나 단품으로 시킬 수 있습니다. 재료가 들어오지 않은 날에는 빠집니다.</p>
+      </div>
+      <ul class="menu-list">
+        <li><b>굴 보쌈</b><span class="p">24,000</span><span class="d">통영 굴을 배추 속과 무채에 싸서 냅니다. 2~3인 기준 한 접시.</span></li>
+        <li><b>매생이 굴국</b><span class="p">14,000</span><span class="d">참기름 한 방울, 간은 국간장으로만 맞춥니다.</span></li>
+        <li><b>시래기 들깨 지짐</b><span class="p">16,000</span><span class="d">직접 말린 무청을 하룻밤 불려 들깨 육수에 끓입니다.</span></li>
+        <li><b>대구 지리</b><span class="p">32,000</span><span class="d">대구 머리와 살을 함께 끓이고 무와 미나리를 얹습니다. 2인 이상 주문.</span></li>
+        <li><b>곶감 호두말이</b><span class="p">9,000</span><span class="d">상주 곶감 안에 호두를 넣고 얇게 썰어 냅니다.</span></li>
+        <li><b>유자 수정과</b><span class="p">6,000</span><span class="d">계피 달인 물에 유자청을 풀고 잣을 띄웁니다.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="rooms" class="s alt">
+  <div class="wrap">
+    <div class="rooms-top"><img src="/ai/photos/damso-table/grill.jpg" alt="숯불 화로와 접시들이 놓인 여럿이 앉는 식탁" width="1000" height="667"></div>
+    <div class="head">
+      <h2>룸은 인원에 맞춰 세 곳입니다</h2>
+      <p>룸 이용료는 따로 받지 않습니다. 대신 일행 전원이 같은 코스를 주문해야 하고, 룸은 저녁 1인 68,000원 코스부터 예약할 수 있습니다. 점심 룸은 6인 이상일 때 받습니다.</p>
+    </div>
+    <div class="room-grid">
+      <div>
+        <table>
+          <thead><tr><th>룸</th><th>인원</th><th>구성</th></tr></thead>
+          <tbody>
+            <tr><td>매화방</td><td>4~6명</td><td>좌식 원탁 하나. 창으로 기와지붕이 보입니다.</td></tr>
+            <tr><td>난초방</td><td>6~10명</td><td>좌식 긴 상. 안쪽 문을 열면 매화방과 이어져 합석할 수 있습니다.</td></tr>
+            <tr><td>국화방</td><td>10~16명</td><td>입식 테이블. 돌잔치, 상견례, 회갑 모임이 많습니다.</td></tr>
+            <tr><td>홀</td><td>1~4명</td><td>입식 테이블. 룸이 아니며 예약 없이 방문도 가능합니다.</td></tr>
+          </tbody>
+        </table>
+        <p class="note">상견례나 돌잔치는 예약 때 요청사항에 적어 주세요. 케이크 반입은 가능하고 접시와 포크를 내드립니다. 반입 음료는 1병당 마개 비용 10,000원입니다.</p>
+      </div>
+      <div class="plan">
+        <svg viewBox="0 0 480 330" role="img" aria-label="2층 평면 약도. 입구, 홀, 매화방, 난초방, 국화방이 배치되어 있다">
+          <rect x="6" y="6" width="468" height="318" fill="none" stroke="#2a2420" stroke-width="3"/>
+          <rect x="6" y="250" width="100" height="74" fill="#e9e1d1" stroke="#2a2420" stroke-width="1.5"/><text x="56" y="292" text-anchor="middle" font-size="14" font-family="Nanum Myeongjo,serif" fill="#2a2420">입구 · 계단</text>
+          <rect x="106" y="180" width="368" height="144" fill="#f3eee3" stroke="#2a2420" stroke-width="1.5"/><text x="290" y="256" text-anchor="middle" font-size="16" font-weight="700" font-family="Nanum Myeongjo,serif" fill="#2a2420">홀 (1~4명)</text>
+          <rect x="6" y="6" width="130" height="174" fill="#d8c9aa" stroke="#2a2420" stroke-width="1.5"/><text x="71" y="86" text-anchor="middle" font-size="16" font-weight="700" font-family="Nanum Myeongjo,serif" fill="#2a2420">매화방</text><text x="71" y="108" text-anchor="middle" font-size="13" fill="#2a2420">4~6명</text><circle cx="71" cy="140" r="18" fill="none" stroke="#2a2420" stroke-width="1.5"/>
+          <rect x="136" y="6" width="170" height="174" fill="#c9d3be" stroke="#2a2420" stroke-width="1.5"/><text x="221" y="86" text-anchor="middle" font-size="16" font-weight="700" font-family="Nanum Myeongjo,serif" fill="#2a2420">난초방</text><text x="221" y="108" text-anchor="middle" font-size="13" fill="#2a2420">6~10명</text><rect x="171" y="128" width="100" height="26" fill="none" stroke="#2a2420" stroke-width="1.5"/>
+          <rect x="306" y="6" width="168" height="174" fill="#e1c3b5" stroke="#2a2420" stroke-width="1.5"/><text x="390" y="86" text-anchor="middle" font-size="16" font-weight="700" font-family="Nanum Myeongjo,serif" fill="#2a2420">국화방</text><text x="390" y="108" text-anchor="middle" font-size="13" fill="#2a2420">10~16명</text><rect x="338" y="126" width="104" height="32" fill="none" stroke="#2a2420" stroke-width="1.5"/>
+          <path d="M136 180 v-20 M306 180 v-20" stroke="#f3eee3" stroke-width="5"/>
+          <text x="116" y="318" font-size="12" fill="#5f5348">주방 · 화장실은 홀 안쪽</text>
+        </svg>
+        <p>2층 평면도. 난초방과 국화방은 벽으로 나뉘어 있고, 난초방 안쪽 문으로 매화방과 이어집니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reserve" class="s">
+  <div class="wrap resv">
+    <div>
+      <div class="head" style="margin-bottom:0">
+        <h2>예약은 방문 하루 전 오후 6시까지</h2>
+        <p>전화는 02-555-0142, 영업시간 중에 받습니다. 아래 양식은 접수 후 문자로 확정 여부를 알려드립니다.</p>
+      </div>
+      <dl>
+        <dt>예약금</dt><dd>룸 예약은 1인 20,000원, 방문일 3일 전까지 취소하면 전액 돌려드립니다.</dd>
+        <dt>늦을 때</dt><dd>예약 시간에서 20분이 지나면 자리를 다른 손님께 드릴 수 있습니다.</dd>
+        <dt>알레르기</dt><dd>갑각류, 견과류, 메밀은 요청사항에 적어 주시면 대체 접시로 맞춥니다.</dd>
+      </dl>
+      <div class="resv-ph"><img src="/ai/photos/damso-table/sunlit.jpg" alt="햇빛이 드는 나무 식탁 위의 수육, 국, 김치" width="1000" height="1500" style="object-position:50% 60%"></div>
+    </div>
+    <form class="f" id="resvForm" novalidate>
+      <div class="row">
+        <div class="fld"><label for="name">예약자 이름</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="tel">연락처</label><input id="tel" name="tel" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" required></div>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="date">날짜</label><input id="date" name="date" type="date" required></div>
+        <div class="fld"><label for="meal">식사</label>
+          <select id="meal" name="meal"><option value="L">점심</option><option value="D">저녁</option></select></div>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="time">시간</label><select id="time" name="time"></select></div>
+        <div class="fld"><span class="lb" id="plbl">인원</span>
+          <div class="stepper" role="group" aria-labelledby="plbl">
+            <button type="button" id="pm" aria-label="인원 한 명 줄이기">−</button>
+            <output id="pcount" aria-live="polite">2명</output>
+            <button type="button" id="pp" aria-label="인원 한 명 늘리기">+</button>
+          </div>
+        </div>
+      </div>
+      <fieldset class="fld">
+        <legend>자리</legend>
+        <div class="rooms" id="roomBox">
+          <label><input type="radio" name="room" value="hall"><b>홀</b><span>1~4명 · 방문 가능</span></label>
+          <label><input type="radio" name="room" value="mae"><b>매화방</b><span>4~6명 · 좌식</span></label>
+          <label><input type="radio" name="room" value="nan"><b>난초방</b><span>6~10명 · 좌식</span></label>
+          <label><input type="radio" name="room" value="guk"><b>국화방</b><span>10~16명 · 입식</span></label>
+        </div>
+        <p class="hint" id="hint" aria-live="polite"></p>
+      </fieldset>
+      <div class="fld"><label for="cs">코스</label><select id="cs" name="course"></select></div>
+      <div class="fld"><label for="req">요청사항</label><textarea id="req" name="req" placeholder="알레르기, 상견례, 아기 의자 등"></textarea></div>
+      <div class="est"><span>코스 예상 금액 (음료 제외)</span><b id="est">0원</b></div>
+      <button class="btn" type="submit">예약 접수하기</button>
+      <p class="demo-msg" id="demoMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="visit" class="s alt">
+  <div class="wrap info-grid">
+    <div>
+      <div class="head" style="margin-bottom:18px"><h2>영업시간과 주차</h2></div>
+      <ul class="hours">
+        <li><span>점심</span><b>11:30~15:00 (주문 마감 14:00)</b></li>
+        <li><span>브레이크타임</span><b>15:00~17:30</b></li>
+        <li><span>저녁</span><b>17:30~22:00 (주문 마감 20:30)</b></li>
+        <li><span>휴무</span><b>매주 월요일, 설·추석 당일</b></li>
+        <li><span>주차</span><b>건물 지하 4대, 2시간 무료</b></li>
+      </ul>
+      <p class="note">지하 주차장이 차면 북촌로 공영주차장(도보 4분)을 이용해 주세요. 룸 예약 손님은 예약 때 차량번호를 알려주시면 입구에서 안내드립니다.</p>
+    </div>
+    <div id="visit-map">
+      <div class="map">
+        <svg viewBox="0 0 480 300" role="img" aria-label="담소밥상 약도. 북촌로 큰길에서 24길로 들어와 왼쪽 두 번째 건물 2층">
+          <rect width="480" height="300" fill="#e9e1d1"/>
+          <path d="M0 230 H480" stroke="#fbf8f1" stroke-width="30"/><text x="14" y="236" font-size="13" fill="#5f5348">북촌로</text>
+          <path d="M300 230 V0" stroke="#fbf8f1" stroke-width="18"/><text x="312" y="40" font-size="13" fill="#5f5348">북촌로 24길</text>
+          <rect x="20" y="40" width="110" height="70" fill="#d3c8b0"/><rect x="150" y="60" width="110" height="130" fill="#d3c8b0"/>
+          <rect x="330" y="40" width="130" height="60" fill="#d3c8b0"/>
+          <rect x="330" y="120" width="130" height="80" fill="#c9b690" stroke="#8e2b22" stroke-width="3"/>
+          <text x="395" y="156" text-anchor="middle" font-size="16" font-weight="700" font-family="Nanum Myeongjo,serif" fill="#2a2420">담소밥상</text><text x="395" y="176" text-anchor="middle" font-size="12" fill="#2a2420">2층 · 지하주차 입구 옆</text>
+          <circle cx="60" cy="254" r="14" fill="#2c3a31"/><text x="60" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#f3eee3">3</text>
+          <text x="82" y="284" font-size="12" fill="#2a2420">3호선 안국역 2번 출구에서 도보 7분</text>
+          <path d="M78 254 H300 V210" fill="none" stroke="#8e2b22" stroke-width="3" stroke-dasharray="7 5"/>
+        </svg>
+      </div>
+      <div class="addr">
+        <p><b>서울 종로구 북촌로 24길 11, 2층</b></p>
+        <p>안국역 2번 출구에서 북촌로를 따라 올라오다 24길로 우회전하면 왼쪽 두 번째 건물입니다. 입구에 항아리 세 개가 놓여 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">담소밥상</p>
+      <address>
+        상호 담소밥상 | 대표 한소영<br>
+        사업자등록번호 214-87-00531<br>
+        서울 종로구 북촌로 24길 11, 2층<br>
+        전화 02-555-0142
+      </address>
+    </div>
+    <div>
+      <ul><li><a href="#" data-x>이용약관</a></li><li><a href="#" data-x>개인정보 처리방침</a></li></ul>
+    </div>
+    <p class="copy">© 2026 담소밥상. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var COURSES = {
+    L: [
+      {n:'담소 한상', p:38000, d:'점심 대표 상차림입니다. 한 상에 모두 올려 나갑니다.', i:[['돌솥밥','밥은 주문 후 지어 12분 걸립니다'],['된장찌개 또는 순두부찌개','선택'],['제철 나물 세 가지','계절에 따라 바뀝니다'],['불고기 또는 고등어구이','선택'],['잡채와 전','매일 부치는 전 두 가지'],['숭늉과 한과','']]},
+      {n:'정갈 한상', p:55000, d:'찜과 구이가 추가되고 반찬이 열두 가지로 늘어납니다.', i:[['전복죽','작은 그릇으로 먼저 나갑니다'],['제철 샐러드','국산 잎채소와 들기름 소스'],['갈비찜','국산 한우 갈비, 대추와 밤'],['생선구이','조기 또는 가자미'],['돌솥밥과 국','국은 맑은 탕이나 된장국'],['반찬 열두 가지',''],['후식','수정과와 계절 과일']]},
+      {n:'궁중 한상', p:78000, d:'점심에도 저녁 코스와 같은 구성으로 나갑니다. 룸은 6인 이상.', i:[['잣죽',''],['구절판','아홉 가지 재료를 밀전병에 싸서 먹습니다'],['신선로','소고기와 해물, 두 명당 한 냄비'],['한우 너비아니','숯불에 구웠습니다'],['민어 전',''],['돌솥밥과 국','약밥으로 바꿀 수 있습니다'],['식혜와 약과','']]}
+    ],
+    D: [
+      {n:'담소 코스', p:68000, d:'저녁 기본 코스. 여섯 번에 나누어 나갑니다. 룸 예약 가능.', i:[['잣죽',''],['제철 전과 나물','세 가지'],['한우 너비아니','국산 한우 등심'],['생선구이','조기 또는 가자미'],['돌솥밥, 국, 반찬',''],['수정과와 한과','']]},
+      {n:'정찬 코스', p:98000, d:'구절판과 갈비찜이 들어갑니다. 상견례와 가족 모임에서 가장 많이 고르십니다.', i:[['전복죽',''],['구절판',''],['제철 샐러드',''],['갈비찜','국산 한우 갈비'],['민어 전',''],['돌솥밥과 국',''],['식혜와 곶감','']]},
+      {n:'궁중 코스', p:138000, d:'신선로와 한우 구이를 포함한 아홉 번의 상차림입니다. 이틀 전까지 예약해야 합니다.', i:[['잣죽',''],['구절판',''],['신선로','소고기와 해물'],['대하 찜','겨울에는 굴찜으로 대체'],['한우 채끝 구이','숯불'],['민어 전',''],['돌솥밥과 국',''],['약과와 유자 수정과',''],['과일','']]}
+    ]
+  };
+  var meal='L', cur=0;
+  var tabsEl=document.getElementById('courseTabs'), panelsEl=document.getElementById('coursePanels');
+  function renderCourses(){
+    tabsEl.innerHTML='';panelsEl.innerHTML='';
+    COURSES[meal].forEach(function(c,i){
+      var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.id='tab'+i;
+      b.setAttribute('aria-selected',i===cur);b.setAttribute('aria-controls','pn'+i);b.tabIndex=i===cur?0:-1;
+      b.innerHTML=c.n+'<span>'+c.p.toLocaleString('ko-KR')+'원</span>';
+      b.addEventListener('click',function(){cur=i;renderCourses();});
+      b.addEventListener('keydown',function(e){
+        var n=COURSES[meal].length,k=e.key,t=null;
+        if(k==='ArrowDown'||k==='ArrowRight')t=(i+1)%n;
+        else if(k==='ArrowUp'||k==='ArrowLeft')t=(i+n-1)%n;
+        if(t!==null){e.preventDefault();cur=t;renderCourses();document.getElementById('tab'+t).focus();}
+      });
+      tabsEl.appendChild(b);
+      var p=document.createElement('div');p.className='panel'+(i===cur?' on':'');p.id='pn'+i;p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby','tab'+i);
+      p.innerHTML='<div class="price">'+c.p.toLocaleString('ko-KR')+'<small>원 / 1인</small></div><p class="desc">'+c.d+'</p><ol class="dishes">'+c.i.map(function(d){return '<li><b>'+d[0]+'</b>'+(d[1]?'<span>'+d[1]+'</span>':'')+'</li>';}).join('')+'</ol><p class="note">메뉴는 재료 수급에 따라 일부 바뀔 수 있습니다. 가격은 부가세 포함입니다.</p>';
+      panelsEl.appendChild(p);
+    });
+  }
+  function setMeal(m){
+    meal=m;cur=0;
+    document.getElementById('mLunch').setAttribute('aria-pressed',m==='L');
+    document.getElementById('mDinner').setAttribute('aria-pressed',m==='D');
+    renderCourses();
+  }
+  document.getElementById('mLunch').onclick=function(){setMeal('L')};
+  document.getElementById('mDinner').onclick=function(){setMeal('D')};
+  renderCourses();
+
+  var bg=document.getElementById('burger'),nav=document.getElementById('nav');
+  bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');}});
+  [].slice.call(document.querySelectorAll('[data-x]')).forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+
+  var ROOMS={hall:[1,4,'홀'],mae:[4,6,'매화방'],nan:[6,10,'난초방'],guk:[10,16,'국화방']};
+  var people=2;
+  var form=document.getElementById('resvForm'),mealSel=document.getElementById('meal'),timeSel=document.getElementById('time'),csSel=document.getElementById('cs'),
+      pc=document.getElementById('pcount'),hint=document.getElementById('hint'),est=document.getElementById('est'),dateEl=document.getElementById('date');
+  var radios=[].slice.call(form.querySelectorAll('input[name=room]'));
+  var todayStr=(function(){var d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10);})();
+  dateEl.min=todayStr;
+
+  function fillTimes(){
+    var t=mealSel.value==='L'?['11:30','12:00','12:30','13:00','13:30','14:00']:['17:30','18:00','18:30','19:00','19:30','20:00','20:30'];
+    timeSel.innerHTML=t.map(function(x){return '<option>'+x+'</option>'}).join('');
+    csSel.innerHTML=COURSES[mealSel.value].map(function(c,i){return '<option value="'+i+'">'+c.n+' '+c.p.toLocaleString('ko-KR')+'원</option>'}).join('');
+  }
+  function refresh(){
+    pc.textContent=people+'명';
+    var msg='',warn=false;
+    radios.forEach(function(r){
+      var lim=ROOMS[r.value],ok=people>=lim[0]&&people<=lim[1];
+      if(r.value!=='hall'&&mealSel.value==='L'&&people<6)ok=false;
+      r.disabled=!ok;
+    });
+    var chosen=radios.filter(function(r){return r.checked&&!r.disabled})[0];
+    if(!chosen){radios.forEach(function(r){r.checked=false});var first=radios.filter(function(r){return !r.disabled})[0];if(first)first.checked=true;chosen=first;}
+    if(mealSel.value==='L'&&people>=4&&people<6)msg='점심 룸은 6명부터 받습니다. 4~5명은 홀 테이블입니다.';
+    var d=dateEl.value;
+    if(d){var day=new Date(d+'T00:00:00').getDay();if(day===1){msg='월요일은 쉬는 날입니다. 다른 날짜를 골라 주세요.';warn=true;}}
+    if(chosen&&!msg)msg=ROOMS[chosen.value][2]+' '+people+'명으로 접수됩니다.';
+    hint.textContent=msg;hint.className='hint'+(warn?' warn':'');
+    var c=COURSES[mealSel.value][+csSel.value||0];
+    est.textContent=(c.p*people).toLocaleString('ko-KR')+'원';
+  }
+  mealSel.addEventListener('change',function(){fillTimes();refresh();});
+  csSel.addEventListener('change',refresh);dateEl.addEventListener('change',refresh);
+  radios.forEach(function(r){r.addEventListener('change',refresh)});
+  document.getElementById('pm').onclick=function(){if(people>1){people--;refresh();}};
+  document.getElementById('pp').onclick=function(){if(people<16){people++;refresh();}};
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var m=document.getElementById('demoMsg'),n=document.getElementById('name').value.trim(),t=document.getElementById('tel').value.replace(/\D/g,'');
+    if(!n){m.textContent='예약자 이름을 적어 주세요.';return}
+    if(t.length<9){m.textContent='연락처를 숫자로 9자리 이상 적어 주세요.';return}
+    if(!dateEl.value){m.textContent='날짜를 골라 주세요.';return}
+    if(new Date(dateEl.value+'T00:00:00').getDay()===1){m.textContent='월요일은 쉬는 날입니다. 다른 날짜를 골라 주세요.';return}
+    m.textContent='예약이 접수되었습니다. 문자로 확정 여부를 알려드립니다.';
+  });
+  fillTimes();refresh();
+})();
+</script>
+<div class="qm"><a href="tel:025550142" aria-label="전화 02-555-0142">전화</a><a href="#reserve">예약</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

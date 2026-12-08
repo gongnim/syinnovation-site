@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>집지도 | 지도에서 거르는 새솔구 매물</title>
+<meta name="description" content="매매·전세·월세 매물을 지도 위에서 필터로 거르고, 동네 시세 흐름을 확인하는 부동산 앱. 중개사 입점 안내도 함께 있습니다.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+@font-face{font-family:'SB Aggro';font-weight:300;font-display:swap;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroL.woff') format('woff')}
+@font-face{font-family:'SB Aggro';font-weight:500;font-display:swap;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroM.woff') format('woff')}
+@font-face{font-family:'SB Aggro';font-weight:700;font-display:swap;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff') format('woff')}
+:root{
+  --bg:#f2f7ff;--sf:#ffffff;--navy:#112240;--navy2:#2b3d5e;--mut:#51607a;--ln:#d3deef;--ln2:#b7c6de;--co:#ff5a5f;--co2:#ff7c80;--r:10px;
+  --f:'Pretendard Variable',Pretendard,system-ui,-apple-system,'Malgun Gothic',sans-serif;
+  --h:'SB Aggro','Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{background:var(--bg);color:var(--navy);font:400 16px/1.7 var(--f);word-break:keep-all;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;text-align:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:clamp(16px,3.4vw,44px)}
+h1,h2,h3{font-family:var(--h);font-weight:700;letter-spacing:-.02em;line-height:1.3;word-break:keep-all}
+h1{font-size:clamp(26px,2.8vw,38px)}
+h2{font-size:clamp(24px,2.3vw,32px)}
+h3{font-size:17px}
+.mut{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:var(--r);font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--navy);transition:background .2s,color .2s,transform .15s,box-shadow .2s}
+.btn:hover{background:var(--navy);color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn.pri{background:var(--co);border-color:var(--co);color:var(--navy)}
+.btn.pri:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:rgba(242,247,255,.96);border-bottom:1px solid var(--ln)}
+.hd .in{display:flex;align-items:center;gap:30px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--h);font-weight:700;font-size:21px;letter-spacing:-.03em}
+.logo svg{width:24px;height:28px}
+.nav{display:flex;gap:26px;margin-left:30px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s}
+.nav a:hover{border-color:var(--co)}
+.hd .right{margin-left:auto;display:flex;align-items:center;gap:16px}
+.hd .lang{font-size:13px;font-weight:700;color:var(--mut)}
+.hd .lang b{color:var(--navy)}
+.hd .btn{height:38px;font-size:14px;padding:0 16px}
+.burger{display:none;width:44px;height:44px;border:1.5px solid var(--navy);border-radius:var(--r);margin-left:auto;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:11px;width:18px;height:2px;background:var(--navy);content:"";transition:transform .2s}
+.burger span{top:20px}.burger span::before{top:-6px;left:0}.burger span::after{top:6px;left:0}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.mnav{display:none}
+
+/* hero */
+.top{padding:26px 0 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.top p{margin-top:8px;color:var(--mut);font-size:15px}
+.search{position:relative;width:min(100%,420px)}
+.search input{width:100%;height:48px;border:1.5px solid var(--navy);border-radius:var(--r);background:var(--sf);padding:0 16px 0 44px;font-size:15px}
+.search svg{position:absolute;left:14px;top:14px;width:20px;height:20px}
+.search input:focus{outline:3px solid var(--co);outline-offset:1px}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.app{display:grid;grid-template-columns:392px minmax(0,1fr);height:640px;border:1.5px solid var(--navy);border-radius:14px;background:var(--sf);overflow:hidden;box-shadow:8px 8px 0 var(--navy);animation:rise .7s .1s cubic-bezier(.2,.7,.2,1) both}
+.side{display:flex;flex-direction:column;min-height:0;border-right:1.5px solid var(--navy)}
+.flt{padding:14px 16px 12px;border-bottom:1px solid var(--ln);display:grid;gap:12px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-radius:var(--r);padding:3px;gap:3px}
+.seg button{height:34px;border-radius:8px;text-align:center;font-weight:700;font-size:14px;transition:background .2s,color .2s}
+.seg button:hover{background:#e1eaf8}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.f2{display:grid;grid-template-columns:128px 1fr;gap:12px;align-items:center}
+.f2 select{height:38px;border:1px solid var(--ln2);border-radius:8px;background:var(--sf);padding:0 10px;font-size:14px;font-weight:600}
+.f2 .pr{display:flex;flex-direction:column;gap:0}
+.f2 .pr label{font-size:12px;color:var(--mut);display:flex;justify-content:space-between;font-weight:600}
+.f2 .pr label b{color:var(--navy)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:24px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--ln2)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--ln2)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--co);border:2px solid var(--navy);margin-top:-7px}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--co);border:2px solid var(--navy)}
+.cnt{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;font-size:14px;border-bottom:1px solid var(--ln)}
+.cnt b{font-family:var(--h);font-size:16px}
+.cnt select{border:0;background:transparent;font-weight:700;font-size:13px;color:var(--navy2);padding:4px}
+.list{list-style:none;overflow-y:auto;flex:1;min-height:0}
+.item{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid var(--ln);width:100%;transition:background .2s;position:relative}
+.item:hover{background:#f6f9ff}
+.item.on{background:#fff2f2;box-shadow:inset 4px 0 0 var(--co)}
+.item .ph{width:104px;height:78px;border-radius:8px;overflow:hidden;background:var(--ln)}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.item:hover .ph img{transform:scale(1.04)}
+.item .ty{font-size:12px;font-weight:700;color:var(--mut)}
+.item .pc{font-family:var(--h);font-size:19px;line-height:1.3;margin:1px 0}
+.item .nm{font-size:14px;font-weight:600}
+.item .sp{font-size:13px;color:var(--mut)}
+.empty{padding:40px 24px;color:var(--mut);font-size:15px}
+.empty button{display:block;margin-top:12px;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.mapw{position:relative;background:#f4f7fc;min-width:0;min-height:0;overflow:hidden}
+.mapw>svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{cursor:pointer;outline:none}
+.pin .bd{transition:fill .15s}
+.pin g.s{transition:transform .15s;transform-box:fill-box;transform-origin:50% 100%}
+.pin:hover g.s{transform:translateY(-3px)}
+.pin:focus-visible .bd{stroke:var(--navy);stroke-width:3}
+.pin.on g.s{transform:scale(1.18)}
+.pin.on .bd{fill:var(--navy)}
+.pin.on text{fill:#fff}
+.pin.hv .bd{stroke:var(--navy);stroke-width:2.5}
+.mlabel{font:700 11px var(--f);fill:#6b7a93;letter-spacing:.02em}
+.mctl{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;border:1.5px solid var(--navy);border-radius:var(--r);overflow:hidden;background:var(--sf)}
+.mctl button{width:40px;height:40px;text-align:center;font-weight:700;font-size:20px;line-height:38px}
+.mctl button+button{border-top:1px solid var(--ln)}
+.mctl button:hover{background:var(--bg)}
+.legend{position:absolute;left:14px;top:14px;background:var(--sf);border:1.5px solid var(--navy);border-radius:var(--r);padding:7px 12px;font-size:13px;font-weight:700}
+.det{position:absolute;left:14px;bottom:14px;width:min(430px,calc(100% - 28px));background:var(--sf);border:1.5px solid var(--navy);border-radius:14px;box-shadow:6px 6px 0 var(--navy);display:none;grid-template-columns:150px 1fr;overflow:hidden;animation:rise .25s both}
+.det.show{display:grid}
+.det .im{height:100%;min-height:170px}
+.det .im img{width:100%;height:100%;object-fit:cover}
+.det .tx{padding:14px 16px 14px;position:relative}
+.det .x{position:absolute;right:6px;top:6px;width:32px;height:32px;text-align:center;font-size:20px;line-height:30px;border-radius:8px}
+.det .x:hover{background:var(--bg)}
+.det .pc{font-family:var(--h);font-size:22px;line-height:1.3;padding-right:30px}
+.det h3{font-size:15px;font-family:var(--f);font-weight:700;margin-top:2px}
+.det dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13px;margin:8px 0 10px}
+.det dt{color:var(--mut)}
+.det .ac{display:flex;gap:8px}
+.det .ac .btn{height:36px;font-size:13px;padding:0 14px}
+.det .ac .zz{width:36px;padding:0;font-size:18px}
+.det .ac .zz[aria-pressed=true]{background:var(--co);border-color:var(--co);color:var(--navy)}
+.det .ok{font-size:13px;font-weight:700;margin-top:8px;display:none}
+.det .ok.show{display:block}
+
+/* sections */
+.sec{padding:96px 0 0}
+.cs{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px;align-items:start}
+.cs .l p{margin-top:14px;color:var(--mut);max-width:40ch}
+.ctl{margin-top:26px;display:grid;gap:14px}
+.ctl .lb{font-size:13px;font-weight:700;color:var(--mut);margin-bottom:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{height:38px;padding:0 16px;border:1.5px solid var(--navy);border-radius:999px;font-weight:700;font-size:14px;transition:background .2s,color .2s}
+.tabs button:hover{background:#e1eaf8}
+.tabs button[aria-pressed=true]{background:var(--navy);color:#fff}
+.kpi{margin-top:26px;border-top:1.5px solid var(--navy)}
+.kpi div{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.kpi b{font-family:var(--h);font-size:20px}
+.chart{background:var(--sf);border:1.5px solid var(--navy);border-radius:14px;padding:18px 18px 12px;position:relative;box-shadow:8px 8px 0 var(--navy)}
+.chart .hd2{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:700;margin-bottom:6px;flex-wrap:wrap}
+.chart .hd2 span{color:var(--mut);font-weight:500}
+#cv{width:100%;height:320px;display:block;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:var(--navy);color:#fff;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .12s;transform:translate(-50%,-100%)}
+.tip.show{opacity:1}
+.chart .fn{font-size:12px;color:var(--mut);margin-top:4px}
+
+.agent{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;align-items:start}
+.plan{margin-top:24px;border-top:1.5px solid var(--navy);font-size:15px}
+.plan div{display:grid;grid-template-columns:140px 1fr auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--ln);align-items:baseline}
+.plan dt{font-weight:700}
+.plan dd{color:var(--mut)}
+.plan dd.pr{color:var(--navy);font-weight:700;text-align:right}
+.steps{list-style:none;margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{padding:14px 16px 0 0;border-top:3px solid var(--navy);font-size:14px;color:var(--mut)}
+.steps li b{display:block;color:var(--navy);font-size:16px;margin-bottom:2px}
+.steps li:first-child{border-color:var(--co)}
+.fm{background:var(--sf);border:1.5px solid var(--navy);border-radius:14px;padding:26px;box-shadow:8px 8px 0 var(--navy);display:grid;gap:14px}
+.fm h3{font-size:19px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:5px}
+.fld input,.fld select{width:100%;height:44px;border:1.5px solid var(--ln2);border-radius:var(--r);padding:0 12px;background:var(--sf);font-size:15px}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(255,90,95,.4)}
+.agree{display:flex;gap:10px;font-size:13px;color:var(--mut);align-items:flex-start}
+.agree input{width:18px;height:18px;margin-top:2px;accent-color:var(--navy)}
+.err{font-size:13px;color:#b4232a;font-weight:600}
+.done{display:none;background:#fff2f2;border:1.5px solid var(--co);border-radius:var(--r);padding:12px 14px;font-weight:700;font-size:14px}
+.done.show{display:block}
+footer{margin-top:110px;background:var(--navy);color:#cdd8ec;padding:44px 0 96px;font-size:13px}
+footer .t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer address{font-style:normal;line-height:1.9}
+footer b{color:#fff}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+.quick{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;flex-direction:column;border:1.5px solid var(--navy);background:var(--sf);border-radius:12px;overflow:hidden;box-shadow:4px 4px 0 var(--navy)}
+.quick a{padding:10px 16px;font-size:13px;font-weight:700;text-decoration:none;text-align:center;border-bottom:1px solid var(--ln)}
+.quick a:last-child{background:var(--co);border:0}
+.quick a:hover{background:var(--navy);color:#fff}
+
+@media (max-width:1100px){
+  .app{grid-template-columns:340px minmax(0,1fr)}
+  .item{grid-template-columns:84px 1fr}.item .ph{width:84px;height:68px}
+  .cs,.agent{grid-template-columns:1fr;gap:36px}
+}
+@media (max-width:860px){
+  .nav,.hd .right{display:none}
+  .burger{display:block}
+  .mnav{position:fixed;inset:64px 0 0;background:var(--bg);z-index:49;padding:20px;flex-direction:column}
+  .mnav.open{display:flex}
+  .mnav a{padding:16px 0;border-bottom:1px solid var(--ln);font-size:18px;font-weight:700;text-decoration:none}
+  .app{display:flex;flex-direction:column;height:auto;box-shadow:5px 5px 0 var(--navy)}
+  .side{display:contents}
+  .flt{order:1}
+  .mapw{order:2;border-top:1px solid var(--ln);height:auto;overflow:visible;background:#f7f9fd}
+  .mapw>svg{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:900/640;display:block}
+  .cnt{order:3}
+  .list{order:4;overflow:visible;max-height:none}
+  .item{grid-template-columns:96px 1fr}.item .ph{width:96px;height:74px}
+  .mapw .det{position:relative;left:auto;bottom:auto;width:100%;border-width:1.5px 0 0;border-radius:0;box-shadow:none;grid-template-columns:104px 1fr}
+  .det .im{min-height:0}
+  .det .pc{font-size:18px}
+  .sec{padding-top:64px}
+  .steps{grid-template-columns:1fr 1fr;row-gap:18px}
+  .two{grid-template-columns:1fr}
+  .plan div{grid-template-columns:1fr auto;gap:4px 12px}
+  .plan dd:not(.pr){grid-column:1/-1;order:3}
+  .quick{flex-direction:row;right:10px;bottom:10px}
+  .quick a{border-bottom:0;border-right:1px solid var(--ln);padding:10px 12px}
+  #cv{height:260px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="집지도 처음으로">
+      <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1C6.2 1 2 5.3 2 10.6 2 17.4 12 27 12 27s10-9.600 10-16.400C22 5.300 17.800 1 12 1z" fill="#ff5a5f" stroke="#112240" stroke-width="2"/><path d="M7 11.500 12 7.200l5 4.300V16H7z" fill="#112240"/></svg>
+      집지도
+    </a>
+    <nav class="nav" aria-label="주 메뉴"><a href="#top">매물 찾기</a><a href="#price">동네 시세</a><a href="#agent">중개사 입점</a><a href="#help">고객센터</a></nav>
+    <div class="right"><span class="lang"><b>KR</b> / EN</span><a class="btn pri" href="#agent">중개사 입점</a></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="#top">매물 찾기</a><a href="#price">동네 시세</a><a href="#agent">중개사 입점</a><a href="#help">고객센터</a></nav>
+
+<main id="top">
+<section>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>새솔구 매물, 지도에서 바로 거릅니다</h1>
+        <p>거래 유형, 면적, 가격을 바꾸면 지도의 핀과 목록이 같이 바뀝니다.</p>
+      </div>
+      <div class="search" role="search">
+        <svg viewBox="0 0 20 20" fill="none" stroke="#112240" stroke-width="2" aria-hidden="true"><circle cx="8.500" cy="8.500" r="5.500"/><path d="m13 13 4 4"/></svg>
+        <input id="q" type="search" placeholder="단지명이나 동네로 검색" aria-label="단지명이나 동네로 검색" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="app" id="app">
+      <div class="side">
+        <div class="flt">
+          <div class="seg" id="seg" role="group" aria-label="거래 유형">
+            <button data-v="all" aria-pressed="true">전체</button><button data-v="매매" aria-pressed="false">매매</button><button data-v="전세" aria-pressed="false">전세</button><button data-v="월세" aria-pressed="false">월세</button>
+          </div>
+          <div class="f2">
+            <select id="area" aria-label="전용면적">
+              <option value="all">면적 전체</option><option value="s">40㎡ 미만</option><option value="m">40~60㎡</option><option value="l">60㎡ 이상</option>
+            </select>
+            <div class="pr"><label for="pmax">가격 상한 <b id="pout">제한 없음</b></label><input type="range" id="pmax" min="2000" max="100000" step="1000" value="100000"></div>
+          </div>
+        </div>
+        <div class="cnt"><span>매물 <b id="n">6</b>개</span><select id="sort" aria-label="정렬"><option value="def">추천순</option><option value="p">낮은 가격순</option><option value="a">넓은 면적순</option></select></div>
+        <ul class="list" id="list"></ul>
+      </div>
+      <div class="mapw" id="mapw">
+        <svg id="map" viewBox="0 0 900 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="새솔구 하늘마을 일대 약도. 매물 위치 핀이 표시되어 있습니다."></svg>
+        <div class="legend" id="legend">하늘마을 일대</div>
+        <div class="mctl"><button id="zi" aria-label="지도 확대">+</button><button id="zo" aria-label="지도 축소">−</button></div>
+        <div class="det" id="det" role="dialog" aria-label="매물 상세"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="price">
+  <div class="wrap cs">
+    <div class="l">
+      <h2>하늘마을 일대 시세 흐름</h2>
+      <p>중개사가 올린 매물의 평균 호가를 월 단위로 모았습니다. 거래 유형과 기간, 평형을 바꿔 볼 수 있습니다.</p>
+      <div class="ctl">
+        <div><div class="lb">거래 유형</div><div class="tabs" id="ctype"><button data-v="매매" aria-pressed="true">매매</button><button data-v="전세" aria-pressed="false">전세</button><button data-v="월세" aria-pressed="false">월세</button></div></div>
+        <div><div class="lb">기간</div><div class="tabs" id="cper"><button data-v="6" aria-pressed="false">6개월</button><button data-v="12" aria-pressed="true">1년</button><button data-v="24" aria-pressed="false">2년</button></div></div>
+        <div><div class="lb">전용면적</div><div class="tabs" id="csz"><button data-v="59" aria-pressed="true">59㎡</button><button data-v="84" aria-pressed="false">84㎡</button></div></div>
+      </div>
+      <div class="kpi"><div><span>최근 평균 호가</span><b id="k1">-</b></div><div><span id="k2l">기간 시작 대비</span><b id="k2">-</b></div></div>
+    </div>
+    <div class="chart">
+      <div class="hd2"><strong id="ct">하늘마을 매매 · 전용 59㎡</strong><span id="cu">단위 만원</span></div>
+      <svg id="cv" role="img" aria-label="월별 평균 호가 꺾은선 그래프"></svg>
+      <div class="tip" id="tip"></div>
+      <p class="fn">그래프 위에 마우스를 올리거나 터치하면 그달 값이 표시됩니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="agent">
+  <div class="wrap agent">
+    <div>
+      <h2>중개사 입점 안내</h2>
+      <p class="mut" style="margin-top:14px;max-width:46ch">등록된 개업 공인중개사 사무소가 매물을 직접 올립니다. 입점 신청 후 서류를 확인하고 계정을 발급합니다.</p>
+      <ol class="steps">
+        <li><b>신청</b>아래 양식 제출</li>
+        <li><b>서류 확인</b>중개사무소 등록증</li>
+        <li><b>계정 발급</b>확인 후 영업일 이틀</li>
+        <li><b>매물 등록</b>사진과 위치 입력</li>
+      </ol>
+      <dl class="plan">
+        <div><dt>기본 입점</dt><dd>매물 등록과 문의 알림, 관리 화면</dd><dd class="pr">0원</dd></div>
+        <div><dt>상단 노출</dt><dd>지도 핀과 목록 상단에 우선 표시</dd><dd class="pr">월 99,000원</dd></div>
+        <div><dt>사진 촬영 대행</dt><dd>서울 전 지역 방문 촬영, 보정 포함</dd><dd class="pr">건당 30,000원</dd></div>
+      </dl>
+    </div>
+    <form class="fm" id="af" novalidate>
+      <h3>입점 신청</h3>
+      <div class="two">
+        <div class="fld"><label for="a1">사무소명</label><input id="a1" required autocomplete="organization"></div>
+        <div class="fld"><label for="a2">대표 공인중개사</label><input id="a2" required autocomplete="name"></div>
+      </div>
+      <div class="two">
+        <div class="fld"><label for="a3">연락처</label><input id="a3" type="tel" required autocomplete="tel" inputmode="tel"></div>
+        <div class="fld"><label for="a4">관할 지역</label><select id="a4"><option>새솔구 하늘동</option><option>새솔구 노을동</option><option>새솔구 꽃내동</option><option>그 외 지역</option></select></div>
+      </div>
+      <div class="fld"><label for="a5">중개사무소 등록번호</label><input id="a5" required inputmode="numeric" placeholder="숫자와 하이픈만 입력"></div>
+      <label class="agree"><input type="checkbox" id="a6"><span>입점 심사를 위한 개인정보 수집·이용에 동의합니다.</span></label>
+      <div class="err" id="aerr" role="alert"></div>
+      <button class="btn pri" type="submit">입점 신청하기</button>
+      <div class="done" id="adone" role="status">문의가 접수되었습니다. 확인 후 연락드리겠습니다.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="help">
+  <div class="wrap t">
+    <address>
+      <b>주식회사 집지도</b><br>
+      대표 오지현 · 사업자등록번호 318-86-02741<br>
+      서울 서초구 서초대로 74길 33, 5층<br>
+      고객센터 02-555-0163 · 평일 09:00 ~ 18:00 · help@homemap.example<br>
+      집지도는 중개 플랫폼이며 거래 당사자가 아닙니다. 매물 정보는 등록한 중개사 책임 아래 제공됩니다.
+    </address>
+    <div>
+      <nav><a href="#">이용약관</a><a href="#"><b>개인정보 처리방침</b></a><a href="#">위치기반서비스 이용약관</a></nav>
+      <p style="margin-top:14px">© Homemap Inc. · 최근 업데이트 2026.12.08</p>
+    </div>
+  </div>
+</footer>
+
+<div class="quick" aria-label="빠른 메뉴"><a href="tel:025550163">전화 문의</a><a href="#agent">입점 문의</a></div>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#ff5a5f"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var P='/ai/photos/homemap-proptech/';
+  var L=[
+    {id:1,ty:'매매',nm:'솔여울 마을 112동',kind:'아파트',p:82000,rent:0,a:84.9,fl:'12층',rm:'방 3 · 욕실 2',ad:'새솔구 하늘로 24길',mv:'즉시 입주',mg:'관리비 21만원',x:690,y:170,img:'41136598.jpg',ag:'하늘 한마음공인중개사사무소'},
+    {id:2,ty:'매매',nm:'꽃내 하늘빌',kind:'아파트',p:54500,rent:0,a:59.8,fl:'5층',rm:'방 2 · 욕실 1',ad:'새솔구 꽃내로 9',mv:'2027.02 입주 가능',mg:'관리비 14만원',x:230,y:190,img:'26812577.jpg',ag:'꽃내 우리공인중개사사무소'},
+    {id:3,ty:'전세',nm:'도담 리버뷰',kind:'아파트',p:38000,rent:0,a:74.2,fl:'9층',rm:'방 3 · 욕실 1',ad:'새솔구 노을대로 120',mv:'협의 가능',mg:'관리비 18만원',x:480,y:360,img:'6585598.jpg',ag:'노을 바른공인중개사사무소'},
+    {id:4,ty:'전세',nm:'가온누리 빌라 B동',kind:'빌라',p:29000,rent:0,a:49.5,fl:'3층',rm:'방 2 · 욕실 1',ad:'새솔구 가온길 31',mv:'2027.01 입주 가능',mg:'관리비 6만원',x:120,y:420,img:'6077368.jpg',ag:'하늘 한마음공인중개사사무소'},
+    {id:5,ty:'월세',nm:'이음채 오피스텔',kind:'오피스텔',p:1000,rent:78,a:33.1,fl:'14층',rm:'원룸 · 욕실 1',ad:'새솔구 솔빛역로 15',mv:'즉시 입주',mg:'관리비 9만원',x:600,y:280,img:'7587828.jpg',ag:'솔빛 믿음공인중개사사무소'},
+    {id:6,ty:'월세',nm:'노을골 빌라 A동',kind:'빌라',p:2000,rent:55,a:41.6,fl:'2층',rm:'방 2 · 욕실 1',ad:'새솔구 노을골길 8',mv:'2027.01 입주 가능',mg:'관리비 5만원',x:340,y:520,img:'36178449.jpg',ag:'노을 바른공인중개사사무소'}
+  ];
+  function won(v){ if(v>=10000){var e=Math.floor(v/10000),r=v%10000;return e+'억'+(r?' '+r.toLocaleString('ko-KR'):'')} return v.toLocaleString('ko-KR')}
+  function lbl(l){return l.ty==='월세'?won(l.p)+' / '+l.rent:won(l.p)}
+  function short(l){return l.ty==='월세'?l.p+'/'+l.rent:(l.p>=10000?String(Math.round(l.p/100)/100)+'억':l.p.toLocaleString('ko-KR'))}
+  var st={ty:'all',area:'all',max:100000,sort:'def',q:'',sel:null,hv:null};
+
+  /* ---- map ---- */
+  var svg=$('map'),NS='http://www.w3.org/2000/svg',vb={x:0,y:0,w:900,h:640};
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+  var river=[[-30,500],[240,500],[470,455],[680,370],[930,350]];
+  function dseg(px,py,a,b){var dx=b[0]-a[0],dy=b[1]-a[1],t=((px-a[0])*dx+(py-a[1])*dy)/(dx*dx+dy*dy);t=Math.max(0,Math.min(1,t));var cx=a[0]+t*dx,cy=a[1]+t*dy;return Math.hypot(px-cx,py-cy)}
+  function dr(px,py){var m=1e9;for(var i=0;i<river.length-1;i++)m=Math.min(m,dseg(px,py,river[i],river[i+1]));return m}
+  function seed(n){var s=n*9301+49297;return function(){s=(s*9301+49297)%233280;return s/233280}}
+  var rnd=seed(7);
+  var base=el('g',{},svg);
+  el('rect',{x:-100,y:-100,width:1100,height:840,fill:'#f7f9fd'},base);
+  var park={x:30,y:40,w:150,h:120};
+  var bl=el('g',{},base);
+  for(var gx=0;gx<12;gx++)for(var gy=0;gy<9;gy++){
+    var cx=gx*80+8,cy=gy*72+8,w=64,h=56,mx=cx+w/2,my=cy+h/2;
+    if(dr(mx,my)<62)continue;
+    if(mx>park.x-10&&mx<park.x+park.w+10&&my>park.y-10&&my<park.y+park.h+10)continue;
+    var ex=3+Math.floor(rnd()*6);
+    if(rnd()<.3){w=30;}
+    el('rect',{x:cx+ex*.6,y:cy+ex,width:w,height:h,rx:3,fill:'#c3d0e4'},bl);
+    el('rect',{x:cx,y:cy,width:w,height:h,rx:3,fill:rnd()<.25?'#e4ebf6':'#d8e2f1'},bl);
+    if(w===30){el('rect',{x:cx+w+4,y:cy,width:w-0,height:h,rx:3,fill:'#dde6f3'},bl)}
+  }
+  el('rect',{x:park.x,y:park.y,width:park.w,height:park.h,rx:10,fill:'#cfe6d6'},base);
+  [[60,70],[90,110],[130,70],[150,125],[55,130],[110,85]].forEach(function(t){el('circle',{cx:t[0],cy:t[1],r:9,fill:'#a9d3b7'},base)});
+  var rv=el('path',{d:'M'+river.map(function(p){return p.join(' ')}).join(' L'),fill:'none',stroke:'#b9d6f6','stroke-width':54,'stroke-linejoin':'round','stroke-linecap':'round'},base);
+  el('path',{d:'M'+river.map(function(p){return p.join(' ')}).join(' L'),fill:'none',stroke:'#cfe3fa','stroke-width':36,'stroke-linejoin':'round','stroke-linecap':'round'},base);
+  /* major roads */
+  function road(d,w){el('path',{d:d,fill:'none',stroke:'#aebdd5','stroke-width':w+4,'stroke-linecap':'butt'},base);el('path',{d:d,fill:'none',stroke:'#fff','stroke-width':w},base)}
+  road('M-20 236 L920 236',20);
+  road('M400 -20 L400 660',24);
+  road('M-20 600 L420 600 L560 520 L920 520',12);
+  road('M820 -20 L820 660',12);
+  var lab=el('g',{},base);
+  function t(x,y,s,rot){var e=el('text',{x:x,y:y,class:'mlabel','text-anchor':'middle',transform:rot?'rotate('+rot+' '+x+' '+y+')':''},lab);e.textContent=s}
+  t(200,230,'하늘로');t(400,120,'노을대로',-90);t(105,105,'꽃내공원');t(560,478,'하늘천',-20);t(250,590,'솔빛로');
+  /* station + school */
+  var sg=el('g',{transform:'translate(400,236)'},base);
+  el('circle',{r:14,fill:'#112240',stroke:'#fff','stroke-width':3},sg);el('text',{y:4,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#fff','font-family':'sans-serif'},sg).textContent='역';
+  var stt=el('text',{x:400,y:274,class:'mlabel','text-anchor':'middle'},base);stt.textContent='솔빛역';
+  el('rect',{x:742,y:78,width:38,height:28,rx:4,fill:'#e7c9ca'},base);var sc=el('text',{x:761,y:126,class:'mlabel','text-anchor':'middle'},base);sc.textContent='새솔초';
+  var pg=el('g',{},svg);
+
+  function applyVB(){svg.setAttribute('viewBox',vb.x+' '+vb.y+' '+vb.w+' '+vb.h)}
+  var zoom=1;
+  function setZoom(z,cx,cy){
+    zoom=Math.max(1,Math.min(2.4,z));var w=900/zoom,h=640/zoom;
+    cx=cx==null?vb.x+vb.w/2:cx;cy=cy==null?vb.y+vb.h/2:cy;
+    vb.w=w;vb.h=h;vb.x=Math.max(0,Math.min(900-w,cx-w/2));vb.y=Math.max(0,Math.min(640-h,cy-h/2));applyVB();
+  }
+  $('zi').onclick=function(){setZoom(zoom+.4)};$('zo').onclick=function(){setZoom(zoom-.4)};
+
+  /* ---- filter ---- */
+  function filtered(){
+    var r=L.filter(function(l){
+      if(st.ty!=='all'&&l.ty!==st.ty)return false;
+      if(st.area==='s'&&!(l.a<40))return false;
+      if(st.area==='m'&&!(l.a>=40&&l.a<60))return false;
+      if(st.area==='l'&&!(l.a>=60))return false;
+      if(l.p>st.max)return false;
+      if(st.q){var q=st.q.toLowerCase();if((l.nm+l.ad+l.kind).toLowerCase().indexOf(q)<0)return false}
+      return true;
+    });
+    if(st.sort==='p')r.sort(function(a,b){return a.p-b.p||a.rent-b.rent});
+    if(st.sort==='a')r.sort(function(a,b){return b.a-a.a});
+    return r;
+  }
+  function render(){
+    var r=filtered();
+    if(st.sel&&!r.some(function(l){return l.id===st.sel}))st.sel=null;
+    $('n').textContent=r.length;
+    var ul=$('list');ul.innerHTML='';
+    if(!r.length){ul.innerHTML='<li class="empty">조건에 맞는 매물이 없습니다.<button id="rs" type="button">필터 초기화</button></li>';$('rs').onclick=reset}
+    r.forEach(function(l){
+      var li=document.createElement('li');
+      var b=document.createElement('button');b.type='button';b.className='item'+(st.sel===l.id?' on':'');b.dataset.id=l.id;
+      b.innerHTML='<span class="ph"><img src="'+P+l.img+'" alt="'+l.nm+' 사진" width="104" height="78" loading="lazy"></span><span><span class="ty">'+l.ty+' · '+l.kind+'</span><br><span class="pc">'+lbl(l)+'</span><br><span class="nm">'+l.nm+'</span><br><span class="sp">전용 '+l.a+'㎡ · '+l.fl+'</span></span>';
+      b.onclick=function(){select(l.id,true)};
+      b.onmouseenter=function(){st.hv=l.id;pins()};b.onmouseleave=function(){st.hv=null;pins()};
+      li.appendChild(b);ul.appendChild(li);
+    });
+    pins();detail();
+  }
+  function pins(){
+    pg.innerHTML='';
+    var r=filtered();
+    r.slice().sort(function(a,b){return (a.id===st.sel)-(b.id===st.sel)}).forEach(function(l){
+      var s=short(l),w=Math.max(46,s.length*9.5+18),g=el('g',{class:'pin'+(st.sel===l.id?' on':'')+(st.hv===l.id?' hv':''),transform:'translate('+l.x+','+l.y+') scale('+(window.innerWidth<=600?2.1:window.innerWidth<=860?1.4:1)+')',tabindex:0,role:'button','aria-label':l.nm+' '+l.ty+' '+lbl(l)},pg);
+      var sg=el('g',{class:'s'},g);
+      el('path',{d:'M0 0 L-7 -10 L7 -10Z',fill:'#112240'},sg);
+      el('rect',{class:'bd',x:-w/2,y:-38,width:w,height:30,rx:9,fill:'#ff5a5f',stroke:'#112240','stroke-width':2},sg);
+      el('path',{d:'M-6 -9 L0 -2 L6 -9Z',fill:st.sel===l.id?'#112240':'#ff5a5f'},sg);
+      var tx=el('text',{x:0,y:-18,'text-anchor':'middle','font-size':13,'font-weight':700,fill:'#112240','font-family':"'Pretendard Variable',Pretendard,sans-serif"},sg);tx.textContent=s;
+      g.addEventListener('click',function(e){e.stopPropagation();select(l.id,false)});
+      g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();select(l.id,false)}});
+      g.addEventListener('mouseenter',function(){st.hv=l.id;markList()});g.addEventListener('mouseleave',function(){st.hv=null;markList()});
+    });
+  }
+  function markList(){}
+  function select(id,fromList){
+    st.sel=st.sel===id&&!fromList?null:id;
+    var l=L.filter(function(x){return x.id===st.sel})[0];
+    if(l&&zoom>1)setZoom(zoom,l.x,l.y);
+    render();
+    if(l){var it=document.querySelector('.item[data-id="'+l.id+'"]');if(it&&window.innerWidth>860)it.scrollIntoView({block:'nearest'})}
+  }
+  function detail(){
+    var d=$('det'),l=L.filter(function(x){return x.id===st.sel})[0];
+    if(!l){d.className='det';d.innerHTML='';return}
+    d.className='det show';
+    d.innerHTML='<div class="im"><img src="'+P+l.img+'" alt="'+l.nm+' 사진" width="150" height="170"></div><div class="tx"><button class="x" type="button" aria-label="상세 닫기">×</button><div class="pc">'+l.ty+' '+lbl(l)+'</div><h3>'+l.nm+'</h3><dl><dt>전용</dt><dd>'+l.a+'㎡ · '+l.fl+' · '+l.rm+'</dd><dt>주소</dt><dd>'+l.ad+'</dd><dt>입주</dt><dd>'+l.mv+' · '+l.mg+'</dd><dt>중개</dt><dd>'+l.ag+'</dd></dl><div class="ac"><button class="btn pri" type="button" id="inq">중개사에게 문의</button><button class="btn zz" type="button" id="zz" aria-pressed="false" aria-label="찜하기">♡</button></div><div class="ok" id="inqok" role="status">문의가 접수되었습니다. 중개사가 확인 후 연락드립니다.</div></div>';
+    d.querySelector('.x').onclick=function(){st.sel=null;render()};
+    $('inq').onclick=function(){$('inqok').classList.add('show')};
+    $('zz').onclick=function(){var p=this.getAttribute('aria-pressed')==='true';this.setAttribute('aria-pressed',!p);this.textContent=p?'♡':'♥'};
+  }
+  function pa(){svg.setAttribute('preserveAspectRatio',window.innerWidth<=860?'xMidYMid meet':'xMidYMid slice')}
+  pa();window.addEventListener('resize',function(){pa();pins()});
+  svg.addEventListener('click',function(){if(st.sel){st.sel=null;render()}});
+  function reset(){st.ty='all';st.area='all';st.max=100000;st.q='';$('q').value='';$('area').value='all';$('pmax').value=100000;syncUI();render()}
+  function syncUI(){
+    document.querySelectorAll('#seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===st.ty)});
+    $('pout').textContent=st.max>=100000?'제한 없음':won(st.max)+' 이하';
+  }
+  document.querySelectorAll('#seg button').forEach(function(b){b.onclick=function(){st.ty=b.dataset.v;syncUI();render()}});
+  $('area').onchange=function(){st.area=this.value;render()};
+  $('pmax').oninput=function(){st.max=+this.value;syncUI();render()};
+  $('sort').onchange=function(){st.sort=this.value;render()};
+  $('q').oninput=function(){st.q=this.value.trim();render()};
+  syncUI();render();
+
+  /* ---- chart ---- */
+  var cs={ty:'매매',per:12,sz:'59'};
+  var B={'매매':{59:51500,84:74500},'전세':{59:30500,84:41800},'월세':{59:62,84:84}};
+  var SL={'매매':.0042,'전세':.0031,'월세':.0036};
+  function series(){
+    var b=B[cs.ty][cs.sz],out=[];
+    for(var i=0;i<24;i++){var v=b*(1+SL[cs.ty]*i+.011*Math.sin(i*.85+(cs.sz==='84'?1:0))+.006*Math.cos(i*1.7));out.push(cs.ty==='월세'?Math.round(v):Math.round(v/100)*100)}
+    return out;
+  }
+  function mlabel(i){var m=(11-(23-i)%12+12)%12;var y=2026-Math.floor(((23-i)+(11-10))/12);var mm=((10-(23-i))%12+12)%12+1;var yy=2026+Math.floor((10-(23-i))/12);return yy+'.'+(mm<10?'0'+mm:mm)}
+  function fmt(v){return cs.ty==='월세'?v+'만원':won(v)+(v>=10000?'':'만원')}
+  var cv=$('cv'),tip=$('tip'),cdata=[];
+  function drawChart(){
+    var all=series(),data=all.slice(24-cs.per),labels=[];
+    for(var i=24-cs.per;i<24;i++)labels.push(mlabel(i));
+    cdata=data;
+    var W=cv.clientWidth||600,H=cv.clientHeight||300,pl=54,pr=18,pt=16,pb=30;
+    cv.setAttribute('viewBox','0 0 '+W+' '+H);cv.innerHTML='';
+    var mn=Math.min.apply(null,data),mx=Math.max.apply(null,data),pad=(mx-mn)*.25||mx*.02;mn-=pad;mx+=pad;
+    var X=function(i){return pl+(W-pl-pr)*i/(data.length-1)},Y=function(v){return pt+(H-pt-pb)*(1-(v-mn)/(mx-mn))};
+    for(var g=0;g<=4;g++){var v=mn+(mx-mn)*g/4,y=Y(v);
+      el('line',{x1:pl,x2:W-pr,y1:y,y2:y,stroke:'#d3deef','stroke-width':1},cv);
+      var tt=el('text',{x:pl-8,y:y+4,'text-anchor':'end','font-size':12,fill:'#51607a','font-family':"'Pretendard Variable',Pretendard,sans-serif"},cv);tt.textContent=cs.ty==='월세'?Math.round(v):(v>=10000?(v/10000).toFixed(1)+'억':Math.round(v/100)*100)}
+    var cnt=W<520?3:6,step=Math.ceil((data.length-1)/(cnt-1));
+    data.forEach(function(_,i){if((data.length-1-i)%step===0){var tx=el('text',{x:X(i),y:H-8,'text-anchor':i===data.length-1?'end':(i===0?'start':'middle'),'font-size':12,fill:'#51607a','font-family':"'Pretendard Variable',Pretendard,sans-serif"},cv);tx.textContent=labels[i]}});
+    var d=data.map(function(v,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)}).join(' ');
+    el('path',{d:d+' L'+X(data.length-1)+' '+(H-pb)+' L'+X(0)+' '+(H-pb)+'Z',fill:'#112240','fill-opacity':.07},cv);
+    el('path',{d:d,fill:'none',stroke:'#112240','stroke-width':3,'stroke-linejoin':'round','stroke-linecap':'round'},cv);
+    var last=data.length-1;
+    var dot=el('circle',{cx:X(last),cy:Y(data[last]),r:7,fill:'#ff5a5f',stroke:'#112240','stroke-width':2.500},cv);
+    var cur=el('line',{x1:0,x2:0,y1:pt,y2:H-pb,stroke:'#112240','stroke-width':1.500,'stroke-dasharray':'4 4',opacity:0},cv);
+    var hd=el('circle',{r:6,fill:'#fff',stroke:'#112240','stroke-width':2.500,opacity:0},cv);
+    function at(clientX){
+      var r=cv.getBoundingClientRect(),x=(clientX-r.left)*(W/r.width),i=Math.round((x-pl)/((W-pl-pr)/(data.length-1)));
+      i=Math.max(0,Math.min(data.length-1,i));
+      cur.setAttribute('x1',X(i));cur.setAttribute('x2',X(i));cur.setAttribute('opacity',1);
+      hd.setAttribute('cx',X(i));hd.setAttribute('cy',Y(data[i]));hd.setAttribute('opacity',1);
+      tip.textContent=labels[i]+'  '+fmt(data[i]);tip.classList.add('show');
+      var box=cv.parentNode.getBoundingClientRect();tip.style.left=Math.max(60,Math.min(box.width-60,(r.left-box.left)+X(i)*r.width/W))+'px';tip.style.top=((r.top-box.top)+Y(data[i])*r.height/H-12)+'px';
+    }
+    cv.onpointermove=function(e){at(e.clientX)};cv.onpointerdown=function(e){at(e.clientX)};
+    cv.onpointerleave=function(){cur.setAttribute('opacity',0);hd.setAttribute('opacity',0);tip.classList.remove('show')};
+    $('ct').textContent='하늘마을 '+cs.ty+' · 전용 '+cs.sz+'㎡';
+    $('cu').textContent=cs.ty==='월세'?'보증금 1,000만원 기준 월세, 단위 만원':'단위 만원';
+    $('k1').textContent=fmt(data[last]);
+    var df=data[last]-data[0],pc=(df/data[0]*100).toFixed(1);
+    $('k2l').textContent=(cs.per===12?'1년':cs.per+'개월')+' 전 대비';
+    $('k2').textContent=(df>=0?'+':'')+(cs.ty==='월세'?df+'만원':won(Math.abs(df))+(Math.abs(df)>=10000?'':'만원')).replace(/^\+?/,'')+' ('+(df>=0?'+':'')+pc+'%)';
+    if(cs.ty!=='월세')$('k2').textContent=(df>=0?'+':'-')+won(Math.abs(df))+(Math.abs(df)>=10000?'':'만원')+' ('+(df>=0?'+':'')+pc+'%)';
+  }
+  function bind(id,key,num){document.querySelectorAll('#'+id+' button').forEach(function(b){b.onclick=function(){cs[key]=num?+b.dataset.v:b.dataset.v;document.querySelectorAll('#'+id+' button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});drawChart()}})}
+  bind('ctype','ty');bind('cper','per',true);bind('csz','sz');
+  drawChart();
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(drawChart,120)});
+
+  /* menu */
+  var bg=$('burger'),mn=$('mnav');
+  function tog(o){bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');mn.classList.toggle('open',o);document.body.classList.toggle('lock',o)}
+  bg.onclick=function(){tog(bg.getAttribute('aria-expanded')!=='true')};
+  mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){tog(false)}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){tog(false);if(st.sel){st.sel=null;render()}}});
+
+  /* agent form */
+  $('af').addEventListener('submit',function(e){
+    e.preventDefault();var er=$('aerr');$('adone').classList.remove('show');er.textContent='';
+    var ids=['a1','a2','a3','a5'];
+    for(var i=0;i<ids.length;i++){if(!$(ids[i]).value.trim()){er.textContent='사무소명, 대표자, 연락처, 등록번호를 입력해 주세요.';$(ids[i]).focus();return}}
+    if(!$('a6').checked){er.textContent='개인정보 수집·이용에 동의해 주세요.';$('a6').focus();return}
+    $('adone').classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>

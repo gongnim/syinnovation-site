@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>오르빗데이터 | 위성 영상·변화 감지 데이터 API</title>
+<meta name="description" content="오르빗데이터는 위성 영상 타일, 변화 감지, 식생 지수를 REST API로 제공합니다. 엔드포인트와 요청 예시, 데이터 상품별 갱신 주기와 제공 형식을 문서에서 확인하세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Unica+One&display=swap">
+<style>
+:root{--bg:#05070d;--ink:#cfd8e6;--mut:#9aa8bd;--surf:#0b101b;--line:rgba(207,216,230,.16);--ac:#ff4f2e;--r:4px;
+--sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;--en:'Unica One','Noto Sans KR',sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}ul,ol{list-style:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--en),var(--sans);font-weight:300;letter-spacing:-.02em;line-height:1.25;color:#e8eef7}
+h1{font-size:clamp(34px,4.2vw,52px)}
+h2{font-size:clamp(28px,3vw,40px)}
+section{padding:112px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:var(--r);font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--ac);background:var(--ac);color:#05070d;transition:background .2s,color .2s,transform .15s}
+.btn:hover{background:transparent;color:var(--ac)}.btn:active{transform:translateY(1px)}
+.btn.o{background:transparent;border-color:rgba(207,216,230,.5);color:var(--ink)}.btn.o:hover{background:var(--ink);color:#05070d;border-color:var(--ink)}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(5,7,13,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px;position:relative}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:32px;height:32px;flex:none}
+.logo b{font:400 24px/1 var(--en);letter-spacing:.08em;color:#fff}
+.logo span{font-size:14px;color:var(--mut)}
+.main{display:flex;align-items:center;gap:4px}
+.main a{padding:8px 12px;font-size:15px;text-decoration:none;position:relative}
+.main a:not(.btn)::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--ac);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.main a:not(.btn):hover::after{transform:scaleX(1)}
+.main .btn{min-height:40px;padding:0 18px;margin-left:10px;font-size:14px}
+.lang{font:400 15px var(--en);letter-spacing:.1em;color:var(--mut);margin-left:8px}.lang b{color:#fff;font-weight:400}
+.burger{display:none;width:44px;height:44px;border:1px solid rgba(207,216,230,.4);border-radius:var(--r);align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;content:"";width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
+@media(max-width:960px){.burger{display:flex}.lang{display:none}
+.main{position:absolute;left:-24px;right:-24px;top:64px;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:0 24px 18px;display:none;border-bottom:1px solid var(--line)}
+.main.open{display:flex}.main a{padding:14px 0;border-bottom:1px solid var(--line)}.main a:not(.btn)::after{display:none}.main .btn{margin:16px 0 0}}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 64px);max-height:860px;padding:0;display:flex;align-items:center;overflow:hidden}
+.hero>img{position:absolute;right:0;top:0;width:72%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,#05070d 0%,#05070d 30%,rgba(5,7,13,.78) 46%,rgba(5,7,13,0) 70%)}
+.hero .wrap{position:relative;z-index:2;padding:80px 0 140px}
+.hero-t{max-width:560px;animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+.hero p{margin-top:20px;color:var(--ink);max-width:480px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.stat{position:absolute;z-index:2;left:50%;transform:translateX(-50%);bottom:72px;width:min(1240px,100% - 48px);display:flex;gap:28px;flex-wrap:wrap;font:400 13px/1.5 var(--mono);color:var(--mut)}
+.stat i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ac);margin-right:8px}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:860px){.hero>img{width:100%;opacity:.55}.hero::before{background:linear-gradient(to right,rgba(5,7,13,.92),rgba(5,7,13,.45))}}
+/* orbit */
+.sec-h{max-width:520px;margin-bottom:48px}
+.sec-h p{margin-top:14px;color:var(--mut)}
+.ob{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;align-items:center}
+.cvw{position:relative;border:1px solid var(--line);border-radius:var(--r);background:var(--surf)}
+.cvw canvas{display:block;width:100%;height:auto;aspect-ratio:6/5;cursor:crosshair;touch-action:pan-y}
+.sl{margin-bottom:24px}
+.sl button{display:grid;grid-template-columns:20px 1fr auto;gap:8px;align-items:center;width:100%;text-align:left;padding:12px 4px;border-bottom:1px solid var(--line);font-size:16px;transition:background .2s,padding .2s}
+.sl button:hover{background:rgba(207,216,230,.06);padding-left:10px}
+.sl button::before{content:"";width:10px;height:10px;border-radius:50%;border:1px solid var(--mut)}
+.sl button[aria-pressed=true]{color:#fff}.sl button[aria-pressed=true]::before{background:var(--ac);border-color:var(--ac)}
+.sl small{font:400 13px var(--mono);color:var(--mut)}
+.info{display:grid;grid-template-columns:96px 1fr;gap:6px 16px;font-size:15px;margin-bottom:24px;min-height:112px}
+.info dt{color:var(--mut)}
+.ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ctl .btn{min-height:40px;padding:0 16px;font-size:14px}
+.ctl small{color:var(--mut);font-size:13px}
+/* docs */
+.band{background:var(--surf);border-block:1px solid var(--line)}
+.docs{display:grid;grid-template-columns:268px minmax(0,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.eps{border-right:1px solid var(--line);padding:12px 0}
+.eps button{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;padding:12px 16px;font:400 13px/1.4 var(--mono);color:var(--mut);border-left:2px solid transparent;transition:background .2s,color .2s;word-break:break-all}
+.eps button:hover{background:rgba(207,216,230,.06);color:#fff}
+.eps button[aria-selected=true]{color:#fff;border-left-color:var(--ac);background:rgba(207,216,230,.08)}
+.eps em{font-style:normal;color:var(--ac);min-width:40px}
+.dp{padding:28px 32px 32px;min-width:0}
+.dp h3{font-family:var(--sans);font-weight:500;font-size:20px;color:#fff}
+.ln{margin:10px 0 6px;font:400 14px/1.6 var(--mono);color:#fff;word-break:break-all}
+.ln em{font-style:normal;color:var(--ac);margin-right:10px}
+.dd{color:var(--mut);margin-bottom:20px;max-width:640px}
+.pt{width:100%;border-collapse:collapse;margin-bottom:28px;font-size:14px}
+.pt th{text-align:left;font-weight:400;color:var(--mut);padding:0 12px 8px 0;border-bottom:1px solid var(--line)}
+.pt td{padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.pt td:first-child{font-family:var(--mono);color:#fff;white-space:nowrap}
+.pt td:nth-child(2){font-family:var(--mono);color:var(--mut)}
+.cd{border:1px solid var(--line);border-radius:var(--r);background:var(--surf);margin-bottom:16px;min-width:0}
+.cd-h{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:0 8px 0 4px;min-height:44px;gap:8px}
+.tabs{display:flex}
+.tabs button{padding:10px 14px;font:400 13px var(--mono);color:var(--mut);border-bottom:2px solid transparent;transition:color .2s}
+.tabs button:hover{color:#fff}.tabs button[aria-selected=true]{color:#fff;border-bottom-color:var(--ac)}
+.cp{font:400 13px var(--mono);color:var(--mut);padding:6px 10px;border:1px solid var(--line);border-radius:var(--r);min-height:32px}.cp:hover{color:#fff;border-color:var(--mut)}
+.cd pre{padding:16px 18px;overflow-x:auto;font:400 13.5px/1.65 var(--mono);color:var(--ink);tab-size:2}
+.cd .s{color:#9bb8e0}.cd .c{color:#7f8da3}
+.rs{font:400 13px var(--mono);color:var(--mut);padding:10px 18px 0}.rs b{color:#fff;font-weight:400}
+.lim{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);margin-top:24px;font-size:14px}
+.lim div{padding:14px 18px;border-right:1px solid var(--line)}.lim div:last-child{border-right:0}
+.lim dt{color:var(--mut);font-size:13px}.lim dd{font:400 20px/1.3 var(--en);letter-spacing:.04em;color:#fff;margin-top:2px}
+/* products */
+.pd{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:stretch}
+.fl{display:flex;gap:8px;margin:0 0 20px;flex-wrap:wrap}
+.fl button{min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--mut);transition:background .2s,color .2s}
+.fl button:hover{color:#fff;border-color:var(--mut)}
+.fl button[aria-pressed=true]{background:var(--ink);color:#05070d;border-color:var(--ink)}
+.pl{width:100%;border-collapse:collapse}
+.pl th{text-align:left;font-weight:400;font-size:13px;color:var(--mut);padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+.pl td{padding:16px 12px 16px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+.pl td:first-child{color:#fff;font-weight:500}
+.pl td:first-child small{display:block;color:var(--mut);font-weight:400;font-size:13px;margin-top:2px}
+.gr{font:400 22px/1 var(--en);letter-spacing:.05em;color:var(--ac)}
+.pl td.f{font:400 13px/1.7 var(--mono);color:var(--ink)}
+.cnt{margin-top:14px;color:var(--mut);font-size:14px}
+.ph{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:320px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px}
+.ct .in{margin-top:28px;font-size:15px}
+.ct .in div{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.ct .in dt{color:var(--mut)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{width:100%;min-height:46px;padding:10px 12px;background:var(--surf);border:1px solid rgba(207,216,230,.3);border-radius:var(--r);color:#fff}
+.form textarea{min-height:110px;resize:vertical}
+.form input::placeholder,.form textarea::placeholder{color:#7f8da3}
+.form .agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut)}
+.agree input{width:20px;min-height:20px;margin-top:3px;accent-color:var(--ac)}
+.msg{grid-column:1/-1;min-height:24px;color:var(--ac);font-weight:500}
+footer{border-top:1px solid var(--line);padding:48px 0 96px;font-size:14px;color:var(--mut)}
+.ft{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.ft address{font-style:normal;line-height:1.9}.ft b{color:#fff;font-weight:500;font-size:16px}
+.ft nav{display:flex;gap:20px}.ft nav a{text-underline-offset:4px}
+.copy{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.quick{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:6px}
+.quick a{display:flex;align-items:center;justify-content:center;width:56px;height:48px;background:var(--surf);color:#fff;border:1px solid rgba(207,216,230,.4);border-radius:var(--r);font-size:13px;text-decoration:none;transition:background .2s,color .2s}
+.quick a:first-child{background:var(--ac);border-color:var(--ac);color:#05070d}
+.quick a:hover{background:#fff;color:#05070d}
+@media(max-width:1040px){.ob,.ct{grid-template-columns:minmax(0,1fr);gap:40px}.pd{grid-template-columns:minmax(0,1fr)}.ph{min-height:0;height:200px;order:-1}.docs{grid-template-columns:minmax(0,1fr)}.eps{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;padding:0}}
+@media(max-width:700px){section{padding:72px 0}.hero{min-height:560px}.stat{gap:6px 18px;bottom:20px}
+.eps{grid-template-columns:1fr}.dp{padding:20px 16px 24px}.form{grid-template-columns:1fr}.lim{grid-template-columns:1fr}.lim div{border-right:0;border-bottom:1px solid var(--line)}.lim div:last-child{border-bottom:0}
+.pl thead{display:none}.pl,.pl tbody,.pl tr,.pl td{display:block;width:100%}.pl tr{padding:14px 0;border-bottom:1px solid var(--line)}.pl td{border:0;padding:2px 0}.pl td[data-l]::before{content:attr(data-l) "  ";font-size:12px;color:var(--mut)}
+.quick{display:none}.pt td:first-child{white-space:normal}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="오르빗데이터 처음으로">
+   <svg viewBox="0 0 32 32" fill="none" stroke="#cfd8e6" stroke-width="1.5" aria-hidden="true"><ellipse cx="16" cy="16" rx="14" ry="6" transform="rotate(-28 16 16)"/><circle cx="16" cy="16" r="3.5" stroke="#ff4f2e"/></svg>
+   <b>ORBITDATA</b><span>오르빗데이터</span>
+  </a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+  <nav class="main" id="nav" aria-label="주 메뉴">
+   <a href="#orbit">궤도 현황</a>
+   <a href="#api">API 문서</a>
+   <a href="#products">데이터 상품</a>
+   <a href="#contact">문의</a>
+   <span class="lang" aria-hidden="true"><b>KR</b> / EN</span>
+   <a class="btn" href="#contact">API 키 신청</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="오르빗데이터 소개">
+ <img src="/ai/photos/orbitdata-space/hero.jpg" alt="지구 궤도에서 구름 낀 지구 위를 지나는 우주선과 태양전지판" width="1000" height="667">
+ <div class="wrap">
+  <div class="hero-t">
+   <h1>위성 영상을<br>API로 받습니다</h1>
+   <p>영상 타일, 변화 감지, 식생 지수를 REST 호출로 내려받습니다. 촬영 요청부터 보정된 파일 전달까지 키 하나로 처리합니다.</p>
+   <div class="cta"><a class="btn" href="#api">API 문서 보기</a><a class="btn o" href="#products">데이터 상품</a></div>
+  </div>
+ </div>
+ <div class="stat" aria-label="서비스 상태"><span><i></i>API 상태 정상</span><span>문서 v1.4</span><span>최근 갱신 2026.12.08</span></div>
+</section>
+
+<section id="orbit">
+ <div class="wrap">
+  <div class="sec-h"><h2>궤도 현황</h2><p>궤도의 모양과 경사각을 단순하게 그린 도식입니다. 위성을 고르면 담당 상품과 호출 경로가 나옵니다.</p></div>
+  <div class="ob">
+   <div class="cvw"><canvas id="orb" width="900" height="750" role="img" aria-label="지구 둘레를 도는 위성 네 기의 궤도 도식. 마우스를 움직이면 시점이 바뀝니다."></canvas></div>
+   <div>
+    <div class="sl" id="sl" role="group" aria-label="위성 선택"></div>
+    <dl class="info" id="inf" aria-live="polite"></dl>
+    <div class="ctl"><button class="btn o" id="pz" type="button" aria-pressed="false">일시정지</button><small>화면을 누르면 가까운 위성이 선택됩니다</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="api">
+ <div class="wrap">
+  <div class="sec-h"><h2>API 문서</h2><p>모든 요청은 HTTPS와 Bearer 키를 씁니다. 엔드포인트를 고르고 언어 탭을 눌러 요청 예시를 확인하세요.</p></div>
+  <div class="docs">
+   <div class="eps" id="eps" role="tablist" aria-label="엔드포인트" aria-orientation="vertical"></div>
+   <div class="dp" id="dp" role="tabpanel">
+    <h3 id="ep-t"></h3>
+    <p class="ln" id="ep-l"></p>
+    <p class="dd" id="ep-d"></p>
+    <table class="pt"><thead><tr><th>이름</th><th>형식</th><th>설명</th></tr></thead><tbody id="ep-p"></tbody></table>
+    <div class="cd">
+     <div class="cd-h"><div class="tabs" id="lt" role="tablist" aria-label="언어"></div><button class="cp" id="cp" type="button">복사</button></div>
+     <pre><code id="code"></code></pre>
+    </div>
+    <div class="cd">
+     <div class="rs" id="rs"></div>
+     <pre><code id="resp"></code></pre>
+    </div>
+   </div>
+  </div>
+  <dl class="lim"><div><dt>샌드박스</dt><dd>분당 60회</dd></div><div><dt>스타트</dt><dd>분당 600회</dd></div><div><dt>엔터프라이즈</dt><dd>계약에 따름</dd></div></dl>
+ </div>
+</section>
+
+<section id="products">
+ <div class="wrap">
+  <div class="sec-h"><h2>데이터 상품</h2><p>해상도 등급은 A, B, C 세 단계이고 등급별 지상 해상도는 계약 때 안내합니다. 갱신 주기는 구름과 궤도 일정에 따라 하루 정도 앞뒤로 달라질 수 있습니다.</p></div>
+  <div class="pd">
+   <div>
+    <div class="fl" id="fl" role="group" aria-label="형식 필터"></div>
+    <table class="pl"><thead><tr><th>상품</th><th>해상도 등급</th><th>갱신 주기</th><th>제공 형식</th></tr></thead><tbody id="pb"></tbody></table>
+    <p class="cnt" id="cnt" role="status"></p>
+   </div>
+   <div class="ph"><img src="/ai/photos/orbitdata-space/earth-night.jpg" alt="어둠 속에 반쯤 빛나는 지구" loading="lazy" width="1000" height="563"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contact">
+ <div class="wrap ct">
+  <div>
+   <h2>도입 문의</h2>
+   <p style="margin-top:14px;color:var(--mut);max-width:420px">필요한 지역과 갱신 주기를 적어 주시면 맞는 상품과 호출 한도를 정리해 회신합니다. 샌드박스 키는 신청 당일 발급합니다.</p>
+   <dl class="in">
+    <div><dt>기술 문의</dt><dd>api@orbitdata.example</dd></div>
+    <div><dt>전화</dt><dd><a href="tel:025550163">02-555-0163</a></dd></div>
+    <div><dt>응대 시간</dt><dd>평일 09:30~18:00</dd></div>
+    <div><dt>사무실</dt><dd>경기 성남시 분당구 운중로 40번길 6, 7층</dd></div>
+   </dl>
+  </div>
+  <form class="form" id="inq">
+   <div><label for="n">이름</label><input id="n" autocomplete="name" required></div>
+   <div><label for="c">소속</label><input id="c" autocomplete="organization"></div>
+   <div class="full"><label for="e">이메일</label><input id="e" type="email" autocomplete="email" required></div>
+   <div class="full"><label for="p">관심 상품</label><select id="p"></select></div>
+   <div class="full"><label for="u">사용 목적</label><textarea id="u" placeholder="관심 지역, 필요한 갱신 주기, 연동할 시스템"></textarea></div>
+   <label class="agree full"><input type="checkbox" required>개인정보 수집·이용에 동의합니다. 문의 응대 목적으로만 쓰고 1년 뒤 파기합니다.</label>
+   <div class="full"><button class="btn" type="submit">문의 보내기</button></div>
+   <p class="msg" id="msg" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft">
+   <address><b>오르빗데이터 주식회사</b><br>대표 한도윤 · 사업자등록번호 604-81-37250<br>경기 성남시 분당구 운중로 40번길 6, 7층 · 전화 02-555-0163<br>api@orbitdata.example</address>
+   <nav aria-label="약관"><a href="#top">이용약관</a><a href="#top">개인정보 처리방침</a><a href="#api">API 문서</a></nav>
+  </div>
+  <p class="copy">© 2026 OrbitData Inc.</p>
+ </div>
+</footer>
+<div class="quick" aria-label="빠른 메뉴"><a href="#contact">키 신청</a><a href="tel:025550163">전화</a></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+/* ---------- 궤도 ---------- */
+var D=Math.PI/180;
+var SATS=[
+ {n:'오르빗 알파',a:1.32,e:.04,i:98,o:25,t:'태양동기에 가까운 극궤도',p:'광학 정사타일',ep:'/v1/scenes',k:0},
+ {n:'오르빗 베타',a:1.62,e:.2,i:63,o:130,t:'타원 경사 궤도',p:'광역 모자이크',ep:'/v1/catalog/search',k:2.2},
+ {n:'오르빗 감마',a:1.95,e:.07,i:28,o:215,t:'저경사 궤도',p:'식생 지수 래스터',ep:'/v1/orders',k:4.1},
+ {n:'오르빗 델타',a:2.35,e:.3,i:112,o:305,t:'역행 타원 궤도',p:'변화 감지 리포트',ep:'/v1/orders/{id}',k:5.4}
+];
+SATS.forEach(function(s){s.M=s.k;s.T=15*Math.pow(s.a,1.5);s.b=s.a*Math.sqrt(1-s.e*s.e)});
+var cv=$('orb'),cx=cv.getContext('2d'),W=900,H=750,dpr=1,sel=0,paused=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var yaw=-.5,pit=.42,tyaw=-.5,tpit=.42;
+function kep(s,M){var E=M;for(var j=0;j<6;j++)E=M+s.e*Math.sin(E);return[s.a*(Math.cos(E)-s.e),s.b*Math.sin(E)]}
+function w3(s,M){var p=kep(s,M),i=s.i*D,o=s.o*D,x=p[0],y=p[1]*Math.cos(i),z=p[1]*Math.sin(i);return[x*Math.cos(o)-y*Math.sin(o),x*Math.sin(o)+y*Math.cos(o),z]}
+function pr(v){var c=Math.cos(yaw),s=Math.sin(yaw),X=v[0]*c-v[1]*s,Y=v[0]*s+v[1]*c,Z=v[2],cp=Math.cos(pit),sp=Math.sin(pit);
+ var Y3=Y*cp+Z*sp,Z3=-Y*sp+Z*cp;return{x:W/2+X*SC,y:H/2-Z3*SC,d:Y3}}
+var SC=150;
+function hid(q){return q.d>0&&Math.hypot(q.x-W/2,q.y-H/2)<SC}
+function line(pts,al,col,lw){cx.beginPath();var on=false;pts.forEach(function(q){if(q.h){on=false;return}if(!on){cx.moveTo(q.x,q.y);on=true}else cx.lineTo(q.x,q.y)});cx.globalAlpha=al;cx.strokeStyle=col;cx.lineWidth=lw;cx.stroke();cx.globalAlpha=1}
+function draw(){
+ cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+ SC=Math.min(W,H)*.21;
+ /* earth */
+ cx.beginPath();cx.arc(W/2,H/2,SC,0,7);cx.fillStyle='#0d1626';cx.fill();cx.lineWidth=1.2;cx.strokeStyle='rgba(207,216,230,.55)';cx.stroke();
+ var k,t,v,q;
+ for(k=-60;k<=60;k+=30){var pts=[];for(t=0;t<=360;t+=6){var r=Math.cos(k*D);q=pr([r*Math.cos(t*D),r*Math.sin(t*D),Math.sin(k*D)]);pts.push({x:q.x,y:q.y,h:q.d>0})}line(pts,.16,'#cfd8e6',1)}
+ for(k=0;k<180;k+=30){var pm=[];for(t=0;t<=360;t+=6){q=pr([Math.cos(t*D)*Math.cos(k*D),Math.cos(t*D)*Math.sin(k*D),Math.sin(t*D)]);pm.push({x:q.x,y:q.y,h:q.d>0})}line(pm,.16,'#cfd8e6',1)}
+ /* orbits behind */
+ SATS.forEach(function(s,idx){
+  var on=idx===sel,pb=[];
+  for(var m=0;m<=360;m+=3){var M=m*D;q=pr(w3(s,M));var h=hid(q);pb.push({x:q.x,y:q.y,h:q.d<=0||h})}
+  line(pb,on?.55:.26,on?'#ff4f2e':'#cfd8e6',on?1.4:1);
+ });
+ /* front: earth redrawn lightly not needed; draw front orbits and satellites */
+ SATS.forEach(function(s,idx){
+  var on=idx===sel,pf=[];
+  for(var m=0;m<=360;m+=3){q=pr(w3(s,m*D));pf.push({x:q.x,y:q.y,h:q.d>0})}
+  line(pf,on?1:.6,on?'#ff4f2e':'#cfd8e6',on?1.6:1);
+ });
+ /* trails + dots */
+ SATS.forEach(function(s,idx){
+  var on=idx===sel,i;
+  for(i=1;i<=26;i++){var M2=s.M-i*.035;q=pr(w3(s,M2));if(hid(q))continue;cx.globalAlpha=(1-i/26)*(on?.8:.35);cx.fillStyle=on?'#ff4f2e':'#cfd8e6';cx.beginPath();cx.arc(q.x,q.y,Math.max(.8,2.6-i*.08),0,7);cx.fill()}
+  cx.globalAlpha=1;q=pr(w3(s,s.M));s.sx=q.x;s.sy=q.y;s.hid=hid(q);
+  if(s.hid)return;
+  var back=q.d>0;
+  cx.globalAlpha=back?.55:1;
+  cx.beginPath();cx.arc(q.x,q.y,on?5.5:4,0,7);cx.fillStyle=on?'#ff4f2e':'#e8eef7';cx.fill();
+  if(on){cx.beginPath();cx.arc(q.x,q.y,10,0,7);cx.strokeStyle='#ff4f2e';cx.lineWidth=1;cx.stroke()}
+  cx.globalAlpha=1;cx.font='400 '+(on?15:13)+'px "Noto Sans KR",sans-serif';cx.fillStyle=on?'#ffffff':'#9aa8bd';cx.fillText(s.n,q.x+14,q.y+5);
+ });
+}
+var last=0;
+function tick(ts){
+ var dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+ if(!paused)SATS.forEach(function(s){s.M+=dt*2*Math.PI/s.T});
+ yaw+=(tyaw-yaw)*.06;pit+=(tpit-pit)*.06;
+ draw();requestAnimationFrame(tick)
+}
+function size(){var r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=Math.round(r.width);H=Math.round(r.height);cv.width=W*dpr;cv.height=H*dpr}
+new ResizeObserver(size).observe(cv);size();
+var cw=cv.parentNode;
+cw.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();tyaw=-.5+((e.clientX-r.left)/r.width-.5)*1.1;tpit=.42+((e.clientY-r.top)/r.height-.5)*.7});
+cw.addEventListener('pointerleave',function(){tyaw=-.5;tpit=.42});
+cv.addEventListener('click',function(e){var r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,b=-1,bd=34;SATS.forEach(function(s,i){var d=Math.hypot(s.sx-x,s.sy-y);if(!s.hid&&d<bd){bd=d;b=i}});if(b>=0)pick(b)});
+var sl=$('sl'),inf=$('inf');
+SATS.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.innerHTML=s.n+'<small>'+s.i+'°</small>';b.setAttribute('aria-pressed',i===0);b.addEventListener('click',function(){pick(i)});sl.appendChild(b)});
+function pick(i){sel=i;[].forEach.call(sl.children,function(b,j){b.setAttribute('aria-pressed',j===i)});var s=SATS[i];
+ inf.innerHTML='<dt>이름</dt><dd>'+s.n+'</dd><dt>궤도 경사각</dt><dd>'+s.i+'°</dd><dt>궤도 형태</dt><dd>'+s.t+'</dd><dt>담당 상품</dt><dd>'+s.p+'</dd><dt>호출 경로</dt><dd style="font-family:var(--mono);font-size:13px">'+s.ep+'</dd>'}
+pick(0);
+$('pz').addEventListener('click',function(){paused=!paused;this.textContent=paused?'재생':'일시정지';this.setAttribute('aria-pressed',paused)});
+if(paused)$('pz').textContent='재생';
+requestAnimationFrame(tick);
+
+/* ---------- API 문서 ---------- */
+var HOST='https://api.orbitdata.example';
+var ORD={product:'optical_tile',aoi:{type:'Polygon',coordinates:[[[126.9,37.5],[127,37.5],[127,37.58],[126.9,37.58],[126.9,37.5]]]},priority:'standard',deliver_as:'geotiff'};
+var E=[
+ {m:'GET',p:'/v1/catalog/search',t:'영상 검색',d:'조건에 맞는 촬영 영상을 찾습니다. 결과는 촬영일이 늦은 순서로 정렬됩니다.',q:{bbox:'126.70,37.40,127.20,37.70',date_from:'2026-11-01',date_to:'2026-11-30',cloud_max:20},
+  pr:[['bbox','string','서, 남, 동, 북 순서의 경도·위도 범위'],['date_from','date','촬영일 시작'],['date_to','date','촬영일 끝'],['cloud_max','int','구름 비율 상한(%), 기본 30']],
+  st:'200 OK',r:{items:[{scene_id:'sc_20261118_a07',satellite:'오르빗 알파',captured_at:'2026-11-18T02:14:09Z',grade:'A',cloud:6},{scene_id:'sc_20261121_a02',satellite:'오르빗 알파',captured_at:'2026-11-21T02:09:51Z',grade:'A',cloud:12}],next_cursor:null}},
+ {m:'POST',p:'/v1/orders',t:'촬영·상품 주문',d:'관심 영역을 폴리곤으로 보내 상품을 주문합니다. 처리가 끝나면 다운로드 주소가 채워집니다.',b:ORD,
+  pr:[['product','string','상품 코드. 데이터 상품 표의 코드를 씁니다'],['aoi','GeoJSON','관심 영역 Polygon'],['priority','string','standard 또는 rush'],['deliver_as','string','geotiff, cog, geojson 중 하나']],
+  st:'201 Created',r:{order_id:'ord_7f3k29',status:'queued',estimated_ready:'2026-12-12'}},
+ {m:'GET',p:'/v1/orders/ord_7f3k29',t:'주문 상태 조회',d:'주문의 처리 단계와 결과 파일 주소를 돌려줍니다. 1분 간격 이상으로 조회해 주세요.',
+  pr:[['order_id','path','주문 생성 때 받은 ID']],
+  st:'200 OK',r:{order_id:'ord_7f3k29',status:'processing',progress:60,files:[]}},
+ {m:'GET',p:'/v1/scenes/sc_20261118_a07/tiles/12/3489/1583.png',t:'타일 내려받기',d:'영상을 XYZ 타일로 받습니다. 웹 지도 라이브러리의 타일 주소로 그대로 쓸 수 있습니다.',o:'tile.png',
+  pr:[['scene_id','path','검색 결과의 장면 ID'],['z, x, y','path','타일 좌표']],
+  st:'200 OK',raw:'content-type: image/png\ncache-control: private, max-age=3600\nx-orbit-grade: A\n\n(PNG 바이너리 256x256)'},
+ {m:'GET',p:'/v1/satellites',t:'위성 목록',d:'운용 중인 위성과 경사각, 담당 상품을 돌려줍니다.',
+  pr:[],st:'200 OK',r:{items:[{id:'sat_alpha',name:'오르빗 알파',inclination_deg:98,product:'optical_tile'},{id:'sat_beta',name:'오르빗 베타',inclination_deg:63,product:'mosaic'},{id:'sat_gamma',name:'오르빗 감마',inclination_deg:28,product:'ndvi'},{id:'sat_delta',name:'오르빗 델타',inclination_deg:112,product:'change_report'}]}}
+];
+function fj(o,n){return JSON.stringify(o,null,n).replace(/\[\s*(-?[\d.]+),\s*(-?[\d.]+)\s*\]/g,'[$1, $2]')}
+function ind(s,n){var pad=new Array(n+1).join(' ');return s.split('\n').map(function(l,i){return i?pad+l:l}).join('\n')}
+function qs(q){return Object.keys(q).map(function(k){return k+'='+q[k]}).join('&')}
+function gen(e,l){
+ var url=HOST+e.p+(e.q?'?'+qs(e.q):''),pj=e.b?fj(e.b,2):'';
+ if(l==='curl'){var NL=' \\\n  ',o='curl'+(e.m==='POST'?' -X POST':e.q?' -G':'')+' "'+HOST+e.p+'"'+NL+'-H "Authorization: Bearer $ORBIT_KEY"';
+  if(e.q)Object.keys(e.q).forEach(function(k){o+=NL+'--data-urlencode "'+k+'='+e.q[k]+'"'});
+  if(e.b)o+=NL+'-H "Content-Type: application/json"'+NL+"-d '"+ind(pj,2)+"'";
+  if(e.o)o+=NL+'-o '+e.o;return o}
+ if(l==='Python'){var a='import os, requests\n\nr = requests.'+e.m.toLowerCase()+'(\n    "'+HOST+e.p+'",\n';
+  if(e.q)a+='    params='+ind(JSON.stringify(e.q,null,4),4)+',\n';
+  a+='    headers={"Authorization": "Bearer " + os.environ["ORBIT_KEY"]},\n';
+  if(e.b)a+='    json='+ind(fj(e.b,4),4)+',\n';
+  a+=')\n';a+=e.o?'open("'+e.o+'", "wb").write(r.content)':'print(r.json())';return a}
+ var j='const r = await fetch(\n  "'+HOST+e.p+'"'+(e.q?' + "?" + new URLSearchParams('+ind(JSON.stringify(e.q,null,2),2)+')':'')+',\n  {\n';
+ if(e.m==='POST')j+='    method: "POST",\n';
+ j+='    headers: {\n      Authorization: "Bearer " + process.env.ORBIT_KEY'+(e.b?',\n      "Content-Type": "application/json"':'')+'\n    }'+(e.b?',\n    body: JSON.stringify('+ind(fj(e.b,2),4)+')':'')+'\n  }\n);\n';
+ j+=e.o?'const buf = Buffer.from(await r.arrayBuffer());':'const data = await r.json();';return j}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function hl(raw){var re=/("(?:\\.|[^"\\\n])*"|'[^']*')|(^\s*#.*$|\/\/.*$)/gm,o='',l=0,m;while((m=re.exec(raw))){o+=esc(raw.slice(l,m.index));o+='<span class="'+(m[1]?'s':'c')+'">'+esc(m[0])+'</span>';l=re.lastIndex}return o+esc(raw.slice(l))}
+var eps=$('eps'),lt=$('lt'),L=['curl','Python','JavaScript'],cE=0,cL='curl';
+E.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.innerHTML='<em>'+e.m+'</em><span>'+e.p.replace(/ord_7f3k29|sc_20261118_a07.*$/,function(x){return x[0]==='o'?'{order_id}':'{scene_id}/tiles/{z}/{x}/{y}.png'})+'</span>';b.addEventListener('click',function(){pe(i)});b.addEventListener('keydown',function(ev){nav(ev,eps,i,pe)});eps.appendChild(b)});
+L.forEach(function(l,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=l;b.addEventListener('click',function(){pl(l)});b.addEventListener('keydown',function(ev){nav(ev,lt,i,function(k){pl(L[k])})});lt.appendChild(b)});
+function nav(ev,box,i,fn){var n=box.children.length,k=null;if(ev.key==='ArrowDown'||ev.key==='ArrowRight')k=(i+1)%n;if(ev.key==='ArrowUp'||ev.key==='ArrowLeft')k=(i+n-1)%n;if(k!==null){ev.preventDefault();fn(k);box.children[k].focus()}}
+function pe(i){cE=i;var e=E[i];[].forEach.call(eps.children,function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+ $('ep-t').textContent=e.t;$('ep-l').innerHTML='<em style="font-style:normal;color:var(--ac)">'+e.m+'</em> '+esc(e.p);$('ep-d').textContent=e.d;
+ $('ep-p').innerHTML=e.pr.length?e.pr.map(function(r){return'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>'}).join(''):'<tr><td colspan="3" style="color:var(--mut)">요청 변수가 없습니다</td></tr>';
+ $('rs').innerHTML='응답 <b>'+e.st+'</b>';$('resp').innerHTML=hl(e.raw||JSON.stringify(e.r,null,2));pl(cL)}
+function pl(l){cL=l;[].forEach.call(lt.children,function(b,j){var on=L[j]===l;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});$('code').innerHTML=hl(gen(E[cE],l));$('cp').textContent='복사'}
+$('cp').addEventListener('click',function(){var t=$('code').textContent,b=this;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='복사됨'},function(){var r=document.createRange();r.selectNodeContents($('code'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='선택됨'})});
+pe(0);
+
+/* ---------- 상품 ---------- */
+var P=[
+ {n:'광학 정사타일',c:'optical_tile',g:'A',u:'월 1회',f:'GeoTIFF, XYZ 타일',k:'r'},
+ {n:'광역 모자이크',c:'mosaic',g:'C',u:'주 1회',f:'COG, XYZ 타일',k:'r'},
+ {n:'식생 지수 래스터',c:'ndvi',g:'B',u:'주 1회',f:'GeoTIFF',k:'r'},
+ {n:'야간 광량 지도',c:'night_light',g:'C',u:'월 1회',f:'COG, PNG 타일',k:'r'},
+ {n:'지표 변화 감지 리포트',c:'change_report',g:'B',u:'격주',f:'GeoJSON, CSV',k:'v'},
+ {n:'선박·항만 활동 목록',c:'port_activity',g:'A',u:'요청할 때마다',f:'JSON, GeoJSON',k:'v'}
+];
+var F=[['all','전체'],['r','래스터'],['v','벡터·표']],cf='all',fl=$('fl');
+F.forEach(function(f){var b=document.createElement('button');b.type='button';b.textContent=f[1];b.setAttribute('aria-pressed',f[0]==='all');b.addEventListener('click',function(){cf=f[0];[].forEach.call(fl.children,function(x,j){x.setAttribute('aria-pressed',F[j][0]===cf)});rp()});fl.appendChild(b)});
+function rp(){var a=P.filter(function(p){return cf==='all'||p.k===cf});$('pb').innerHTML=a.map(function(p){return'<tr><td data-l="상품">'+p.n+'<small>'+p.c+'</small></td><td data-l="등급"><span class="gr">'+p.g+'</span></td><td data-l="갱신" style="color:var(--ink)">'+p.u+'</td><td class="f" data-l="형식">'+p.f+'</td></tr>'}).join('');$('cnt').textContent='상품 '+a.length+'종';}
+rp();
+P.forEach(function(p){$('p').insertAdjacentHTML('beforeend','<option>'+p.n+'</option>')});
+/* menu, form */
+var bg=$('burger'),nv=$('nav');function tg(o){nv.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')}
+bg.addEventListener('click',function(){tg(!nv.classList.contains('open'))});nv.addEventListener('click',function(e){if(e.target.tagName==='A')tg(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nv.classList.contains('open')){tg(false);bg.focus()}});
+$('inq').addEventListener('submit',function(e){e.preventDefault();$('msg').textContent='문의가 접수되었습니다. 확인 후 연락드리겠습니다.';this.reset()});
+})();
+</script>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#ff4f2e"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

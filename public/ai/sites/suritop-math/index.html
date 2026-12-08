@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>수리탑 수학학원 | 중등·고등 수학 소수정예</title>
+<meta name="description" content="수리탑 수학학원. 중1부터 고3까지 한 반 최대 8명. 학년과 목표를 고르면 맞는 반과 시간표를 보여 드립니다. 레벨테스트와 상담은 예약제입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbit&family=Gothic+A1:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --navy:#0c4a6e; --navy-2:#155e85; --ink:#0c4a6e; --muted:#3f6a83;
+  --paper:#f0f9ff; --surface:#e0f2fe; --line:#bcd9e8; --line-2:#d3e8f3;
+  --accent:#0e7490; --accent-soft:#7dd3e8; --white:#fff;
+  --r:6px; --r2:12px;
+  --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:72px; --s6:112px;
+  --serif:'Orbit','Gothic A1','Malgun Gothic',system-ui,sans-serif;
+  --sans:'Gothic A1','Malgun Gothic',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:76px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.7;font-size:16px;word-break:keep-all;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.3;font-synthesis:none}
+/* Orbit은 획이 가늘고 띄어쓰기가 넓어 획을 조금 보강하고 단어 사이를 좁힌다 */
+h1,h2,h3,.logo{word-spacing:-.2em;-webkit-text-stroke:.6px currentColor;paint-order:stroke fill}
+h3{-webkit-text-stroke-width:.4px}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:20px}
+.lead{font-size:18px;color:var(--muted);max-width:34em}
+section{padding:var(--s6) 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(240,249,255,.97);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-weight:400;font-synthesis:none;font-size:20px;letter-spacing:0}
+.logo svg{width:34px;height:34px}
+nav.main{display:flex;gap:28px;font-size:15px;font-weight:500}
+nav.main a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;border:0;border-radius:var(--r);padding:12px 20px;font-weight:600;font-size:15px;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--accent)}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;border-radius:var(--r);cursor:pointer;align-items:center;justify-content:center}
+.burger span,.burger span:before,.burger span:after{display:block;width:20px;height:2px;background:var(--navy);position:relative;content:""}
+.burger span:before{position:absolute;top:-6px}.burger span:after{position:absolute;top:6px}
+
+/* hero */
+.hero{padding:0;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:620px}
+.hero-l{padding:var(--s5) 56px var(--s5) 0;display:flex;flex-direction:column;justify-content:center;gap:var(--s3)}
+.hero h1{font-size:clamp(34px,4.6vw,62px);line-height:1.2}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-facts{display:grid;grid-template-columns:repeat(3,auto);gap:0;margin-top:var(--s2);border-top:1px solid var(--navy);width:fit-content}
+.hero-facts div{padding:14px 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+.hero-facts div:last-child{border:0;margin:0}
+.hero-facts b{display:block;font-family:var(--serif);font-size:26px;line-height:1.2}
+.hero-facts span{font-size:14px;color:var(--muted)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* curriculum */
+.cur{display:grid;grid-template-columns:.8fr 1.6fr;gap:72px}
+.cur-head{align-self:start}
+.cur-head p{margin-top:var(--s2)}
+.cur-list{list-style:none;border-top:2px solid var(--navy)}
+.cur-list li{display:grid;grid-template-columns:110px 1fr 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.cur-list .g{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.1;color:var(--navy)}
+.cur-list .g small{display:block;font-family:var(--sans);font-weight:500;font-size:13px;color:var(--muted);margin-top:6px}
+.cur-list h4{font-size:13px;font-weight:700;color:var(--accent);margin-bottom:6px}
+.cur-list p{font-size:15px;line-height:1.75;color:#1e4a63}
+
+/* classes */
+.classes{background:var(--surface)}
+.cls-top{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:end;margin-bottom:var(--s4)}
+.picker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:0;background:var(--white);border:1px solid var(--line)}
+.pick-l{padding:32px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:26px}
+fieldset{border:0}
+legend{font-weight:700;font-size:14px;margin-bottom:10px;padding:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{padding:10px 16px;border:1.5px solid var(--line);border-radius:var(--r);cursor:pointer;font-weight:600;font-size:15px;min-width:56px;text-align:center;background:var(--white);transition:all .15s}
+.seg label:hover{border-color:var(--navy)}
+.seg input:checked+label{background:var(--navy);color:#fff;border-color:var(--navy)}
+.seg input:focus-visible+label{outline:3px solid var(--accent);outline-offset:2px}
+.goals{display:grid;gap:8px}
+.goals label{display:block;padding:12px 14px;min-width:0;text-align:left}
+.goals label small{display:block;font-weight:400;font-size:13px;opacity:.8}
+.pick-r{padding:32px;background:var(--navy);color:#fff;display:flex;flex-direction:column;gap:14px}
+.pick-r .tag{font-size:13px;color:var(--accent-soft);font-weight:700}
+.pick-r h3{font-size:28px;color:#fff}
+.pick-r dl{display:grid;grid-template-columns:96px 1fr;gap:8px 12px;font-size:15px;border-top:1px solid rgba(255,255,255,.25);padding-top:14px}
+.pick-r dt{color:#a6d3e6}
+.pick-r dd b{font-weight:700}
+.pick-r .note{font-size:14px;color:#cdeaf5;line-height:1.65}
+.pick-r .btn{background:var(--accent-soft);color:var(--navy);align-self:flex-start;margin-top:4px}
+.pick-r .btn:hover{background:#fff}
+
+.tt-wrap{margin-top:var(--s4);overflow-x:auto;background:var(--white);border:1px solid var(--line)}
+.tt-head{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line);gap:16px;flex-wrap:wrap}
+.tt-head h3{font-size:20px}
+table.tt{width:100%;border-collapse:collapse;min-width:720px;table-layout:fixed}
+.tt th,.tt td{border:1px solid var(--line-2);padding:10px;vertical-align:top;font-size:14px}
+.tt thead th{background:#eff8fd;font-weight:700;font-size:14px}
+.tt tbody th{width:150px;text-align:left;background:#eff8fd;font-weight:600;line-height:1.4}
+.tt tbody th span{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.chip{display:block;padding:6px 8px;border-radius:4px;background:#e0f2fe;color:#0c4a6e;font-size:13px;line-height:1.35;margin-bottom:4px}
+.chip.on{background:var(--accent);color:#fff;font-weight:700}
+.tt .empty{background:repeating-linear-gradient(135deg,#f6fbfe 0 8px,#f6fbfe 8px 9px)}
+
+/* method */
+.method{background:var(--navy);color:#fff}
+.method h2{color:#fff}
+.method .lead{color:#bfe3f2}
+.m-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:80px;align-items:start}
+.sess{margin-top:var(--s4)}
+.sess-bar{display:flex;height:64px;border:1px solid #4d8fb3;border-radius:var(--r);overflow:hidden}
+.sess-bar div{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;border-right:1px solid #4d8fb3;color:var(--navy);background:#cfeaf6}
+.sess-bar div:nth-child(2){background:#fff}.sess-bar div:nth-child(3){background:var(--accent-soft)}
+.sess-bar div:last-child{border:0}
+.sess-note{display:flex;justify-content:space-between;font-size:13px;color:#a6d3e6;margin-top:8px}
+.steps{list-style:none;counter-reset:s;border-top:1px solid #2f6f93}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:12px;padding:22px 0;border-bottom:1px solid #2f6f93}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:26px;color:var(--accent-soft);font-weight:700}
+.steps h3{color:#fff;font-size:19px;margin-bottom:4px}
+.steps p{font-size:15px;color:#cdeaf5;line-height:1.7}
+.books{margin-top:var(--s4);display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid #2f6f93}
+.books div{padding:20px;border-right:1px solid #2f6f93;font-size:14px;color:#cdeaf5}
+.books div:last-child{border:0}
+.books b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
+
+/* teachers */
+.t-grid{display:grid;grid-template-columns:.8fr 1.5fr;gap:72px}
+.t-list{list-style:none;border-top:2px solid var(--navy)}
+.t-list li{display:grid;grid-template-columns:92px 1fr auto;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.mono{width:92px;height:92px}
+.t-list h3{font-size:22px}
+.t-list h3 small{font-family:var(--sans);font-size:14px;font-weight:500;color:var(--muted);margin-left:8px}
+.t-list p{font-size:15px;color:#1e4a63;margin-top:4px}
+.t-list .q{font-size:13px;color:var(--muted);text-align:right;min-width:130px;line-height:1.5}
+.t-list .q b{display:block;color:var(--ink);font-size:15px}
+
+/* fees */
+.fees{background:var(--surface)}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;align-items:start}
+table.fee{width:100%;border-collapse:collapse;background:var(--white);font-size:15px}
+.fee th,.fee td{padding:14px 14px;border-bottom:1px solid var(--line);text-align:right}
+.fee th:first-child,.fee td:first-child{text-align:left;font-weight:700}
+.fee thead th{background:var(--navy);color:#fff;font-size:14px;vertical-align:bottom}
+.fee thead th small{display:block;font-weight:400;color:#a6d3e6}
+.fee td.mid{background:#fff}
+.fee-note{list-style:none;font-size:15px;margin-top:20px;display:grid;gap:8px;color:#1e4a63}
+.fee-note li{padding-left:14px;position:relative}
+.fee-note li:before{content:"";position:absolute;left:0;top:.8em;width:6px;height:2px;background:var(--accent)}
+.flow{list-style:none;border-left:2px solid var(--navy);padding-left:28px;display:grid;gap:26px}
+.flow li{position:relative}
+.flow li:before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;background:var(--paper);border:3px solid var(--navy);border-radius:50%}
+.flow h3{font-size:18px}
+.flow p{font-size:15px;color:var(--muted)}
+
+/* reserve */
+.r-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:72px}
+form.res{display:grid;gap:22px;margin-top:var(--s3)}
+.fld{display:grid;gap:8px}
+.fld label.l,.fld legend{font-weight:700;font-size:14px}
+.in{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--white);font-size:16px}
+.in:focus-visible{border-color:var(--navy);outline:3px solid var(--accent);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.slots label{padding:10px 14px;font-size:14px}
+.form-msg{min-height:1.6em;font-size:15px;font-weight:600;color:var(--accent)}
+.visit h3{font-size:22px;margin-bottom:12px}
+.visit table{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:var(--s3)}
+.visit td{padding:9px 0;border-bottom:1px solid var(--line)}
+.visit td:first-child{width:96px;color:var(--muted)}
+.map{border:1px solid var(--line);background:#eaf6fc}
+.map svg{width:100%;height:auto}
+
+footer{background:#082f49;color:#a6d3e6;padding:56px 0 100px;font-size:14px}
+footer .f-top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:28px}
+footer b{color:#fff}
+footer .logo{color:#fff;font-size:18px}
+footer address{font-style:normal;line-height:1.9}
+footer .legal{display:flex;gap:20px;flex-wrap:wrap;border-top:1px solid #1d4f70;padding-top:20px}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+
+@media(max-width:1024px){
+  .hero-grid,.cur,.cls-top,.picker,.m-grid,.t-grid,.f-grid,.r-grid{grid-template-columns:1fr;gap:var(--s4)}
+  .hero-l{padding:var(--s5) 0 var(--s4)}
+  .pick-l{border-right:0;border-bottom:1px solid var(--line)}
+  section{padding:var(--s5) 0}
+}
+@media(max-width:860px){
+  nav.main{position:absolute;top:68px;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 24px 20px;display:none}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line-2)}
+  .burger{display:inline-flex}
+  .bar .btn{display:none}
+  nav.main .btn-m{display:inline-flex;margin-top:14px;justify-content:center;border:0}
+}
+@media(min-width:861px){nav.main .btn-m{display:none}}
+@media(max-width:640px){
+  body{font-size:15.5px}
+  .cur-list li{grid-template-columns:1fr;gap:8px}
+  .hero-facts{grid-template-columns:1fr;width:100%}
+  .hero-facts div{border:0;margin:0;padding:12px 0 0;display:flex;gap:12px;align-items:baseline}
+  .t-list li{grid-template-columns:72px 1fr}
+  .mono{width:72px;height:72px}
+  .t-list .q{grid-column:1/-1;text-align:left}
+  .two{grid-template-columns:1fr}
+  .books{grid-template-columns:1fr}
+  .books div{border-right:0;border-bottom:1px solid #2f6f93}
+  .pick-l,.pick-r{padding:22px}
+  .fee th,.fee td{padding:12px 6px;font-size:13px}
+  .sess-bar div{font-size:12px}
+}
+
+/* sky / navy / teal, grid-paper hero */
+body{font-size:16px}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
+h2{font-size:clamp(26px,2.6vw,34px);line-height:1.3}
+section{padding:80px 0}
+.ph{overflow:hidden;border-radius:var(--r2);background:var(--surface)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ph:hover img{transform:scale(1.025)}
+/* hero */
+.hero{border-bottom:1px solid var(--line);background-color:#f0f9ff;background-image:linear-gradient(#d6ecf7 1px,transparent 1px),linear-gradient(90deg,#d6ecf7 1px,transparent 1px);background-size:28px 28px}
+.hero-grid{grid-template-columns:1.35fr .65fr;gap:48px;min-height:0;padding:56px 0 64px;align-items:stretch}
+.hero-l{padding:0;justify-content:flex-start;gap:20px}
+.hero h1{font-size:clamp(30px,3.4vw,46px);line-height:1.3}
+.hero h1 em{color:var(--accent)}
+.hero .lead{max-width:36em;font-size:17px;color:#2f5a73}
+.cur-card{background:#fff;border:1px solid var(--line);border-radius:var(--r2);overflow:hidden}
+.cur-tabs{display:flex;border-bottom:1px solid var(--line);background:#f4fafe}
+.cur-tabs button{flex:1;min-height:46px;border:0;background:none;font-weight:600;font-size:16px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;transition:color .15s,background .15s}
+.cur-tabs button:hover{background:#e8f4fb;color:var(--navy)}
+.cur-tabs button[aria-selected=true]{color:var(--navy);background:#fff;border-bottom-color:var(--accent)}
+.cur-body{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:128px}
+.cur-body>div{padding:18px 22px 20px}
+.cur-body>div+div{border-left:1px solid var(--line)}
+.cur-body h4{font-size:13.5px;font-weight:700;color:var(--accent);margin-bottom:6px}
+.cur-body p{font-size:15.5px;line-height:1.7;color:#1e4a63}
+.cur-note{padding:12px 22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);background:#f9fcfe}
+.hero-facts{margin-top:0;border-top:0;display:flex;flex-wrap:wrap;gap:0;width:auto}
+.hero-facts div{padding:0 24px 0 0;margin-right:24px;border-right:1px solid var(--line)}
+.hero-facts b{font-size:22px}
+.hero-r{margin:0;padding:0;display:block;background:none;overflow:visible}
+.hero-r .ph{height:100%;min-height:440px}
+.hero-r .ph img{object-position:56% 50%}
+/* classes / surfaces */
+.classes{background:#e0f2fe}
+.picker{border-radius:var(--r2);overflow:hidden}
+.seg label{transition:background .15s,border-color .15s,color .15s}
+.tt .empty{background:#f6fbfe}
+.tt-wrap{border-radius:var(--r2)}
+/* method */
+.method .m-photo{margin-top:var(--s4);aspect-ratio:16/10}
+.method .m-photo img{object-position:50% 40%}
+.sess-bar div:nth-child(3){background:#7dd3e8}
+/* teachers */
+.t-list li{grid-template-columns:1fr auto;gap:12px 28px}
+.t-grid .ph{margin-top:var(--s4);aspect-ratio:4/3}
+/* fees */
+.fees{background:#e0f2fe}
+.flow-photo{margin-top:var(--s4);aspect-ratio:3/2}
+.flow-photo img{object-position:50% 30%}
+/* footer */
+footer .legal span{opacity:.8}
+@media (max-width:1024px){
+  section{padding:56px 0}
+  .hero-grid{grid-template-columns:1fr;padding:36px 0 44px;gap:28px}
+  .hero-r .ph{min-height:0;aspect-ratio:16/10;height:auto}
+}
+@media (max-width:640px){
+  .cur-tabs button{font-size:15px}
+  .cur-body{grid-template-columns:1fr}
+  .cur-body>div+div{border-left:0;border-top:1px solid var(--line)}
+  .hero-facts div{padding:0 14px 0 0;margin-right:14px}
+  .hero-facts b{font-size:18px}
+}
+
+@media(prefers-reduced-motion:no-preference){.hero-l{animation:rise .7s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+.qm{position:fixed;right:16px;bottom:24px;z-index:50;display:grid;width:60px;background:#0c4a6e;color:#fff;border-radius:var(--r2);overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18);}.qm a{display:grid;place-items:center;padding:13px 4px;font-size:12px;font-weight:700;line-height:1.35;text-align:center;text-decoration:none;color:inherit;word-break:keep-all}.qm a+a{border-top:1px solid rgba(255,255,255,.3)}.qm a:hover{opacity:.82}@media(max-width:640px){.qm{display:none}}
+.books{display:block;border:0;border-top:1px solid #2f6f93}.books div{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-right:0;border-bottom:1px solid #2f6f93}.books b{margin:0}@media(max-width:640px){.books div{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">본문 바로가기</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="수리탑 수학학원 처음으로">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#0c4a6e"/><path d="M7 18h4l3 8 6-17h8" fill="none" stroke="#7dd3e8" stroke-width="2.6" stroke-linecap="square"/></svg>
+      수리탑 수학학원
+    </a>
+    <nav class="main" id="nav" aria-label="주 메뉴">
+      <a href="#top">커리큘럼</a>
+      <a href="#classes">반·시간표</a>
+      <a href="#method">수업 방식</a>
+      <a href="#teachers">강사진</a>
+      <a href="#fees">수강료</a>
+      <a class="btn btn-m" href="#reserve">레벨테스트 예약</a>
+    </nav>
+    <a class="btn" href="#reserve">레벨테스트 예약</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-l">
+      <h1>한 반 최대 8명,<br>풀이를 <em>직접 말하게</em> 하는 수학 수업</h1>
+      <p class="lead">중1부터 고3까지, 레벨테스트로 지금 위치를 확인한 뒤 반을 정합니다. 채점은 수업이 끝나기 전에 하고, 틀린 문제는 다음 수업 시작 전에 다시 풉니다.</p>
+      <div class="cur-card">
+        <div class="cur-tabs" role="tablist" aria-label="학년별 커리큘럼" id="curTabs"></div>
+        <div class="cur-body" id="curBody" role="tabpanel" aria-live="polite"></div>
+        <p class="cur-note">진도는 학교 시험 범위와 맞춰 짜고, 시험 4주 전부터는 학교별 기출 분석으로 바꿉니다. 레벨테스트 결과에 따라 앞뒤로 조정합니다.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="#classes">내 학년에 맞는 반 찾기</a>
+        <a class="btn ghost" href="#reserve">레벨테스트 예약</a>
+      </div>
+    </div>
+    <div class="hero-r"><div class="ph"><img src="/ai/photos/suritop-math/hero.jpg" width="1000" height="667" alt="칠판 가득 적힌 수식 앞에서 풀이를 설명하는 학생들"></div></div>
+  </div>
+</section>
+
+<section class="classes" id="classes">
+  <div class="wrap">
+    <div class="cls-top">
+      <div>
+        <h2>학년과 목표를 고르면 반과 시간표가 나옵니다</h2>
+      </div>
+      <p class="lead">추천은 시작 반입니다. 레벨테스트에서 한 단계 위나 아래가 맞다고 판단되면 상담 때 바꿔 드립니다.</p>
+    </div>
+
+    <div class="picker">
+      <div class="pick-l">
+        <fieldset>
+          <legend>학년</legend>
+          <div class="seg" id="gradeSeg"></div>
+        </fieldset>
+        <fieldset>
+          <legend>이번 학기 목표</legend>
+          <div class="seg goals" id="goalSeg"></div>
+        </fieldset>
+      </div>
+      <div class="pick-r" id="result" aria-live="polite"></div>
+    </div>
+
+    <div class="tt-wrap">
+      <div class="tt-head"><h3 id="ttTitle">시간표</h3><span style="font-size:14px;color:var(--muted)">주황색이 추천 반입니다. 일요일과 공휴일은 쉽니다.</span></div>
+      <table class="tt" id="tt"></table>
+    </div>
+  </div>
+</section>
+
+<section class="method" id="method">
+  <div class="wrap m-grid">
+    <div>
+      <h2>수업 한 번은 이렇게 흘러갑니다</h2>
+      <p class="lead" style="margin-top:16px">중등 140분 수업 기준입니다. 설명을 듣는 시간보다 직접 풀고 말하는 시간이 길도록 짰습니다.</p>
+      <div class="sess">
+        <div class="sess-bar" role="img" aria-label="수업 구성: 확인 테스트 20분, 개념 설명 40분, 풀이 발표 50분, 오답 정리 30분">
+          <div style="flex:20">20</div><div style="flex:40">40</div><div style="flex:50">50</div><div style="flex:30">30</div>
+        </div>
+        <div class="sess-note"><span>시작</span><span>(분)</span><span>종료 140분</span></div>
+      </div>
+      <div class="books">
+        <div><b>개념 노트</b>강사가 직접 쓴 단원별 노트. 수업 전에 한 번 읽어 옵니다.</div>
+        <div><b>유형서</b>학년마다 1권. 수업에서 푼 문제와 숙제를 표시해 둡니다.</div>
+        <div><b>기출 프린트</b>시험 4주 전부터 학교별 기출을 분석해 나눠 줍니다.</div>
+      </div>
+    </div>
+    <div>
+    <ol class="steps">
+      <li><div><h3>확인 테스트 20분</h3><p>지난 시간에 배운 내용에서 5문항. 그 자리에서 채점하고 틀린 문제는 오답 노트에 옮깁니다.</p></div></li>
+      <li><div><h3>개념 설명 40분</h3><p>공식이 왜 그렇게 되는지부터 판서로 풀어 갑니다. 질문은 설명 중에 바로 받습니다.</p></div></li>
+      <li><div><h3>풀이 발표 50분</h3><p>문제를 풀고 한 명씩 앞에서 풀이 과정을 말합니다. 막히는 지점을 강사가 그 자리에서 짚습니다.</p></div></li>
+      <li><div><h3>오답 정리 30분</h3><p>틀린 이유를 계산 실수, 개념 부족, 문제 해석 셋으로 나눠 적습니다. 월말 리포트에 유형별로 집계해 보호자께 문자로 보냅니다.</p></div></li>
+    </ol>
+    <div class="ph m-photo"><img src="/ai/photos/suritop-math/pair.jpg" width="1000" height="667" alt="칠판에 식을 쓰는 학생과 책을 든 학생" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="teachers">
+  <div class="wrap t-grid">
+    <div>
+      <h2>학년마다 담당 강사가 정해져 있습니다</h2>
+      <p class="lead" style="margin-top:16px">수업 후 30분은 질문 시간입니다. 학생이 남아서 묻고 가는 일이 많아 다음 수업 시작은 30분 비워 둡니다.</p>
+      <div class="ph"><img src="/ai/photos/suritop-math/class.jpg" width="1000" height="667" alt="화이트보드 앞에서 방정식을 풀어 주는 강사와 손을 든 학생들" loading="lazy"></div>
+    </div>
+    <ul class="t-list">
+      <li>
+        <div><h3>한상우<small>원장</small></h3><p>고2 미적분, 고3 수능 대비반. 수능 기출의 풀이 방식을 단원별로 묶어 가르칩니다.</p></div>
+        <div class="q"><b>미적분·수능</b>질문 시간 화·목·토</div>
+      </li>
+      <li>
+        <div><h3>정유진<small>수석 강사</small></h3><p>중3과 고1 공통수학. 인수분해와 이차함수 단원의 개념 노트를 직접 썼습니다.</p></div>
+        <div class="q"><b>중3·고1</b>질문 시간 월·수·금</div>
+      </li>
+      <li>
+        <div><h3>오민재<small>강사</small></h3><p>중1·중2 전담. 처음 수학을 어려워하기 시작하는 시기라서 연산과 문장제 풀이를 같이 봅니다.</p></div>
+        <div class="q"><b>중1·중2</b>질문 시간 월~금</div>
+      </li>
+      <li>
+        <div><h3>서하은<small>강사</small></h3><p>고2 대수와 확률과 통계, 고등 내신반. 학교별 출제 경향표를 학기마다 새로 만듭니다.</p></div>
+        <div class="q"><b>고2·고등 내신</b>질문 시간 화·목·토</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="fees" id="fees">
+  <div class="wrap f-grid">
+    <div>
+      <h2 style="margin-bottom:24px">월 수강료</h2>
+      <table class="fee" id="feeTable"></table>
+      <ul class="fee-note">
+        <li>교재비는 별도입니다. 중등 월 2만 5천 원, 고등 월 3만 5천 원.</li>
+        <li>수강료는 매월 1일 선납이며 카드와 계좌이체를 받습니다.</li>
+        <li>형제나 남매가 함께 다니면 두 번째 학생부터 10% 할인합니다.</li>
+        <li>수강료 반환은 학원법 시행규칙의 교습비 반환 기준에 따릅니다.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 style="margin-bottom:28px;font-size:clamp(24px,3vw,34px)">등록까지</h2>
+      <ol class="flow">
+        <li><h3>레벨테스트 60분</h3><p>학년 범위 객관식 25문항과 서술형 5문항. 전화로 예약합니다.</p></li>
+        <li><h3>결과 상담 20분</h3><p>같은 날 바로 합니다. 단원별 정답률과 서술형 답안을 같이 봅니다.</p></li>
+        <li><h3>반 배정</h3><p>빈자리가 있는 반으로 배정합니다. 정원이 차면 대기 번호를 드립니다.</p></li>
+        <li><h3>첫 수업</h3><p>주중 수업은 다음 주 같은 요일부터 들어옵니다.</p></li>
+      </ol>
+      <div class="ph flow-photo"><img src="/ai/photos/suritop-math/board.jpg" width="1000" height="667" alt="도형 공식이 가득한 칠판 앞에서 웃는 두 학생" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="reserve">
+  <div class="wrap r-grid">
+    <div>
+      <h2>레벨테스트와 상담 예약</h2>
+      <p class="lead" style="margin-top:14px">테스트는 무료이고 약 60분, 이어서 결과 상담이 20분 있습니다. 응시일 하루 전에 문자로 한 번 더 알려 드립니다.</p>
+      <form class="res" id="resForm" novalidate>
+        <div class="two">
+          <div class="fld"><label class="l" for="rName">학생 이름</label><input class="in" id="rName" name="name" autocomplete="off" placeholder="홍길동"></div>
+          <div class="fld"><label class="l" for="rGrade">학년</label>
+            <select class="in" id="rGrade" name="grade"><option>중1</option><option>중2</option><option>중3</option><option>고1</option><option>고2</option><option>고3</option></select></div>
+        </div>
+        <div class="fld"><label class="l" for="rTel">보호자 연락처</label><input class="in" id="rTel" name="tel" type="tel" inputmode="tel" placeholder="010-0000-0000"></div>
+        <fieldset class="fld">
+          <legend>희망 일시</legend>
+          <div class="seg slots" id="slotSeg"></div>
+        </fieldset>
+        <div><button class="btn" type="submit">예약 신청하기</button></div>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+    <div class="visit">
+      <h3>오시는 길</h3>
+      <table>
+        <tr><td>주소</td><td>서울 관악구 은행나무로18길 7, 한빛빌딩 4층</td></tr>
+        <tr><td>전화</td><td>02-555-0176</td></tr>
+        <tr><td>상담 시간</td><td>평일 14:00~22:00 · 토 09:30~18:00</td></tr>
+        <tr><td>교통</td><td>은행나무역 3번 출구에서 도보 5분. 건물 지하 주차장은 상담 방문 시 1시간 무료</td></tr>
+      </table>
+      <div class="map">
+        <svg viewBox="0 0 480 300" role="img" aria-label="학원 위치 약도: 은행나무역 3번 출구에서 은행나무로를 따라 동쪽으로 걷다 18길로 꺾어 두 번째 건물">
+          <rect width="480" height="300" fill="#eaf6fc"/>
+          <g fill="#d3e8f3"><rect x="20" y="20" width="150" height="90"/><rect x="200" y="20" width="110" height="90"/><rect x="340" y="20" width="120" height="90"/><rect x="20" y="170" width="150" height="110"/><rect x="340" y="170" width="120" height="110"/></g>
+          <rect x="0" y="122" width="480" height="36" fill="#fff"/>
+          <rect x="176" y="0" width="18" height="300" fill="#fff"/>
+          <rect x="316" y="0" width="18" height="300" fill="#fff"/>
+          <g font-family="sans-serif" font-size="12" fill="#3f6a83"><text x="24" y="145">은행나무로</text><text x="346" y="76" transform="rotate(0)">18길</text></g>
+          <rect x="204" y="176" width="112" height="100" fill="#bcd9e8"/>
+          <rect x="344" y="30" width="70" height="46" fill="#0c4a6e"/>
+          <text x="379" y="57" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#fff">수리탑</text>
+          <circle cx="60" cy="140" r="14" fill="#0e7490"/><text x="60" y="145" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#fff">3</text>
+          <text x="82" y="190" font-family="sans-serif" font-size="12" fill="#3f6a83">은행나무역 3번 출구</text>
+          <path d="M74 140H325V104H379V78" fill="none" stroke="#0e7490" stroke-width="3" stroke-dasharray="7 5"/>
+          <text x="210" y="262" font-family="sans-serif" font-size="12" fill="#3f6a83">도보 약 5분</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="logo" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="6" fill="#155e85"/><path d="M7 18h4l3 8 6-17h8" fill="none" stroke="#7dd3e8" stroke-width="2.6" stroke-linecap="square"/></svg>수리탑 수학학원</a>
+      </div>
+      <address>
+        <b>수리탑 수학학원</b> · 원장 한상우<br>
+        사업자등록번호 214-86-30417 · 학원 등록번호 제5521호<br>
+        서울 관악구 은행나무로18길 7, 한빛빌딩 4층<br>
+        전화 02-555-0176 · 평일 14:00~22:00, 토 09:30~18:00, 일·공휴일 휴무
+      </address>
+    </div>
+    <div class="legal">
+      <a href="#" onclick="return false">이용약관</a>
+      <a href="#" onclick="return false"><b>개인정보 처리방침</b></a>
+      <span>© 2026 수리탑 수학학원. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var GRADES=['중1','중2','중3','고1','고2','고3'];
+  var GOALS=[
+    {k:'base',t:'기초 다지기',s:'개념부터 다시, 연산 실수를 줄이고 싶다'},
+    {k:'school',t:'내신 안정',s:'학교 시험 범위를 놓치지 않고 따라가고 싶다'},
+    {k:'top',t:'내신 상위권',s:'서술형과 고난도 문항까지 잡고 싶다'},
+    {k:'pre',t:'선행 · 수능 준비',s:'다음 과정이나 수능 유형을 미리 시작한다'}
+  ];
+  var SLOT={A:['16:30','18:50'],B:['19:00','21:20'],C:['18:30','21:30'],S1:['10:00','13:00'],S2:['14:00','17:00']};
+  var DAYS=['월','화','수','목','금','토'];
+  /* grade, track, sessions, monthly fee(만원) */
+  var ROWS=[
+    ['중1','base','화A 금A',28],['중1','school','월A 목A',32],['중1','top','월B 목B',36],['중1','pre','화B 금B',34],
+    ['중2','base','월A 목A',28],['중2','school','화A 금A',32],['중2','top','화B 금B',36],['중2','pre','월B 목B',34],
+    ['중3','base','화A 금A',30],['중3','school','월A 목A',34],['중3','top','월B 수B 금B',50],['중3','pre','화B 목B',38],
+    ['고1','base','월C 목C',40],['고1','school','화C 금C',44],['고1','top','수C 토S1',52],['고1','pre','토S2 수C',48],
+    ['고2','base','화C 금C',40],['고2','school','월C 목C',44],['고2','top','수C 토S1',54],['고2','pre','목C 토S2',50],
+    ['고3','base','월C 목C',42],['고3','school','화C 금C',46],['고3','top','수C 토S1',54],['고3','pre','토S1 토S2',52]
+  ];
+  var TEACH={'중1':'오민재','중2':'오민재','중3':'정유진','고1':'정유진','고2':'서하은','고3':'한상우'};
+  var BOOK={
+    base:'개념 노트 2권과 연산 프린트',
+    school:'개념 노트, 유형서 1권, 학교별 기출 프린트',
+    top:'심화 문제집 1권과 주간 고난도 프린트',
+    pre_mid:'다음 학년 개념 노트와 유형서 1권',
+    pre_high:'수능 기출 분석집과 월 2회 모의고사'
+  };
+  function trackName(g,k){
+    if(k==='base')return '개념 다지기반';
+    if(k==='school')return '내신 정규반';
+    if(k==='top')return g==='고3'?'수능 고난도반':'심화반';
+    if(g==='고3')return '수능 실전반';
+    return g.charAt(0)==='중'?'선행반':'수능 기초·선행반';
+  }
+  function shortName(k,g){return {base:'개념',school:'내신',top:(g==='고3'?'고난도':'심화'),pre:(g==='고3'?'실전':(g.charAt(0)==='중'?'선행':'수능 기초'))}[k];}
+  function mins(slot){var a=SLOT[slot],s=a[0].split(':'),e=a[1].split(':');return (e[0]*60+ +e[1])-(s[0]*60+ +s[1]);}
+  var CLASSES=ROWS.map(function(r){
+    var ss=r[2].split(' ').map(function(x){return {d:x.charAt(0),s:x.slice(1)};});
+    var days=[];ss.forEach(function(x){if(days.indexOf(x.d)<0)days.push(x.d);});
+    var total=ss.reduce(function(a,x){return a+mins(x.s);},0);
+    var pre=r[1]==='pre'?(r[0].charAt(0)==='중'?'pre_mid':'pre_high'):r[1];
+    return {g:r[0],k:r[1],ss:ss,days:days,total:total,fee:r[3],name:r[0]+' '+trackName(r[0],r[1]),book:BOOK[pre],teacher:(r[0]==='고2'&&(r[1]==='top'||r[1]==='pre'))?'한상우':TEACH[r[0]]};
+  });
+  function find(g,k){return CLASSES.filter(function(c){return c.g===g&&c.k===k;})[0];}
+  function timeText(c){
+    var map={};c.ss.forEach(function(x){(map[x.s]=map[x.s]||[]).push(x.d);});
+    return Object.keys(map).map(function(s){return map[s].join('·')+' '+SLOT[s][0]+'~'+SLOT[s][1];}).join(' / ');
+  }
+  var st={g:'중2',k:'school'};
+  var gradeSeg=document.getElementById('gradeSeg'),goalSeg=document.getElementById('goalSeg');
+  GRADES.forEach(function(g){
+    gradeSeg.insertAdjacentHTML('beforeend','<input type="radio" name="grade" id="g-'+g+'" value="'+g+'"'+(g===st.g?' checked':'')+'><label for="g-'+g+'">'+g+'</label>');
+  });
+  GOALS.forEach(function(o){
+    goalSeg.insertAdjacentHTML('beforeend','<input type="radio" name="goal" id="o-'+o.k+'" value="'+o.k+'"'+(o.k===st.k?' checked':'')+'><label for="o-'+o.k+'">'+o.t+'<small>'+o.s+'</small></label>');
+  });
+  function goalText(g,k){
+    var o=GOALS.filter(function(x){return x.k===k;})[0].t;
+    if(k==='pre')return g.charAt(0)==='중'?'선행 준비':'선행·수능 준비';
+    return o;
+  }
+  function renderResult(){
+    var c=find(st.g,st.k);
+    var res=document.getElementById('result');
+    var why={
+      base:'연산 실수가 잦거나 개념이 군데군데 비어 있는 경우에 맞는 반입니다. 현재 학년 진도를 나가되 앞 학년 개념이 필요할 때는 수업 중에 되짚습니다.',
+      school:'학교 시험 범위에 맞춰 진도를 나가고, 시험 4주 전부터 학교별 기출을 분석합니다. 학교 수업을 따라가면서 점수를 안정시키려는 학생에게 맞습니다.',
+      top:'서술형과 고난도 문항을 매주 풀고, 풀이 과정을 직접 발표합니다. 내신 상위권이 목표인 학생이 대상이며 입반 전에 레벨테스트 결과를 확인합니다.',
+      pre:(st.g.charAt(0)==='중'?'다음 학년 과정을 한 학기 앞서 나갑니다. 현재 학년 내용이 안정된 학생에게 권합니다.':'수능 기출 유형을 단원별로 분석하고 월 2회 모의고사를 풉니다. 선택 과목은 상담 때 정합니다.')
+    }[st.k];
+    res.innerHTML='<span class="tag">'+st.g+' · '+goalText(st.g,st.k)+'</span>'+
+      '<h3>'+c.name+'</h3>'+
+      '<dl><dt>수업 시간</dt><dd><b>'+timeText(c)+'</b></dd>'+
+      '<dt>횟수</dt><dd>주 '+c.days.length+'일, 주당 '+Math.floor(c.total/60)+'시간'+(c.total%60?' '+c.total%60+'분':'')+'</dd>'+
+      '<dt>정원</dt><dd>8명</dd>'+
+      '<dt>담당 강사</dt><dd>'+c.teacher+'</dd>'+
+      '<dt>교재</dt><dd>'+c.book+'</dd>'+
+      '<dt>월 수강료</dt><dd><b>'+c.fee+'만원</b> (교재비 별도)</dd></dl>'+
+      '<p class="note">'+why+'</p>'+
+      '<a class="btn" href="#reserve" id="goReserve">이 반으로 레벨테스트 예약</a>';
+    document.getElementById('goReserve').addEventListener('click',function(){document.getElementById('rGrade').value=st.g;});
+  }
+  function renderTT(){
+    var rows=st.g.charAt(0)==='중'?['A','B']:['C','S1','S2'];
+    var list=CLASSES.filter(function(c){return c.g===st.g;});
+    document.getElementById('ttTitle').textContent=st.g+' 주간 시간표';
+    var h='<thead><tr><th scope="col" style="width:150px">시간</th>'+DAYS.map(function(d){return '<th scope="col">'+d+'</th>';}).join('')+'</tr></thead><tbody>';
+    rows.forEach(function(s){
+      h+='<tr><th scope="row">'+SLOT[s][0]+'~'+SLOT[s][1]+'<span>'+mins(s)+'분</span></th>';
+      DAYS.forEach(function(d){
+        var cell=list.filter(function(c){return c.ss.some(function(x){return x.d===d&&x.s===s;});});
+        if(!cell.length){h+='<td class="empty"></td>';return;}
+        h+='<td>'+cell.map(function(c){return '<span class="chip'+(c.k===st.k?' on':'')+'">'+shortName(c.k,c.g)+(c.k===st.k?'반 (추천)':'반')+'</span>';}).join('')+'</td>';
+      });
+      h+='</tr>';
+    });
+    document.getElementById('tt').innerHTML=h+'</tbody>';
+  }
+  function renderFees(){
+    var ks=['base','school','top','pre'];
+    var h='<thead><tr><th>학년</th><th>개념 다지기<small>주 2일</small></th><th>내신 정규<small>주 2일</small></th><th>심화<small>주 2~3일</small></th><th>선행·수능<small>주 1~2일</small></th></tr></thead><tbody>';
+    GRADES.forEach(function(g){
+      h+='<tr><td>'+g+'</td>'+ks.map(function(k){return '<td>'+find(g,k).fee+'만원</td>';}).join('')+'</tr>';
+    });
+    document.getElementById('feeTable').innerHTML=h+'</tbody>';
+  }
+  gradeSeg.addEventListener('change',function(e){st.g=e.target.value;renderResult();renderTT();});
+  goalSeg.addEventListener('change',function(e){st.k=e.target.value;renderResult();renderTT();});
+  renderResult();renderTT();renderFees();
+
+
+  /* 학년별 커리큘럼 */
+  var CUR=[
+    ['중1','1학기','소인수분해, 정수와 유리수, 문자와 식, 일차방정식','2학기','좌표평면과 그래프, 기본 도형, 평면도형과 입체도형의 성질, 통계'],
+    ['중2','1학기','유리수와 순환소수, 식의 계산, 일차부등식, 연립방정식','2학기','일차함수, 삼각형과 사각형의 성질, 도형의 닮음, 피타고라스 정리, 확률'],
+    ['중3','1학기','제곱근과 실수, 다항식의 곱셈과 인수분해, 이차방정식','2학기','이차함수, 삼각비, 원의 성질, 통계. 겨울방학에는 고1 공통수학 선행'],
+    ['고1','공통수학1','다항식, 방정식과 부등식, 경우의 수, 행렬','공통수학2','도형의 방정식, 집합과 명제, 함수와 그래프'],
+    ['고2','대수, 미적분Ⅰ','지수함수와 로그함수, 삼각함수, 수열, 함수의 극한, 미분, 적분','확률과 통계','순열과 조합, 확률, 통계적 추정. 내신 범위에 맞춰 선택 과목을 배치'],
+    ['고3','1학기','선택 과목 심화, 수능 기출 유형 분석, 3월·4월 모의고사 해설','2학기','취약 단원 보강, 주 1회 실전 모의고사와 시간 배분 훈련']
+  ];
+  var cTabs=document.getElementById('curTabs'),cBody=document.getElementById('curBody');
+  CUR.forEach(function(c,i){cTabs.insertAdjacentHTML('beforeend','<button type="button" role="tab" id="ct'+i+'" aria-selected="'+(i===1)+'" tabindex="'+(i===1?0:-1)+'" data-i="'+i+'">'+c[0]+'</button>')});
+  function showCur(i,focus){
+    var c=CUR[i];
+    cTabs.querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;if(k===i&&focus)b.focus()});
+    cBody.setAttribute('aria-labelledby','ct'+i);
+    cBody.innerHTML='<div><h4>'+c[1]+'</h4><p>'+c[2]+'</p></div><div><h4>'+c[3]+'</h4><p>'+c[4]+'</p></div>';
+  }
+  cTabs.addEventListener('click',function(e){var b=e.target.closest('button');if(b)showCur(+b.dataset.i)});
+  cTabs.addEventListener('keydown',function(e){var i=+document.activeElement.dataset.i,n=null;if(isNaN(i))return;if(e.key==='ArrowRight')n=(i+1)%6;if(e.key==='ArrowLeft')n=(i+5)%6;if(n!==null){showCur(n,true);e.preventDefault()}});
+  showCur(1);
+
+  /* reservation */
+  var SL=['화 17:00','화 19:30','목 17:00','목 19:30','토 11:00','토 14:00'];
+  var slotSeg=document.getElementById('slotSeg');
+  SL.forEach(function(s,i){
+    slotSeg.insertAdjacentHTML('beforeend','<input type="radio" name="slot" id="s'+i+'" value="'+s+'"'+(i===0?' checked':'')+'><label for="s'+i+'">'+s+'</label>');
+  });
+  document.getElementById('resForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('formMsg').textContent='예약 신청이 접수되었습니다. 응시일 하루 전에 확인 문자를 보내 드립니다';
+  });
+
+  /* nav */
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+
+})();
+</script>
+<div class="qm" role="group" aria-label="빠른 문의"><a href="tel:0255550176">전화</a><a href="#reserve">상담<br>신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

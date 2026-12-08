@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>살롱 아토 | 디자이너를 고르고 시술 가격을 계산해 예약하는 헤어 살롱</title>
+<meta name="description" content="살롱 아토는 디자이너별 시술 가격을 미리 계산해 보고 예약하는 헤어 살롱입니다. 커트, 펌, 염색, 클리닉 가격표와 오시는 길을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{
+  --bg:#f4d9d0; --panel:#fbeee9; --deep:#3a1f1a; --ink:#3a1f1a; --mute:#6e4b43;
+  --rose:#e9bfb2; --coral:#c0502d; --coral-d:#9a3c1f; --line:rgba(58,31,26,.22);
+  --r:4px;
+  --f-body:'SUIT Variable',SUIT,'Malgun Gothic',system-ui,sans-serif;
+  --f-latin:'Cormorant Garamond','SUIT Variable',SUIT,Georgia,serif;
+  --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto;scroll-padding-top:84px}
+body{font-family:var(--f-body);font-weight:400;background:var(--bg);color:var(--ink);line-height:1.75;word-break:keep-all;font-size:16px;overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--coral-d);outline-offset:3px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--f-latin);font-weight:700;letter-spacing:-.02em;line-height:1.3}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:var(--f-latin);font-weight:600;font-size:30px;letter-spacing:.01em;line-height:1}
+.logo span{font-size:13px;color:var(--mute)}
+.nav{display:flex;gap:32px;align-items:center}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;position:relative;padding:4px 0}
+.nav a:not(.btn)::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:not(.btn):hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:12px 26px;border-radius:var(--r);font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.btn:hover{background:var(--coral-d);border-color:var(--coral-d)}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.sm{padding:9px 18px;font-size:14px}
+.btn.coral{background:var(--coral-d);border-color:var(--coral-d)}
+.btn.coral:hover{background:var(--ink);border-color:var(--ink)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--ink);background:transparent;border-radius:var(--r);cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:13px;width:16px;height:1.5px;background:var(--ink);content:'';transition:transform .2s,top .2s}
+.burger span{top:21px}.burger span::before{top:-5px;left:0}.burger span::after{top:5px;left:0}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero: asymmetric editorial */
+.hero{padding:48px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.hero h1{font-size:clamp(30px,3.6vw,48px);line-height:1.3;letter-spacing:-.03em;margin-top:40px}
+.hero h1 em{font-style:normal;color:var(--coral-d)}
+.hero .lead{margin:22px 0 30px;max-width:440px;font-size:16px;color:#4d2f28}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .info{margin-top:44px;display:grid;gap:0;font-size:14.5px;border-top:1px solid var(--line)}
+.hero .info div{display:flex;gap:20px;padding:10px 0;border-bottom:1px solid var(--line)}
+.hero .info dt{color:var(--mute);width:64px;flex:none}
+.hero .info dd{font-weight:500}
+.fig{position:relative;padding-bottom:70px}
+.ph{position:relative;overflow:hidden;background:var(--rose)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.025)}
+.fig .a{width:76%;margin-left:auto;aspect-ratio:4/5}
+.fig .b{position:absolute;left:0;bottom:0;width:44%;aspect-ratio:1/1;border:10px solid var(--bg)}
+.fig .a img{object-position:64% 50%}
+
+/* section */
+section{padding:96px 0}
+h2{font-size:clamp(28px,3.2vw,40px);line-height:1.25;letter-spacing:-.03em}
+.sec-top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.sec-top p{max-width:400px;color:var(--mute);font-size:15px}
+
+/* designers */
+.dsg{display:grid;grid-template-columns:4fr 8fr;gap:64px;align-items:start}
+.dsg .ph{aspect-ratio:4/5.4}
+.des{display:grid;gap:0;border-top:1px solid var(--ink)}
+.dz{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.dz h3{font-size:22px;line-height:1.3}
+.dz h3 small{display:block;font-size:14px;color:var(--mute);font-weight:400;margin-top:2px}
+.dz .sp{font-size:14.5px;color:var(--coral-d);font-weight:600;margin-bottom:4px}
+.dz p{font-size:15px;color:#4d2f28}
+.dz .meta{margin-top:6px;font-size:13.5px;color:var(--mute)}
+.dz button{margin-top:12px}
+
+/* price + calc */
+.price{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.calc{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:start}
+.step{font-weight:600;font-size:15px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.step b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px}
+.dsel{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.dpill{border:1px solid var(--ink);background:transparent;border-radius:var(--r);padding:8px 16px;font-size:14px;font-weight:500;cursor:pointer;transition:background .2s,color .2s;text-align:left;line-height:1.35}
+.dpill small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.dpill:hover{background:var(--rose)}
+.dpill[aria-pressed=true]{background:var(--ink);color:#fff}
+.dpill[aria-pressed=true] small{color:#e6cfc8}
+.lensel{display:flex;gap:8px;margin-bottom:30px;flex-wrap:wrap}
+.cat h3{font-size:22px;margin:28px 0 6px}
+.row{display:grid;grid-template-columns:28px 1fr auto;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .2s;position:relative}
+.row:hover{background:rgba(233,191,178,.4)}
+.row input{position:absolute;opacity:0;pointer-events:none}
+.row .box{width:24px;height:24px;border:1.5px solid var(--ink);border-radius:4px;display:grid;place-items:center;transition:background .15s}
+.row .box svg{width:14px;height:14px;opacity:0;transition:opacity .15s}
+.row input:checked + .box{background:var(--coral-d);border-color:var(--coral-d)}
+.row input:checked + .box svg{opacity:1}
+.row input:focus-visible + .box{outline:3px solid var(--coral-d);outline-offset:3px}
+.row .nm{font-weight:600;font-size:16.5px;line-height:1.45}
+.row .nm small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.row .pr{font-weight:600;font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
+.row .pr small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.sum{background:var(--deep);color:#f8e8e2;border-radius:var(--r);padding:28px 26px}
+.sum h3{font-size:22px;margin-bottom:4px}
+.sum .who{font-size:14px;color:#e0c5bc;margin-bottom:18px}
+.sum ul{list-style:none;min-height:60px;border-top:1px solid rgba(248,232,226,.25);padding-top:12px}
+.sum li{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;padding:4px 0}
+.sum li span:last-child{font-variant-numeric:tabular-nums}
+.sum .empty{color:#e0c5bc;font-size:14px}
+.sum .tot{border-top:1px solid rgba(248,232,226,.25);margin-top:12px;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline}
+.sum .tot span{font-size:14px;color:#e0c5bc}
+.sum .tot b{font-family:var(--f-latin);font-variant-numeric:lining-nums;font-weight:600;font-size:36px;letter-spacing:0}
+.sum .dur{font-size:14px;color:#e0c5bc;margin:4px 0 20px;text-align:right}
+.sum .btn{width:100%;background:var(--rose);border-color:var(--rose);color:var(--ink)}
+.sum .btn:hover{background:#fff;border-color:#fff}
+.pnote{margin-top:26px;font-size:14px;color:var(--mute);max-width:620px}
+
+/* combos */
+.gal{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr) minmax(0,4fr);gap:28px;align-items:start}
+.card:nth-child(3n+2){margin-top:56px}
+.card{display:flex;flex-direction:column;background:var(--panel)}
+.card .ph{aspect-ratio:4/5}
+.card .cap{padding:16px 18px 18px;display:flex;justify-content:space-between;gap:12px;align-items:end}
+.card .cap b{display:block;font-weight:600;font-size:17px;line-height:1.4}
+.card .cap small{color:var(--mute);font-size:13px;line-height:1.5;display:block}
+.card .pick{white-space:nowrap}
+
+/* reserve */
+.reserve{background:var(--deep);color:#f8e8e2}
+.reserve h2{color:#fff}
+.rgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.rsum{margin-top:28px;border:1px solid rgba(248,232,226,.35);border-radius:var(--r);padding:20px 22px;font-size:15px}
+.rsum dt{font-size:12.5px;color:#e0c5bc;margin-top:12px}
+.rsum dt:first-child{margin-top:0}
+.rsum dd{font-weight:600}
+.rsum dd.big{font-size:24px}
+.rform{background:var(--panel);color:var(--ink);border-radius:var(--r);padding:32px}
+.fld{margin-bottom:20px}
+.fld>label,.fld>.l{display:block;font-weight:600;font-size:14px;margin-bottom:8px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1px solid var(--line);background:#fff;border-radius:var(--r);padding:8px 0;text-align:center;cursor:pointer;line-height:1.3;font-size:15px;font-weight:600;transition:background .15s}
+.day small{display:block;font-size:11px;font-weight:400;color:var(--mute)}
+.day:hover:not(:disabled){background:var(--rose)}
+.day[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.day[aria-pressed=true] small{color:#e6cfc8}
+.day:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.tm{border:1px solid var(--line);background:#fff;border-radius:var(--r);padding:8px 14px;font-size:14px;font-weight:500;cursor:pointer;font-variant-numeric:tabular-nums;transition:background .15s}
+.tm:hover:not(:disabled){background:var(--rose)}
+.tm[aria-pressed=true]{background:var(--coral-d);border-color:var(--coral-d);color:#fff}
+.tm:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.hint{font-size:14px;color:var(--mute)}
+.inp{width:100%;padding:12px 14px;border:1px solid #c9a89e;border-radius:var(--r);background:#fff;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rform .btn{width:100%;margin-top:6px}
+.fmsg{margin-top:12px;font-size:14.5px;font-weight:600;color:var(--coral-d);min-height:22px}
+
+/* location */
+.loc{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.loc .ph{aspect-ratio:3/2;margin:26px 0 0}
+.loc dl{margin-top:8px}
+.loc dt{font-size:13px;color:var(--mute);margin-top:18px}
+.loc dd{font-size:16.5px;font-weight:500}
+.loc table{border-collapse:collapse;margin-top:4px}
+.loc td{padding:2px 24px 2px 0;font-size:16px;font-variant-numeric:tabular-nums}
+.loc td:first-child{font-weight:600;color:var(--mute)}
+.map{border-radius:var(--r);overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+
+/* footer */
+.ft{border-top:1px solid var(--line);padding:52px 0 100px;font-size:14px;color:#573a33;line-height:1.9}
+.ft .grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.ft b{color:var(--ink);font-weight:600}
+.ft .logo{margin-bottom:10px}
+.ft .legal{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+.ft .legal a{margin-right:16px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+@media (max-width:1020px){
+  .nav{position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 24px;border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:15px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .nav a:not(.btn)::after{display:none}
+  .nav .btn{margin-top:16px;border-bottom:1px solid var(--ink)}
+  .burger{display:block}
+  .hd .wrap{position:relative}
+  .hero .wrap,.calc,.rgrid,.loc,.ft .grid,.dsg{grid-template-columns:1fr;gap:40px}
+  .hero h1{margin-top:0}
+  .fig{max-width:620px}
+  .dsg .ph{aspect-ratio:3/2}
+  .sec-top{flex-direction:column;align-items:flex-start;gap:14px}
+  section{padding:72px 0}
+  .gal{grid-template-columns:1fr 1fr}
+  .card:nth-child(n){margin-top:0}
+}
+@media (max-width:640px){
+  .wrap{width:min(var(--wrap),100% - 36px)}
+  .dz{grid-template-columns:1fr;gap:10px}
+  .two{grid-template-columns:1fr}
+  .rform{padding:22px 18px}
+  .gal{grid-template-columns:1fr}
+  .days{gap:4px}
+  .row{gap:12px}
+  .logo span{display:none}
+  .fig .b{border-width:6px}
+}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:4px;overflow:hidden;background:#3a1f1a;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--f-body);color:#fbeee9;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(251,238,233,.25)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#price">본문으로 건너뛰기</a>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="살롱 아토 처음으로"><b>Atelier Ato</b><span>살롱 아토</span></a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#designers">디자이너</a>
+      <a href="#price">시술 가격</a>
+      <a href="#style">자주 하는 시술</a>
+      <a href="#location">오시는 길</a>
+      <a class="btn sm" href="#reserve">예약하기</a>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>시술 가격을 먼저 <em>계산</em>하고 예약합니다</h1>
+      <p class="lead">같은 펌이라도 디자이너 직급과 머리 길이에 따라 값이 다릅니다. 살롱 아토는 그 차이를 가격표에 그대로 적었고, 고르는 대로 합계가 나옵니다.</p>
+      <div class="acts"><a class="btn" href="#price">가격 계산하기</a><a class="btn line" href="#reserve">바로 예약</a></div>
+      <dl class="info">
+        <div><dt>영업시간</dt><dd>화~금 10:00 – 20:00, 토·일 10:00 – 19:00</dd></div>
+        <div><dt>휴무</dt><dd>매주 월요일</dd></div>
+        <div><dt>전화</dt><dd>02-555-0231</dd></div>
+      </dl>
+    </div>
+    <div class="fig">
+      <div class="ph a"><img src="/ai/photos/atelier-ato/hero.jpg" alt="거울이 늘어선 살롱에서 머리를 자르는 디자이너" width="1000" height="667"></div>
+      <div class="ph b"><img src="/ai/photos/atelier-ato/detail.jpg" alt="빗으로 머리를 나누어 커트하는 손" width="1000" height="667"></div>
+    </div>
+  </div>
+</div>
+
+<section id="designers">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2>디자이너</h2>
+      <p>직급에 따라 가격이 달라집니다. 이름 아래 버튼을 누르면 가격표가 그 디자이너 기준으로 바뀝니다.</p>
+    </div>
+    <div class="dsg">
+      <div class="ph"><img src="/ai/photos/atelier-ato/barber.jpg" alt="손님의 머리를 살피며 커트하는 디자이너" width="1000" height="1497"></div>
+      <div class="des" id="des"></div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2>시술 가격과 견적</h2>
+      <p>디자이너, 머리 길이, 시술 순서로 고르면 오른쪽에 합계와 예상 시간이 나옵니다.</p>
+    </div>
+    <div class="calc">
+      <div>
+        <div class="step"><b>1</b>디자이너</div>
+        <div class="dsel" id="dsel" role="group" aria-label="디자이너 선택"></div>
+        <div class="step"><b>2</b>머리 길이</div>
+        <div class="lensel" id="lensel" role="group" aria-label="머리 길이 선택"></div>
+        <div class="step"><b>3</b>시술</div>
+        <div id="cats"></div>
+        <p class="pnote">직급별 금액은 기본 가격(디자이너 기준)에 원장 30%, 실장 15%를 더해 천 원 단위로 맞춘 것입니다. 펌, 염색, 클리닉은 머리 길이 추가금이 붙고, 탈색 이력이나 손상이 심하면 상담 후 달라질 수 있습니다.</p>
+      </div>
+      <aside class="sum" aria-live="polite">
+        <h3>내 견적</h3>
+        <p class="who" id="who"></p>
+        <ul id="lines"></ul>
+        <div class="tot"><span>합계</span><b id="total">0원</b></div>
+        <p class="dur" id="dur"></p>
+        <a class="btn" id="goRes" href="#reserve" aria-disabled="true">이 견적으로 예약하기</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="style">
+  <div class="wrap">
+    <div class="sec-top">
+      <h2>자주 하는 시술</h2>
+      <p>손님이 많이 고르는 조합입니다. 버튼을 누르면 가격표에 그 시술이 체크됩니다.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="wrap rgrid">
+    <div>
+      <h2>예약</h2>
+      <p style="margin-top:18px;color:#ecd6cf;max-width:420px">고른 시술의 예상 시간이 영업 종료 전에 끝나는 시작 시간만 열려 있습니다. 예약 시간에서 10분이 지나면 다음 손님을 먼저 모십니다.</p>
+      <dl class="rsum">
+        <dt>디자이너</dt><dd id="rsD">-</dd>
+        <dt>시술</dt><dd id="rsS">가격표에서 시술을 골라 주세요</dd>
+        <dt>예상 시간</dt><dd id="rsT">-</dd>
+        <dt>예상 금액</dt><dd class="big" id="rsP">0원</dd>
+      </dl>
+    </div>
+    <form class="rform" id="rform" novalidate>
+      <div class="fld"><span class="l" id="dayL">날짜</span><div class="days" id="days" role="group" aria-labelledby="dayL"></div></div>
+      <div class="fld"><span class="l" id="tmL">시작 시간</span><div class="times" id="times" role="group" aria-labelledby="tmL"></div></div>
+      <div class="two">
+        <div class="fld"><label for="rn">이름</label><input class="inp" id="rn" autocomplete="name"></div>
+        <div class="fld"><label for="rp">연락처</label><input class="inp" id="rp" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+      </div>
+      <div class="fld"><label for="rm">요청 사항</label><textarea class="inp" id="rm" rows="3" placeholder="참고할 사진이 있으면 방문 때 보여 주세요. 최근 탈색이나 매직 이력이 있으면 적어 주세요."></textarea></div>
+      <button class="btn coral" type="submit">예약 신청하기</button>
+      <p class="fmsg" id="rMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap loc">
+    <div>
+      <h2>오시는 길</h2>
+      <div class="ph"><img src="/ai/photos/atelier-ato/salon.jpg" alt="흰 벽과 거울, 의자가 놓인 살롱 내부" width="1000" height="667"></div>
+      <dl>
+        <dt>주소</dt><dd>서울 마포구 와우산로21길 14, 3층</dd>
+        <dt>가는 방법</dt><dd>상수역 1번 출구에서 도보 5분. 편의점이 있는 모퉁이에서 오른쪽 골목으로 들어와 1층 꽃집 옆 계단을 올라오세요. 엘리베이터가 없습니다.</dd>
+        <dt>주차</dt><dd>건물 주차는 없고, 와우산로 공영주차장을 이용하시면 시술 시간 기준 2시간 주차권을 드립니다.</dd>
+        <dt>영업시간</dt>
+        <dd><table><tr><td>화~금</td><td>10:00 – 20:00</td></tr><tr><td>토·일</td><td>10:00 – 19:00</td></tr><tr><td>월</td><td>휴무</td></tr></table></dd>
+        <dt>전화</dt><dd>02-555-0231</dd>
+      </dl>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 640 480" role="img" aria-label="살롱 아토 약도. 상수역 1번 출구에서 와우산로를 따라 걷다 편의점 모퉁이에서 오른쪽 골목으로 들어가면 3층에 있습니다.">
+        <rect width="640" height="480" fill="#f4d9d0"/>
+        <g fill="#e9bfb2" opacity=".6"><rect x="30" y="30" width="170" height="120"/><rect x="230" y="30" width="170" height="120"/><rect x="430" y="30" width="180" height="120"/><rect x="30" y="330" width="170" height="120"/><rect x="230" y="330" width="170" height="120"/><rect x="430" y="330" width="180" height="120"/><rect x="430" y="180" width="180" height="120"/></g>
+        <g stroke="#fbeee9" stroke-width="30" stroke-linecap="butt"><path d="M0 240H640"/><path d="M215 0V480"/></g>
+        <g stroke="#3a1f1a" stroke-width="1.2" stroke-dasharray="8 8" opacity=".35"><path d="M0 240H640"/><path d="M215 0V480"/></g>
+        <rect x="230" y="180" width="170" height="120" fill="#3a1f1a"/>
+        <text x="315" y="236" text-anchor="middle" fill="#f4d9d0" font-family="Cormorant Garamond,serif" font-size="28" font-weight="600">Atelier Ato</text>
+        <text x="315" y="262" text-anchor="middle" fill="#e9bfb2" font-family="SUIT Variable,SUIT,sans-serif" font-size="13" font-weight="600">3층 · 꽃집 옆 계단</text>
+        <rect x="30" y="180" width="170" height="120" fill="#e9bfb2" opacity=".6"/>
+        <text x="115" y="246" text-anchor="middle" fill="#3a1f1a" font-family="SUIT Variable,SUIT,sans-serif" font-size="13" font-weight="600">편의점 모퉁이</text>
+        <g font-family="SUIT Variable,SUIT,sans-serif" font-size="13" font-weight="600" fill="#6e4b43"><text x="420" y="232">와우산로</text><text x="224" y="110" transform="rotate(-90 224 110)">21길</text></g>
+        <circle cx="52" cy="240" r="15" fill="#c0502d"/><text x="52" y="245" text-anchor="middle" font-family="SUIT Variable,SUIT,sans-serif" font-size="14" font-weight="700" fill="#fff">1</text>
+        <text x="74" y="212" font-family="SUIT Variable,SUIT,sans-serif" font-size="13" font-weight="700" fill="#3a1f1a">상수역 1번 출구</text>
+        <path d="M70 240H215V300" stroke="#9a3c1f" stroke-width="3.5" stroke-dasharray="1 8" stroke-linecap="round" fill="none"/>
+        <path d="M215 300H252" stroke="#9a3c1f" stroke-width="3.5" stroke-dasharray="1 8" stroke-linecap="round" fill="none"/>
+        <text x="440" y="440" font-family="SUIT Variable,SUIT,sans-serif" font-size="12" fill="#6e4b43">약도는 실제 축척과 다릅니다</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="#top"><b>Atelier Ato</b><span>살롱 아토</span></a>
+        <div><b>상호</b> (주)아토헤어 &nbsp; <b>대표</b> 유서아</div>
+        <div><b>사업자등록번호</b> 318-22-84106</div>
+        <div><b>주소</b> 서울 마포구 와우산로21길 14, 3층</div>
+      </div>
+      <div>
+        <div><b>전화</b> 02-555-0231</div>
+        <div><b>이메일</b> hello@atelier-ato.example</div>
+        <div>예약 변경과 취소는 방문 하루 전까지 전화로 알려 주세요.</div>
+      </div>
+    </div>
+    <div class="legal"><a href="#">이용약관</a><a href="#">개인정보 처리방침</a><span>© 2026 살롱 아토</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var won=function(n){return n.toLocaleString('ko-KR')+'원'};
+  var hm=function(m){var h=Math.floor(m/60),r=m%60;return (h?h+'시간':'')+(h&&r?' ':'')+(r?r+'분':'')};
+
+  var burger=$('#burger'),nav=$('#nav');
+  function closeNav(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','메뉴 열기')}
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  $$('a',nav).forEach(function(a){a.addEventListener('click',closeNav)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){closeNav();burger.focus()}});
+
+  var DES=[
+    {id:'seoa',name:'서아',rank:'원장',mult:1.3,sp:'커트와 셋팅펌',bio:'층을 나누는 커트와 롱 헤어 셋팅펌을 주로 합니다. 시술 전에 머리를 말려 숱과 가르마를 먼저 봅니다.',meta:'화~토 근무 · 지명 예약은 3일 전 권장'},
+    {id:'doyun',name:'도윤',rank:'실장',mult:1.15,sp:'염색과 탈색',bio:'애쉬와 브라운 계열 톤 작업이 많습니다. 탈색은 모발 상태를 보고 횟수를 나누어 진행합니다.',meta:'수~일 근무'},
+    {id:'harin',name:'하린',rank:'디자이너',mult:1,sp:'펌과 숏컷',bio:'단발과 숏 길이의 펌, 디지털펌을 담당합니다. 앞머리 커트는 무료 수정 기간을 두고 있습니다.',meta:'화~토 근무'},
+    {id:'minjae',name:'민재',rank:'디자이너',mult:1,sp:'남성 커트와 클리닉',bio:'남성 커트와 다운펌, 두피 스케일링을 맡습니다. 스케일링 전에 두피 상태를 확대경으로 보여 드립니다.',meta:'화~일 근무'}
+  ];
+  var LENS=[{id:0,t:'숏',d:'귀 위',add:0},{id:1,t:'미디엄',d:'어깨 위·아래',add:10000},{id:2,t:'롱',d:'가슴 아래',add:20000}];
+  var CATS=[
+    {t:'커트',items:[
+      {id:'c-w',n:'여성 커트',d:'상담, 샴푸, 드라이 포함',p:38000,m:60,len:false},
+      {id:'c-m',n:'남성 커트',d:'샴푸, 스타일링 포함',p:28000,m:45,len:false},
+      {id:'c-b',n:'앞머리 커트',d:'다른 시술과 함께할 때',p:8000,m:15,len:false}]},
+    {t:'펌',items:[
+      {id:'p-s',n:'셋팅펌',d:'롤 셋팅, 중화까지',p:130000,m:150,len:true},
+      {id:'p-d',n:'디지털펌',d:'열펌, 웨이브 컬',p:160000,m:180,len:true},
+      {id:'p-dn',n:'다운펌',d:'옆과 뒤 볼륨 정리',p:35000,m:30,len:false}]},
+    {t:'염색',items:[
+      {id:'d-a',n:'전체 염색',d:'모발 전체, 톤 상담 포함',p:90000,m:120,len:true},
+      {id:'d-r',n:'뿌리 염색',d:'자란 부분 3cm까지',p:60000,m:90,len:true},
+      {id:'d-b',n:'탈색 1회',d:'모발 상태에 따라 횟수 조정',p:110000,m:150,len:true}]},
+    {t:'클리닉',items:[
+      {id:'k-k',n:'케라틴 클리닉',d:'손상 모발 단백질 보충',p:70000,m:60,len:true},
+      {id:'k-s',n:'두피 스케일링',d:'확대경 진단 후 진행',p:50000,m:40,len:false}]}
+  ];
+  var ALL={};CATS.forEach(function(c){c.items.forEach(function(i){ALL[i.id]=i})});
+  var COMBOS=[
+    {t:'여성 커트와 셋팅펌',by:'서아 원장',svc:['c-w','p-s'],img:'dry.jpg',alt:'드라이어로 긴 머리를 말리는 디자이너'},
+    {t:'여성 커트와 케라틴 클리닉',by:'하린 디자이너',svc:['c-w','k-k'],img:'care.jpg',alt:'빗으로 긴 머리를 쓸어내리는 손'},
+    {t:'남성 커트와 다운펌',by:'민재 디자이너',svc:['c-m','p-dn'],img:'tools.jpg',alt:'빗과 롤 브러시, 고데기가 놓인 모습'}
+  ];
+  var st={des:'seoa',len:1,sel:{}};
+
+  $('#des').innerHTML=DES.map(function(d){
+    return '<article class="dz"><h3>'+d.name+'<small>'+d.rank+'</small></h3><div><p class="sp">'+d.sp+'</p><p>'+d.bio+'</p><p class="meta">'+d.meta+'</p><button type="button" class="btn line sm" data-d="'+d.id+'">'+d.name+' '+d.rank+' 기준으로 계산</button></div></article>';
+  }).join('');
+  $$('#des button').forEach(function(b){b.addEventListener('click',function(){st.des=b.dataset.d;renderAll();$('#price').scrollIntoView()})});
+
+  function drawPills(){
+    $('#dsel').innerHTML=DES.map(function(d){return '<button type="button" class="dpill" data-d="'+d.id+'" aria-pressed="'+(st.des===d.id)+'">'+d.name+' '+d.rank+'<small>'+(d.mult>1?'기본가 +'+Math.round((d.mult-1)*100)+'%':'기본가')+'</small></button>'}).join('');
+    $$('#dsel .dpill').forEach(function(b){b.addEventListener('click',function(){st.des=b.dataset.d;renderAll()})});
+    $('#lensel').innerHTML=LENS.map(function(l){return '<button type="button" class="dpill" data-l="'+l.id+'" aria-pressed="'+(st.len===l.id)+'">'+l.t+'<small>'+l.d+'</small></button>'}).join('');
+    $$('#lensel .dpill').forEach(function(b){b.addEventListener('click',function(){st.len=+b.dataset.l;renderAll()})});
+  }
+  function dobj(){return DES.filter(function(d){return d.id===st.des})[0]}
+  function priceOf(i){var d=dobj();var base=Math.round(i.p*Math.round(d.mult*100)/100000)*1000;return base+(i.len?LENS[st.len].add:0)}
+
+  var CHECK='<svg viewBox="0 0 14 14" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7"/></svg>';
+  function drawRows(){
+    var h='';
+    CATS.forEach(function(c){
+      h+='<div class="cat"><h3>'+c.t+'</h3>';
+      c.items.forEach(function(i){
+        var p=priceOf(i);
+        h+='<label class="row"><input type="checkbox" data-id="'+i.id+'"'+(st.sel[i.id]?' checked':'')+'><span class="box">'+CHECK+'</span><span class="nm">'+i.n+'<small>'+i.d+' · 약 '+hm(i.m)+'</small></span><span class="pr">'+won(p)+(i.len&&LENS[st.len].add?'<small>길이 추가 '+won(LENS[st.len].add)+' 포함</small>':'')+'</span></label>';
+      });
+      h+='</div>';
+    });
+    $('#cats').innerHTML=h;
+    $$('#cats input').forEach(function(x){x.addEventListener('change',function(){if(x.checked)st.sel[x.dataset.id]=1;else delete st.sel[x.dataset.id];drawSummary();drawReserveSide();drawTimes()})});
+  }
+
+  function ids(){return Object.keys(st.sel)}
+  function totals(){var t=0,m=0;ids().forEach(function(k){t+=priceOf(ALL[k]);m+=ALL[k].m});return {t:t,m:m}}
+  function drawSummary(){
+    var d=dobj(),tt=totals();
+    $('#who').textContent=d.name+' '+d.rank+' · 머리 길이 '+LENS[st.len].t;
+    $('#lines').innerHTML=ids().length?ids().map(function(k){return '<li><span>'+ALL[k].n+'</span><span>'+won(priceOf(ALL[k]))+'</span></li>'}).join(''):'<li class="empty">왼쪽에서 시술을 고르면 여기에 담깁니다</li>';
+    $('#total').textContent=won(tt.t);
+    $('#dur').textContent=ids().length?'예상 소요 시간 약 '+hm(tt.m):'';
+    var g=$('#goRes');g.setAttribute('aria-disabled',ids().length?'false':'true');g.style.opacity=ids().length?'1':'.5';
+  }
+  $('#goRes').addEventListener('click',function(e){if(!ids().length){e.preventDefault();$('#cats').scrollIntoView()}});
+
+  $('#gal').innerHTML=COMBOS.map(function(s,i){
+    var total=s.svc.map(function(k){return ALL[k].n}).join(' + ');
+    return '<article class="card"><div class="ph"><img src="/ai/photos/atelier-ato/'+s.img+'" alt="'+s.alt+'" width="1000" height="1500" loading="lazy"></div><div class="cap"><div><b>'+s.t+'</b><small>'+s.by+' · '+total+'</small></div><button type="button" class="btn line sm pick" data-i="'+i+'">계산에 담기</button></div></article>';
+  }).join('');
+  $$('#gal .pick').forEach(function(b){b.addEventListener('click',function(){
+    var s=COMBOS[+b.dataset.i];st.sel={};s.svc.forEach(function(k){st.sel[k]=1});
+    var by=s.by.split(' ')[0];DES.forEach(function(d){if(d.name===by)st.des=d.id});
+    renderAll();$('#price').scrollIntoView();
+  })});
+
+  var DOW=['일','월','화','수','목','금','토'];
+  var days=[],dd=new Date();dd.setHours(0,0,0,0);
+  for(var i=1;i<=14;i++){var x=new Date(dd);x.setDate(dd.getDate()+i);days.push(x)}
+  var sel={day:null,time:null};
+  function drawDays(){
+    $('#days').innerHTML=days.map(function(x,i){
+      var off=x.getDay()===1;
+      return '<button type="button" class="day" data-i="'+i+'" aria-pressed="'+(sel.day===i)+'"'+(off?' disabled':'')+'>'+x.getDate()+'<small>'+(off?'휴무':DOW[x.getDay()])+'</small></button>';
+    }).join('');
+    $$('#days .day').forEach(function(b){b.addEventListener('click',function(){sel.day=+b.dataset.i;sel.time=null;drawDays();drawTimes()})});
+  }
+  function drawTimes(){
+    var box=$('#times');
+    if(!ids().length){box.innerHTML='<span class="hint">가격표에서 시술을 먼저 골라 주세요</span>';return}
+    if(sel.day===null){box.innerHTML='<span class="hint">날짜를 골라 주세요</span>';return}
+    var x=days[sel.day],close=(x.getDay()===0||x.getDay()===6)?19*60:20*60,dur=totals().m,h='',n=0;
+    for(var s=10*60,k=0;s<close;s+=30,k++){
+      if(s+dur>close)break;
+      var taken=((x.getDate()*3+k*7+DES.map(function(d){return d.id}).indexOf(st.des)*5)%5===0);
+      var lab=('0'+Math.floor(s/60)).slice(-2)+':'+('0'+s%60).slice(-2);
+      h+='<button type="button" class="tm" data-t="'+lab+'" aria-pressed="'+(sel.time===lab)+'"'+(taken?' disabled':'')+'>'+lab+(taken?' 마감':'')+'</button>';n++;
+    }
+    box.innerHTML=n?h:'<span class="hint">시술 시간이 길어 이 날은 끝나기 전에 마칠 수 없습니다. 다른 날짜를 골라 주세요.</span>';
+    $$('#times .tm').forEach(function(b){b.addEventListener('click',function(){sel.time=b.dataset.t;drawTimes();drawReserveSide()})});
+  }
+  function drawReserveSide(){
+    var d=dobj(),tt=totals();
+    $('#rsD').textContent=d.name+' '+d.rank;
+    $('#rsS').textContent=ids().length?ids().map(function(k){return ALL[k].n}).join(', '):'가격표에서 시술을 골라 주세요';
+    $('#rsT').textContent=ids().length?'약 '+hm(tt.m)+(sel.day!==null&&sel.time?' · '+(days[sel.day].getMonth()+1)+'월 '+days[sel.day].getDate()+'일 '+sel.time+' 시작':''):'-';
+    $('#rsP').textContent=won(tt.t);
+  }
+  $('#rform').addEventListener('submit',function(e){
+    e.preventDefault();var m=$('#rMsg');
+    if(!ids().length){m.textContent='가격표에서 시술을 골라 주세요.';return}
+    if(sel.day===null||!sel.time){m.textContent='날짜와 시작 시간을 골라 주세요.';return}
+    if(!$('#rn').value.trim()||$('#rp').value.replace(/\D/g,'').length<9){m.textContent='이름과 연락처를 적어 주세요.';return}
+    m.textContent='예약 신청이 접수되었습니다. 확인 후 문자로 알려 드리겠습니다.';
+  });
+
+  function renderAll(){drawPills();drawRows();drawSummary();drawReserveSide();drawTimes()}
+  st.sel={'c-w':1,'p-s':1};
+  drawDays();renderAll();
+})();
+</script>
+<div class="qm"><a href="tel:025550231" aria-label="전화 02-555-0231">전화</a><a href="#reserve">예약</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

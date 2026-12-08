@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>펫팔스 동물병원·호텔 | 진료동과 호텔동이 이어진 반려동물 시설</title>
+<meta name="description" content="진료실과 객실이 복도로 이어진 반려동물 병원·호텔. 소형·중형·대형견과 고양이 객실, 요금 계산, 하루 일정, 입실 전 접종 확인, 진료 시간을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8efe4; --paper-2:#d9e3d3; --card:#f6f9f3; --ink:#24331f; --muted:#4f6048;
+  --green:#2c5a3a; --green-d:#1b3a26; --green-l:#d3e2d0; --clay:#a8532a; --clay-b:#c46a3a; --line:#bccab4;
+  --r-s:6px; --r-m:12px;
+  --serif:'Hahmlet','Malgun Gothic',serif;
+  --sans:'IBM Plex Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto;scroll-padding-top:84px}
+body{font-family:var(--sans);font-size:16px;line-height:1.75;color:var(--ink);background:var(--paper);word-break:keep-all;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px;border-radius:3px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.25;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.2vw,40px)}
+h3{font-size:19px;line-height:1.4}
+.num{font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:var(--r-s);border:1px solid transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-primary{background:var(--clay);color:#fff}
+.btn-primary:hover{background:#8f3d1d}
+.btn-line{border-color:var(--green);color:var(--green);background:transparent}
+.btn-line:hover{background:var(--green);color:#fff}
+.btn-sm{min-height:40px;padding:0 18px;font-size:14px}
+section{padding:96px 0}
+.sec-head{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:end;margin-bottom:56px}
+.sec-head p{color:var(--muted);max-width:52ch}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(232,239,228,.96);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font-family:var(--serif);font-size:22px;letter-spacing:-.03em;line-height:1;display:block}
+.logo small{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;letter-spacing:0}
+.nav{display:flex;align-items:center;gap:34px}
+.nav a{font-size:15px;text-decoration:none;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--green)}
+.nav a.btn{border-bottom:1px solid transparent;padding:0 20px;color:#fff}
+.nav a.btn:hover{border-color:transparent}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:var(--r-s);background:transparent;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:56px 0 0;background:var(--ink);color:#e6eee1}
+.hero .sec-note{color:#b9c9b2}
+.hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(30px,3.6vw,48px);line-height:1.28;margin-bottom:24px;color:#fff}
+.hero p.lead{font-size:17px;color:#c9d7c3;max-width:30em;margin-bottom:32px}
+.hero .btn-line{border-color:#c9d7c3;color:#fff}
+.hero .btn-line:hover{background:#fff;color:var(--ink)}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.plan-stage{min-width:0;padding:0 0 8px}
+.plan-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r-m);padding:20px 20px 14px;min-width:0;margin:0}
+.plan-cap{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--muted);margin-bottom:8px;gap:12px;flex-wrap:wrap}
+.plan-cap b{font-family:var(--serif);font-size:15px;color:var(--ink)}
+.plan-scroll{overflow-x:auto}
+.plan-scroll svg{width:100%;min-width:560px;height:auto}
+.plan-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line);margin-top:6px}
+.plan-legend i{display:inline-block;width:12px;height:12px;border:1px solid var(--green);margin-right:6px;vertical-align:-1px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid #4a5e43}
+.facts div{padding:22px 24px 30px 0;border-right:1px solid #4a5e43}
+.facts div+div{padding-left:24px}
+.facts div:last-child{border-right:0}
+.facts dt{font-size:13px;color:#a9bba2}
+.facts dd{font-family:var(--serif);font-size:20px;font-weight:700;line-height:1.4;margin-top:4px;color:#fff}
+.facts dd small{display:block;font-family:var(--sans);font-weight:400;font-size:13.5px;color:#a9bba2}
+.gal{padding:72px 0 0}
+.gal .wrap{display:grid;grid-template-columns:5fr 3fr 3fr;gap:12px}
+.ph{position:relative;overflow:hidden;border-radius:var(--r-s);background:var(--paper-2);min-height:0}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.025)}
+.gal .ph{height:clamp(260px,32vw,440px)}
+.gal .wrap{align-items:start}
+.gal .ph:nth-child(3){margin-top:56px;height:clamp(204px,25vw,384px)}
+.day-grid{display:grid;grid-template-columns:4fr 8fr;gap:48px;align-items:start}
+.day-grid .ph{aspect-ratio:3/4;border-radius:var(--r-s)}
+.day-grid .tl li{grid-template-columns:84px 1fr;gap:4px 20px;padding:20px 0}
+.day-grid .tl p{grid-column:2}
+.vac .side .ph{aspect-ratio:4/3;margin-top:28px}
+
+/* rooms */
+.rooms-tbl{border-top:2px solid var(--ink)}
+.room{display:grid;grid-template-columns:150px 1.1fr 1.2fr 1.6fr 120px 130px;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.room svg{width:150px;height:auto}
+.room h3{margin-bottom:2px}
+.room .kg{font-size:14px;color:var(--muted)}
+.room .sz{font-size:15px}
+.room .sz small{display:block;color:var(--muted);font-size:13.5px}
+.room .ft{font-size:14.5px;color:#33452d;line-height:1.6}
+.room .pr{font-family:var(--serif);font-size:22px;font-weight:700;text-align:right}
+.room .pr small{display:block;font-family:var(--sans);font-size:12.5px;font-weight:400;color:var(--muted)}
+.room .go{justify-self:end}
+.note{margin-top:20px;font-size:14px;color:var(--muted)}
+
+/* calc */
+.calc-sec{background:var(--paper-2)}
+.calc{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:start}
+.fs{border:0;margin-bottom:32px}
+.fs legend{font-family:var(--serif);font-weight:700;font-size:17px;margin-bottom:12px;padding:0}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.seg.c3{grid-template-columns:repeat(3,1fr)}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%}
+.seg span{display:flex;flex-direction:column;justify-content:center;min-height:62px;padding:8px 14px;border:1px solid #a3b39a;border-radius:var(--r-s);background:var(--card);font-size:15px;font-weight:500;line-height:1.35;transition:border-color .15s,background .15s}
+.seg span small{font-weight:400;font-size:12.5px;color:var(--muted)}
+.seg input:checked+span{border-color:var(--green);background:var(--green);color:#fff}
+.seg input:checked+span small{color:#cfe0d7}
+.seg input:focus-visible+span{outline:3px solid var(--clay);outline-offset:2px}
+.seg label:hover span{border-color:var(--green)}
+.row2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.fld label,.fld .lb{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+.fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid #a3b39a;border-radius:var(--r-s);background:var(--card)}
+.fld textarea{min-height:120px;resize:vertical}
+.stepper{display:flex;border:1px solid #a3b39a;border-radius:var(--r-s);background:var(--card);overflow:hidden}
+.stepper button{width:48px;border:0;background:transparent;font-size:20px;cursor:pointer;flex:none}
+.stepper button:hover{background:var(--green-l)}
+.fld .stepper input{border:0;text-align:center;min-width:0;border-radius:0;font-variant-numeric:tabular-nums;appearance:textfield;-moz-appearance:textfield}
+.stepper input::-webkit-inner-spin-button,.stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.chk{display:flex;flex-direction:column;border-top:1px solid #a3b39a}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.chk input{width:20px;height:20px;margin-top:3px;accent-color:var(--green);flex:none}
+.chk em{font-style:normal;margin-left:auto;color:var(--muted);font-size:14px;white-space:nowrap;padding-left:12px}
+.receipt{position:static;top:96px;background:var(--card);border:1px solid var(--ink);border-radius:var(--r-s);padding:28px 28px 24px}
+.receipt h3{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.receipt .per{font-size:14px;color:var(--muted);margin-bottom:18px}
+.receipt ul{list-style:none;border-top:1px dashed #9a937f;padding-top:12px}
+.receipt li{display:flex;justify-content:space-between;gap:16px;padding:5px 0;font-size:15px}
+.receipt li span:first-child{color:#33452d}
+.receipt li small{color:var(--muted);font-size:13px}
+.receipt li.neg span:last-child{color:var(--green)}
+.receipt .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:14px;padding-top:14px}
+.receipt .tot b{font-family:var(--serif);font-size:32px;line-height:1.1}
+.receipt .dep{font-size:14px;color:var(--muted);margin:10px 0 20px}
+.receipt .btn{width:100%}
+
+/* day */
+.day{background:var(--green-d);color:#eef3ee}
+.day h2{color:#fff}
+.day .sec-head p{color:#b9cdc3}
+.tl{list-style:none;border-top:1px solid #3b5e52}
+.tl li{display:grid;grid-template-columns:120px 260px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid #3b5e52;align-items:baseline}
+.tl time{font-size:26px;font-family:var(--serif);font-weight:700;font-variant-numeric:tabular-nums;color:#fff}
+.tl h3{font-size:18px;color:#fff}
+.tl p{color:#c4d6cc;font-size:15.5px}
+
+/* vaccine */
+.vac{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.vac .side p{color:var(--muted);margin:16px 0 28px}
+.vac .side p.tip{border-left:3px solid var(--clay);padding:4px 0 4px 18px;font-size:15px;color:#33452d;margin:0}
+.tabs{display:inline-flex;border:1px solid var(--green);border-radius:var(--r-s);overflow:hidden;margin-bottom:22px}
+.tabs button{border:0;background:transparent;padding:10px 28px;font-weight:600;cursor:pointer;color:var(--green)}
+.tabs button[aria-selected=true]{background:var(--green);color:#fff}
+.vlist{list-style:none;border-top:2px solid var(--ink)}
+.vlist[hidden]{display:none}
+.vlist label{display:grid;grid-template-columns:28px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
+.vlist input{width:22px;height:22px;accent-color:var(--green);margin-top:3px}
+.vlist b{display:block;font-weight:600}
+.vlist small{display:block;color:var(--muted);font-size:14px;line-height:1.55}
+.vlist .due{font-size:13.5px;color:var(--green);font-weight:600;white-space:nowrap;padding-top:3px}
+.vlist input:checked+div b{text-decoration:line-through;text-decoration-thickness:1px;color:var(--muted)}
+.prog{display:flex;align-items:center;gap:16px;margin-top:20px}
+.prog .bar{flex:1;height:6px;background:var(--paper-2);border-radius:3px;overflow:hidden}
+.prog .bar i{display:block;height:100%;width:0;background:var(--green);transition:width .3s}
+.prog p{font-size:14.5px;min-width:9em;text-align:right}
+
+/* clinic */
+.clinic{background:var(--card);border-block:1px solid var(--line)}
+.clinic-grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
+.sub{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+.sub th,.sub td{padding:16px 12px 16px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:15px}
+.sub th{font-family:var(--serif);font-size:17px;width:28%;white-space:nowrap}
+.sub td{color:#33452d}
+.sub td small{display:block;color:var(--muted);font-size:13.5px}
+.vets{margin-top:36px;font-size:15px;color:#33452d}
+.vets h3{margin-bottom:8px}
+.vets ul{list-style:none}
+.vets li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.vets li b{min-width:7em}
+.hours{background:var(--green);color:#eef3ee;border-radius:var(--r-m);padding:32px 32px 28px}
+.hours h3{color:#fff;font-size:22px;margin-bottom:10px}
+.hours .st{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;background:rgba(255,255,255,.12);border-radius:99px;padding:5px 14px 5px 12px;margin-bottom:20px}
+.hours .st i{width:8px;height:8px;border-radius:50%;background:#9fd8b4}
+.hours .st.off i{background:#e5b09a}
+.hours table{width:100%;border-collapse:collapse}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:15.5px}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today td{font-weight:600;color:#fff}
+.hours tr.today td:first-child::before{content:"오늘";font-size:12px;background:#fff;color:var(--green);border-radius:3px;padding:1px 6px;margin-right:8px}
+.hours p.hn{font-size:14px;color:#c4d6cc;margin-top:16px;line-height:1.65}
+
+/* contact */
+.contact{display:grid;grid-template-columns:7fr 5fr;gap:64px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-grid .full{grid-column:1/-1}
+.form-msg{display:none;margin-top:14px;font-size:14.5px;color:var(--green);font-weight:600}
+.form-msg.on{display:block}
+.info{border-top:2px solid var(--ink)}
+.info dl>div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info dt{color:var(--muted)}
+.map{margin-top:28px;border:1px solid var(--line);border-radius:var(--r-m);background:#dfe8d9;overflow:hidden}
+
+/* footer */
+footer{background:var(--ink);color:#c9d1cc;padding:56px 0 96px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 2fr;gap:48px}
+footer b{font-family:var(--serif);font-size:20px;color:#fff}
+footer ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap;margin-top:14px}
+footer a{text-decoration:none;color:#fff}
+footer p{line-height:1.9}
+footer .cp{grid-column:1/-1;border-top:1px solid #3a4742;padding-top:20px;color:#9fa9a4}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media (max-width:1080px){
+  .room{grid-template-columns:130px 1fr 1fr;row-gap:12px}
+  .room svg{width:130px}
+  .room .ft{grid-column:2/4}
+  .room .pr{text-align:left}
+  .room .go{justify-self:start;grid-column:3}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(2){border-right:0}
+  .facts div:nth-child(3){padding-left:0;border-top:1px solid var(--line)}
+  .facts div:nth-child(4){border-top:1px solid var(--line)}
+  .tl li{grid-template-columns:100px 1fr}
+  .tl p{grid-column:2}
+  .day-grid{grid-template-columns:1fr}
+  .day-grid .ph{aspect-ratio:16/9}
+}
+@media (max-width:900px){
+  section{padding:72px 0}
+  .nav{position:absolute;left:0;right:0;top:72px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav a.btn{margin-top:14px;border-bottom:0;min-height:48px;justify-content:center}
+  .burger{display:block}
+  .plan-stage{padding:0}
+  .plan-box{box-shadow:none}
+  .hero-grid,.sec-head,.calc,.vac,.clinic-grid,.contact{grid-template-columns:1fr;gap:32px}
+  .gal .wrap{grid-template-columns:1fr 1fr}
+  .gal .ph:first-child{grid-column:1/-1}
+  .gal .ph:nth-child(3){margin-top:0;height:clamp(260px,32vw,440px)}
+  .sec-head{margin-bottom:36px}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 40px)}
+  .hero{padding-top:32px}
+  .facts{margin-top:40px}
+  .facts div,.facts div+div{padding:16px 12px 18px 0}
+  .facts div:nth-child(even){padding-left:16px}
+  .facts dd{font-size:17px}
+  .room{grid-template-columns:96px 1fr}
+  .room svg{width:96px}
+  .room .sz,.room .ft{grid-column:1/-1}
+  .room .pr,.room .go{grid-column:auto}
+  .seg,.seg.c3{grid-template-columns:1fr 1fr}
+  .row2{grid-template-columns:1fr 1fr}
+  .row2 .fld:first-child{grid-column:1/-1}
+  .tl li{grid-template-columns:78px 1fr;gap:6px 14px;padding:18px 0}
+  .tl time{font-size:20px}
+  .vlist label{grid-template-columns:26px 1fr}
+  .vlist .due{grid-column:2;padding:0}
+  .form-grid{grid-template-columns:1fr}
+  .sub th{white-space:normal;width:34%}
+  .hours{padding:24px 20px}
+  .receipt{padding:22px 20px}
+  .info dl>div{grid-template-columns:72px 1fr}
+}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:6px;overflow:hidden;background:#a8532a;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:#fff;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(255,255,255,.3)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="펫팔스 동물병원·호텔 처음으로">
+      <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="#1d4d40" stroke-width="2" aria-hidden="true"><path d="M3 18 19 4l16 14"/><path d="M7 15v19h24V15"/><path d="M19 18v10M14 23h10" stroke="#a94b28"/></svg>
+      <span><b>펫팔스</b><small>동물병원 · 호텔</small></span>
+    </a>
+    <button class="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#rooms">호텔 객실</a>
+      <a href="#calc">요금 계산</a>
+      <a href="#day">하루 일정</a>
+      <a href="#vaccine">입실 준비</a>
+      <a href="#clinic">진료 안내</a>
+      <a class="btn btn-primary btn-sm" href="#contact">예약 문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>진료실과 객실이 복도 하나로 이어져 있습니다</h1>
+        <p class="lead">투숙 중 아이 상태가 달라지면 수의사가 복도를 건너와 바로 봅니다. 호텔 건강 기록은 진료 차트와 같은 곳에 쌓입니다.</p>
+        <div class="acts">
+          <a class="btn btn-primary" href="#calc">숙박 요금 계산하기</a>
+          <a class="btn btn-line" href="#clinic">진료 시간 보기</a>
+        </div>
+      </div>
+      <div class="plan-stage"><figure class="plan-box" id="planBox">
+        <figcaption class="plan-cap"><b>1층 평면도</b><span>축척 없는 안내도 · 좌우로 밀어 볼 수 있습니다</span></figcaption>
+        <div class="plan-scroll">
+        <svg id="plan" viewBox="0 66 760 454" role="img" aria-label="왼쪽 진료동과 오른쪽 호텔동이 복도로 이어진 평면도. 호텔동 아래에 야외 운동장이 있다.">
+          <g fill="none" stroke="#1d4d40" stroke-width="1.2" font-family="IBM Plex Sans KR, sans-serif">
+            <text x="24" y="136" font-size="15" font-weight="600" fill="#1b2824" stroke="none" font-family="Hahmlet, serif">진료동</text>
+            <rect x="24" y="150" width="276" height="300" stroke-width="2.4" fill="#fbfaf5"/>
+            <g id="clinic-rooms"></g>
+            <rect x="300" y="318" width="80" height="44" fill="#eef1ea" stroke-width="2.4"/>
+            <path d="M310 340h60M362 333l8 7-8 7" stroke-dasharray="4 4" stroke="#a9564d"/>
+            <text x="340" y="310" font-size="12" text-anchor="middle" fill="#56635c" stroke="none">복도</text>
+            <text x="380" y="86" font-size="15" font-weight="600" fill="#1b2824" stroke="none" font-family="Hahmlet, serif">호텔동</text>
+            <rect x="380" y="100" width="356" height="350" stroke-width="2.4" fill="#fbfaf5"/>
+            <g id="hotel-rooms"></g>
+            <rect x="380" y="466" width="356" height="46" stroke-dasharray="6 5" fill="#e9efe3"/>
+            <text x="558" y="494" font-size="13" text-anchor="middle" fill="#33452d" stroke="none">야외 운동장 (소형·중형·대형 구역 분리)</text>
+            <path d="M80 512v-52M72 468l8-10 8 10" stroke="#a9564d" stroke-width="2"/>
+            <text x="98" y="490" font-size="12.5" fill="#33452d" stroke="none">주 출입구 · 접수</text>
+            <text x="98" y="507" font-size="12" fill="#56635c" stroke="none">지하 주차 12면</text>
+          </g>
+        </svg>
+        </div>
+        <div class="plan-legend" aria-hidden="true">
+          <span><i style="background:#dfe8e1"></i>소형견</span>
+          <span><i style="background:#c8dccf"></i>중형견</span>
+          <span><i style="background:#aac7b6"></i>대형견</span>
+          <span><i style="background:#f1d9cb;border-color:#a9564d"></i>고양이</span>
+        </div>
+      </figure></div>
+    </div>
+    <dl class="facts">
+      <div><dt>진료</dt><dd>평일 09:00~19:00<small>토요일 09:00~16:00 · 일요일 휴진</small></dd></div>
+      <div><dt>호텔 입실</dt><dd>10:00~18:00<small>일요일은 10:00~14:00</small></dd></div>
+      <div><dt>객실 수</dt><dd>24실<small>소형 8 · 중형 5 · 대형 3 · 고양이 8</small></dd></div>
+      <div><dt>야간</dt><dd>간호 인력 상주<small>호텔동 당직, 이상 시 수의사 호출</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="gal" aria-label="호텔 사진">
+  <div class="wrap">
+    <div class="ph"><img src="/ai/photos/pet-pals/steps.jpg" alt="로비 계단 위에 엎드려 있는 골든 리트리버" width="1000" height="667" loading="lazy"></div>
+    <div class="ph"><img src="/ai/photos/pet-pals/shih.jpg" alt="침대 위에 앉은 시츄" width="1000" height="1327" loading="lazy"></div>
+    <div class="ph"><img src="/ai/photos/pet-pals/beagle.jpg" alt="침대에 앉아 있는 비글" width="1000" height="1333" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>객실은 네 종류이고 하룻밤 단위로 받습니다</h2>
+      <p>체중은 입실 기준입니다. 경계에 있는 아이는 상담 후 한 단계 큰 객실을 권해 드립니다. 객실 문은 투명 아크릴이라 복도에서 상태를 바로 볼 수 있습니다.</p>
+    </div>
+    <div class="rooms-tbl">
+      <article class="room">
+        <svg viewBox="0 0 150 100" fill="none" stroke="#1d4d40" stroke-width="1.6" aria-hidden="true"><rect x="6" y="6" width="138" height="88" fill="#dfe8e1"/><rect x="12" y="14" width="46" height="34" fill="#fbfaf5"/><path d="M12 62h20M12 70h20"/><rect x="112" y="68" width="26" height="20" fill="#fbfaf5"/><path d="M6 94 36 64" stroke-dasharray="3 3"/></svg>
+        <div><h3>소형견실</h3><span class="kg">5kg 미만</span></div>
+        <div class="sz num">1.4㎡<small>가로 100 × 세로 140cm</small></div>
+        <p class="ft">바닥 난방, 개별 방석, 낮은 급수대. 한 줄에 8실이 나란히 있어 소음이 적은 안쪽 열을 먼저 배정합니다.</p>
+        <p class="pr num">35,000원<small>1박</small></p>
+        <a class="btn btn-line btn-sm go" href="#calc" data-room="s">계산에 넣기</a>
+      </article>
+      <article class="room">
+        <svg viewBox="0 0 150 100" fill="none" stroke="#1d4d40" stroke-width="1.6" aria-hidden="true"><rect x="6" y="6" width="138" height="88" fill="#c8dccf"/><rect x="12" y="14" width="62" height="40" fill="#fbfaf5"/><path d="M12 66h30M12 74h30"/><rect x="104" y="12" width="34" height="26" fill="#fbfaf5"/><path d="M6 94 44 56" stroke-dasharray="3 3"/></svg>
+        <div><h3>중형견실</h3><span class="kg">5kg 이상 15kg 미만</span></div>
+        <div class="sz num">2.8㎡<small>가로 140 × 세로 200cm</small></div>
+        <p class="ft">바닥 난방, 낮은 창, 개별 놀이 매트. 창은 운동장 쪽이라 낮 동안 바깥 움직임이 보입니다.</p>
+        <p class="pr num">45,000원<small>1박</small></p>
+        <a class="btn btn-line btn-sm go" href="#calc" data-room="m">계산에 넣기</a>
+      </article>
+      <article class="room">
+        <svg viewBox="0 0 150 100" fill="none" stroke="#1d4d40" stroke-width="1.6" aria-hidden="true"><rect x="6" y="6" width="138" height="88" fill="#aac7b6"/><rect x="12" y="12" width="76" height="46" fill="#fbfaf5"/><path d="M12 68h38M12 76h38"/><rect x="108" y="14" width="30" height="22" fill="#fbfaf5"/><path d="M144 62v26" stroke="#aac7b6" stroke-width="5"/><path d="M144 62v26" stroke-dasharray="3 3"/></svg>
+        <div><h3>대형견실</h3><span class="kg">15kg 이상 35kg 미만</span></div>
+        <div class="sz num">4.8㎡<small>가로 200 × 세로 240cm</small></div>
+        <p class="ft">운동장으로 바로 나가는 개별 출입문이 있습니다. 35kg 이상은 객실을 직접 보고 정합니다.</p>
+        <p class="pr num">60,000원<small>1박</small></p>
+        <a class="btn btn-line btn-sm go" href="#calc" data-room="l">계산에 넣기</a>
+      </article>
+      <article class="room">
+        <svg viewBox="0 0 150 100" fill="none" stroke="#a9564d" stroke-width="1.6" aria-hidden="true"><rect x="6" y="6" width="138" height="88" fill="#f1d9cb"/><rect x="14" y="12" width="26" height="76" fill="#fbfaf5"/><rect x="46" y="12" width="26" height="76" fill="#fbfaf5"/><rect x="78" y="12" width="26" height="76" fill="#fbfaf5"/><path d="M110 70h28M110 78h28"/><path d="M14 36h26M14 62h26M46 36h26M46 62h26M78 36h26M78 62h26" stroke-width="1"/></svg>
+        <div><h3>고양이실</h3><span class="kg">모든 묘종</span></div>
+        <div class="sz num">1.5㎡, 높이 2.0m<small>3단 구조</small></div>
+        <p class="ft">숨을 수 있는 칸과 오르내리는 선반이 있습니다. 개 구역과 층이 달라 짖는 소리가 들리지 않습니다.</p>
+        <p class="pr num">30,000원<small>1박</small></p>
+        <a class="btn btn-line btn-sm go" href="#calc" data-room="c">계산에 넣기</a>
+      </article>
+    </div>
+    <p class="note">성수기(7월 25일~8월 15일, 12월 23일~1월 3일)는 1박 요금에 20%가 더해집니다. 설·추석 연휴는 따로 공지합니다. 퇴실은 오후 3시까지이고, 넘으면 1박이 추가됩니다.</p>
+  </div>
+</section>
+
+<section class="calc-sec" id="calc">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>머무는 날과 옵션을 고르면 견적이 나옵니다</h2>
+      <p>7박 이상은 객실 요금 5%, 14박 이상은 10%를 뺍니다. 예약금은 견적의 20%이고 나머지는 퇴실할 때 계산합니다.</p>
+    </div>
+    <form class="calc" id="calcForm" onsubmit="return false">
+      <div>
+        <fieldset class="fs">
+          <legend>객실</legend>
+          <div class="seg" role="radiogroup" aria-label="객실">
+            <label><input type="radio" name="room" value="s"><span>소형견실<small>5kg 미만 · 35,000원</small></span></label>
+            <label><input type="radio" name="room" value="m" checked><span>중형견실<small>15kg 미만 · 45,000원</small></span></label>
+            <label><input type="radio" name="room" value="l"><span>대형견실<small>35kg 미만 · 60,000원</small></span></label>
+            <label><input type="radio" name="room" value="c"><span>고양이실<small>30,000원</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="fs">
+          <legend>일정</legend>
+          <div class="row2">
+            <div class="fld"><label for="checkin">입실일</label><input type="date" id="checkin"></div>
+            <div class="fld"><span class="lb" id="nl">숙박 일수</span>
+              <div class="stepper" role="group" aria-labelledby="nl"><button type="button" id="nm" aria-label="하루 줄이기">−</button><input type="number" id="nights" min="1" max="30" value="3" aria-label="숙박 일수"><button type="button" id="np" aria-label="하루 늘리기">+</button></div></div>
+            <div class="fld"><label for="pets">마릿수</label><select id="pets"><option value="1">1마리</option><option value="2">2마리 (같은 객실)</option></select></div>
+          </div>
+          <p class="note num" id="range" style="margin-top:12px"></p>
+        </fieldset>
+        <fieldset class="fs">
+          <legend>옵션</legend>
+          <div class="seg c3" role="radiogroup" aria-label="픽업 차량" style="margin-bottom:16px">
+            <label><input type="radio" name="car" value="0" checked><span>직접 방문</span></label>
+            <label><input type="radio" name="car" value="15000"><span>차량 편도<small>15,000원</small></span></label>
+            <label><input type="radio" name="car" value="25000"><span>차량 왕복<small>25,000원</small></span></label>
+          </div>
+          <div class="chk">
+            <label><input type="checkbox" id="oExam"><span>입실 검진 <small style="color:var(--muted)">체온, 체중, 귀, 피부, 구강 확인</small></span><em class="num">15,000원 · 1회</em></label>
+            <label><input type="checkbox" id="oBath"><span>퇴실 당일 목욕과 드라이</span><em class="num" id="bathP">30,000원 · 1회</em></label>
+            <label><input type="checkbox" id="oWalk"><span>개별 산책·놀이 20분 추가</span><em class="num">8,000원 · 1일</em></label>
+            <label><input type="checkbox" id="oMed"><span>투약 관리 <small style="color:var(--muted)">먹는 약, 하루 기준</small></span><em class="num">3,000원 · 1일</em></label>
+          </div>
+        </fieldset>
+      </div>
+      <aside class="receipt" aria-live="polite">
+        <h3>예상 견적 <span class="num" style="font-size:14px;font-family:var(--sans);font-weight:400;color:var(--muted)" id="nightsTxt"></span></h3>
+        <p class="per" id="perTxt"></p>
+        <ul id="lines"></ul>
+        <div class="tot"><span>합계</span><b class="num" id="total">0원</b></div>
+        <p class="dep num" id="dep"></p>
+        <a class="btn btn-primary" href="#contact" id="toForm">이 견적으로 예약 문의</a>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>오전 7시 30분부터 밤 9시까지 시간표가 정해져 있습니다</h2>
+      <p>투숙하는 아이는 모두 같은 순서로 하루를 보냅니다. 처음 온 아이도 둘째 날부터는 시간을 알아봅니다.</p>
+    </div>
+    <div class="day-grid">
+    <div class="ph"><img src="/ai/photos/pet-pals/chair.jpg" alt="안락의자에서 낮잠을 자는 개" width="900" height="1200" loading="lazy"></div>
+    <ol class="tl">
+      <li><time>07:30</time><h3>객실 청소와 소독</h3><p>패드와 침구를 갈고 바닥을 소독합니다. 고양이실은 화장실 모래를 전부 교체합니다.</p></li>
+      <li><time>08:00</time><h3>아침 식사와 투약</h3><p>가져온 사료나 호텔 사료(무료)를 줍니다. 약은 입실 때 받은 투약표대로 먹입니다.</p></li>
+      <li><time>09:00</time><h3>수의사 회진</h3><p>진료를 시작하기 전에 모든 객실을 돕니다. 체온, 식욕, 배변, 걸음걸이를 기록합니다.</p></li>
+      <li><time>10:30</time><h3>오전 산책과 놀이</h3><p>강아지는 크기별로 나눈 운동장에서 20분, 고양이는 캣룸에서 1시간 지냅니다.</p></li>
+      <li><time>12:30</time><h3>낮 휴식</h3><p>조명을 낮추고 복도 소리를 줄입니다. 점심 급식을 신청한 아이만 식사를 합니다.</p></li>
+      <li><time>15:00</time><h3>오후 놀이</h3><p>오전과 같은 순서입니다. 개별 산책 옵션은 이 시간에 나갑니다.</p></li>
+      <li><time>17:00</time><h3>저녁 식사</h3><p>아침과 같은 양을 줍니다. 남긴 양은 그램 단위로 적어 둡니다.</p></li>
+      <li><time>19:30</time><h3>보호자에게 하루 기록 발송</h3><p>사진 두 장과 식사량, 배변, 산책 기록을 카카오 알림톡으로 보냅니다.</p></li>
+      <li><time>21:00</time><h3>소등과 야간 당직</h3><p>복도 등만 켭니다. 호텔동에 간호 인력이 남고, 이상이 있으면 담당 수의사를 호출합니다.</p></li>
+    </ol>
+    </div>
+  </div>
+</section>
+
+<section id="vaccine">
+  <div class="wrap vac">
+    <div class="side">
+      <h2>입실 전에 접종 기록부터 확인합니다</h2>
+      <p>다른 아이들과 같은 공기를 쓰는 시설이라 접종이 끝나지 않으면 입실할 수 없습니다. 오른쪽 목록을 하나씩 눌러 가며 준비해 보세요.</p>
+      <p class="tip">접종 수첩은 기록면을 사진으로 찍어 두고, 입실 당일 접수처에서 원본을 보여 주세요. 수첩이 없으면 접종한 병원에서 확인서를 받아 오시면 됩니다.</p>
+      <div class="ph"><img src="/ai/photos/pet-pals/desk.jpg" alt="접수 데스크 앞에서 입실 수속을 하는 보호자와 고양이" width="1000" height="1500" loading="lazy" style="object-position:50% 70%"></div>
+    </div>
+    <div>
+      <div class="tabs" role="tablist" aria-label="동물 종류">
+        <button role="tab" id="tDog" aria-selected="true" aria-controls="vDog">강아지</button>
+        <button role="tab" id="tCat" aria-selected="false" aria-controls="vCat" tabindex="-1">고양이</button>
+      </div>
+      <ul class="vlist" id="vDog" role="tabpanel" aria-labelledby="tDog">
+        <li><label><input type="checkbox"><div><b>종합백신(DHPPL)</b><small>마지막 접종이 1년 안이어야 합니다. 처음 맞는 강아지는 3차 접종 후 14일이 지나야 합니다.</small></div><span class="due">입실 14일 전</span></label></li>
+        <li><label><input type="checkbox"><div><b>켄넬코프(전염성 기관지염)</b><small>6개월 안에 접종한 기록이 필요합니다.</small></div><span class="due">입실 7일 전</span></label></li>
+        <li><label><input type="checkbox"><div><b>광견병</b><small>1년 안에 접종한 기록이 필요합니다.</small></div><span class="due">입실 14일 전</span></label></li>
+        <li><label><input type="checkbox"><div><b>심장사상충·외부기생충 예방약</b><small>입실 30일 안에 한 번 먹이거나 바른 날짜를 알려 주세요.</small></div><span class="due">입실 30일 안</span></label></li>
+        <li><label><input type="checkbox"><div><b>당일 컨디션</b><small>구토, 설사, 기침이 이틀 안에 있었다면 진료를 먼저 받습니다. 생리 중인 암컷은 예약 때 알려 주세요.</small></div><span class="due">입실 당일</span></label></li>
+      </ul>
+      <ul class="vlist" id="vCat" role="tabpanel" aria-labelledby="tCat" hidden>
+        <li><label><input type="checkbox"><div><b>종합백신(FVRCP)</b><small>마지막 접종이 1년 안이어야 합니다. 새끼 고양이는 접종 시리즈를 마친 뒤 14일이 지나야 합니다.</small></div><span class="due">입실 14일 전</span></label></li>
+        <li><label><input type="checkbox"><div><b>광견병</b><small>1년 안에 접종한 기록이 필요합니다.</small></div><span class="due">입실 14일 전</span></label></li>
+        <li><label><input type="checkbox"><div><b>외부기생충 예방</b><small>입실 30일 안에 투약한 날짜를 알려 주세요.</small></div><span class="due">입실 30일 안</span></label></li>
+        <li><label><input type="checkbox"><div><b>이동장</b><small>잠금장치가 있고 윗문이 열리는 이동장을 권합니다. 이동장 안쪽에 익숙한 담요를 넣어 주세요.</small></div><span class="due">입실 당일</span></label></li>
+        <li><label><input type="checkbox"><div><b>최근 3주 안의 증상</b><small>재채기, 눈곱, 구내염, 피부 곰팡이가 있었다면 진료를 먼저 받습니다.</small></div><span class="due">입실 3주 전</span></label></li>
+      </ul>
+      <div class="prog"><div class="bar"><i id="vbar"></i></div><p class="num" id="vtxt">0 / 5 확인</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="clinic" id="clinic">
+  <div class="wrap clinic-grid">
+    <div>
+      <h2 style="margin-bottom:32px">진료 과목과 진료 시간</h2>
+      <table class="sub">
+        <tbody>
+          <tr><th>일반 진료</th><td>예방접종, 구충, 마이크로칩 등록<small>예약 없이 접수할 수 있습니다.</small></td></tr>
+          <tr><th>내과</th><td>소화기, 호흡기, 내분비 질환, 만성 신장 관리<small>피검사 결과는 당일 오후에 나옵니다.</small></td></tr>
+          <tr><th>외과·정형</th><td>연부조직 수술, 슬개골과 관절 진료<small>수술은 예약제이며 전날 저녁부터 금식합니다.</small></td></tr>
+          <tr><th>피부·귀</th><td>알레르기, 곰팡이, 외이염 진료와 약욕</td></tr>
+          <tr><th>치과</th><td>스케일링, 발치<small>마취 전 검사를 먼저 받아야 합니다.</small></td></tr>
+          <tr><th>영상 검사</th><td>X-ray, 복부와 심장 초음파<small>초음파는 예약제입니다.</small></td></tr>
+          <tr><th>건강검진</th><td>혈액·소변·영상 묶음 검진, 호텔 투숙 전 검진</td></tr>
+        </tbody>
+      </table>
+      <div class="vets">
+        <h3>의료진</h3>
+        <ul>
+          <li><b>윤태서 원장</b><span>내과, 영상 진단</span></li>
+          <li><b>한유진 수의사</b><span>외과, 정형</span></li>
+          <li><b>오세린 수의사</b><span>피부, 치과, 고양이 진료</span></li>
+        </ul>
+      </div>
+    </div>
+    <aside class="hours">
+      <h3>진료 시간</h3>
+      <p class="st" id="stat"><i></i><span id="statTxt">확인 중</span></p>
+      <table>
+        <tbody>
+          <tr data-d="1,2,3,4,5"><td>월요일~금요일</td><td>09:00~19:00</td></tr>
+          <tr data-d="6"><td>토요일</td><td>09:00~16:00</td></tr>
+          <tr data-d="0"><td>일요일·공휴일</td><td>휴진</td></tr>
+        </tbody>
+      </table>
+      <p class="hn">접수는 진료 종료 30분 전에 마감합니다. 일요일과 공휴일에도 호텔 입실과 퇴실은 10:00~14:00에 가능하고, 투숙 중인 아이는 평소처럼 돌봅니다. 야간 응급은 02-555-0188로 먼저 전화해 주세요.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2 style="margin-bottom:12px">예약 문의</h2>
+      <p style="color:var(--muted);margin-bottom:32px">남겨 주신 내용을 보고 평일 기준 반나절 안에 전화드립니다. 호텔은 접종 기록 확인이 끝나야 예약이 확정됩니다.</p>
+      <form id="inq" class="form-grid" novalidate>
+        <div class="fld"><label for="f-kind">문의 구분</label><select id="f-kind"><option>호텔 예약</option><option>진료 예약</option><option>입실 전 상담</option><option>그 밖의 문의</option></select></div>
+        <div class="fld"><label for="f-name">보호자 성함</label><input id="f-name" autocomplete="name"></div>
+        <div class="fld"><label for="f-tel">연락처</label><input id="f-tel" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+        <div class="fld"><label for="f-pet">반려동물 종류와 체중</label><input id="f-pet" placeholder="예) 푸들 6.2kg"></div>
+        <div class="fld full"><label for="f-msg">내용</label><textarea id="f-msg" placeholder="희망 일정, 아이 성격, 복용 중인 약 등을 적어 주세요."></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit">문의 남기기</button><p class="form-msg" id="fmsg" role="status"></p></div>
+      </form>
+    </div>
+    <div>
+      <div class="info">
+        <dl>
+          <div><dt>주소</dt><dd>서울 마포구 가온로 24길 8<br>펫팔스 빌딩 1~2층</dd></div>
+          <div><dt>전화</dt><dd class="num">02-555-0188</dd></div>
+          <div><dt>주차</dt><dd>건물 지하 12면, 호텔 이용 시 입출차 무료</dd></div>
+          <div><dt>대중교통</dt><dd>가온로 정류장에서 도보 3분</dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <svg viewBox="0 0 440 300" role="img" aria-label="약도. 가온로와 24길이 만나는 모퉁이에 펫팔스 건물이 있고 길 건너에 공원과 버스 정류장이 있다.">
+          <rect width="440" height="300" fill="#dfe8d9"/>
+          <rect x="268" y="18" width="154" height="112" fill="#d7e3cf"/>
+          <text x="345" y="80" font-size="13" text-anchor="middle" fill="#33452d" font-family="IBM Plex Sans KR, sans-serif">가온 근린공원</text>
+          <path d="M0 150h440" stroke="#fff" stroke-width="22"/><path d="M0 150h440" stroke="#cfc8b4" stroke-width="1" stroke-dasharray="8 8"/>
+          <path d="M170 0v300" stroke="#fff" stroke-width="16"/>
+          <g fill="#e1dbc9"><rect x="20" y="22" width="120" height="96"/><rect x="198" y="22" width="48" height="96"/><rect x="198" y="182" width="48" height="96"/><rect x="268" y="182" width="154" height="96"/></g>
+          <rect x="20" y="182" width="124" height="96" fill="#1d4d40"/>
+          <text x="82" y="226" font-size="14" text-anchor="middle" fill="#fff" font-weight="600" font-family="Hahmlet, serif">펫팔스</text>
+          <text x="82" y="246" font-size="11" text-anchor="middle" fill="#cfe0d7" font-family="IBM Plex Sans KR, sans-serif">동물병원·호텔</text>
+          <circle cx="152" cy="170" r="4" fill="#a9564d"/>
+          <text x="24" y="143" font-size="12" fill="#56635c" font-family="IBM Plex Sans KR, sans-serif">가온로</text>
+          <text x="176" y="294" font-size="12" fill="#56635c" font-family="IBM Plex Sans KR, sans-serif">24길</text>
+          <rect x="204" y="124" width="36" height="17" rx="3" fill="#1b2824"/><text x="222" y="136.5" font-size="10.5" text-anchor="middle" fill="#fff" font-family="IBM Plex Sans KR, sans-serif">정류장</text>
+          <text x="160" y="173" font-size="11" fill="#56635c" text-anchor="start" font-family="IBM Plex Sans KR, sans-serif">입구</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>펫팔스 동물병원·호텔</b>
+      <ul><li><a href="#top">이용약관</a></li><li><a href="#top">개인정보 처리방침</a></li><li><a href="#top">호텔 이용 규정</a></li></ul>
+    </div>
+    <p>대표 윤태서 · 사업자등록번호 107-92-63518<br>서울 마포구 가온로 24길 8 펫팔스 빌딩 1~2층<br>전화 02-555-0188 · 진료 평일 09:00~19:00, 토 09:00~16:00</p>
+    <p class="cp">© 2026 펫팔스 동물병원·호텔</p>
+  </div>
+</footer>
+
+<div class="qm"><a href="tel:025550188" aria-label="전화 02-555-0188">전화</a><a href="#contact">예약</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* 모바일 메뉴 */
+  var burger=$('.burger'),nav=$('#nav');
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  $$('#nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+  /* 평면도 */
+  var NS='http://www.w3.org/2000/svg';
+  function mk(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+  function tx(p,x,y,s,o){o=o||{};var t=mk('text',{x:x,y:y,'font-size':o.s||12,fill:o.f||'#33452d',stroke:'none','text-anchor':o.a||'start','font-weight':o.w||400},p);t.textContent=s;return t}
+  var cl=$('#clinic-rooms'),hl=$('#hotel-rooms');
+  [['입원실',24,150,150,90],['수술실',174,150,126,90],['검사실',24,240,100,90],['영상실',124,240,90,90],['약국',214,240,86,90],['접수·대기',24,330,130,120],['진료실 1',154,330,72,120],['진료실 2',226,330,74,120]].forEach(function(r){
+    mk('rect',{x:r[1],y:r[2],width:r[3],height:r[4],fill:'#eef1ea'},cl);
+    tx(cl,r[1]+r[3]/2,r[2]+r[4]/2+4,r[0],{a:'middle',s:13});
+  });
+  function cells(y,h,n,fill,label,stk){
+    tx(hl,392,y-8,label,{s:12.5,w:600,f:'#1b2824'});
+    var w=332/n;
+    for(var i=0;i<n;i++){mk('rect',{x:392+i*w+1.5,y:y,width:w-3,height:h,fill:fill,stroke:stk||'#1d4d40'},hl)}
+  }
+  cells(130,44,8,'#f1d9cb','고양이실 8 (개 구역과 분리)','#a9564d');
+  cells(206,56,8,'#dfe8e1','소형견실 8');
+  cells(290,70,5,'#c8dccf','중형견실 5');
+  cells(386,56,3,'#aac7b6','대형견실 3');
+  [0,1,2].forEach(function(i){var x=392+i*(332/3)+(332/3)/2-10;mk('path',{d:'M'+x+' 442v8M'+(x+20)+' 442v8',stroke:'#1d4d40'},hl);mk('path',{d:'M'+(x+10)+' 450v16',stroke:'#1d4d40','stroke-dasharray':'3 3'},hl)});
+
+  /* 요금 계산기 */
+  var ROOMS={s:{n:'소형견실',p:35000,b:20000},m:{n:'중형견실',p:45000,b:30000},l:{n:'대형견실',p:60000,b:45000},c:{n:'고양이실',p:30000,b:25000}};
+  var WD=['일','월','화','수','목','금','토'];
+  function won(n){return n.toLocaleString('ko-KR')+'원'}
+  function pad(n){return n<10?'0'+n:''+n}
+  function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+  function peak(d){var v=(d.getMonth()+1)*100+d.getDate();return (v>=725&&v<=815)||v>=1223||v<=103}
+  var ci=$('#checkin'),nn=$('#nights'),pp=$('#pets');
+  var t0=new Date();ci.min=iso(t0);var d0=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()+14);ci.value=iso(d0);
+  function calc(){
+    var rk=$('input[name=room]:checked').value,R=ROOMS[rk];
+    var n=Math.max(1,Math.min(30,parseInt(nn.value,10)||1));
+    var pets=parseInt(pp.value,10);
+    var p=(ci.value||iso(d0)).split('-');var s=new Date(+p[0],+p[1]-1,+p[2]);
+    var e=new Date(s.getFullYear(),s.getMonth(),s.getDate()+n);
+    var pk=0;for(var i=0;i<n;i++){if(peak(new Date(s.getFullYear(),s.getMonth(),s.getDate()+i)))pk++}
+    var base=R.p*n,extra=pets===2?Math.round(R.p*n*0.5):0,sur=Math.round(R.p*pk*0.2*(pets===2?1.5:1));
+    var rate=n>=14?.10:n>=7?.05:0,disc=Math.round((base+extra+sur)*rate/100)*100;
+    var L=[['객실 · '+R.n+' <small>'+won(R.p)+' × '+n+'박</small>',won(base)]];
+    if(extra)L.push(['같은 객실 두 번째 아이 <small>객실비의 50%</small>',won(extra)]);
+    if(sur)L.push(['성수기 가산 <small>'+pk+'박 · 20%</small>',won(sur)]);
+    var tot=base+extra+sur,neg=[],v;
+    if(disc){L.push(['장기 숙박 할인 <small>'+Math.round(rate*100)+'%</small>','−'+won(disc)]);neg.push(L.length-1);tot-=disc}
+    var car=parseInt($('input[name=car]:checked').value,10);
+    if(car){L.push(['픽업 차량 <small>'+(car===15000?'편도':'왕복')+'</small>',won(car)]);tot+=car}
+    if($('#oExam').checked){v=15000*pets;L.push(['입실 검진 <small>'+pets+'마리</small>',won(v)]);tot+=v}
+    if($('#oBath').checked){v=R.b*pets;L.push(['퇴실 당일 목욕·드라이 <small>'+pets+'마리</small>',won(v)]);tot+=v}
+    if($('#oWalk').checked){v=8000*n*pets;L.push(['개별 산책·놀이 <small>'+n+'일 · '+pets+'마리</small>',won(v)]);tot+=v}
+    if($('#oMed').checked){v=3000*n*pets;L.push(['투약 관리 <small>'+n+'일 · '+pets+'마리</small>',won(v)]);tot+=v}
+    $('#lines').innerHTML=L.map(function(l,i){return '<li'+(neg.indexOf(i)>-1?' class="neg"':'')+'><span>'+l[0]+'</span><span class="num">'+l[1]+'</span></li>'}).join('');
+    $('#total').textContent=won(tot);
+    var dep=Math.round(tot*0.2/1000)*1000;
+    $('#dep').textContent='예약금 '+won(dep)+' · 나머지 '+won(tot-dep)+'은 퇴실 때 계산';
+    $('#nightsTxt').textContent=n+'박';
+    var rg=(s.getMonth()+1)+'월 '+s.getDate()+'일('+WD[s.getDay()]+') 입실, '+(e.getMonth()+1)+'월 '+e.getDate()+'일('+WD[e.getDay()]+') 퇴실';
+    $('#range').textContent=rg+(pk?' · 성수기 '+pk+'박 포함':'');
+    $('#perTxt').textContent=R.n+' · '+pets+'마리';
+    $('#bathP').textContent=won(R.b)+' · 1회';
+    return {tot:tot,txt:rg+', '+R.n+' '+n+'박, '+pets+'마리, 예상 견적 '+won(tot)};
+  }
+  $$('#calcForm input,#calcForm select').forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',function(){if(el===nn)nn.value=Math.max(1,Math.min(30,parseInt(nn.value,10)||1));calc()})});
+  $('#nm').addEventListener('click',function(){nn.value=Math.max(1,(+nn.value||1)-1);calc()});
+  $('#np').addEventListener('click',function(){nn.value=Math.min(30,(+nn.value||1)+1);calc()});
+  $$('[data-room]').forEach(function(a){a.addEventListener('click',function(){$('input[name=room][value='+a.dataset.room+']').checked=true;calc()})});
+  $('#toForm').addEventListener('click',function(){var r=calc();$('#f-kind').value='호텔 예약';$('#f-msg').value='[요금 계산기] '+r.txt});
+  calc();
+
+  /* 접종 체크 */
+  var tD=$('#tDog'),tC=$('#tCat'),vD=$('#vDog'),vC=$('#vCat');
+  function prog(){var ul=vD.hidden?vC:vD,all=$$('input',ul),on=all.filter(function(i){return i.checked}).length;
+    $('#vbar').style.width=(on/all.length*100)+'%';
+    $('#vtxt').textContent=on===all.length?'모두 확인했습니다':on+' / '+all.length+' 확인'}
+  function pick(dog){tD.setAttribute('aria-selected',dog);tC.setAttribute('aria-selected',!dog);tD.tabIndex=dog?0:-1;tC.tabIndex=dog?-1:0;vD.hidden=!dog;vC.hidden=dog;prog()}
+  tD.addEventListener('click',function(){pick(true)});tC.addEventListener('click',function(){pick(false)});
+  [tD,tC].forEach(function(b){b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var d=b===tC;pick(d);(d?tD:tC).focus()}})});
+  $$('.vlist input').forEach(function(i){i.addEventListener('change',prog)});
+  prog();
+
+  /* 오늘 진료 상태 (서울 시간 기준) */
+  (function(){
+    var f=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};
+    f.forEach(function(p){o[p.type]=p.value});
+    var dm={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},d=dm[o.weekday],m=(+o.hour%24)*60+(+o.minute);
+    $$('.hours tr').forEach(function(r){if(r.dataset.d.split(',').indexOf(''+d)>-1)r.classList.add('today')});
+    var close=d===0?0:d===6?960:1140,st=$('#stat'),tt=$('#statTxt');
+    if(d===0){tt.textContent='오늘은 휴진입니다 · 호텔 입실 10:00~14:00';st.classList.add('off')}
+    else if(m>=540&&m<close){tt.textContent='지금 진료 중입니다 · '+pad(close/60)+':00까지'}
+    else if(m<540){tt.textContent='오늘 09:00에 진료를 시작합니다';st.classList.add('off')}
+    else{tt.textContent='오늘 진료는 끝났습니다';st.classList.add('off')}
+  })();
+
+  /* 폼 */
+  $('#inq').addEventListener('submit',function(e){e.preventDefault();var m=$('#fmsg');m.classList.add('on');if(!$('#f-name').value.trim()||$('#f-tel').value.replace(/\D/g,'').length<9){m.textContent='보호자 성함과 연락처를 적어 주세요.';return}m.textContent='문의가 접수되었습니다. 평일 기준 반나절 안에 전화드리겠습니다.'});
+})();
+</script>
+</body>
+</html>

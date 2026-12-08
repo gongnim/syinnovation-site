@@ -95,7 +95,11 @@ export const nav: MenuItem[] = [
   { href: '/', label: '홈', en: 'Home' },
   { href: '/trust-gateway', label: 'Trust Gateway', en: 'Trust Gateway' },
   // CEO, 2026-11-17: was IT 컨설팅·개발
-  { href: '/consulting', label: 'AI 프로세스 혁신', en: 'PI by AI' },
+  // user, 2026-12-08: the sample sites live in this site's /ai folder (Korean only), reached from this menu
+  { href: '/consulting', label: 'AI 프로세스 혁신', en: 'PI by AI', children: [
+    { href: '/consulting', label: '서비스 소개', en: 'Overview' },
+    { href: '/ai/demo', label: '시안 보러 가기', en: 'Sample sites (Korean)' },
+  ] },
   { href: '/news', label: '소식', en: 'News', children: newsNav },
   { href: '/library', label: '자료실', en: 'Resources', children: libraryNav },
   { href: '/company', label: '회사소개', en: 'Company' },

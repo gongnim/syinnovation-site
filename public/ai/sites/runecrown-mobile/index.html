@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>룬크라운 | 재의 왕관 사전예약 - 모바일 액션 RPG</title>
+<meta name="description" content="룬크라운이 서비스하는 모바일 액션 RPG 재의 왕관. iOS·Android 사전예약 진행 중, 2027년 1월 27일 오후 6시 정식 출시. 직업 소개와 테스트 빌드 패치노트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#0d0d12;--bg2:#15151c;--ink:#e8e2d0;--mut:#a9a597;--gold:#c9a227;--ln:rgba(232,226,208,.2);
+  --fh:'Nanum Myeongjo','Noto Serif KR',Batang,serif;
+  --fl:'Cinzel','Nanum Myeongjo',serif;
+  --fb:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --pad:clamp(20px,4vw,64px);--max:1240px;--r:2px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--fb);word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--fh);font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.skip{position:absolute;left:-9999px;z-index:100;background:var(--gold);color:#0d0d12;padding:12px 16px;font-weight:700}
+.skip:focus{left:12px;top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:var(--r);font:700 16px/1 var(--fb);transition:background .2s,color .2s,transform .15s}
+.btn.pri{background:var(--gold);color:#0d0d12}
+.btn.pri:hover{background:#ddb835;transform:translateY(-2px)}
+.btn.pri:active{transform:translateY(1px)}
+.btn.ghost{box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* header */
+.hd{position:absolute;z-index:30;inset:0 0 auto 0;height:80px}
+.hd .wrap{max-width:1440px;height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font:700 20px/1 var(--fl);letter-spacing:.14em;display:flex;align-items:baseline;gap:12px}
+.logo small{font:700 14px/1 var(--fh);letter-spacing:0;color:var(--mut)}
+.nav{display:flex;align-items:center;gap:clamp(20px,2.8vw,40px)}
+.nav a:not(.btn){font-size:15px;padding:8px 0;border-bottom:1px solid transparent;transition:border-color .2s}
+.nav a:not(.btn):hover{border-color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.lang{font:500 12px/1 var(--fl);letter-spacing:.1em;color:var(--mut);display:flex;gap:10px}
+.lang b{color:var(--ink);font-weight:700}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:var(--ink);position:relative;transition:transform .2s,background .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;height:clamp(660px,100vh,980px);overflow:hidden;background:#000}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:fadein 1.4s ease both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,18,.86) 0%,rgba(13,13,18,.55) 38%,rgba(13,13,18,0) 68%),linear-gradient(0deg,rgba(13,13,18,.9) 0%,rgba(13,13,18,0) 36%)}
+.hero .wrap{position:relative;z-index:2;max-width:1440px;height:100%;display:flex;align-items:flex-end;padding-bottom:84px}
+.hero-in{width:100%;max-width:560px;animation:rise .9s .2s both cubic-bezier(.2,.8,.2,1)}
+.hero .meta{font:500 14px/1.5 var(--fb);color:var(--gold);margin-bottom:12px}
+.hero h1{font-size:56px;line-height:1.1;margin-bottom:8px}
+.hero .en{font:500 16px/1 var(--fl);letter-spacing:.32em;color:var(--mut);margin-bottom:20px}
+.hero p.d{color:var(--ink);margin-bottom:28px;max-width:480px}
+.cd{display:flex;gap:0;margin-bottom:8px}
+.cd div{padding:0 22px;border-left:1px solid var(--ln);text-align:left}
+.cd div:first-child{padding-left:0;border-left:0}
+.cd b{display:block;font:500 40px/1.1 var(--fl);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.cd span{font-size:12px;color:var(--mut)}
+.cdlab{font-size:13px;color:var(--mut);margin-bottom:28px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.hero .acts .btn{white-space:nowrap;flex:0 0 auto}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* sections */
+.sec{padding:112px 0}
+.sec h2{font-size:36px;margin-bottom:12px}
+.lead{color:var(--mut);max-width:520px}
+
+/* classes */
+.tabs{display:flex;gap:0;margin:36px 0 36px;border-bottom:1px solid var(--ln)}
+.tabs button{padding:14px 28px 16px;font:700 18px/1 var(--fh);color:var(--mut);border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .2s}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--gold)}
+.cls{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:stretch}
+.shot{position:relative;min-height:440px;overflow:hidden;border-radius:var(--r);perspective:900px;background:#000}
+.shot .tilt{position:absolute;inset:0;transition:transform .25s ease-out;transform-style:preserve-3d}
+.shot img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,13,18,.88) 0%,rgba(13,13,18,0) 45%);pointer-events:none}
+.shot .nm{position:absolute;left:28px;bottom:24px;z-index:2}
+.shot .nm b{display:block;font:800 40px/1.15 var(--fh);letter-spacing:-.02em}
+.shot .nm span{font:500 14px/1 var(--fl);letter-spacing:.28em;color:var(--mut)}
+.info h3{font-size:24px;margin-bottom:10px}
+.info>p{color:var(--ink);margin-bottom:26px}
+.bars{margin-bottom:26px}
+.bar{display:grid;grid-template-columns:64px 1fr 28px;gap:14px;align-items:center;padding:7px 0;font-size:14px}
+.bar i{display:block;height:4px;background:rgba(232,226,208,.16);position:relative}
+.bar i::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--v);background:var(--ink);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.bar b{font:500 15px/1 var(--fl);text-align:right;font-variant-numeric:tabular-nums}
+.bar.top i::after{background:var(--gold)}
+.skl{border-top:1px solid var(--ln)}
+.skl li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.skl li b{font-weight:700}
+.skl li span{color:var(--mut)}
+
+/* raid */
+.raid{position:relative;padding:0;background:var(--bg2)}
+.raid .ph{position:relative;width:62%;height:560px;overflow:hidden}
+.raid .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.raid:hover .ph img{transform:scale(1.03)}
+.raid .card{position:absolute;right:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));top:50%;transform:translateY(-50%);width:min(440px,46%);background:var(--bg);padding:40px 40px 42px;border:1px solid var(--ln)}
+.raid .card h2{font-size:32px}
+.raid .card p{color:var(--mut);margin-bottom:20px}
+.raid dl{border-top:1px solid var(--ln)}
+.raid dl div{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.raid dt{color:var(--mut)}
+
+/* patch */
+.patch{margin-top:36px;border-top:1px solid var(--ln)}
+.patch details{border-bottom:1px solid var(--ln)}
+.patch summary{display:grid;grid-template-columns:96px 120px 1fr 24px;gap:20px;align-items:center;padding:22px 0;cursor:pointer;list-style:none;transition:color .2s}
+.patch summary::-webkit-details-marker{display:none}
+.patch summary:hover .t{color:var(--gold)}
+.patch .v{font:700 16px/1 var(--fl);letter-spacing:.06em}
+.patch .dt{font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+.patch .t{font:700 18px/1.4 var(--fh);transition:color .2s}
+.patch .pm{width:14px;height:14px;position:relative;justify-self:end}
+.patch .pm::before,.patch .pm::after{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:var(--ink);transition:transform .25s}
+.patch .pm::after{transform:rotate(90deg)}
+.patch details[open] .pm::after{transform:rotate(0)}
+.patch ul{padding:0 0 26px 236px;color:var(--mut);font-size:15px;max-width:900px}
+.patch li{position:relative;padding:3px 0 3px 16px}
+.patch li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:1px;background:var(--mut)}
+.patch li b{color:var(--ink);font-weight:500}
+
+/* pre-reg */
+.reg{background:var(--bg2)}
+.regg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}
+.rw{margin-top:30px;border-top:1px solid var(--ln)}
+.rw li{display:grid;grid-template-columns:1fr auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--ln)}
+.rw b{font-weight:500}
+.rw span{font:500 15px/1.6 var(--fl);letter-spacing:.04em}
+.rw-n{margin-top:12px;font-size:13px;color:var(--mut)}
+.form{border:1px solid var(--ln);padding:36px 36px 34px;background:var(--bg)}
+.form h3{font-size:22px;margin-bottom:22px}
+.os{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-bottom:22px}
+.os button{min-height:50px;font:700 15px/1 var(--fb);box-shadow:inset 0 0 0 1px var(--ln);transition:background .2s,color .2s}
+.os button+button{margin-left:-1px}
+.os button:hover{background:rgba(232,226,208,.08)}
+.os button[aria-pressed="true"]{background:var(--ink);color:var(--bg);box-shadow:inset 0 0 0 1px var(--ink)}
+.form label.l{display:block;font-size:14px;color:var(--mut);margin-bottom:8px}
+.form input[type=tel]{width:100%;height:52px;padding:0 16px;background:transparent;border:1px solid var(--ln);color:var(--ink);font-size:17px;border-radius:0;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.form input[type=tel]:focus{border-color:var(--ink)}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:18px 0 6px;font-size:14px;color:var(--mut)}
+.chk input{width:18px;height:18px;margin-top:3px;accent-color:#c9a227;flex:none}
+.err{min-height:22px;font-size:14px;color:#f0b4a0;margin-bottom:12px}
+.form .btn{width:100%}
+.ok{display:none;padding:18px 0 2px}
+.ok b{display:block;font:800 22px/1.4 var(--fh);margin-bottom:6px}
+.ok span{color:var(--mut)}
+.form.sent .ok{display:block}
+.form.sent form{display:none}
+
+footer{padding:48px 0 100px;border-top:1px solid var(--ln);font-size:13px;color:var(--mut);line-height:1.9}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer b{display:block;font:700 15px/1.6 var(--fl);letter-spacing:.12em;color:var(--ink)}
+footer .lk{display:flex;gap:18px;margin-bottom:6px}
+footer .lk a:hover{color:var(--ink)}
+.quick{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;flex-direction:column;gap:8px}
+.quick a{display:flex;align-items:center;justify-content:center;min-width:64px;min-height:64px;padding:0 10px;background:var(--gold);color:#0d0d12;font:700 13px/1.3 var(--fb);text-align:center;border-radius:var(--r);transition:transform .15s}
+.quick a:hover{transform:translateY(-2px)}
+
+@media (max-width:980px){
+  .cls{grid-template-columns:minmax(0,1fr);gap:28px}
+  .shot{min-height:0;aspect-ratio:4/3}
+  .raid .ph{width:100%;height:340px}
+  .raid .card{position:relative;right:auto;top:auto;transform:none;width:auto;margin:-60px var(--pad) 0;padding:28px 24px 30px}
+  .raid{padding-bottom:72px}
+  .regg{grid-template-columns:minmax(0,1fr);gap:40px}
+  .patch ul{padding-left:0}
+  .patch summary{grid-template-columns:80px 1fr 24px;gap:6px 14px}
+  .patch .t{grid-column:1/3;grid-row:2}
+  .patch .pm{grid-row:1/3;grid-column:3}
+}
+@media (max-width:760px){
+  .hd{height:64px}
+  .burger{display:flex}
+  .nav{position:absolute;top:64px;left:0;right:0;background:var(--bg);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);flex-direction:column;align-items:stretch;gap:0;padding:6px var(--pad) 22px;display:none}
+  .nav.open{display:flex}
+  .nav a:not(.btn){padding:15px 0;font-size:17px;border-bottom:1px solid var(--ln)}
+  .nav .btn{margin-top:18px}
+  .lang{display:none}
+  .hero{height:auto;min-height:640px}
+  .hero::after{background:linear-gradient(0deg,rgba(13,13,18,.96) 0%,rgba(13,13,18,.75) 50%,rgba(13,13,18,.25) 100%)}
+  .hero .wrap{padding-top:120px;padding-bottom:40px}
+  .hero h1{font-size:44px}
+  .cd div{padding:0 14px}.cd b{font-size:30px}
+  .hero .acts .btn{flex:1 1 100%}
+  .sec{padding:72px 0}
+  .sec h2{font-size:30px}
+  .tabs{overflow-x:auto;margin:28px calc(var(--pad)*-1) 28px;padding:0 var(--pad)}
+  .tabs button{padding:12px 18px 14px;white-space:nowrap}
+  .shot .nm b{font-size:32px}
+  .skl li{grid-template-columns:96px 1fr}
+  .form{padding:26px 20px 26px}
+  .quick{right:12px;bottom:12px}
+  .quick a{min-width:56px;min-height:56px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#cls">본문으로 건너뛰기</a>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="룬크라운 처음으로">RUNECROWN<small>룬크라운</small></a>
+    <button class="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#top">재의 왕관</a>
+      <a href="#cls">직업</a>
+      <a href="#patch">패치노트</a>
+      <a href="#reg">사전예약</a>
+      <span class="lang" aria-label="언어"><b>KR</b><span>EN</span></span>
+      <a class="btn pri" href="#reg">사전예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <img src="/ai/photos/runecrown-mobile/hero.jpg" alt="먹구름 아래 호숫가에 서 있는 성채와 해 질 녘 하늘" width="1000" height="562">
+  <div class="wrap">
+    <div class="hero-in">
+      <div class="meta">iOS · Android 사전예약 중</div>
+      <h1 id="h1">재의 왕관</h1>
+      <div class="en">CROWN OF ASH</div>
+      <p class="d">왕이 사라진 성채에 불이 꺼진 지 백 년. 룬을 새긴 네 직업의 생존자가 재 속에서 왕관을 찾아 나섭니다.</p>
+      <div class="cd" id="cd" role="timer" aria-label="정식 출시까지 남은 시간">
+        <div><b id="cd-d">--</b><span>일</span></div>
+        <div><b id="cd-h">--</b><span>시간</span></div>
+        <div><b id="cd-m">--</b><span>분</span></div>
+        <div><b id="cd-s">--</b><span>초</span></div>
+      </div>
+      <p class="cdlab" id="cdlab">정식 출시 2027년 1월 27일 오후 6시</p>
+      <div class="acts">
+        <a class="btn pri" href="#reg">사전예약하기</a>
+        <a class="btn ghost" href="#cls">직업 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cls" aria-labelledby="h-cls">
+  <div class="wrap">
+    <h2 id="h-cls">생존자 네 직업</h2>
+    <p class="lead">직업마다 조작 방식이 다릅니다. 전투 중에는 언제든 파티원의 룬을 받아 직업 스킬을 바꿀 수 있습니다.</p>
+    <div class="tabs" role="tablist" aria-label="직업 선택">
+      <button role="tab" id="t0" aria-selected="true" aria-controls="cp" data-i="0">전사</button>
+      <button role="tab" id="t1" aria-selected="false" aria-controls="cp" tabindex="-1" data-i="1">궁수</button>
+      <button role="tab" id="t2" aria-selected="false" aria-controls="cp" tabindex="-1" data-i="2">마법사</button>
+      <button role="tab" id="t3" aria-selected="false" aria-controls="cp" tabindex="-1" data-i="3">검객</button>
+    </div>
+    <div class="cls" id="cp" role="tabpanel" aria-labelledby="t0">
+      <div class="shot" id="shot">
+        <div class="tilt" id="tilt"><img id="cimg" src="/ai/photos/runecrown-mobile/class-warrior.jpg" alt="가슴 앞에서 검을 세워 쥔 철제 장갑과 갑옷" width="1000" height="667"></div>
+        <div class="nm"><b id="cnm">재의 기사</b><span id="cen">WARRIOR</span></div>
+      </div>
+      <div class="info">
+        <h3 id="ctt">앞줄을 지키는 대검 전사</h3>
+        <p id="cds"></p>
+        <div class="bars" id="bars"></div>
+        <ul class="skl" id="skl"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="raid" aria-labelledby="h-raid">
+  <div class="ph"><img src="/ai/photos/runecrown-mobile/boss.jpg" alt="날개를 접고 고개를 든 금속 용 조각상" loading="lazy" width="1000" height="675"></div>
+  <div class="card">
+    <h2 id="h-raid">첫 레이드, 재의 용</h2>
+    <p>성채 지하 3층에서 만나는 첫 보스입니다. 네 직업이 한 파티를 이뤄 입장하고, 체력이 절반 아래로 내려가면 날개를 펴 공중 패턴이 시작됩니다.</p>
+    <dl>
+      <div><dt>인원</dt><dd>4인 파티</dd></div>
+      <div><dt>입장</dt><dd>성채 지하 3층</dd></div>
+      <div><dt>보상</dt><dd>룬 조각, 직업별 장비 상자</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="patch" aria-labelledby="h-patch">
+  <div class="wrap">
+    <h2 id="h-patch">패치노트</h2>
+    <p class="lead">최근 테스트 빌드의 변경 내역입니다.</p>
+    <div class="patch">
+      <details open>
+        <summary><span class="v">0.9.6</span><span class="dt">2026.12.04</span><span class="t">마법사 연쇄 번개 재사용 대기 조정</span><span class="pm" aria-hidden="true"></span></summary>
+        <ul>
+          <li><b>마법사</b> 연쇄 번개 재사용 대기시간을 8초에서 10초로 늘렸습니다.</li>
+          <li><b>마법사</b> 룬 결계 지속시간이 파티 인원에 따라 달라지던 문제를 고쳤습니다.</li>
+          <li>메뉴에서 알림 소리만 끌 수 있는 옵션을 추가했습니다.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="v">0.9.5</span><span class="dt">2026.11.20</span><span class="t">재의 성채 2층 보스 패턴 수정</span><span class="pm" aria-hidden="true"></span></summary>
+        <ul>
+          <li>2층 보스의 돌진 예고선이 1초 늦게 나타나던 문제를 고쳤습니다.</li>
+          <li><b>전사</b> 방벽 돌진이 벽에 닿았을 때 멈추지 않던 문제를 고쳤습니다.</li>
+          <li>저사양 기기에서 이펙트가 겹칠 때 프레임이 떨어지는 구간을 줄였습니다.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="v">0.9.4</span><span class="dt">2026.11.06</span><span class="t">궁수 이동 사격 추가, 조작 개선</span><span class="pm" aria-hidden="true"></span></summary>
+        <ul>
+          <li><b>궁수</b>가 달리는 중에도 조준을 유지하며 기본 공격을 쏠 수 있습니다.</li>
+          <li>조작 패드 위치와 크기를 직접 옮길 수 있습니다.</li>
+          <li>한 손 모드에서 스킬 버튼 배치를 오른쪽 아래로 모았습니다.</li>
+        </ul>
+      </details>
+      <details>
+        <summary><span class="v">0.9.3</span><span class="dt">2026.10.23</span><span class="t">장시간 플레이 발열 완화 옵션</span><span class="pm" aria-hidden="true"></span></summary>
+        <ul>
+          <li>설정에 프레임 제한(30, 45, 60) 선택지를 추가했습니다.</li>
+          <li>배터리가 부족하면 그림자 품질을 자동으로 낮춥니다.</li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec reg" id="reg" aria-labelledby="h-reg">
+  <div class="wrap regg">
+    <div>
+      <h2 id="h-reg">사전예약</h2>
+      <p class="lead">전화번호를 남기면 출시 당일 오후 6시에 문자를 한 통 보냅니다. 사전예약 보상은 출시 후 첫 접속 때 우편함으로 지급됩니다.</p>
+      <ul class="rw">
+        <li><b>룬 조각</b><span>300개</span></li>
+        <li><b>소환 티켓</b><span>3장</span></li>
+        <li><b>칭호 「재의 서약자」</b><span>사전예약 한정</span></li>
+      </ul>
+      <p class="rw-n">같은 번호로는 한 번만 접수됩니다.</p>
+    </div>
+    <div class="form" id="fm">
+      <form id="rf" novalidate>
+        <h3>출시 알림 문자 받기</h3>
+        <div class="os" role="group" aria-label="플랫폼 선택">
+          <button type="button" aria-pressed="true" data-os="ios">iOS</button>
+          <button type="button" aria-pressed="false" data-os="android">Android</button>
+        </div>
+        <label class="l" for="tel">휴대전화 번호</label>
+        <input id="tel" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" maxlength="13" aria-describedby="er">
+        <label class="chk"><input type="checkbox" id="agree"><span>출시 알림 문자 발송을 위한 개인정보 수집·이용에 동의합니다.</span></label>
+        <div class="err" id="er" role="alert"></div>
+        <button class="btn pri" type="submit">사전예약하기</button>
+      </form>
+      <div class="ok" role="status"><b>사전예약이 접수되었습니다</b><span id="okt">출시 당일 오후 6시에 문자로 알려드립니다.</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>RUNECROWN</b>
+      룬크라운 주식회사 · 대표 한도현 · 사업자등록번호 507-86-02218<br>
+      서울 성동구 아차산로17길 48, 5층 · 전화 02-555-0194<br>
+      최근 업데이트 2026.12.04
+    </div>
+    <div>
+      <div class="lk"><a href="#top" data-stub>이용약관</a><a href="#top" data-stub>개인정보 처리방침</a></div>
+      &copy; Runecrown Inc. All rights reserved.
+    </div>
+  </div>
+</footer>
+<div class="quick"><a href="#reg">사전<br>예약</a></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)};
+var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var burger=$('.burger'),nav=$('#nav');
+burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+nav.addEventListener('click',function(e){if(e.target.closest('a')&&nav.classList.contains('open')){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.focus()}});
+document.querySelectorAll('[data-stub]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+
+/* countdown to launch: 2027-01-27 18:00 KST */
+var T=new Date('2027-01-27T18:00:00+09:00').getTime();
+function pad(n){return n<10?'0'+n:''+n}
+function tick(){var d=T-Date.now();
+  if(d<=0){['d','h','m','s'].forEach(function(k){$('#cd-'+k).textContent='00'});$('#cdlab').textContent='정식 출시되었습니다';return false}
+  var s=Math.floor(d/1000);$('#cd-d').textContent=pad(Math.floor(s/86400));$('#cd-h').textContent=pad(Math.floor(s%86400/3600));$('#cd-m').textContent=pad(Math.floor(s%3600/60));$('#cd-s').textContent=pad(s%60);return true}
+if(tick()){var iv=setInterval(function(){if(!tick())clearInterval(iv)},1000)}
+
+/* classes */
+var CL=[
+ {n:'재의 기사',en:'WARRIOR',t:'앞줄을 지키는 대검 전사',img:'class-warrior',alt:'가슴 앞에서 검을 세워 쥔 철제 장갑과 갑옷',
+  d:'대검과 방패로 앞줄을 맡습니다. 피격할 때마다 룬 게이지가 차고, 가득 차면 일정 시간 동안 받는 피해가 절반으로 줄어듭니다.',
+  s:[['공격',7],['방어',10],['기동',4],['사거리',2],['지원',6]],k:[['방벽 돌진','앞으로 달려 적을 밀어냅니다'],['재의 일격','내려찍어 주변에 화상을 남깁니다'],['철벽 맹세','파티 전체의 방어를 올립니다']]},
+ {n:'숲지기',en:'ARCHER',t:'움직이며 쏘는 궁수',img:'class-archer',alt:'안개가 낀 깊은 숲 사이로 빛이 들어오는 장면',
+  d:'달리는 중에도 조준이 풀리지 않습니다. 숲 지형에서는 은신 지속시간이 길어지고, 덫은 최대 세 개까지 깔아 둘 수 있습니다.',
+  s:[['공격',8],['방어',3],['기동',9],['사거리',10],['지원',4]],k:[['바람 가르기','짧게 물러나며 한 발을 쏩니다'],['가시 덫','밟은 적을 2초간 묶습니다'],['관통 화살','일직선의 모든 적을 맞힙니다']]},
+ {n:'룬 직조사',en:'MAGE',t:'룬을 그려 넓게 쓸어내는 마법사',img:'class-mage',alt:'어두운 숲에서 연기 속에 서 있는 검은 옷의 인물',
+  d:'화면에 룬 문자를 그려 마법을 씁니다. 시전하는 동안 이동은 느려지지만, 한 번에 넓은 범위의 적을 정리합니다.',
+  s:[['공격',10],['방어',2],['기동',3],['사거리',8],['지원',7]],k:[['연쇄 번개','가까운 적 다섯 명을 잇습니다'],['룬 결계','바닥에 피해 감소 영역을 만듭니다'],['재의 폭풍','넓은 범위에 지속 피해를 줍니다']]},
+ {n:'떠돌이 검객',en:'BLADE',t:'간격을 파고드는 쌍검',img:'class-blade',alt:'노을을 배경으로 양손에 칼을 벌린 삿갓 쓴 인물',
+  d:'첫 일격 뒤에 이어지는 연속 공격 횟수만큼 피해가 붙습니다. 반격 자세에 성공하면 재사용 대기시간이 바로 초기화됩니다.',
+  s:[['공격',9],['방어',5],['기동',8],['사거리',3],['지원',3]],k:[['그림자 베기','적의 등 뒤로 이동해 벱니다'],['반격 자세','공격을 받아 넘기고 되받아칩니다'],['달 베기','회전하며 주변을 쓸어냅니다']]}
+];
+var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]')),bars=$('#bars'),skl=$('#skl');
+function build(){bars.innerHTML='';CL[0].s.forEach(function(s){var d=document.createElement('div');d.className='bar';d.innerHTML='<span></span><i></i><b></b>';bars.appendChild(d)})}
+build();
+function show(i,focus){var c=CL[i];
+  tabs.forEach(function(t,n){t.setAttribute('aria-selected',n===i);t.tabIndex=n===i?0:-1});
+  $('#cp').setAttribute('aria-labelledby','t'+i);
+  var im=$('#cimg');im.style.opacity=0;setTimeout(function(){im.src='/ai/photos/runecrown-mobile/'+c.img+'.jpg';im.alt=c.alt;im.style.opacity=1},RM?0:180);
+  $('#cnm').textContent=c.n;$('#cen').textContent=c.en;$('#ctt').textContent=c.t;$('#cds').textContent=c.d;
+  var mx=Math.max.apply(null,c.s.map(function(s){return s[1]}));
+  [].forEach.call(bars.children,function(b,n){b.className='bar'+(c.s[n][1]===mx?' top':'');b.children[0].textContent=c.s[n][0];b.children[1].style.setProperty('--v',c.s[n][1]*10+'%');b.children[2].textContent=c.s[n][1]});
+  skl.innerHTML=c.k.map(function(k){return'<li><b>'+k[0]+'</b><span>'+k[1]+'</span></li>'}).join('');
+  if(focus)tabs[i].focus()}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i)});t.addEventListener('keydown',function(e){var k=e.key,n=i;if(k==='ArrowRight')n=(i+1)%4;else if(k==='ArrowLeft')n=(i+3)%4;else if(k==='Home')n=0;else if(k==='End')n=3;else return;e.preventDefault();show(n,true)})});
+(function(){var c=CL[0];$('#cds').textContent=c.d;var mx=10;[].forEach.call(bars.children,function(b,n){b.className='bar'+(c.s[n][1]===mx?' top':'');b.children[0].textContent=c.s[n][0];b.children[2].textContent=c.s[n][1];b.children[1].style.setProperty('--v','0%');requestAnimationFrame(function(){requestAnimationFrame(function(){b.children[1].style.setProperty('--v',c.s[n][1]*10+'%')})})});skl.innerHTML=c.k.map(function(k){return'<li><b>'+k[0]+'</b><span>'+k[1]+'</span></li>'}).join('')})();
+/* pointer tilt on the class picture (pointer devices only) */
+var sh=$('#shot'),tl=$('#tilt');
+if(!RM&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+  sh.addEventListener('pointermove',function(e){var r=sh.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;tl.style.transform='scale(1.06) rotateY('+(x*5)+'deg) rotateX('+(-y*5)+'deg)'});
+  sh.addEventListener('pointerleave',function(){tl.style.transform=''})}
+
+/* pre-registration form */
+var tel=$('#tel'),er=$('#er'),os='ios';
+document.querySelectorAll('.os button').forEach(function(b){b.addEventListener('click',function(){os=b.dataset.os;document.querySelectorAll('.os button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})})});
+tel.addEventListener('input',function(){var d=tel.value.replace(/\D/g,'').slice(0,11);tel.value=d.length>7?d.slice(0,3)+'-'+d.slice(3,7)+'-'+d.slice(7):d.length>3?d.slice(0,3)+'-'+d.slice(3):d});
+$('#rf').addEventListener('submit',function(e){e.preventDefault();
+  if(!/^01[016789]-\d{3,4}-\d{4}$/.test(tel.value)){er.textContent='휴대전화 번호를 확인해 주세요.';tel.setAttribute('aria-invalid','true');tel.focus();return}
+  if(!$('#agree').checked){er.textContent='개인정보 수집·이용에 동의해 주세요.';$('#agree').focus();return}
+  er.textContent='';$('#okt').textContent=(os==='ios'?'iOS':'Android')+' 사전예약이 완료되었습니다. 출시 당일 오후 6시에 문자로 알려드립니다.';$('#fm').classList.add('sent')});
+})();
+</script>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#c9a227"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>로보트리 | 산업용 6축 로봇 팔 · 용접 팔레타이징 조립 라인</title>
+<meta name="description" content="로보트리는 가반하중 5kg부터 165kg까지 6축 로봇 팔 5개 모델을 공급하고 용접, 팔레타이징, 조립 라인에 맞춰 설치합니다. 모델 비교와 데이터시트 다운로드.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e9ecef; --ink:#14171a; --acc:#ff3d00; --panel:#f6f7f8; --line:#c8cdd3; --mute:#4b535b;
+  --r:2px; --wrap:1240px;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --disp:'Rajdhani','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.72 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--sans);font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.num{font-family:var(--disp);font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.dark :focus-visible,.foot :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:2px solid var(--ink);border-radius:var(--r);background:var(--acc);color:var(--ink);font:800 15px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.btn:hover{background:var(--ink);color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd .in{display:flex;align-items:center;gap:32px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 24px/1 var(--disp);letter-spacing:.02em}
+.logo small{font:500 14px/1 var(--sans);letter-spacing:-.01em;color:var(--mute)}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{font-size:14.5px;font-weight:500;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--acc)}
+.hd .btn{min-height:42px;padding:0 18px;font-size:14px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:2px solid var(--ink);background:none;border-radius:var(--r);cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);max-height:760px}
+.hero-t{display:flex;flex-direction:column;justify-content:center;padding:56px 24px 56px max(24px,calc((100vw - var(--wrap))/2 + 24px));position:relative}
+.hero h1:before{content:"";display:block;width:56px;height:6px;background:var(--acc);margin-bottom:24px}
+.hero h1{font-size:42px}
+.hero h1 em{font-style:normal;color:var(--acc);background:var(--ink);padding:0 8px;margin-left:-2px}
+.hero p{margin-top:20px;max-width:440px;color:var(--mute);font-size:16px}
+.hero .act{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.hero-p{position:relative;overflow:hidden;background:#d9dde1}
+.hero-p img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero-p .tag{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;padding:10px 18px;font:600 15px/1.2 var(--disp);letter-spacing:.06em}
+.hero-p .tag b{color:var(--acc);font-weight:700}
+@media (prefers-reduced-motion:no-preference){
+  .hero-p img{animation:wipe 1s cubic-bezier(.2,.7,.2,1) both}
+  .hero-t>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero-t>*:nth-child(2){animation-delay:.08s}.hero-t>*:nth-child(3){animation-delay:.16s}.hero-t>*:nth-child(4){animation-delay:.24s}
+  @keyframes wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* sections */
+.sec{padding:96px 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.sec-h h2{font-size:34px}
+.sec-h p{max-width:420px;color:var(--mute);font-size:15px}
+
+/* models */
+.models{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}
+.tabs{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.tab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-align:left;padding:14px 12px;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;transition:background .15s}
+.tab .n{font:700 22px/1 var(--disp);letter-spacing:.04em}
+.tab .u{font-size:13px;color:var(--mute)}
+.tab:hover{background:var(--panel)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff}
+.tab[aria-selected=true] .u{color:#cfd4d9}
+.tab[aria-selected=true] .n{color:var(--acc)}
+.stage{perspective:1100px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .25s;box-shadow:0 1px 0 var(--line)}
+.card.tilt{box-shadow:0 18px 30px -18px rgba(20,23,26,.35)}
+.card .fig{border-right:1px solid var(--line);background:#fff;padding:12px;position:relative}
+.card svg{width:100%;height:auto;display:block}
+.card .info{padding:24px 28px}
+.card h3{font:700 40px/1 var(--disp);letter-spacing:.03em}
+.card h3 span{display:block;margin-top:8px;font:500 14px/1.4 var(--sans);letter-spacing:0;color:var(--mute)}
+.spec{margin-top:18px;border-top:1px solid var(--ink)}
+.spec div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.spec dt{color:var(--mute)}
+.spec dd{font-weight:500;text-align:right}
+.spec dd.big{font:700 20px/1.1 var(--disp)}
+.tbl{margin-top:28px;overflow-x:auto;border:1px solid var(--line);background:var(--panel)}
+.tbl table{width:100%;border-collapse:collapse;min-width:720px;font-size:14px}
+.tbl th,.tbl td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl thead th{background:#dfe3e7}
+.tbl thead button{all:unset;cursor:pointer;font:700 17px/1 var(--disp);letter-spacing:.04em;padding:2px 0;border-bottom:2px solid transparent}
+.tbl thead button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tbl thead button:hover{border-color:var(--acc)}
+.tbl th[scope=row]{color:var(--mute);font-weight:500}
+.tbl .sel{background:#fff1ec;box-shadow:inset 3px 0 0 var(--acc),inset -3px 0 0 var(--acc)}
+.tbl thead .sel{background:var(--ink);color:#fff}
+.tbl td{font-weight:500}.tbl td.num{font-weight:600;font-size:16px}
+.note{margin-top:12px;font-size:13px;color:var(--mute)}
+
+/* cases */
+.cases .case{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin-bottom:72px;align-items:center}
+.cases .case:last-child{margin-bottom:0}
+.case img{width:100%;height:100%;object-fit:cover}
+.case .ph{overflow:hidden;background:#cfd4d9}
+.case .ph img{transition:transform .6s}
+.case:hover .ph img{transform:scale(1.03)}
+.case h3{font-size:30px}
+.case .txt{padding:32px 36px}
+.case .txt p{margin-top:12px;font-size:15.5px}
+.case dl{margin-top:18px;font-size:14.5px}
+.case dl div{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:9px 0;border-top:1px solid rgba(128,138,148,.45)}
+.case dt{font-weight:500;opacity:.75}
+.case.a .ph{grid-column:1/9;grid-row:1;aspect-ratio:16/10}
+.case.a .txt{grid-column:8/13;grid-row:1;align-self:start;margin-top:72px;background:var(--ink);color:#fff;z-index:1}
+.case.a .txt h3 span{color:var(--acc)}
+.case.b .txt{grid-column:1/6;grid-row:1;padding-left:0}
+.case.b .ph{grid-column:6/13;grid-row:1;aspect-ratio:4/3}
+.case.c .ph{grid-column:1/13;grid-row:1;aspect-ratio:21/9}
+.case.c .txt{grid-column:6/12;grid-row:1;align-self:end;margin-bottom:-36px;background:var(--panel);border-top:6px solid var(--acc);z-index:1}
+.case.c{margin-bottom:96px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.steps li{padding:22px 24px 8px 0;margin-right:24px;border-right:1px solid var(--line)}
+.steps li:last-child{border:0;margin:0}
+.steps .num{font-size:52px;line-height:1;font-weight:700;color:var(--acc);-webkit-text-stroke:0}
+.steps h3{font-size:19px;margin-top:10px}
+.steps p{font-size:14.5px;color:var(--mute);margin-top:6px}
+
+/* downloads */
+.dl-wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:start}
+.files{border-top:2px solid var(--ink);background:var(--panel)}
+.file{display:grid;grid-template-columns:44px minmax(0,1fr) 96px 88px 120px;gap:16px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);font-size:14.5px}
+.file .ico{width:36px;height:44px;background:#fff;border:1px solid var(--ink);position:relative;font:700 11px/1 var(--disp);display:grid;place-items:end center;padding-bottom:6px;letter-spacing:.04em}
+.file .ico:before{content:"";position:absolute;right:-1px;top:-1px;border:7px solid;border-color:var(--bg) var(--bg) var(--ink) var(--ink)}
+.file .ico.z{background:var(--ink);color:#fff}
+.file b{font-weight:500;display:block}
+.file small{color:var(--mute);font-size:13px}
+.file .sz,.file .dt{color:var(--mute);font-size:13.5px}
+.file .btn{min-height:40px;padding:0 14px;font-size:13.5px}
+.msg{margin-top:16px;min-height:76px;padding:16px 18px;border-left:6px solid var(--acc);background:#fff;font-size:15px}
+.msg a{font-weight:800}
+.dl-side p{color:var(--mute);font-size:15px;margin-top:12px}
+
+/* contact */
+.contact{background:var(--ink);color:#e9ecef;padding:88px 0}
+.contact .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
+.contact h2{font-size:34px;color:#fff}
+.contact .about{margin-top:20px;color:#c4cad0;max-width:430px}
+.contact .tel{margin-top:32px;border-top:1px solid #3a4148}
+.contact .tel div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #3a4148;font-size:15px}
+.contact .tel dd{font:600 20px/1.2 var(--disp);letter-spacing:.04em;color:#fff}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.w{grid-column:1/-1}
+label{font-size:13.5px;font-weight:500;color:#cfd4d9}
+input,select,textarea{background:#1f2428;border:1px solid #4a525a;border-radius:var(--r);padding:11px 12px;min-height:46px;color:#fff;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.formmsg{grid-column:1/-1;min-height:28px;font-weight:500;color:#fff}
+.formmsg:not(:empty){padding:12px 14px;background:#1f2428;border-left:6px solid var(--acc)}
+
+/* footer */
+.foot{background:#0d0f11;color:#a9b0b7;padding:40px 0 88px;font-size:13.5px;line-height:1.9}
+.foot .in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot b{color:#fff;font-weight:500}
+.foot a{color:#d7dbe0}
+.foot .links{display:flex;gap:18px}
+
+/* quick menu */
+.quick{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;border:2px solid var(--ink);border-right:0;background:var(--bg)}
+.quick a{display:block;width:60px;padding:14px 0;text-align:center;font:800 13px/1.3 var(--sans);text-decoration:none;border-bottom:1px solid var(--line);transition:background .15s,color .15s}
+.quick a:last-child{border:0}
+.quick a:first-child{background:var(--acc)}
+.quick a:hover{background:var(--ink);color:#fff}
+
+@media (max-width:1100px){
+  .quick{display:none}
+  .nav{gap:18px}
+  .models{grid-template-columns:1fr}
+  .tabs{flex-direction:row;overflow-x:auto;border-top:2px solid var(--ink)}
+  .tab{flex:0 0 auto;flex-direction:column;gap:4px;border-bottom:0;border-right:1px solid var(--line);min-width:132px}
+  .dl-wrap{grid-template-columns:1fr}
+  .case.a .txt{grid-column:7/13}
+}
+@media (max-width:860px){
+  .nav,.hd .btn.top{display:none}
+  .burger{display:block}
+  .nav.open{display:flex;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;background:var(--bg);border-bottom:2px solid var(--ink);padding:8px 24px 16px}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .hero{grid-template-columns:1fr;max-height:none;min-height:0}
+  .hero-t{padding:40px 24px 36px}
+  .hero h1{font-size:34px}
+  .hero-p{aspect-ratio:4/3}
+  .sec{padding:64px 0}
+  .sec-h h2,.contact h2{font-size:28px}
+  .card{grid-template-columns:1fr}
+  .card .fig{border-right:0;border-bottom:1px solid var(--line)}
+  .cases .case{display:block;margin-bottom:48px}
+  .case .ph{aspect-ratio:4/3!important}
+  .case.a .txt,.case.c .txt{margin:0;border-top:6px solid var(--acc)}
+  .case.b .txt{padding-left:24px;background:var(--panel)}
+  .case .txt{padding:24px}
+  .case.c{margin-bottom:48px}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li{margin:0;padding:18px 16px 18px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .file{grid-template-columns:36px minmax(0,1fr) 108px;gap:12px}
+  .file .sz,.file .dt{display:none}
+  .contact{padding:64px 0}
+  .contact .grid{grid-template-columns:1fr;gap:40px}
+  form{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .hero .act .btn{flex:1 1 100%}
+  .case dl div{grid-template-columns:76px 1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="로보트리 처음으로">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><path d="M15 27V14M15 14L7 6M15 14L24 8" stroke="#14171a" stroke-width="3" stroke-linecap="square"/><circle cx="15" cy="14" r="3.2" fill="#ff3d00" stroke="#14171a" stroke-width="2"/><rect x="9" y="26" width="12" height="3" fill="#14171a"/></svg>
+      ROBOTREE <small>로보트리</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#models">제품</a>
+      <a href="#cases">적용 사례</a>
+      <a href="#steps">도입 순서</a>
+      <a href="#downloads">자료실</a>
+      <a href="#contact">회사소개</a>
+    </nav>
+    <a class="btn top" href="#contact">견적 문의</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-t">
+    <h1>용접, 적재, 조립 라인에<br>들어가는 <em>6축</em> 로봇 팔</h1>
+    <p>가반하중 5kg부터 165kg까지 5개 모델입니다. 설치 전에 도달 범위와 작업 사이클을 현장 도면으로 같이 확인합니다.</p>
+    <div class="act">
+      <a class="btn" href="#models">모델 비교</a>
+      <a class="btn ghost" href="#downloads">데이터시트</a>
+    </div>
+  </div>
+  <div class="hero-p">
+    <img src="/ai/photos/robotree-robotics/hero.jpg" alt="조립 셀 안에서 부품을 집어 올리는 노란색 6축 로봇 팔" width="1000" height="667">
+    <div class="tag"><b>RT</b> SERIES 6-AXIS</div>
+  </div>
+</section>
+
+<section class="sec" id="models" aria-labelledby="h-models">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 id="h-models">모델별 사양</h2>
+      <p>모델 이름을 누르면 도달 범위 그림과 제원이 바뀝니다. 아래 표에서 5개 모델을 한 번에 비교합니다.</p>
+    </div>
+    <div class="models">
+      <div class="tabs" role="tablist" aria-label="로봇 모델 선택" aria-orientation="vertical" id="tabs"></div>
+      <div class="stage" id="stage">
+        <div class="card" id="card" role="tabpanel" aria-live="polite">
+          <div class="fig"><svg id="env" viewBox="0 0 420 290" role="img" aria-label="선택한 모델의 도달 범위 단면도"></svg></div>
+          <div class="info">
+            <h3 id="c-name"></h3>
+            <dl class="spec" id="c-spec"></dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tbl" tabindex="0" role="region" aria-label="모델 비교표">
+      <table id="cmp"></table>
+    </div>
+    <p class="note">※ 사양표 값은 시안 기준값입니다. 실제 제원은 도입 상담 때 확인해 드립니다.</p>
+  </div>
+</section>
+
+<section class="sec" id="cases" aria-labelledby="h-cases" style="padding-top:24px">
+  <div class="wrap cases">
+    <div class="sec-h">
+      <h2 id="h-cases">적용 라인</h2>
+      <p>가장 많이 문의받는 세 가지 공정입니다. 권장 모델은 위 사양표 기준입니다.</p>
+    </div>
+
+    <article class="case a">
+      <div class="ph"><img src="/ai/photos/robotree-robotics/weld.jpg" alt="용접 불꽃이 튀는 가공 셀과 주황색 로봇 팔" width="1000" height="637" loading="lazy"></div>
+      <div class="txt">
+        <h3><span>01</span> 용접</h3>
+        <p>토치와 와이어 송급 장치를 팔 끝에 달고, 포지셔너가 소재를 돌리는 동안 용접선을 따라갑니다.</p>
+        <dl>
+          <div><dt>권장 모델</dt><dd>RT-10, RT-20</dd></div>
+          <div><dt>구성</dt><dd>토치, 송급 장치, 용접 전원, 포지셔너 연동</dd></div>
+          <div><dt>설치 전 확인</dt><dd>토치 케이블 간섭, 흄 배기 경로</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="case b">
+      <div class="txt">
+        <h3><span class="num" style="color:var(--acc);font-size:24px;margin-right:6px">02</span> 팔레타이징</h3>
+        <p>컨베이어 끝에서 박스를 받아 정해 둔 패턴대로 팔레트에 쌓습니다. 박스 크기가 바뀌면 패턴만 불러옵니다.</p>
+        <dl>
+          <div><dt>권장 모델</dt><dd>RT-50, RT-165</dd></div>
+          <div><dt>구성</dt><dd>진공 그리퍼, 팔레트 공급기, 안전 펜스</dd></div>
+          <div><dt>설치 전 확인</dt><dd>박스 종류, 팔레트 규격, 펜스 위치</dd></div>
+        </dl>
+      </div>
+      <div class="ph"><img src="/ai/photos/robotree-robotics/pallet.jpg" alt="컨베이어와 팔레트 적재 설비가 놓인 공장 바닥" width="1000" height="667" loading="lazy"></div>
+    </article>
+
+    <article class="case c">
+      <div class="ph"><img src="/ai/photos/robotree-robotics/assembly.jpg" alt="차체를 가운데 두고 여러 대의 로봇 팔이 둘러싼 조립 셀" width="1000" height="667" loading="lazy" style="object-position:50% 40%"></div>
+      <div class="txt">
+        <h3><span class="num" style="color:var(--acc);font-size:24px;margin-right:6px">03</span> 조립</h3>
+        <p>부품 트레이에서 집어 지그에 끼우고 체결까지 이어갑니다. 카메라로 위치를 보정해 공차를 맞춥니다.</p>
+        <dl>
+          <div><dt>권장 모델</dt><dd>RT-05, RT-10</dd></div>
+          <div><dt>구성</dt><dd>전동 그리퍼, 비전 카메라, 체결 공구</dd></div>
+          <div><dt>설치 전 확인</dt><dd>부품 공차, 공급 방식, 사이클 요구</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="steps" aria-labelledby="h-steps" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 id="h-steps">도입 순서</h2>
+      <p>일정은 라인 크기와 안전 설비에 따라 달라서 상담 때 따로 알려드립니다.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="num">01</span><h3>상담</h3><p>만들 제품, 공정, 하루 생산 계획을 전화나 문의 양식으로 받습니다.</p></li>
+      <li><span class="num">02</span><h3>현장 확인</h3><p>엔지니어가 방문해 바닥, 전원, 에어, 작업 동선을 실측합니다.</p></li>
+      <li><span class="num">03</span><h3>도달 범위 검토</h3><p>도면 위에 로봇을 올려 간섭을 보고, 모델과 견적을 정합니다.</p></li>
+      <li><span class="num">04</span><h3>설치와 교육</h3><p>설치, 시운전, 작업자 교육까지 마치고 정기 점검 일정을 잡습니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="downloads" aria-labelledby="h-dl" style="padding-top:40px">
+  <div class="wrap dl-wrap">
+    <div>
+      <h2 id="h-dl" style="font-size:34px;margin-bottom:28px">자료실</h2>
+      <div class="files" id="files"></div>
+      <div class="msg" id="dlmsg" role="status" aria-live="polite">받으실 자료의 다운로드 버튼을 누르면 안내가 이곳에 나옵니다.</div>
+    </div>
+    <div class="dl-side">
+      <h3 style="font-size:20px">자료를 받는 방법</h3>
+      <p>데이터시트와 3D 모델은 연락처를 남겨 주신 분께 담당자가 메일로 보내드립니다. 접수 후 영업일 기준으로 순서대로 발송합니다.</p>
+      <p>도면 협의용 CAD 파일은 모델과 설치 방식을 알려 주시면 맞는 파일만 보냅니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-ct">
+  <div class="wrap grid">
+    <div>
+      <h2 id="h-ct">견적 문의</h2>
+      <p class="about">로보트리는 산업용 6축 로봇 팔을 공급하고 라인에 맞춰 설치합니다. 현장 확인과 도달 범위 검토, 시운전 뒤 작업자 교육까지 맡습니다.</p>
+      <dl class="tel">
+        <div><dt>영업 문의</dt><dd>031-555-0183</dd></div>
+        <div><dt>기술 지원</dt><dd>031-555-0184</dd></div>
+        <div><dt>운영 시간</dt><dd style="font:500 16px/1.4 var(--sans);letter-spacing:0">평일 09:00 ~ 18:00</dd></div>
+      </dl>
+    </div>
+    <form id="form" novalidate>
+      <div class="f"><label for="f1">이름</label><input id="f1" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="f2">회사명</label><input id="f2" name="company" autocomplete="organization"></div>
+      <div class="f"><label for="f3">연락처</label><input id="f3" name="tel" type="tel" autocomplete="tel" required></div>
+      <div class="f"><label for="f4">관심 모델</label>
+        <select id="f4" name="model"><option>RT-05</option><option>RT-10</option><option>RT-20</option><option>RT-50</option><option>RT-165</option><option>잘 모르겠음</option></select></div>
+      <div class="f w"><label for="f5">적용 공정</label>
+        <select id="f5" name="process"><option>용접</option><option>팔레타이징</option><option>조립</option><option>그 밖의 공정</option></select></div>
+      <div class="f w"><label for="f6">문의 내용</label><textarea id="f6" name="memo" placeholder="제품 종류와 하루 생산량, 설치할 공간 크기를 알려 주시면 상담이 빨라집니다."></textarea></div>
+      <div class="f w"><button class="btn" type="submit">견적 문의 보내기</button></div>
+      <p class="formmsg" id="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap in">
+    <div>
+      <b>(주)로보트리</b> 대표 한서진<br>
+      사업자등록번호 214-86-30417<br>
+      경기 안산시 단원구 신길로 48, 2층<br>
+      전화 031-555-0183 · 팩스 031-555-0185
+    </div>
+    <div>
+      <div class="links"><a href="#" onclick="return false">이용약관</a><a href="#" onclick="return false"><b>개인정보 처리방침</b></a></div>
+      <div>© ROBOTREE Co., Ltd.</div>
+    </div>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 메뉴">
+  <a href="#contact">견적<br>문의</a>
+  <a href="#downloads">자료실</a>
+</nav>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#ff3d00"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  var M=[
+    {id:'RT-05',use:'조립 · 검사',pay:5,reach:706,rep:0.02,w:27,ip:'IP67',mount:'바닥, 천장, 벽',work:'조립, 검사, 소형 부품 이송'},
+    {id:'RT-10',use:'용접 · 조립',pay:10,reach:1420,rep:0.03,w:150,ip:'IP54 (손목 IP67)',mount:'바닥, 천장, 벽',work:'아크 용접, 조립, 도장 보조'},
+    {id:'RT-20',use:'용접 · 핸들링',pay:20,reach:1720,rep:0.04,w:250,ip:'IP54 (손목 IP67)',mount:'바닥, 천장, 벽',work:'아크 용접, 기계 가공품 반송'},
+    {id:'RT-50',use:'적재 · 핸들링',pay:50,reach:2050,rep:0.05,w:560,ip:'IP54 (손목 IP67)',mount:'바닥, 천장',work:'박스 적재, 프레스 반송'},
+    {id:'RT-165',use:'팔레타이징',pay:165,reach:2650,rep:0.07,w:1150,ip:'IP54 (손목 IP67)',mount:'바닥',work:'팔레타이징, 대형 중량물 이송'}
+  ];
+  var cur=1,$=function(i){return document.getElementById(i)};
+  var f=function(n){return n.toLocaleString('ko-KR')};
+  var tabs=$('tabs'),tbl=$('cmp');
+  M.forEach(function(m,i){
+    var b=document.createElement('button');
+    b.type='button';b.className='tab';b.setAttribute('role','tab');b.id='tab'+i;
+    b.innerHTML='<span class="n">'+m.id+'</span><span class="u">'+m.use+'</span>';
+    b.addEventListener('click',function(){sel(i)});
+    b.addEventListener('keydown',function(e){
+      var k=e.key,n=null;
+      if(k==='ArrowDown'||k==='ArrowRight')n=(cur+1)%M.length;
+      else if(k==='ArrowUp'||k==='ArrowLeft')n=(cur+M.length-1)%M.length;
+      else if(k==='Home')n=0;else if(k==='End')n=M.length-1;
+      if(n!==null){e.preventDefault();sel(n);$('tab'+n).focus()}
+    });
+    tabs.appendChild(b);
+  });
+  var rows=[['가반하중','pay',function(m){return m.pay+' kg'}],['도달거리','reach',function(m){return f(m.reach)+' mm'}],['반복 정밀도','rep',function(m){return '±'+m.rep.toFixed(2)+' mm'}],['제어 축수','ax',function(){return '6축'}],['본체 중량','w',function(m){return f(m.w)+' kg'}],['보호 등급','ip',function(m){return m.ip}],['설치 방식','mount',function(m){return m.mount}],['주 용도','work',function(m){return m.work}]];
+  var h='<thead><tr><th scope="col">항목</th>';
+  M.forEach(function(m,i){h+='<th scope="col" data-c="'+i+'"><button type="button" data-i="'+i+'">'+m.id+'</button></th>'});
+  h+='</tr></thead><tbody>';
+  rows.forEach(function(r){h+='<tr><th scope="row">'+r[0]+'</th>';M.forEach(function(m,i){h+='<td'+(['pay','reach','rep','w'].indexOf(r[1])>-1?' class="num"':'')+' data-c="'+i+'">'+r[2](m)+'</td>'});h+='</tr>'});
+  tbl.innerHTML=h+'</tbody>';
+  tbl.addEventListener('click',function(e){var b=e.target.closest('button[data-i]');if(b)sel(+b.dataset.i)});
+
+  function env(m){
+    var bx=84,by=252,R=88+m.reach/2650*130,s='';
+    var rad=function(d){return d*Math.PI/180};
+    var P=function(r,d){return [bx+r*Math.cos(rad(d)),by+r*Math.sin(rad(d))]};
+    var a0=P(R,-84),a1=P(R,24);
+    s+='<line x1="10" y1="'+by+'" x2="410" y2="'+by+'" stroke="#14171a" stroke-width="2"/>';
+    s+='<path d="M'+bx+' '+by+' L'+a0[0].toFixed(1)+' '+a0[1].toFixed(1)+' A'+R+' '+R+' 0 0 1 '+a1[0].toFixed(1)+' '+(Math.min(a1[1],by)).toFixed(1)+' Z" fill="#ff3d00" fill-opacity=".1" stroke="#ff3d00" stroke-width="2" stroke-dasharray="6 5"/>';
+    var Sx=bx,Sy=by-R*.14,E=[Sx+R*.5*Math.cos(rad(-62)),Sy+R*.5*Math.sin(rad(-62))],W=[E[0]+R*.5*Math.cos(rad(-14)),E[1]+R*.5*Math.sin(rad(-14))];
+    s+='<rect x="'+(bx-22)+'" y="'+(by-R*.14)+'" width="44" height="'+(R*.14)+'" fill="#14171a"/>';
+    s+='<polyline points="'+Sx+','+Sy+' '+E[0].toFixed(1)+','+E[1].toFixed(1)+' '+W[0].toFixed(1)+','+W[1].toFixed(1)+'" fill="none" stroke="#14171a" stroke-width="'+(10+m.pay/165*8).toFixed(1)+'" stroke-linecap="square" stroke-linejoin="miter"/>';
+    [[Sx,Sy],E,W].forEach(function(p){s+='<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="7" fill="#fff" stroke="#14171a" stroke-width="3"/>'});
+    s+='<circle cx="'+W[0].toFixed(1)+'" cy="'+W[1].toFixed(1)+'" r="3" fill="#ff3d00"/>';
+    s+='<line x1="'+bx+'" y1="'+(by+22)+'" x2="'+(bx+R)+'" y2="'+(by+22)+'" stroke="#14171a" stroke-width="1.5"/><line x1="'+bx+'" y1="'+(by+16)+'" x2="'+bx+'" y2="'+(by+28)+'" stroke="#14171a" stroke-width="1.5"/><line x1="'+(bx+R)+'" y1="'+(by+16)+'" x2="'+(bx+R)+'" y2="'+(by+28)+'" stroke="#14171a" stroke-width="1.5"/>';
+    s+='<text x="'+(bx+R/2)+'" y="'+(by+17)+'" text-anchor="middle" font-family="Rajdhani,Noto Sans KR,sans-serif" font-weight="700" font-size="17" fill="#14171a">'+f(m.reach)+' mm</text>';
+    return s;
+  }
+  function sel(i){
+    cur=i;var m=M[i];
+    M.forEach(function(_,j){var t=$('tab'+j);t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+    $('card').setAttribute('aria-labelledby','tab'+i);
+    $('c-name').innerHTML=m.id+'<span>6축 수직 다관절 · '+m.use+'</span>';
+    $('c-spec').innerHTML=
+      '<div><dt>가반하중</dt><dd class="big">'+m.pay+' kg</dd></div>'+
+      '<div><dt>도달거리</dt><dd class="big">'+f(m.reach)+' mm</dd></div>'+
+      '<div><dt>반복 정밀도</dt><dd class="big">±'+m.rep.toFixed(2)+' mm</dd></div>'+
+      '<div><dt>본체 중량</dt><dd>'+f(m.w)+' kg</dd></div>'+
+      '<div><dt>설치 방식</dt><dd>'+m.mount+'</dd></div>'+
+      '<div><dt>보호 등급</dt><dd>'+m.ip+'</dd></div>';
+    $('env').innerHTML=env(m);
+    tbl.querySelectorAll('[data-c]').forEach(function(c){c.classList.toggle('sel',+c.dataset.c===i)});
+  }
+  sel(1);
+
+  /* mouse tilt on the model card (fine pointers only) */
+  var card=$('card'),stage=$('stage');
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(fine){
+    stage.addEventListener('mousemove',function(e){
+      var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      card.style.transform='rotateY('+(x*5).toFixed(2)+'deg) rotateX('+(-y*4).toFixed(2)+'deg)';card.classList.add('tilt');
+    });
+    stage.addEventListener('mouseleave',function(){card.style.transform='';card.classList.remove('tilt')});
+  }
+
+  /* downloads */
+  var F=[
+    {n:'RT 시리즈 종합 카탈로그',s:'5개 모델 전체 사양과 적용 사례',t:'PDF',z:'4.8 MB',d:'2026.11'},
+    {n:'RT-05 데이터시트',s:'소형 조립용',t:'PDF',z:'0.9 MB',d:'2026.11'},
+    {n:'RT-10 · RT-20 데이터시트',s:'용접, 핸들링용',t:'PDF',z:'1.3 MB',d:'2026.11'},
+    {n:'RT-50 · RT-165 데이터시트',s:'적재, 팔레타이징용',t:'PDF',z:'1.4 MB',d:'2026.11'},
+    {n:'컨트롤러 사양서',s:'입출력, 통신, 안전 회로',t:'PDF',z:'2.1 MB',d:'2026.10'},
+    {n:'모델별 3D 모델 (STEP)',s:'도면 협의용 CAD 파일',t:'ZIP',z:'38 MB',d:'2026.10'}
+  ],fl=$('files');
+  F.forEach(function(x,i){
+    var r=document.createElement('div');r.className='file';
+    r.innerHTML='<span class="ico'+(x.t==='ZIP'?' z':'')+'" aria-hidden="true">'+x.t+'</span><div><b>'+x.n+'</b><small>'+x.s+'</small></div><span class="sz num">'+x.z+'</span><span class="dt num">'+x.d+'</span><button type="button" class="btn ghost" data-i="'+i+'" aria-label="'+x.n+' 다운로드">다운로드</button>';
+    fl.appendChild(r);
+  });
+  fl.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-i]');if(!b)return;
+    var x=F[+b.dataset.i];
+    $('dlmsg').innerHTML='<b>'+x.n+'</b>('+x.t+', '+x.z+')은 연락처를 남겨 주시면 담당자가 메일로 보내드립니다. <a href="#contact">견적 문의 양식으로 이동</a>';
+  });
+
+  /* form */
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=$('f1').value.trim()&&$('f3').value.trim();
+    $('formmsg').textContent=ok?'문의가 접수되었습니다. 확인 후 연락드리겠습니다.':'이름과 연락처를 입력해 주세요.';
+    if(ok)this.reset();
+  });
+
+  /* mobile menu */
+  var bg=$('burger'),nav=$('nav');
+  bg.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}});
+})();
+</script>
+</body>
+</html>

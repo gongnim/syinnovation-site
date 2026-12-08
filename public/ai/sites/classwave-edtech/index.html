@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>클래스웨이브 | 칠판에 낸 문제를 학생 태블릿으로 보내는 수업 플랫폼</title>
+<meta name="description" content="클래스웨이브는 교사가 칠판 화면에 낸 문제를 학생 태블릿으로 보내고, 응답을 바로 모아 보여 주는 수업 플랫폼입니다. 학교 도입 문의를 받습니다.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+@font-face{font-family:'Cafe24Ssurround';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/Cafe24Ssurround.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --bg:#fff4e5; --ink:#2b2118; --blue:#2d6cdf; --blue-d:#1d52b8; --blue-t:#dce8fb; --peach:#ffe3bf; --mute:#5e4d3f; --line:rgba(43,33,24,.16);
+  --r:24px; --r2:14px;
+  --head:'Cafe24Ssurround','Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+  --body:'Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--body);word-break:keep-all;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:8px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:400;letter-spacing:-.02em;line-height:1.3}
+h1{font-size:clamp(32px,3.9vw,48px)}
+h2{font-size:clamp(26px,2.8vw,36px)}
+h3{font-size:20px}
+.small{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 5px 0 var(--blue-d)}
+.btn-blue:hover{background:#3d7af0}
+.btn-blue:active{transform:translateY(4px);box-shadow:0 1px 0 var(--blue-d)}
+.btn-line{border:2px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--bg)}
+.link{font-weight:700;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:3px;text-underline-offset:6px}
+.link:hover{text-decoration-color:var(--ink)}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 .1em;font-size:.8em}
+.fr b{font-weight:inherit;padding:0 .2em}
+.fr b:first-child{border-bottom:.09em solid currentColor}
+
+/* header */
+header{position:relative;z-index:10}
+header .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.logo{display:flex;align-items:center;gap:10px;font:400 24px/1 var(--head);text-decoration:none}
+.logo svg{width:38px;height:38px}
+.nav{display:flex;gap:28px;margin-left:auto;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--blue)}
+header .btn{min-height:44px;padding:0 22px;font-size:14.5px;box-shadow:0 4px 0 var(--blue-d)}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:50%;background:var(--ink)}
+.burger span{display:block;width:18px;height:2.5px;background:var(--bg);margin:4px auto;border-radius:2px}
+.mpanel{display:none}
+
+/* hero */
+.hero{padding:30px 0 100px}
+.hero .wrap{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
+.hero-copy{animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero-copy h1{margin-bottom:20px}
+.hero-copy p{color:var(--mute);max-width:440px}
+.hero-act{display:flex;gap:26px;align-items:center;margin-top:30px;flex-wrap:wrap}
+.hero-sub{margin-top:36px;padding-top:18px;border-top:2px solid var(--ink);display:flex;gap:28px;font-size:14px;max-width:440px}
+.hero-sub b{display:block;font:400 17px/1.3 var(--head)}
+.tiltwrap{perspective:1500px;animation:rise .7s .1s ease both}
+.stage{position:relative;transform-style:preserve-3d;transition:transform .18s ease-out;will-change:transform}
+.stage::before{content:"";position:absolute;inset:26px -22px -22px 26px;border-radius:var(--r);background:var(--blue-t);transform:translateZ(-30px)}
+.stage::after{content:"";position:absolute;inset:14px -10px -10px 14px;border-radius:var(--r);background:var(--peach);transform:translateZ(-15px)}
+.screen{position:relative;z-index:1;background:#fff;border-radius:var(--r);padding:16px;box-shadow:0 30px 50px -30px rgba(43,33,24,.5);min-height:560px;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.bar .cls{font-weight:700;font-size:14px}
+.bar .cls small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
+.roles{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:999px;padding:4px}
+.roles button{padding:8px 20px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.roles button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.roles button:not([aria-selected=true]):hover{background:var(--peach)}
+.view{flex:1;display:flex;flex-direction:column}
+.view[hidden]{display:none}
+.t-grid{display:grid;grid-template-columns:64px minmax(0,1fr) 210px;gap:12px;flex:1}
+.qs{display:grid;gap:8px;align-content:start}
+.qs button{height:56px;border-radius:var(--r2);background:var(--bg);font:400 20px/1 var(--head);position:relative;transition:transform .12s}
+.qs button:hover{transform:translateX(2px);background:var(--peach)}
+.qs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.qs button.done::after{content:"";position:absolute;right:7px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.board{background:var(--blue);color:#fff;border-radius:var(--r2);padding:24px 26px;display:flex;flex-direction:column;min-height:400px}
+.board .qn{font-size:13px;opacity:.9;font-weight:600}
+.board .qt{font:400 clamp(22px,2.3vw,30px)/1.45 var(--head);margin:10px 0 20px;letter-spacing:-.01em}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px;margin-top:auto}
+.opt{color:#fff;position:relative;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;border:2px solid rgba(255,244,229,.55);font:400 20px/1.2 var(--head);min-height:62px;min-width:0}
+.opt i{font:700 13px var(--body);width:26px;height:26px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;flex:none;font-style:normal}
+.opt.ok{background:var(--bg);color:var(--blue-d);border-color:var(--bg)}
+.opt.ok::after{content:"정답";position:absolute;right:8px;top:-11px;font:700 12px var(--body);background:var(--ink);color:var(--bg);padding:2px 10px;border-radius:99px}
+.tally{background:var(--bg);border-radius:var(--r2);padding:16px;display:flex;flex-direction:column}
+.tally h3{font-size:16px}
+.tally .n{font-size:12.5px;color:var(--mute);margin:2px 0 14px}
+.tr{display:grid;grid-template-columns:20px 1fr 28px;gap:8px;align-items:center;margin-bottom:10px;font-size:13.5px;font-weight:700}
+.tr .tk{height:22px;border-radius:7px;background:#fff;overflow:hidden}
+.tr .tk i{display:block;height:100%;border-radius:7px;background:var(--blue);width:0;transition:width .5s}
+.tr.wrong .tk i{background:#c9b49b}
+.tr .c{text-align:right;font-variant-numeric:tabular-nums}
+.tally .btn{margin-top:auto;min-height:46px;font-size:14.5px;width:100%;box-shadow:0 4px 0 var(--blue-d)}
+.tally .btn.off{background:var(--ink);box-shadow:0 4px 0 #000}
+.rate{margin-top:4px;padding:10px 12px;border-radius:12px;background:#fff;font-size:13px}
+.rate b{font:400 22px/1.2 var(--head);color:var(--blue-d)}
+.s-wrap{background:var(--blue-t);border-radius:var(--r2);padding:22px;flex:1;display:flex;flex-direction:column;gap:14px}
+.s-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}
+.dots{display:flex;gap:6px}
+.dots i{width:26px;height:8px;border-radius:5px;background:#fff}
+.dots i.on{background:var(--blue)}
+.s-q{background:#fff;border-radius:var(--r2);padding:22px 24px;font:400 clamp(22px,2.3vw,28px)/1.5 var(--head);min-height:116px;display:flex;align-items:center}
+.s-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.s-opt{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#fff;border-radius:var(--r2);border:3px solid transparent;font:400 22px/1.2 var(--head);text-align:left;min-height:68px;transition:transform .12s,border-color .12s}
+.s-opt:hover:not(:disabled){transform:translateY(-2px);border-color:var(--ink)}
+.s-opt i{font:700 14px var(--body);width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-style:normal;flex:none}
+.s-opt[aria-pressed=true]{border-color:var(--blue);background:#fff}
+.s-opt[aria-pressed=true] i{background:var(--blue);color:#fff}
+.s-opt.ok{background:var(--blue);color:#fff;border-color:var(--blue)}
+.s-opt.ok i{background:#fff;color:var(--blue-d)}
+.s-opt.no{border-color:var(--ink);opacity:.75}
+.s-opt .tag{margin-left:auto;font:700 12px var(--body);padding:2px 9px;border-radius:99px;background:var(--ink);color:var(--bg)}
+.s-opt.ok .tag{background:#fff;color:var(--blue-d)}
+.s-opt:disabled{cursor:default}
+.s-foot{display:flex;gap:12px;align-items:center;margin-top:auto;flex-wrap:wrap}
+.s-foot .btn{min-height:48px;box-shadow:0 4px 0 var(--blue-d)}
+.s-foot .btn:disabled{background:#9fb6e0;box-shadow:none;cursor:default;transform:none}
+.s-msg{font-weight:700;flex:1;min-width:180px}
+.s-msg em{font-style:normal;color:var(--blue-d)}
+
+/* sections */
+section{padding:100px 0;scroll-margin-top:8px}
+.who{background:var(--blue);color:#fff;border-radius:48px 48px 0 0}
+.who .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.who h2{margin-bottom:26px}
+.who h2+p{color:#fff;margin:-8px 0 26px;max-width:400px}
+.wt{display:grid;gap:10px;max-width:420px}
+.wt button{text-align:left;padding:18px 22px;border-radius:var(--r);background:transparent;border:2px solid rgba(255,255,255,.55);color:#fff;font:400 22px/1.3 var(--head);display:flex;justify-content:space-between;align-items:center;transition:background .15s,transform .15s}
+.wt button:hover{border-color:#fff;transform:translateX(3px)}
+.wt button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.wt small{font:500 13px var(--body)}
+.wp{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);background:var(--bg);color:var(--ink);border-radius:var(--r);overflow:hidden;min-height:420px}
+.wp img{width:100%;height:100%;object-fit:cover;min-height:340px}
+.wp .tx{padding:34px 32px;align-self:center}
+.wp h3{font-size:24px;margin-bottom:14px}
+.wp ul{list-style:none}
+.wp li{padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.wp li:first-child{border-top:0;padding-top:0}
+.wp li b{display:block;font-size:15.5px}
+.wp li span{color:var(--mute)}
+
+.flow{background:var(--bg);padding-bottom:110px}
+.flow h2{max-width:520px;margin-bottom:12px}
+.flow .lead{color:var(--mute);margin-bottom:40px;max-width:520px}
+.strip{display:grid;grid-template-columns:1.5fr 1fr 1.15fr 1.5fr;gap:12px;align-items:stretch}
+.strip>div{border-radius:var(--r);padding:26px 26px 30px;display:flex;flex-direction:column;gap:10px;min-height:260px}
+.strip>div:nth-child(1){background:var(--ink);color:var(--bg);margin-top:0}
+.strip>div:nth-child(2){background:var(--peach);margin-top:36px}
+.strip>div:nth-child(3){background:var(--blue-t);margin-top:12px}
+.strip>div:nth-child(4){background:var(--blue);color:#fff;margin-top:56px}
+.strip .no{font:400 44px/1 var(--head)}
+.strip h3{font-size:20px;margin-top:auto}
+.strip p{font-size:14.5px;opacity:.92}
+
+.inq{padding-top:40px}
+.inq .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
+.inq-l img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);margin-bottom:26px}
+.inq-l h2{margin-bottom:12px}
+.inq-l p{color:var(--mute)}
+.inq-l .small{margin-top:18px;padding-top:14px;border-top:2px solid var(--ink);color:var(--ink)}
+.form{background:#fff;border-radius:var(--r);padding:32px;display:grid;gap:16px;box-shadow:0 24px 40px -30px rgba(43,33,24,.5)}
+.form .l{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
+.form input[type=text],.form input[type=email],.form select,.form textarea{width:100%;height:48px;border-radius:var(--r2);border:2px solid #e6d5bf;padding:0 14px;background:#fffaf3;font-size:15.5px}
+.form textarea{height:110px;padding:12px 14px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--blue);outline:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.chips span{display:block;padding:9px 16px;border-radius:999px;border:2px solid #e6d5bf;font-weight:700;font-size:14px;background:#fffaf3;transition:background .12s}
+.chips input:hover+span{background:var(--peach)}
+.chips input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.step{display:inline-flex;align-items:center;border:2px solid #e6d5bf;border-radius:999px;background:#fffaf3;overflow:hidden}
+.step button{width:44px;height:44px;font:700 20px var(--body)}
+.step button:hover{background:var(--peach)}
+.step output{min-width:70px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.form ::placeholder{color:#6b5f55}
+.done{min-height:24px;font-weight:700;color:var(--blue-d)}
+.done.err{color:#b3261e}
+footer{background:var(--ink);color:#d9c9b6;padding:44px 0 90px;font-size:13px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:24px}
+footer b{color:#fff}
+footer ul{list-style:none;display:flex;gap:18px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.quick{position:fixed;right:18px;bottom:18px;z-index:40}
+.quick a{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:13.5px;line-height:1.2;text-align:center;text-decoration:none;box-shadow:0 5px 0 var(--blue-d),0 14px 24px -8px rgba(43,33,24,.5)}
+.quick a:hover{background:#3d7af0}
+
+@media (max-width:1100px){
+  .hero .wrap,.who .wrap,.inq .wrap{grid-template-columns:1fr;gap:40px}
+  .t-grid{grid-template-columns:62px minmax(0,1fr)}
+  .tally{grid-column:1/-1}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip>div{margin-top:0!important;min-height:200px}
+}
+@media (max-width:860px){
+  .nav,header .btn{display:none}
+  .burger{display:block}
+  .mpanel.open{display:grid;padding:4px 24px 16px;position:relative;z-index:9}
+  .mpanel a{padding:14px 0;font:400 21px var(--head);text-decoration:none;border-bottom:1px solid var(--line)}
+  .hero{padding-bottom:70px}
+  section{padding:72px 0}
+  .who{border-radius:32px 32px 0 0}
+  .wp{grid-template-columns:1fr}
+  .wp img{height:240px}
+  .t-grid{grid-template-columns:1fr}
+  .qs{grid-template-columns:repeat(4,1fr)}
+  .qs button{height:46px}
+  .opts,.s-opts,.two{grid-template-columns:1fr}
+  .board{padding:20px;min-height:0}
+  .screen{min-height:0;padding:12px}
+  .stage::before{inset:16px -8px -12px 12px}
+  .stage::after{inset:8px -4px -6px 6px}
+  .strip{grid-template-columns:1fr}
+  .form{padding:22px 18px}
+  footer .wrap{grid-template-columns:1fr}
+  .hero-sub{flex-wrap:wrap;gap:12px 24px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="클래스웨이브 처음으로">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#2d6cdf"/><path d="M6 22c4-8 7-8 10 0s6 8 10 0 5-6 8-2" fill="none" stroke="#fff4e5" stroke-width="4" stroke-linecap="round"/></svg>
+      클래스웨이브
+    </a>
+    <nav class="nav" aria-label="주 메뉴"><a href="#top">수업 화면</a><a href="#who">교사·학생</a><a href="#flow">수업 흐름</a><a href="#inquiry">도입 문의</a></nav>
+    <a class="btn btn-blue" href="#inquiry">학교 도입 문의</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mp"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mpanel" id="mp" aria-label="모바일 메뉴"><a href="#top">수업 화면</a><a href="#who">교사·학생</a><a href="#flow">수업 흐름</a><a href="#inquiry">학교 도입 문의</a></nav>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>칠판에 낸 문제가<br>학생 태블릿에<br>바로 뜹니다</h1>
+      <p>교사는 문제를 고르고, 학생은 자기 화면에서 풀고, 응답은 칠판에 막대로 쌓입니다. 화면에서 교사와 학생을 오가며 풀어 보세요.</p>
+      <div class="hero-act"><a class="btn btn-blue" href="#inquiry">학교 도입 문의</a><a class="link" href="#flow">수업 흐름 보기</a></div>
+      <div class="hero-sub"><div><b>설치 없이</b>브라우저로 접속</div><div><b>크롬북 · 아이패드</b>윈도 노트북</div></div>
+    </div>
+
+    <div class="tiltwrap" id="tiltwrap">
+      <div class="stage" id="stage">
+        <div class="screen" role="group" aria-label="클래스웨이브 수업 화면">
+          <div class="bar">
+            <div class="cls">3학년 2반 · 수학<small>분수와 도형 복습 퀴즈</small></div>
+            <div class="roles" role="tablist" aria-label="화면 보기">
+              <button role="tab" id="rT" aria-selected="true" aria-controls="vT">교사 화면</button>
+              <button role="tab" id="rS" aria-selected="false" aria-controls="vS" tabindex="-1">학생 화면</button>
+            </div>
+          </div>
+
+          <div class="view" id="vT" role="tabpanel" aria-labelledby="rT">
+            <div class="t-grid">
+              <div class="qs" id="qs" role="group" aria-label="문제 번호"></div>
+              <div class="board">
+                <div class="qn" id="tQn"></div>
+                <div class="qt" id="tQt"></div>
+                <div class="opts" id="tOpts"></div>
+              </div>
+              <div class="tally">
+                <h3>응답 현황</h3>
+                <div class="n" id="tN" aria-live="polite"></div>
+                <div id="tBars"></div>
+                <div class="rate" id="tRate" hidden></div>
+                <button class="btn btn-blue" id="tReveal" type="button" style="margin-top:14px"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="view" id="vS" role="tabpanel" aria-labelledby="rS" hidden>
+            <div class="s-wrap">
+              <div class="s-top"><span id="sNo"></span><div class="dots" id="sDots" aria-hidden="true"></div></div>
+              <div class="s-q" id="sQ"></div>
+              <div class="s-opts" id="sOpts"></div>
+              <div class="s-foot">
+                <div class="s-msg" id="sMsg" aria-live="polite">선생님이 낸 문제입니다. 답을 고르고 제출하세요.</div>
+                <button class="btn btn-blue" id="sSubmit" type="button" disabled>제출</button>
+                <button class="btn btn-line" id="sRedo" type="button" hidden>다시 풀기</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <div>
+      <h2>교사는 칠판을,<br>학생은 자기 화면을 봅니다</h2>
+      <p>같은 문제를 두 사람이 서로 다른 화면으로 봅니다. 역할을 눌러 보세요.</p>
+      <div class="wt" role="tablist" aria-label="역할">
+        <button role="tab" id="wTt" aria-selected="true" aria-controls="wPanel">교사 <small>문제를 내고 모읍니다</small></button>
+        <button role="tab" id="wTs" aria-selected="false" aria-controls="wPanel" tabindex="-1">학생 <small>풀고 바로 확인합니다</small></button>
+      </div>
+    </div>
+    <div class="wp" id="wPanel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <h2>한 차시가 이렇게 흘러갑니다</h2>
+    <p class="lead">수업 시작 전에 따로 준비할 것은 반 코드 하나입니다.</p>
+    <div class="strip">
+      <div><span class="no">1</span><h3>반 코드 공유</h3><p>교사가 칠판 화면에 반 코드를 띄우면 학생이 자기 기기에서 코드를 입력해 들어옵니다. 계정 만들기는 필요 없습니다.</p></div>
+      <div><span class="no">2</span><h3>문제 보내기</h3><p>문제 번호를 누르면 학생 화면이 같은 문제로 바뀝니다.</p></div>
+      <div><span class="no">3</span><h3>응답 보기</h3><p>제출하는 순서대로 보기별 막대가 올라갑니다.</p></div>
+      <div><span class="no">4</span><h3>정답과 풀이</h3><p>정답을 공개하면 정답률이 나옵니다. 오답이 많은 문제는 칠판에 남겨 두고 풀이를 이어 갈 수 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inq" id="inquiry">
+  <div class="wrap">
+    <div class="inq-l">
+      <img src="/ai/photos/classwave-edtech/class.jpg" alt="서가 앞에서 태블릿을 보며 이야기하는 교사와 학생들" width="1000" height="668" loading="lazy">
+      <h2>학교 도입 문의</h2>
+      <p>학급 수와 쓰는 기기를 알려 주시면 교과와 학년에 맞춘 설명 일정을 메일로 보내 드립니다. 학교로 찾아가 수업 한 차시 분량을 같이 해 보는 방문 설명도 가능합니다.</p>
+      <p class="small">문의 접수 후 영업일 기준 이틀 안에 회신 · 02-555-0129 · school@classwave.example</p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="two">
+        <label><span class="l">학교 이름</span><input type="text" id="fSchool" autocomplete="organization" placeholder="예: 새봄초등학교"></label>
+        <label><span class="l">담당 선생님</span><input type="text" id="fName" autocomplete="name"></label>
+      </div>
+      <label><span class="l">이메일</span><input type="email" id="fMail" autocomplete="email" placeholder="name@school.example"></label>
+      <fieldset style="border:0;padding:0"><legend class="l">도입할 학년 (여러 개 선택)</legend>
+        <div class="chips" id="grades">
+          <label><input type="checkbox" value="1"><span>1학년</span></label><label><input type="checkbox" value="2"><span>2학년</span></label><label><input type="checkbox" value="3" checked><span>3학년</span></label><label><input type="checkbox" value="4" checked><span>4학년</span></label><label><input type="checkbox" value="5"><span>5학년</span></label><label><input type="checkbox" value="6"><span>6학년</span></label>
+        </div>
+      </fieldset>
+      <div class="two">
+        <div><span class="l" id="clsL">학급 수</span>
+          <div class="step" role="group" aria-labelledby="clsL"><button type="button" id="cMinus" aria-label="학급 수 줄이기">-</button><output id="cNum" aria-live="polite">4학급</output><button type="button" id="cPlus" aria-label="학급 수 늘리기">+</button></div>
+        </div>
+        <label><span class="l">도입 희망 시기</span><select id="fWhen"><option>2027년 1학기</option><option>2027년 2학기</option><option>2027년 겨울방학 이후</option><option>아직 정하지 않음</option></select></label>
+      </div>
+      <fieldset style="border:0;padding:0"><legend class="l">학생이 쓰는 기기</legend>
+        <div class="chips"><label><input type="radio" name="dev" value="tab" checked><span>태블릿</span></label><label><input type="radio" name="dev" value="nb"><span>노트북</span></label><label><input type="radio" name="dev" value="cb"><span>크롬북</span></label><label><input type="radio" name="dev" value="mix"><span>섞여 있음</span></label></div>
+      </fieldset>
+      <label><span class="l">문의 내용</span><textarea id="fMsg" placeholder="쓰고 싶은 교과, 현재 수업 방식 등"></textarea></label>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn btn-blue" type="submit">문의 보내기</button><div class="done" id="fDone" role="status"></div></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><b>주식회사 클래스웨이브</b> · 대표 신하린 · 사업자등록번호 318-81-47026</p>
+      <p>서울 마포구 월드컵북로21길 9 · 전화 02-555-0129 · school@classwave.example</p>
+      <p style="margin-top:8px">© 2026 Classwave Inc.</p>
+    </div>
+    <ul><li><a href="#top">이용약관</a></li><li><a href="#top"><b>개인정보 처리방침</b></a></li></ul>
+  </div>
+</footer>
+
+<div class="quick"><a href="#inquiry" aria-label="도입 문의">도입<br>문의</a></div>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#2d6cdf"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  'use strict';
+  var $=function(s){return document.querySelector(s)};
+  var fr=function(t){return t.replace(/(\d+)\/(\d+)/g,'<span class="fr"><b>$1</b><b>$2</b></span>')};
+  var L=['A','B','C','D'];
+
+  /* menu */
+  var burger=$('#burger'),mp=$('#mp');
+  function setMenu(o){mp.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')}
+  burger.addEventListener('click',function(){setMenu(!mp.classList.contains('open'))});
+  mp.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  /* quiz state */
+  var Q=[
+    {t:'1/2 + 1/4 는 얼마일까요?',o:['2/6','3/4','3/6','1/8'],a:1,base:[3,14,4,2]},
+    {t:'가로 8cm, 세로 5cm인 직사각형의 둘레는 몇 cm일까요?',o:['13cm','26cm','40cm','21cm'],a:1,base:[2,15,4,2]},
+    {t:'0.6 + 0.7 은 얼마일까요?',o:['1.2','1.3','1.4','13'],a:1,base:[5,12,5,1]},
+    {t:'3시 45분에서 15분이 지나면 몇 시일까요?',o:['4시','4시 15분','3시 60분','4시 5분'],a:0,base:[16,3,3,1]}
+  ];
+  var cur=0, role='T';
+  var mine=Q.map(function(){return null});       // submitted choice
+  var pick=Q.map(function(){return null});       // selected before submit
+  var shown=Q.map(function(){return false});     // teacher revealed
+
+  function counts(q){
+    var c=Q[q].base.slice(); if(mine[q]!==null)c[mine[q]]++;
+    return c;
+  }
+  function sum(a){return a.reduce(function(x,y){return x+y},0)}
+
+  var qs=$('#qs');
+  Q.forEach(function(q,i){
+    var b=document.createElement('button');b.type='button';b.textContent=i+1;
+    b.setAttribute('aria-label',(i+1)+'번 문제');
+    b.addEventListener('click',function(){cur=i;render()});
+    qs.appendChild(b);
+  });
+
+  function render(){
+    var q=Q[cur],c=counts(cur),tot=sum(c);
+    /* teacher */
+    Array.prototype.forEach.call(qs.children,function(b,i){
+      b.setAttribute('aria-selected',i===cur);
+      b.classList.toggle('done',shown[i]);
+    });
+    $('#tQn').textContent='문제 '+(cur+1)+' / '+Q.length;
+    $('#tQt').innerHTML=fr(q.t);
+    $('#tOpts').innerHTML=q.o.map(function(o,i){return '<div class="opt'+(shown[cur]&&i===q.a?' ok':'')+'"><i>'+L[i]+'</i><span>'+fr(o)+'</span></div>'}).join('');
+    $('#tN').textContent='24명 중 '+tot+'명 응답';
+    var mx=Math.max.apply(null,c);
+    $('#tBars').innerHTML=c.map(function(n,i){
+      var cls='tr'+(shown[cur]&&i!==q.a?' wrong':'');
+      return '<div class="'+cls+'"><span>'+L[i]+'</span><div class="tk"><i style="width:'+(n/Math.max(mx,1)*100)+'%"></i></div><span class="c">'+n+'</span></div>';
+    }).join('');
+    var rt=$('#tRate');
+    if(shown[cur]){rt.hidden=false;rt.innerHTML='정답률 <b>'+Math.round(c[q.a]/tot*100)+'%</b> ('+c[q.a]+'/'+tot+'명)'}else rt.hidden=true;
+    var rb=$('#tReveal');rb.textContent=shown[cur]?'정답 숨기기':'정답 공개';rb.classList.toggle('off',shown[cur]);
+    /* student */
+    $('#sNo').textContent='문제 '+(cur+1)+' / '+Q.length;
+    $('#sDots').innerHTML=Q.map(function(_,i){return '<i'+(i===cur?' class="on"':'')+'></i>'}).join('');
+    $('#sQ').innerHTML=fr(q.t);
+    var done=mine[cur]!==null;
+    $('#sOpts').innerHTML='';
+    q.o.forEach(function(o,i){
+      var b=document.createElement('button');b.type='button';b.className='s-opt';
+      var inner='<i>'+L[i]+'</i><span>'+fr(o)+'</span>';
+      if(done){
+        b.disabled=true;
+        if(i===q.a){b.classList.add('ok');inner+='<span class="tag">정답</span>'}
+        else if(i===mine[cur]){b.classList.add('no');inner+='<span class="tag">내 답</span>'}
+      }else{
+        b.setAttribute('aria-pressed',pick[cur]===i);
+        b.addEventListener('click',function(){pick[cur]=i;render()});
+      }
+      b.innerHTML=inner;$('#sOpts').appendChild(b);
+    });
+    var msg=$('#sMsg');
+    if(done){msg.innerHTML=mine[cur]===q.a?'<em>정답입니다.</em> 선생님 화면의 막대에 내 답이 들어갔어요.':'<em>아쉽지만 정답은 '+L[q.a]+'번입니다.</em> 다시 풀어 볼 수 있어요.'}
+    else msg.textContent=pick[cur]===null?'선생님이 낸 문제입니다. 답을 고르고 제출하세요.':L[pick[cur]]+'번을 골랐습니다. 제출하면 정답을 알려 줘요.';
+    $('#sSubmit').disabled=done||pick[cur]===null;
+    $('#sSubmit').hidden=done;
+    $('#sRedo').hidden=!done;
+  }
+  $('#tReveal').addEventListener('click',function(){shown[cur]=!shown[cur];render()});
+  $('#sSubmit').addEventListener('click',function(){if(pick[cur]!==null){mine[cur]=pick[cur];render()}});
+  $('#sRedo').addEventListener('click',function(){mine[cur]=null;pick[cur]=null;render()});
+
+  /* role tabs */
+  var rT=$('#rT'),rS=$('#rS');
+  function setRole(r,focus){
+    role=r;
+    rT.setAttribute('aria-selected',r==='T');rS.setAttribute('aria-selected',r==='S');
+    rT.tabIndex=r==='T'?0:-1;rS.tabIndex=r==='S'?0:-1;
+    $('#vT').hidden=r!=='T';$('#vS').hidden=r!=='S';
+    if(focus)(r==='T'?rT:rS).focus();
+  }
+  rT.addEventListener('click',function(){setRole('T')});rS.addEventListener('click',function(){setRole('S')});
+  [rT,rS].forEach(function(b){b.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();setRole(role==='T'?'S':'T',1)}
+  })});
+
+  /* mouse tilt (fine pointers only) */
+  var stage=$('#stage'),tw=$('#tiltwrap');
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(fine){
+    tw.addEventListener('pointermove',function(e){
+      var r=tw.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      stage.style.transform='rotateY('+(x*7)+'deg) rotateX('+(-y*5)+'deg)';
+    });
+    tw.addEventListener('pointerleave',function(){stage.style.transform=''});
+  }
+
+  /* who tabs */
+  var WHO={
+    T:{img:'/ai/photos/classwave-edtech/teacher.jpg',alt:'태블릿을 들고 서 있는 교사',h:'교사가 하는 일',
+       li:[['문제를 고릅니다','번호를 누르면 칠판 화면에 문제가 뜨고 학생 기기에도 같은 문제가 열립니다.'],['응답이 모이는 것을 봅니다','제출할 때마다 보기별 막대가 올라갑니다. 누가 어떤 답을 냈는지는 정답 공개 전까지 학생에게 보이지 않습니다.'],['정답을 공개합니다','정답률이 함께 나옵니다. 정답률이 낮은 문제는 번호 옆에 표시가 남아 풀이 순서를 정할 수 있습니다.']]},
+    S:{img:'/ai/photos/classwave-edtech/student.jpg',alt:'태블릿에 펜으로 쓰고 있는 학생',h:'학생이 하는 일',
+       li:[['한 번에 한 문제만 봅니다','교사가 낸 문제만 화면에 있어서 다음 문제를 미리 넘겨 볼 수 없습니다.'],['풀고 제출합니다','보기를 고르고 제출을 누르면 정답이 바로 표시됩니다.'],['틀리면 다시 풀 수 있습니다','다시 풀기를 누르면 처음 상태로 돌아가 같은 문제를 다시 고를 수 있습니다.']]}
+  };
+  var wT=$('#wTt'),wS=$('#wTs');
+  function setWho(k,focus){
+    var w=WHO[k];
+    wT.setAttribute('aria-selected',k==='T');wS.setAttribute('aria-selected',k==='S');
+    wT.tabIndex=k==='T'?0:-1;wS.tabIndex=k==='S'?0:-1;
+    $('#wPanel').setAttribute('aria-labelledby',k==='T'?'wTt':'wTs');
+    $('#wPanel').innerHTML='<img src="'+w.img+'" alt="'+w.alt+'" width="1000" height="700"><div class="tx"><h3>'+w.h+'</h3><ul>'+w.li.map(function(x){return '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>'}).join('')+'</ul></div>';
+    if(focus)(k==='T'?wT:wS).focus();
+  }
+  wT.addEventListener('click',function(){setWho('T')});wS.addEventListener('click',function(){setWho('S')});
+  [wT,wS].forEach(function(b){b.addEventListener('keydown',function(e){
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'||e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();setWho(b===wT?'S':'T',1)}
+  })});
+
+  /* inquiry form */
+  var cls=4;
+  function setCls(n){cls=Math.max(1,Math.min(60,n));$('#cNum').textContent=cls+'학급'}
+  $('#cMinus').addEventListener('click',function(){setCls(cls-1)});
+  $('#cPlus').addEventListener('click',function(){setCls(cls+1)});
+  $('#form').addEventListener('submit',function(e){
+    e.preventDefault();var d=$('#fDone');d.className='done err';
+    if(!$('#fSchool').value.trim()){d.textContent='학교 이름을 적어 주세요.';$('#fSchool').focus();return}
+    if(!/^\S+@\S+\.\S+$/.test($('#fMail').value.trim())){d.textContent='회신 받을 이메일을 확인해 주세요.';$('#fMail').focus();return}
+    if(!document.querySelector('#grades input:checked')){d.textContent='도입할 학년을 하나 이상 골라 주세요.';return}
+    d.className='done';d.textContent='문의가 접수되었습니다. 확인 후 연락드리겠습니다.';
+  });
+
+  render();setWho('T');
+})();
+</script>
+</body>
+</html>

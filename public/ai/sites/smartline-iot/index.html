@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>스마트라인 | 공장 설비 가동 현황판 · 온도 진동 센서</title>
+<meta name="description" content="스마트라인은 설비에 온도, 진동, 전류 센서를 달아 가동 상태와 이상 신호를 하나의 현황판으로 보여주는 스마트팩토리 IoT 업체입니다. 센서 구성도와 도입 후 확인 항목.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e8f1e4; --ink:#14281d; --acc:#2f9e44; --accd:#1f7a33; --panel:#f8fbf5; --line:#bdd0b6; --mute:#44584a; --warn:#b4400f;
+  --r:8px; --wrap:1240px;
+  --sans:'IBM Plex Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --disp:'Saira','IBM Plex Sans KR','Malgun Gothic',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.72 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,p,dl,dd,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.28}
+.num{font-family:var(--disp);font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.band :focus-visible,.foot :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);border-radius:var(--r);background:var(--ink);color:#fff;font:600 15px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd .in{display:flex;align-items:center;gap:32px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 23px/1 var(--disp);letter-spacing:.02em}
+.logo small{font:500 14px/1 var(--sans);color:var(--mute);letter-spacing:-.01em}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{font-size:14.5px;font-weight:500;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--acc)}
+.hd .btn{min-height:42px;padding:0 18px;font-size:14px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:2px solid var(--ink);background:none;border-radius:var(--r);cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:5px auto}
+
+/* hero */
+.hero{padding:44px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center}
+.hero h1{font-size:38px}
+.hero p{margin-top:18px;color:var(--mute);font-size:16px}
+.hero .act{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero .hint{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+.stage{perspective:1400px}
+.board{position:relative;background:var(--panel);border:1px solid var(--ink);border-radius:12px;padding:0;transition:transform .25s ease-out;box-shadow:10px 10px 0 -1px var(--bg),10px 10px 0 0 var(--line),20px 20px 0 -1px var(--bg),20px 20px 0 0 #cfdfc8}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bar .ttl{font-weight:600;font-size:14px;margin-right:auto}
+.bar .ttl span{font-weight:400;color:var(--mute);margin-left:8px}
+.zones{display:flex;gap:4px}
+.zone{border:1px solid var(--line);background:#fff;border-radius:6px;min-height:34px;padding:0 12px;font-size:13px;font-weight:500;cursor:pointer;transition:background .15s}
+.zone:hover{background:#e7f2e2}
+.zone[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.pause{min-height:34px;padding:0 12px;border:1px solid var(--ink);background:#fff;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer}
+.pause[aria-pressed=true]{background:var(--ink);color:#fff}
+.sum{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.sum div{padding:10px 14px;border-right:1px solid var(--line);display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--mute)}
+.sum div:last-child{border:0}
+.sum b{font:600 26px/1 var(--disp);color:var(--ink)}
+.sum .w b{color:var(--warn)}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 248px}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:12px}
+.tile{text-align:left;background:#fff;border:1px solid var(--line);border-radius:6px;padding:9px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px;transition:border-color .15s,transform .15s}
+.tile[hidden]{display:none}
+.tile:hover{border-color:var(--ink);transform:translateY(-2px)}
+.tile[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.tile .id{font:700 13.5px/1.2 var(--disp);letter-spacing:.03em}
+.tile .k{font-size:11.5px;color:var(--mute);line-height:1.3}
+.st{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;margin-top:6px}
+.dot{width:9px;height:9px;flex:none;border-radius:50%;background:var(--acc)}
+.idle .dot{background:transparent;border:2px solid #6b7d70}
+.stop .dot{background:var(--ink);border-radius:1px}
+.tile .v{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px;font-size:11.5px;color:var(--mute)}
+.tile .v b{font:600 19px/1 var(--disp);color:var(--ink)}
+.tile .v b i{font-style:normal;font-size:11px;font-weight:500;margin-left:1px}
+.tile .v2{font-size:11.5px;color:var(--mute)}
+.tile .v2 b{font:600 12.5px/1 var(--disp);color:var(--ink)}
+.tile.warn{border-color:var(--warn);background:#fff5ee}
+.tile.warn .st{color:var(--warn)}
+.tile.warn .dot{background:var(--warn)}
+.tile.warn .vt{color:var(--warn)!important}
+.det{border-left:1px solid var(--line);padding:14px;font-size:13px;background:#f1f7ee;border-radius:0 0 12px 0}
+.det h3{font:700 20px/1.2 var(--disp);letter-spacing:.03em}
+.det .sub{color:var(--mute);margin-top:2px}
+.det .lbl{margin-top:12px;display:flex;justify-content:space-between;color:var(--mute);font-size:12px}
+.det .lbl b{font:600 22px/1 var(--disp);color:var(--ink)}
+.det svg{display:block;width:100%;height:46px;margin-top:4px;background:#fff;border:1px solid var(--line);border-radius:4px}
+.det .th{margin-top:12px;color:var(--mute);font-size:12px}
+.det .msg{margin-top:10px;padding:8px 10px;border-left:4px solid var(--acc);background:#fff;font-size:12.5px;line-height:1.5}
+.det .msg.w{border-color:var(--warn)}
+.logbox{border-top:1px solid var(--line);padding:10px 14px 12px}
+.logbox h4{font-size:12.5px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.logbox li{display:grid;grid-template-columns:70px 64px minmax(0,1fr);gap:10px;padding:4px 0;font-size:12.5px;border-top:1px dashed var(--line)}
+.logbox li:first-child{border-top:0}
+.logbox .t{font-family:var(--disp);font-weight:500;color:var(--mute);font-variant-numeric:tabular-nums}
+.logbox .e{font:700 12.5px/1.6 var(--disp);letter-spacing:.03em}
+.logbox .m{color:var(--warn);font-weight:500}
+@media (prefers-reduced-motion:no-preference){
+  .stage{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero .wrap>div:first-child>*{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+  .hero .wrap>div:first-child>*:nth-child(2){animation-delay:.08s}.hero .wrap>div:first-child>*:nth-child(3){animation-delay:.16s}
+  .tile{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+  .tile:nth-child(2){animation-delay:.05s}.tile:nth-child(3){animation-delay:.1s}.tile:nth-child(4){animation-delay:.15s}.tile:nth-child(5){animation-delay:.2s}
+  .tile:nth-child(6){animation-delay:.25s}.tile:nth-child(7){animation-delay:.3s}.tile:nth-child(8){animation-delay:.35s}.tile:nth-child(9){animation-delay:.4s}.tile:nth-child(10){animation-delay:.45s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* sections */
+.sec{padding:88px 0}
+.split{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:56px;align-items:start}
+.split h2,.sh h2{font-size:32px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:28px;flex-wrap:wrap}
+.sh .lead{max-width:440px;color:var(--mute);font-size:15.5px}
+.split .lead{margin-top:14px;color:var(--mute);font-size:15.5px}
+.split .ph{margin-top:28px;overflow:hidden;border-radius:var(--r);aspect-ratio:4/5;background:#cfdcc9}
+.split .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.split .ph:hover img{transform:scale(1.03)}
+
+/* diagram */
+.dia{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
+.dia .fig{background:var(--panel);border:1px solid var(--ink);border-radius:var(--r);padding:8px}
+.dia svg{display:block;width:100%;height:auto}
+.node{cursor:pointer}
+.node rect{fill:#fff;stroke:var(--ink);stroke-width:1.6;transition:fill .15s}
+.node:hover rect{fill:#e7f2e2}
+.node.on rect{fill:var(--acc);stroke:var(--ink)}
+.node text{font-family:var(--sans);fill:var(--ink)}
+.node:focus-visible{outline:none}
+.node:focus-visible rect{stroke-width:4}
+.dia .side{display:flex;flex-direction:column;gap:16px}
+.dia .info{background:var(--ink);color:#e8f1e4;border-radius:var(--r);padding:20px 22px;min-height:236px}
+.dia .info h3{font-size:19px;color:#fff}
+.dia .info p{margin-top:10px;font-size:14.5px;color:#cfe0c8}
+.dia .info dl{margin-top:14px;font-size:13.5px}
+.dia .info dl div{display:grid;grid-template-columns:72px 1fr;gap:8px;padding:7px 0;border-top:1px solid #36503f}
+.dia .info dt{color:#9db8a3}
+.dia .pic{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.dia .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.dia .pic:hover img{transform:scale(1.03)}
+
+/* table */
+.tbl{overflow-x:auto;border:1px solid var(--ink);border-radius:var(--r);background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:14.5px}
+th,td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--ink);color:#fff;font-weight:600;white-space:nowrap}
+tbody th{font-weight:600;white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:#eaf4e5}
+td.c{white-space:nowrap;color:var(--mute)}
+.note{margin-top:12px;font-size:13.5px;color:var(--mute)}
+
+/* process */
+.band{background:var(--ink);color:#e8f1e4;margin-top:24px}
+.band .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding-top:80px;padding-bottom:80px}
+.band h2{font-size:32px;color:#fff}
+.band ol{margin-top:28px;border-top:1px solid #36503f}
+.band li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid #36503f}
+.band li .num{font-size:28px;font-weight:600;color:var(--acc);line-height:1.1}
+.band li h3{font-size:17.5px;color:#fff}
+.band li p{font-size:14.5px;color:#b9cfb2;margin-top:2px}
+.band .ph{margin-top:-96px;align-self:start;overflow:hidden;border-radius:var(--r);aspect-ratio:5/4;border:6px solid var(--bg)}
+.band .ph img{width:100%;height:100%;object-fit:cover}
+
+/* contact */
+.contact{padding:88px 0}
+.contact .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px}
+.contact h2{font-size:32px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.w{grid-column:1/-1}
+label{font-size:13.5px;font-weight:500;color:var(--mute)}
+input,select,textarea{background:#fff;border:1px solid #8aa585;border-radius:6px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.formmsg{grid-column:1/-1;min-height:28px;font-weight:500}
+.formmsg:not(:empty){padding:12px 14px;background:#fff;border-left:6px solid var(--acc)}
+.info2{border-top:2px solid var(--ink);align-self:start;margin-top:52px}
+.info2 div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info2 dd{font:600 20px/1.2 var(--disp);letter-spacing:.03em}
+.info2 p{margin-top:16px;color:var(--mute);font-size:15px}
+
+.foot{background:#0e1e15;color:#a8bfae;padding:40px 0 88px;font-size:13.5px;line-height:1.9}
+.foot .in{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot b{color:#fff;font-weight:600}
+.foot a{color:#dbe8d6}
+.foot .links{display:flex;gap:18px}
+
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero h1{font-size:34px}
+  .hero .wrap>div:first-child{max-width:560px}
+  .split{grid-template-columns:minmax(0,1fr);gap:28px}
+  .split .ph{aspect-ratio:16/9;margin-top:20px}
+  .dia{grid-template-columns:minmax(0,1fr)}
+  .band .wrap{grid-template-columns:minmax(0,1fr)}
+  .band .ph{margin-top:0;aspect-ratio:16/9}
+  .contact .grid{grid-template-columns:minmax(0,1fr)}
+  .info2{margin-top:0}
+  .nav{gap:18px}
+}
+@media (max-width:860px){
+  .nav,.hd .btn.top{display:none}
+  .burger{display:block}
+  .nav.open{display:flex;position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;background:var(--bg);border-bottom:2px solid var(--ink);padding:8px 24px 16px}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .hero{padding:28px 0 56px}
+  .board{box-shadow:6px 6px 0 -1px var(--bg),6px 6px 0 0 var(--line)}
+  .main{grid-template-columns:minmax(0,1fr)}
+  .det{border-left:0;border-top:1px solid var(--line);border-radius:0 0 12px 12px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sum{grid-template-columns:1fr 1fr}
+  .sum div:nth-child(2){border-right:0}
+  .sum div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .sec{padding:60px 0}
+  .dia .fig{overflow-x:auto}
+  .dia svg{min-width:640px}
+  .split h2,.sh h2,.band h2,.contact h2{font-size:27px}
+  form{grid-template-columns:minmax(0,1fr)}
+  .band .wrap{padding-top:56px;padding-bottom:56px}
+  .logbox li{grid-template-columns:64px 58px minmax(0,1fr);gap:8px}
+}
+@media (max-width:380px){.logo small{display:none}}
+@media (max-width:520px){
+  .hero .act .btn{flex:1 1 100%}
+  .zones{flex-wrap:wrap}
+  .bar .pause{margin-left:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="스마트라인 처음으로">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="6" stroke="#14281d" stroke-width="2.4"/><path d="M6 19h5l3-9 4 12 3-7h3" stroke="#2f9e44" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      SMARTLINE <small>스마트라인</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#top">현황판</a>
+      <a href="#sensors">센서 구성</a>
+      <a href="#effects">확인 항목</a>
+      <a href="#process">도입 순서</a>
+      <a href="#contact">문의</a>
+    </nav>
+    <a class="btn top" href="#contact">도입 상담</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>설비 가동 상태와<br>이상 신호를<br>한 화면에서 봅니다</h1>
+      <p>온도, 진동, 전류 센서 값을 1~2초마다 읽어 현황판에 올립니다. 기준을 넘은 설비는 그 자리에서 바로 표시됩니다.</p>
+      <div class="act">
+        <a class="btn" href="#contact">도입 상담</a>
+        <a class="btn ghost" href="#sensors">센서 구성도</a>
+      </div>
+      <p class="hint">설비를 누르면 온도와 진동 추이가 나옵니다.</p>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="board" id="board" aria-label="설비 가동 현황판">
+        <div class="bar">
+          <div class="ttl">A동 생산 라인<span class="num" id="clock">--:--:--</span></div>
+          <div class="zones" role="tablist" aria-label="구역 선택" id="zones"></div>
+          <button type="button" class="pause" id="pause" aria-pressed="false">갱신 멈춤</button>
+        </div>
+        <div class="sum" id="sum"></div>
+        <div class="main">
+          <div class="tiles" id="tiles"></div>
+          <div class="det" id="det" aria-live="polite"></div>
+        </div>
+        <div class="logbox"><h4>최근 경고</h4><ul id="log"></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sensors" aria-labelledby="h-s" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sh">
+      <h2 id="h-s">센서 구성도</h2>
+      <p class="lead">설비 한 대에 센서 한두 종을 붙이고, 현장 게이트웨이가 모아 사내 서버로 올립니다. 박스를 누르면 설명이 바뀝니다.</p>
+    </div>
+    <div class="dia">
+      <div class="fig">
+        <svg id="dia" viewBox="0 0 760 346" role="group" aria-label="센서 구성도">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9z" fill="#14281d"/></marker></defs>
+          <g fill="none" stroke="#14281d" stroke-width="1.6" marker-end="url(#ah)">
+            <path d="M140 84H196"/><path d="M140 186H196"/><path d="M140 288H196"/>
+            <path d="M326 84H352V150H384"/><path d="M326 186H384"/><path d="M326 288H352V222H384"/>
+            <path d="M514 186H580"/>
+          </g>
+          <g font-family="IBM Plex Sans KR,sans-serif" font-size="12" fill="#44584a" text-anchor="middle">
+            <text x="168" y="74">부착</text><text x="168" y="176">부착</text><text x="168" y="278">부착</text>
+            <text x="547" y="176">사내망</text>
+          </g>
+          <g font-family="IBM Plex Sans KR,sans-serif" font-size="13" font-weight="600" fill="#14281d">
+            <text x="10" y="22">설비</text><text x="200" y="22">센서</text><text x="388" y="22">수집</text><text x="584" y="22">표시와 저장</text>
+          </g>
+          <g class="node" data-k="eq" tabindex="0" role="button" aria-label="설비 설명"><rect x="10" y="44" width="130" height="80" rx="8"/><text x="75" y="80" text-anchor="middle" font-size="15" font-weight="600">머시닝센터</text><text x="75" y="100" text-anchor="middle" font-size="12">모터, 스핀들</text></g>
+          <g class="node" data-k="eq" tabindex="0" role="button" aria-label="설비 설명"><rect x="10" y="146" width="130" height="80" rx="8"/><text x="75" y="182" text-anchor="middle" font-size="15" font-weight="600">프레스</text><text x="75" y="202" text-anchor="middle" font-size="12">베어링, 램</text></g>
+          <g class="node" data-k="eq" tabindex="0" role="button" aria-label="설비 설명"><rect x="10" y="248" width="130" height="80" rx="8"/><text x="75" y="284" text-anchor="middle" font-size="15" font-weight="600">컨베이어</text><text x="75" y="304" text-anchor="middle" font-size="12">구동 모터</text></g>
+
+          <g class="node" data-k="temp" tabindex="0" role="button" aria-label="온도 센서 설명"><rect x="196" y="44" width="130" height="80" rx="8"/><text x="261" y="80" text-anchor="middle" font-size="15" font-weight="600">온도 센서</text><text x="261" y="100" text-anchor="middle" font-size="12">접촉식 RTD</text></g>
+          <g class="node" data-k="vib" tabindex="0" role="button" aria-label="진동 센서 설명"><rect x="196" y="146" width="130" height="80" rx="8"/><text x="261" y="182" text-anchor="middle" font-size="15" font-weight="600">진동 센서</text><text x="261" y="202" text-anchor="middle" font-size="12">가속도 방식</text></g>
+          <g class="node" data-k="cur" tabindex="0" role="button" aria-label="전류 센서 설명"><rect x="196" y="248" width="130" height="80" rx="8"/><text x="261" y="284" text-anchor="middle" font-size="15" font-weight="600">전류 센서</text><text x="261" y="304" text-anchor="middle" font-size="12">클램프형</text></g>
+
+          <g class="node" data-k="gw" tabindex="0" role="button" aria-label="게이트웨이 설명"><rect x="384" y="126" width="130" height="120" rx="8"/><text x="449" y="182" text-anchor="middle" font-size="15" font-weight="600">게이트웨이</text><text x="449" y="202" text-anchor="middle" font-size="12">현장 수집 장치</text></g>
+
+          <g class="node" data-k="sv" tabindex="0" role="button" aria-label="서버와 현황판 설명"><rect x="580" y="126" width="170" height="120" rx="8"/><text x="665" y="176" text-anchor="middle" font-size="15" font-weight="600">서버, 현황판</text><text x="665" y="198" text-anchor="middle" font-size="12">값 저장, 기준 비교</text><text x="665" y="216" text-anchor="middle" font-size="12">경고 표시</text></g>
+        </svg>
+      </div>
+      <div class="side">
+        <div class="info" id="info" aria-live="polite"></div>
+        <div class="pic"><img src="/ai/photos/smartline-iot/sensors.jpg" alt="공압 실린더와 센서, 배선이 놓인 설비 테스트 베드" width="1000" height="750" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="effects" aria-labelledby="h-e" style="padding-top:40px">
+  <div class="wrap split">
+    <div>
+      <h2 id="h-e">도입 후 확인하는 항목</h2>
+      <p class="lead">효과를 숫자로 약속하지 않고, 도입 전후에 같은 항목을 같은 방법으로 재서 비교합니다.</p>
+      <div class="ph"><img src="/ai/photos/smartline-iot/gauges.jpg" alt="금속 격자에 나란히 달린 압력 게이지 세 개" width="1000" height="667" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="tbl" tabindex="0" role="region" aria-label="측정 항목과 확인 방법">
+        <table>
+          <thead><tr><th scope="col">측정 항목</th><th scope="col">기록하는 값</th><th scope="col">확인 방법</th><th scope="col">확인 주기</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">설비 가동 시간</th><td>가동, 대기, 정지 상태의 시작과 끝 시각</td><td>상태 기록을 교대 단위로 합산해 현장 작업 일지와 대조</td><td class="c">교대마다</td></tr>
+            <tr><th scope="row">정지 원인</th><td>정지 시각, 정지 직전 센서 값</td><td>정지 건마다 담당자가 원인을 입력하고 월 단위로 분류</td><td class="c">월 1회</td></tr>
+            <tr><th scope="row">온도 이상 횟수</th><td>기준 초과 시각과 최고값</td><td>설비별 기준 초과 건수를 도입 전 3개월 점검 기록과 비교</td><td class="c">주 1회</td></tr>
+            <tr><th scope="row">진동 이상 횟수</th><td>기준 초과 시각과 최고값</td><td>정기 점검 때 측정한 진동값과 센서 값이 맞는지 확인</td><td class="c">점검 때마다</td></tr>
+            <tr><th scope="row">점검 이력</th><td>경고 발생부터 조치 완료까지의 시각</td><td>경고 건에 조치 내용을 붙이고 미조치 건을 목록으로 확인</td><td class="c">주 1회</td></tr>
+            <tr><th scope="row">전류 변화</th><td>가동 중 전류 평균과 변동 폭</td><td>같은 품목 생산 시 설비 간 전류를 나란히 놓고 비교</td><td class="c">월 1회</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">비교 기준은 도입 전에 설비 담당자와 함께 정하고, 항목은 라인에 맞게 늘리거나 줄입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="process" aria-labelledby="h-p">
+  <div class="wrap">
+    <div>
+      <h2 id="h-p">도입 순서</h2>
+      <ol>
+        <li><span class="num">01</span><div><h3>설비 목록 확인</h3><p>센서를 달 설비와 현재 점검 방식을 함께 정리합니다.</p></div></li>
+        <li><span class="num">02</span><div><h3>센서 위치 선정</h3><p>현장에서 설비별 부착 위치와 배선 경로를 정합니다.</p></div></li>
+        <li><span class="num">03</span><div><h3>설치와 연결</h3><p>생산이 멈추는 시간을 줄이도록 교대 사이에 설치합니다.</p></div></li>
+        <li><span class="num">04</span><div><h3>기준값 설정과 교육</h3><p>설비별 경고 기준을 정하고 현황판 사용법을 알려드립니다.</p></div></li>
+      </ol>
+    </div>
+    <div class="ph"><img src="/ai/photos/smartline-iot/conveyor.jpg" alt="생수 묶음이 지나가는 곡선 컨베이어 라인" width="1000" height="667" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h-c">
+  <div class="wrap grid">
+    <div>
+      <h2 id="h-c">도입 상담</h2>
+      <form id="form" novalidate>
+        <div class="f"><label for="f1">이름</label><input id="f1" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="f2">회사명</label><input id="f2" name="company" autocomplete="organization"></div>
+        <div class="f"><label for="f3">연락처</label><input id="f3" name="tel" type="tel" autocomplete="tel" required></div>
+        <div class="f"><label for="f4">설비 대수</label>
+          <select id="f4" name="count"><option>10대 미만</option><option>10대에서 30대</option><option>30대에서 100대</option><option>100대 이상</option></select></div>
+        <div class="f w"><label for="f5">문의 내용</label><textarea id="f5" name="memo" placeholder="업종과 보고 싶은 값(온도, 진동, 전류 등)을 적어 주세요."></textarea></div>
+        <div class="f w"><button class="btn" type="submit">상담 신청하기</button></div>
+        <p class="formmsg" id="formmsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="info2">
+      <dl>
+        <div><dt>상담 전화</dt><dd>041-555-0126</dd></div>
+        <div><dt>기술 문의</dt><dd>041-555-0127</dd></div>
+        <div><dt>운영 시간</dt><dd style="font:500 16px/1.4 var(--sans);letter-spacing:0">평일 09:00 ~ 18:00</dd></div>
+      </dl>
+      <p>공장을 직접 방문해 설비 목록과 센서 부착 위치를 같이 확인한 뒤 견적을 드립니다.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap in">
+    <div>
+      <b>(주)스마트라인</b> 대표 윤태호<br>
+      사업자등록번호 138-81-52264<br>
+      충남 천안시 서북구 직산로 120, 3층<br>
+      전화 041-555-0126 · 팩스 041-555-0128
+    </div>
+    <div>
+      <div class="links"><a href="#" onclick="return false">이용약관</a><a href="#" onclick="return false"><b>개인정보 처리방침</b></a></div>
+      <div>© SMARTLINE Co., Ltd.</div>
+    </div>
+  </div>
+</footer>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#2f9e44"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var EQ=[
+    {id:'CNC-01',k:'머시닝센터',z:'가공',tb:63,tw:80,vb:2.6,vw:6.0,s:'run'},
+    {id:'CNC-02',k:'머시닝센터',z:'가공',tb:61,tw:80,vb:2.4,vw:6.0,s:'run'},
+    {id:'CNC-03',k:'CNC 선반',z:'가공',tb:58,tw:78,vb:3.0,vw:6.5,s:'idle'},
+    {id:'PRS-01',k:'프레스',z:'가공',tb:52,tw:75,vb:4.2,vw:7.5,s:'run',bv:4.2},
+    {id:'WLD-01',k:'용접 셀',z:'조립',tb:71,tw:85,vb:1.8,vw:5.0,s:'run',bt:16},
+    {id:'ASM-01',k:'조립 로봇',z:'조립',tb:46,tw:70,vb:1.2,vw:4.0,s:'run'},
+    {id:'ASM-02',k:'조립 로봇',z:'조립',tb:47,tw:70,vb:1.3,vw:4.0,s:'stop'},
+    {id:'CNV-01',k:'컨베이어',z:'조립',tb:41,tw:65,vb:2.0,vw:5.0,s:'run'},
+    {id:'PCK-01',k:'포장기',z:'포장',tb:44,tw:65,vb:1.6,vw:4.5,s:'idle'},
+    {id:'PCK-02',k:'라벨 부착기',z:'포장',tb:39,tw:60,vb:0.9,vw:3.5,s:'run'}
+  ];
+  var N=30,SL={run:'가동',idle:'대기',stop:'정지'};
+  var rnd=function(a){return (Math.random()*2-1)*a};
+  EQ.forEach(function(e){
+    e.bt=e.bt||0;e.bv=e.bv||0;
+    e.t=e.s==='run'?e.tb+e.bt:e.s==='idle'?36:27;
+    e.v=e.s==='run'?e.vb+e.bv:e.s==='idle'?0.4:0;
+    e.ht=[];e.hv=[];
+    for(var i=0;i<N;i++){e.ht.push(e.s==='run'?e.tb+rnd(1.2):e.t);e.hv.push(e.s==='run'?e.vb+rnd(.3):e.v)}
+    e.ht[N-1]=e.t;e.hv[N-1]=e.v;
+    e.warn=e.t>e.tw||e.v>e.vw;e.wk=e.t>e.tw?'t':(e.v>e.vw?'v':'');
+  });
+  var zone='전체',cur=4,paused=false,log=[];
+  var pad=function(n){return (n<10?'0':'')+n};
+  var hms=function(d){return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())};
+  var now=new Date();
+  log.push({t:hms(new Date(now-190000)),id:'WLD-01',m:'온도 85.6°C, 기준 85°C 초과'});
+  log.push({t:hms(new Date(now-95000)),id:'PRS-01',m:'진동 7.9 mm/s, 기준 7.5 초과'});
+
+  var zs=['전체','가공','조립','포장'],zb=$('zones');
+  zs.forEach(function(z){
+    var b=document.createElement('button');b.type='button';b.className='zone';b.setAttribute('role','tab');b.textContent=z;
+    b.addEventListener('click',function(){zone=z;renderAll()});
+    b.addEventListener('keydown',function(e){
+      var i=zs.indexOf(zone),n=null;
+      if(e.key==='ArrowRight')n=(i+1)%zs.length;else if(e.key==='ArrowLeft')n=(i+zs.length-1)%zs.length;
+      if(n!==null){e.preventDefault();zone=zs[n];renderAll();zb.children[n].focus()}
+    });
+    zb.appendChild(b);
+  });
+
+  var tiles=$('tiles');
+  EQ.forEach(function(e,i){
+    var b=document.createElement('button');b.type='button';b.className='tile';b.dataset.i=i;
+    b.addEventListener('click',function(){cur=i;renderAll()});
+    tiles.appendChild(b);e.el=b;
+  });
+
+  function spark(h,th,max,min){
+    var lo=Math.min.apply(null,h.concat([min])),hi=Math.max.apply(null,h.concat([th]));
+    var rg=(hi-lo)||1,w=220,ht=46;
+    var pts=h.map(function(v,i){return (i*(w/(N-1))).toFixed(1)+','+(ht-4-(v-lo)/rg*(ht-8)).toFixed(1)}).join(' ');
+    var ty=(ht-4-(th-lo)/rg*(ht-8)).toFixed(1);
+    return '<svg viewBox="0 0 220 46" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="220" y1="'+ty+'" y2="'+ty+'" stroke="#b4400f" stroke-width="1" stroke-dasharray="4 3"/><polyline points="'+pts+'" fill="none" stroke="#14281d" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>';
+  }
+  function fmt(v){return v.toFixed(1)}
+
+  function renderTiles(){
+    EQ.forEach(function(e,i){
+      var show=zone==='전체'||e.z===zone;
+      e.el.hidden=!show;
+      e.el.className='tile '+e.s+(e.warn?' warn':'');
+      e.el.setAttribute('aria-pressed',i===cur);
+      e.el.setAttribute('aria-label',e.id+' '+e.k+' '+SL[e.s]+(e.warn?', 경고':'')+', 온도 '+fmt(e.t)+'도, 진동 '+fmt(e.v));
+      e.el.innerHTML='<span class="id">'+e.id+'</span><span class="k">'+e.k+'</span>'+
+        '<span class="st"><span class="dot"></span>'+(e.warn?'경고':SL[e.s])+'</span>'+
+        '<span class="v"><b class="num '+(e.wk==='t'?'vt':'')+'">'+fmt(e.t)+'<i>°C</i></b></span>'+
+        '<span class="v2 '+(e.wk==='v'?'vt':'')+'">진동 <b class="num">'+fmt(e.v)+'</b> mm/s</span>';
+    });
+  }
+  function renderSum(){
+    var c={run:0,idle:0,stop:0,w:0};
+    EQ.forEach(function(e){if(zone==='전체'||e.z===zone){c[e.s]++;if(e.warn)c.w++}});
+    $('sum').innerHTML='<div>가동 <b class="num">'+c.run+'</b></div><div>대기 <b class="num">'+c.idle+'</b></div><div>정지 <b class="num">'+c.stop+'</b></div><div class="w">경고 <b class="num">'+c.w+'</b></div>';
+    Array.prototype.forEach.call(zb.children,function(b,i){b.setAttribute('aria-selected',zs[i]===zone);b.tabIndex=zs[i]===zone?0:-1});
+  }
+  function renderDet(){
+    var e=EQ[cur];
+    var msg=e.s==='stop'?'정지 중입니다. 센서 값은 정지 직전 이력만 남습니다.':e.s==='idle'?'대기 중입니다. 가공 중이 아니라 온도와 진동이 낮습니다.':
+      e.warn?(e.wk==='t'?'온도가 기준을 넘었습니다. 점검 대상으로 표시했습니다.':'진동이 기준을 넘었습니다. 점검 대상으로 표시했습니다.'):'온도와 진동이 모두 기준 이내입니다.';
+    $('det').innerHTML='<h3>'+e.id+'</h3><div class="sub">'+e.k+' · '+e.z+' 구역 · '+SL[e.s]+'</div>'+
+      '<div class="lbl"><span>온도</span><b class="num">'+fmt(e.t)+' °C</b></div>'+spark(e.ht,e.tw,0,20)+
+      '<div class="lbl"><span>진동</span><b class="num">'+fmt(e.v)+' mm/s</b></div>'+spark(e.hv,e.vw,0,0)+
+      '<div class="th">경고 기준 온도 '+e.tw+'°C, 진동 '+fmt(e.vw)+' mm/s</div>'+
+      '<div class="msg'+(e.warn?' w':'')+'">'+msg+'</div>';
+  }
+  function renderLog(){
+    $('log').innerHTML=log.slice(-4).reverse().map(function(l){return '<li><span class="t">'+l.t+'</span><span class="e">'+l.id+'</span><span class="m">'+l.m+'</span></li>'}).join('');
+  }
+  function renderAll(){
+    if(EQ[cur].el.hidden||(zone!=='전체'&&EQ[cur].z!==zone)){
+      for(var i=0;i<EQ.length;i++){if(zone==='전체'||EQ[i].z===zone){cur=i;break}}
+    }
+    renderTiles();renderSum();renderDet();renderLog();
+    $('clock').textContent=hms(new Date());
+  }
+
+  function tick(){
+    var run=EQ.filter(function(e){return e.s==='run'});
+    EQ.forEach(function(e){e.bt*=.7;e.bv*=.7});
+    if(Math.random()<.11&&run.length){
+      var p=run[Math.floor(Math.random()*run.length)];
+      if(Math.random()<.5){p.t=p.tw+1+Math.random()*4;p.bt=p.t-p.tb}else{p.v=p.vw+.4+Math.random()*1.6;p.bv=p.v-p.vb}
+    }
+    EQ.forEach(function(e){
+      if(e.s==='run'){
+        var tt=e.tb+e.bt+rnd(.8),tv=e.vb+e.bv+rnd(.25);
+        e.t+= (tt-e.t)*.5;e.v+=(tv-e.v)*.5;
+        if(Math.random()<.015)e.s='idle';
+      }else if(e.s==='idle'){
+        e.bt=0;e.bv=0;e.t+=(36-e.t)*.15+rnd(.2);e.v=0.4+Math.random()*.2;
+        if(Math.random()<.03)e.s='run';
+      }else{e.t+=(27-e.t)*.1;e.v=0}
+      e.t=Math.max(20,e.t);e.v=Math.max(0,e.v);
+      e.ht.push(e.t);e.ht.shift();e.hv.push(e.v);e.hv.shift();
+      var w=e.t>e.tw||e.v>e.vw,k=e.t>e.tw?'t':(e.v>e.vw?'v':'');
+      if(w&&!e.warn){
+        log.push({t:hms(new Date()),id:e.id,m:k==='t'?'온도 '+fmt(e.t)+'°C, 기준 '+e.tw+'°C 초과':'진동 '+fmt(e.v)+' mm/s, 기준 '+fmt(e.vw)+' 초과'});
+        if(log.length>12)log.shift();
+      }
+      e.warn=w;e.wk=k;
+    });
+    renderAll();
+  }
+  renderAll();
+  var timer=setInterval(function(){if(!paused)tick()},1500);
+  $('pause').addEventListener('click',function(){
+    paused=!paused;this.setAttribute('aria-pressed',paused);this.textContent=paused?'갱신 재개':'갱신 멈춤';
+  });
+
+  /* gentle tilt on the board (fine pointers only) */
+  var board=$('board'),stage=$('stage');
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(fine){
+    stage.addEventListener('mousemove',function(e){
+      var r=board.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      board.style.transform='rotateY('+(x*2.4).toFixed(2)+'deg) rotateX('+(-y*2).toFixed(2)+'deg)';
+    });
+    stage.addEventListener('mouseleave',function(){board.style.transform=''});
+  }
+
+  /* sensor diagram */
+  var D={
+    eq:{t:'설비',p:'현황판에 올라가는 대상입니다. 가공기, 프레스, 컨베이어처럼 이상이 생기면 라인이 서는 설비부터 고릅니다.',d:[['대상','회전체와 모터가 있는 설비'],['기준','설비 담당자와 함께 선정']]},
+    temp:{t:'온도 센서',p:'모터 외피나 베어링 하우징에 붙여 표면 온도를 읽습니다. 설비 가동을 멈추지 않고 부착할 수 있습니다.',d:[['설치 위치','모터 외피, 베어링 하우징'],['연결','게이트웨이까지 유선'],['읽는 간격','1~2초']]},
+    vib:{t:'진동 센서',p:'가속도 센서를 베어링 근처 금속면에 고정해 진동 세기를 읽습니다. 베어링이나 체결 상태가 바뀌면 값이 먼저 달라집니다.',d:[['설치 위치','베어링 근처 금속면'],['연결','게이트웨이까지 유선'],['읽는 간격','1~2초']]},
+    cur:{t:'전류 센서',p:'모터 전원선을 감싸는 클램프형이라 배선을 끊지 않고 설치합니다. 가동 중인지, 부하가 얼마나 걸리는지 확인할 때 씁니다.',d:[['설치 위치','모터 전원선'],['연결','게이트웨이까지 유선'],['읽는 간격','1~2초']]},
+    gw:{t:'게이트웨이',p:'현장 제어반 가까이에 두는 수집 장치입니다. 센서 값을 모아 시각을 붙이고 사내 서버로 보냅니다. 통신이 끊겨도 잠시 값을 보관합니다.',d:[['설치 위치','현장 제어반 근처'],['역할','수집, 시각 부여, 전송'],['연결','사내 네트워크']]},
+    sv:{t:'서버와 현황판',p:'받은 값을 저장하고 설비별 기준과 비교합니다. 기준을 넘으면 현황판에 경고를 올리고, 지난 기록은 날짜와 설비로 찾아봅니다.',d:[['저장','설비별 센서 값 이력'],['표시','가동 현황, 경고, 추이'],['사용','사무실 PC, 현장 모니터']]}
+  };
+  var info=$('info');
+  function showNode(k){
+    var x=D[k];
+    info.innerHTML='<h3>'+x.t+'</h3><p>'+x.p+'</p><dl>'+x.d.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'}).join('')+'</dl>';
+  }
+  var nodes=document.querySelectorAll('.node');
+  nodes.forEach(function(n){
+    function go(){nodes.forEach(function(m){m.classList.toggle('on',m===n)});showNode(n.dataset.k)}
+    n.addEventListener('click',go);
+    n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});
+  });
+  nodes[3].classList.add('on');showNode('temp');
+
+  /* form */
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=$('f1').value.trim()&&$('f3').value.trim();
+    $('formmsg').textContent=ok?'문의가 접수되었습니다. 확인 후 연락드리겠습니다.':'이름과 연락처를 입력해 주세요.';
+    if(ok)this.reset();
+  });
+  /* menu */
+  var bg=$('burger'),nav=$('nav');
+  bg.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+  });
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}});
+})();
+</script>
+</body>
+</html>

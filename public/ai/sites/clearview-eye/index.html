@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>또렷한 안과의원 | 시력 교정 · 백내장 · 안구건조 · 소아 안과</title>
+<meta name="description" content="또렷한 안과의원은 시력 교정, 백내장, 안구건조, 소아 안과를 진료합니다. 검사 순서와 소요 시간, 수술 전후 안내, 진료시간을 확인하고 예약하세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2a44;--ink:#0b2a44;--mute:#46607a;--teal:#1273d6;--teal-d:#0d5bb0;--teal-l:#d6e8fa;
+  --sky:#eaf4fb;--line:#c5d8e8;--white:#fff;--amber:#fff1d6;--amber-t:#7a4a00;
+  --r:6px;--r-lg:8px;
+  --f:'IBM Plex Sans KR','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:auto;scroll-padding-top:110px}
+body{font-family:var(--f);font-size:16px;line-height:1.72;color:var(--ink);background:var(--sky);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--navy)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,100% - 2*clamp(20px,4vw,48px));margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:var(--r);border:1.5px solid var(--teal);background:var(--teal);color:#fff;font-weight:500;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--teal-d);border-color:var(--teal-d)}
+.btn.ghost{background:#fff;color:var(--teal-d)}
+.btn.ghost:hover{background:var(--teal-l)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+
+/* top utility */
+.util{background:var(--navy);color:#d7e5f1;font-size:14px}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:38px;flex-wrap:wrap}
+.util b{color:#fff;font-weight:500}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#7fd0a4;margin-right:8px}
+.dot.off{background:#f0b36b}
+.util a{text-decoration:none;color:#fff}
+
+header.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{display:block;font-size:22px;font-weight:700;color:var(--navy);letter-spacing:-.03em;line-height:1.1}
+.logo small{display:block;font-size:12px;color:var(--mute);letter-spacing:.02em;line-height:1.2}
+nav.main{display:flex;align-items:center;gap:28px}
+nav.main a:not(.btn){text-decoration:none;font-weight:500;font-size:15.5px;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:not(.btn):hover{border-color:var(--teal)}
+nav.main .btn{min-height:42px;padding:0 20px}
+.burger{display:none;width:46px;height:46px;border:1.5px solid var(--navy);border-radius:var(--r);background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--navy);position:relative;transition:transform .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{background:var(--sky);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(32px,4vw,52px) 28px}
+.hero h1{font-size:clamp(30px,3.4vw,44px);line-height:1.25;margin-bottom:16px}
+.hero h1 span{color:var(--teal-d)}
+.hero p.lead{font-size:17px;color:var(--mute);max-width:34em;margin-bottom:26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.ph{position:relative;overflow:hidden;border-radius:var(--r-lg);background:#cfe0ee}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ph:hover img{transform:scale(1.025)}
+.hero .ph{aspect-ratio:4/3}
+.flow{list-style:none;padding-left:0;display:grid;grid-template-columns:repeat(7,1fr);gap:0;border-top:2px solid var(--navy);margin-bottom:0;padding-bottom:30px}
+.flow a{display:block;text-decoration:none;padding:14px 12px 0 0;position:relative;transition:color .2s}
+.flow a::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--sky);border:3px solid var(--teal)}
+.flow a:hover{color:var(--teal-d)}
+.flow b{display:block;font-size:13px;color:var(--teal-d);font-weight:600;padding-top:8px}
+.flow span{display:block;font-size:15px;font-weight:500;line-height:1.4;margin-top:2px}
+.flow small{display:block;font-size:13px;color:var(--mute)}
+.quick{background:#fff;border-bottom:1px solid var(--line)}
+.quick ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.quick li{padding:20px 24px;border-left:1px solid var(--line);font-size:15px;line-height:1.55}
+.quick li:first-child{border-left:0;padding-left:0}
+.quick span{display:block;color:var(--mute);font-size:13.5px}
+.quick b{font-size:18px;font-weight:600;color:var(--navy)}
+
+/* sections */
+section{padding:clamp(64px,9vw,112px) 0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:clamp(30px,5vw,52px)}
+.sec-head h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+.sec-head p{color:var(--mute)}
+
+/* treatments: ruled list */
+.areas{border-top:2px solid var(--navy)}
+.area{display:grid;grid-template-columns:90px 1.1fr 1.6fr 1fr;gap:clamp(14px,3vw,40px);padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+.area .no{font-size:32px;font-weight:300;color:var(--teal);line-height:1;font-variant-numeric:tabular-nums}
+.area h3{font-size:22px;margin-bottom:6px}
+.area .sub{color:var(--mute);font-size:15px}
+.area ul{padding-left:1.15em;font-size:15.5px}
+.area li+li{margin-top:4px}
+.area dl{font-size:14.5px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.area dt{color:var(--mute)}
+.area dd{font-weight:500}
+
+/* compare */
+.picker{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center}
+.picker .lab{font-weight:500;margin-right:6px}
+.chip{position:relative}
+.chip input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font-weight:500;font-size:15.5px;transition:border-color .15s,background .15s}
+.chip span::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid var(--mute);background:#fff}
+.chip input:checked+span{border-color:var(--teal);background:var(--teal-l);color:var(--navy)}
+.chip input:checked+span::before{border-color:var(--teal);background:var(--teal) radial-gradient(#fff 28%,transparent 30%)}
+.chip input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-lg);background:#fff}
+table.cmp{width:100%;border-collapse:collapse;min-width:560px}
+.cmp th,.cmp td{padding:15px 20px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px}
+.cmp thead th{font-size:17px;font-weight:600;color:var(--navy);background:#fff;border-bottom:2px solid var(--navy)}
+.cmp tbody th{width:150px;font-weight:500;color:var(--mute);font-size:14.5px;background:#f3f8fc}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmp td.hl{font-weight:500}
+.cmp col.hide,.cmp .hide{display:none}
+.note{margin-top:18px;padding:14px 18px;background:var(--amber);color:var(--amber-t);border-radius:var(--r);font-size:14.5px;line-height:1.6}
+
+/* equipment */
+.equip{background:var(--navy);color:#dbe8f3}
+.equip .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:start}
+.equip h2{color:#fff;font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+.equip .intro p{color:#b9cde0;max-width:26em;margin-bottom:24px}
+.mos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mos .ph{aspect-ratio:3/4}
+.mos .ph.w{grid-column:1/-1;aspect-ratio:16/9}
+.eq{padding:20px 0;border-top:1px solid #2f5273}
+.eq:last-child{border-bottom:1px solid #2f5273}
+.eq h3{color:#fff;font-size:19px;margin-bottom:4px;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.eq h3 small{font-size:13px;font-weight:400;color:#9dc2e8;white-space:nowrap}
+.eq p{font-size:15px;color:#b9cde0}
+
+/* doctors */
+.docs{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1fr);gap:0;border-top:2px solid var(--navy)}
+.doc{padding:28px 28px 28px 0;border-right:1px solid var(--line)}
+.doc+.doc{padding-left:28px}
+.doc:last-child{border-right:0}
+.doc h3{font-size:22px}
+.doc:first-child h3{font-size:30px}
+.doc:first-child{padding-right:48px}
+.doc:first-child p{font-size:17px}
+.doc h3 small{font-size:15px;font-weight:400;color:var(--mute);margin-left:6px}
+.doc p{font-size:15.5px;color:var(--mute);margin-top:6px}
+.doc .dd{margin-top:14px;font-size:14.5px;font-weight:500;color:var(--navy)}
+
+/* stepper */
+.stepper{display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,4vw,56px);align-items:start}
+.slist{list-style:none;padding:0;border-top:1px solid var(--line)}
+.slist button{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;padding:15px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;cursor:pointer;transition:background .15s}
+.slist button:hover{background:#fff}
+.slist .n{font-weight:300;font-size:26px;color:var(--mute);line-height:1;font-variant-numeric:tabular-nums}
+.slist .t{font-weight:500;font-size:17px;line-height:1.35}
+.slist .m{font-size:14px;color:var(--mute);white-space:nowrap}
+.slist button[aria-selected=true]{background:#fff;box-shadow:inset 4px 0 0 var(--teal)}
+.slist button[aria-selected=true] .n{color:var(--teal)}
+.spanel{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,3vw,32px)}
+.spanel .k{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.spanel .k b{font-size:40px;font-weight:300;color:var(--teal);line-height:1;font-variant-numeric:tabular-nums}
+.spanel h3{font-size:22px}
+.spanel .time{color:var(--mute);font-size:15px;margin-bottom:16px}
+.spanel p{margin-bottom:12px}
+.spanel .tip{margin-top:16px;padding:14px 16px;background:var(--teal-l);border-radius:var(--r);font-size:15px;color:#0b3f43}
+.bar-t{display:flex;gap:3px;margin:24px 0 8px;height:12px}
+.bar-t i{display:block;border-radius:3px;background:var(--line);transition:background .2s}
+.bar-t i.on{background:var(--teal)}
+.bar-t i.cur{background:var(--navy)}
+.bar-cap{display:flex;justify-content:space-between;font-size:13.5px;color:var(--mute)}
+.snav{display:flex;gap:10px;margin-top:22px}
+.snav .btn{min-height:42px;padding:0 18px}
+
+/* surgery */
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:34px}
+.tabs button{padding:14px 22px;border:0;border-bottom:3px solid transparent;background:none;cursor:pointer;font-weight:500;font-size:17px;color:var(--mute);margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--navy);border-color:var(--teal)}
+.tl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative}
+.tl li{position:relative;padding:34px 16px 0 0}
+.tl li::before{content:"";position:absolute;top:10px;left:0;right:0;height:2px;background:var(--navy)}
+.tl li::after{content:"";position:absolute;top:4px;left:0;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--teal)}
+.tl b{display:block;font-size:17px;color:var(--navy);margin-bottom:6px}
+.tl p{font-size:14.8px;color:var(--mute);line-height:1.62}
+.care{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);margin-top:46px}
+.care div{padding:24px 26px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg)}
+.care h3{font-size:19px;margin-bottom:10px}
+.care ul{padding-left:1.15em;font-size:15.5px}
+.care li+li{margin-top:5px}
+
+/* hours + booking */
+.book-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:start}
+table.hours{width:100%;border-collapse:collapse;font-size:16px;margin-bottom:26px}
+.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);font-weight:400}
+.hours th{width:7.5em;white-space:nowrap}
+.hours tr.today{background:var(--teal-l);box-shadow:-12px 0 0 var(--teal-l),12px 0 0 var(--teal-l)}
+.hours tr.today th::after{content:" 오늘";font-size:12.5px;font-weight:600;color:var(--teal-d)}
+.hours td.off{color:#a14a12;font-weight:500}
+.where h3{font-size:19px;margin-bottom:10px}
+.where ul{padding-left:1.15em;font-size:15.5px;color:var(--mute)}
+.where li+li{margin-top:5px}
+.minimap{margin-top:22px;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--sky)}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,3vw,36px)}
+.form h3{font-size:22px;margin-bottom:20px}
+.f{margin-bottom:22px}
+.f>label,.f>.lg{display:block;font-weight:500;font-size:15px;margin-bottom:8px}
+.f select,.f input[type=text],.f input[type=tel]{width:100%;height:50px;padding:0 14px;border:1.5px solid var(--line);border-radius:var(--r);background:#fff}
+.f select:focus,.f input:focus{border-color:var(--teal);outline:0;box-shadow:0 0 0 3px #bfe3e5}
+.days{display:flex;gap:8px;flex-wrap:wrap}
+.pill{position:relative}
+.pill input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
+.pill span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:62px;min-height:62px;padding:6px 8px;border:1.5px solid var(--line);border-radius:var(--r);background:#fff;font-size:13px;color:var(--mute);line-height:1.3;transition:background .15s,border-color .15s}
+.pill span b{font-size:19px;color:var(--navy);font-weight:600}
+.pill input:checked+span{background:var(--navy);border-color:var(--navy);color:#cfe0ee}
+.pill input:checked+span b{color:#fff}
+.pill input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.slots .pill span{min-height:44px;min-width:0;font-size:15px;font-weight:500;color:var(--ink)}
+.slots .pill input:checked+span{color:#fff}
+.slots .pill input:disabled{cursor:not-allowed}
+.slots .pill input:disabled+span{background:var(--sky);color:#7b8d9d;text-decoration:line-through}
+.f>label.chk,.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--mute)}
+.chk input{width:20px;height:20px;margin-top:3px;accent-color:var(--teal)}
+.summary{padding:14px 16px;background:var(--sky);border-radius:var(--r);font-size:15.5px;margin-bottom:18px;min-height:3.4em}
+.fmsg{display:none;margin-top:14px;padding:12px 14px;background:var(--teal-l);color:#0b3a66;border-radius:var(--r);font-size:15px;font-weight:500}
+.fmsg.show{display:block}
+
+footer{background:#0a2338;color:#b9cde0;padding:56px 0 100px;font-size:14.5px;line-height:1.9}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
+footer b.n{color:#fff;font-size:22px;display:block;margin-bottom:6px}
+footer a{color:#fff}
+footer .legal{margin-top:28px;padding-top:20px;border-top:1px solid #2a4560;display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between}
+footer .disc{margin-top:16px;font-size:13.5px;color:#93acc4}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+
+@media (max-width:1020px){
+  .area{grid-template-columns:60px 1fr;}
+  .area>*:nth-child(3),.area>*:nth-child(4){grid-column:2}
+  .stepper,.book-grid,.equip .wrap{grid-template-columns:1fr}
+  .tl{grid-template-columns:repeat(3,1fr);row-gap:30px}
+  .flow{grid-template-columns:repeat(4,1fr);row-gap:22px}
+}
+@media (max-width:820px){
+  .burger{display:inline-flex}
+  nav.main{position:absolute;left:0;right:0;top:72px;background:#fff;border-bottom:1px solid var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px clamp(20px,4vw,48px) 22px;display:none}
+  nav.main.open{display:flex}
+  nav.main a:not(.btn){padding:15px 0;border-bottom:1px solid var(--line);font-size:17.5px}
+  nav.main .btn{margin-top:16px}
+  .hero-grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr);row-gap:20px;border-top:0}
+  .flow a{border-top:2px solid var(--navy);padding-top:16px}
+  .flow a::before{top:-8px}
+  .mos .ph.w{aspect-ratio:3/2}
+  .quick ul{grid-template-columns:1fr 1fr}
+  .quick li:nth-child(odd){border-left:0;padding-left:0}
+  .quick li:nth-child(n+3){border-top:1px solid var(--line)}
+  .docs{grid-template-columns:1fr}
+  .doc,.doc+.doc{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .care{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .tl{grid-template-columns:1fr 1fr}
+  .util .wrap .r{display:none}
+  .slist button{grid-template-columns:34px 1fr}
+  .slist .m{grid-column:2;margin-top:-8px}
+  .tabs button{padding:12px 12px;font-size:15.5px}
+  .hours tr.today{box-shadow:none}
+}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:6px;overflow:hidden;background:#1273d6;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--f);color:#fff;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(255,255,255,.3)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <span id="status"><i class="dot"></i><b>진료 상태를 확인하고 있습니다</b></span>
+    <span class="r">화·목 야간진료 20:30까지 &nbsp;|&nbsp; <a href="tel:024120377">02-412-0377</a></span>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="또렷한 안과 처음으로">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true"><circle cx="21" cy="21" r="19" stroke="#0d2d4b" stroke-width="2"/><circle cx="21" cy="21" r="11" stroke="#0b7f86" stroke-width="2"/><circle cx="21" cy="21" r="4.5" fill="#0d2d4b"/><path d="M29 13a14 14 0 0 1 5 8" stroke="#0b7f86" stroke-width="2" stroke-linecap="round"/></svg>
+      <span><b>또렷한 안과</b><small>CLEARVIEW EYE CLINIC</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+    <nav class="main" id="nav" aria-label="주 메뉴">
+      <a href="#care">진료 분야</a>
+      <a href="#compare">시력 교정</a>
+      <a href="#equip">장비·의료진</a>
+      <a href="#exam">검사 순서</a>
+      <a href="#surgery">수술 안내</a>
+      <a href="#book" class="btn">진료 예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="ph"><img src="/ai/photos/clearview-eye/hero.jpg" alt="검사 장비 너머로 보이는 환자의 얼굴" width="1000" height="668"></div>
+      <div>
+        <h1>검사는 한 층에서 끝내고, <span>결과는 그 자리에서</span> 설명합니다</h1>
+        <p class="lead">또렷한 안과는 굴절, 안압, 안저, 단층 촬영을 5층 한 곳에 모았습니다. 검사실을 옮겨 다니지 않고 평균 35분 안에 기본 검사를 마치고, 원장이 촬영 사진을 보여 주며 결과를 설명합니다.</p>
+        <div class="cta">
+          <a class="btn" href="#book">진료 예약하기</a>
+          <a class="btn ghost" href="#exam">검사 순서 보기</a>
+        </div>
+      </div>
+    </div>
+    <ol class="flow" id="flow" aria-label="기본 검사 순서"></ol>
+  </div>
+</div>
+<div class="quick">
+  <div class="wrap">
+    <ul>
+      <li><span>대표 전화</span><b>02-412-0377</b></li>
+      <li><span>평일 진료</span><b>09:00 ~ 18:30</b></li>
+      <li><span>화 · 목 야간</span><b>20:30까지</b></li>
+      <li><span>토요일</span><b>09:00 ~ 14:00</b></li>
+    </ul>
+  </div>
+</div>
+
+<section id="care">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>진료 분야</h2>
+      <p>네 가지 분야를 나눠 진료합니다. 처음 오셨다면 어느 분야인지 몰라도 접수 때 증상만 말씀하시면 됩니다.</p>
+    </div>
+    <div class="areas">
+      <article class="area">
+        <div class="no">01</div>
+        <div><h3>시력 교정</h3><p class="sub">근시, 원시, 난시, 노안</p></div>
+        <ul>
+          <li>안경과 렌즈 처방, 렌즈 착용 상담</li>
+          <li>라식, 라섹, 안내렌즈삽입술 적합 검사</li>
+          <li>수술 전에 각막 두께와 모양을 먼저 측정합니다</li>
+        </ul>
+        <dl><dt>진료</dt><dd>월~토</dd><dt>상담</dt><dd>검사 포함 약 50분</dd></dl>
+      </article>
+      <article class="area">
+        <div class="no">02</div>
+        <div><h3>백내장</h3><p class="sub">수정체가 뿌옇게 되는 질환</p></div>
+        <ul>
+          <li>사물이 뿌옇게 보이고 밤에 불빛이 번집니다</li>
+          <li>안경을 바꿔도 시력이 잘 나오지 않을 때 검사합니다</li>
+          <li>수술이 필요하면 인공수정체 종류를 비교해 설명합니다</li>
+        </ul>
+        <dl><dt>진료</dt><dd>월 · 수 · 금</dd><dt>수술</dt><dd>화 · 목 오전</dd></dl>
+      </article>
+      <article class="area">
+        <div class="no">03</div>
+        <div><h3>안구건조</h3><p class="sub">눈물막과 마이봄샘 문제</p></div>
+        <ul>
+          <li>눈이 뻑뻑하고 모래가 들어간 느낌이 듭니다</li>
+          <li>눈물막 파괴 시간과 마이봄샘 상태를 촬영해 확인합니다</li>
+          <li>인공눈물 처방, 온찜질 교육, 눈꺼풀 청결 관리</li>
+        </ul>
+        <dl><dt>진료</dt><dd>월~토</dd><dt>검사</dt><dd>약 15분</dd></dl>
+      </article>
+      <article class="area">
+        <div class="no">04</div>
+        <div><h3>소아 안과</h3><p class="sub">만 3세부터 청소년까지</p></div>
+        <ul>
+          <li>소아 근시 진행 추적, 약시와 사시 검진</li>
+          <li>어린이가 무서워하지 않게 검사 순서를 그림으로 보여 줍니다</li>
+          <li>보호자 동반 검사, 산동 검사는 오후 시간에 합니다</li>
+        </ul>
+        <dl><dt>진료</dt><dd>화 · 목 · 토</dd><dt>예약</dt><dd>필수</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>시력 교정 방법 비교</h2>
+      <p>비교하고 싶은 방법을 고르면 아래 표에 나란히 놓입니다. 어느 방법이 맞는지는 각막 두께, 도수 변화, 직업과 생활 습관을 본 뒤 정합니다.</p>
+    </div>
+    <div class="picker" role="group" aria-label="비교할 방법 선택">
+      <span class="lab">비교할 방법</span>
+      <label class="chip"><input type="checkbox" value="0"><span>안경</span></label>
+      <label class="chip"><input type="checkbox" value="1"><span>콘택트렌즈</span></label>
+      <label class="chip"><input type="checkbox" value="2" checked><span>라식</span></label>
+      <label class="chip"><input type="checkbox" value="3" checked><span>라섹</span></label>
+      <label class="chip"><input type="checkbox" value="4" checked><span>안내렌즈삽입술</span></label>
+    </div>
+    <div class="cmp-wrap"><table class="cmp" id="cmp"></table></div>
+    <p class="note">표의 비용과 회복 기간은 일반적인 범위이며 개인마다 다릅니다. 수술 여부와 방법은 정밀검사 결과를 보고 진료실에서 정합니다. 가격은 양안 기준이고 검사비는 별도입니다.</p>
+  </div>
+</section>
+
+<section class="equip" id="equip">
+  <div class="wrap">
+    <div class="intro">
+      <h2>검사 장비</h2>
+      <p>같은 눈이라도 장비마다 보는 층이 다릅니다. 진료 중에 쓰는 장비를 무엇을 재는지와 함께 적어 두었습니다.</p>
+      <div class="mos">
+        <div class="ph"><img src="/ai/photos/clearview-eye/slit.jpg" alt="세극등 현미경 앞에서 검사받는 환자" width="1000" height="1500" loading="lazy"></div>
+        <div class="ph"><img src="/ai/photos/clearview-eye/phoropter.jpg" alt="천장에 매달린 시력 검사용 굴절 검사기" width="1000" height="1498" loading="lazy"></div>
+        <div class="ph w"><img src="/ai/photos/clearview-eye/trial.jpg" alt="도수 렌즈를 끼워 보는 시험용 안경테를 든 손" width="1000" height="666" loading="lazy"></div>
+      </div>
+    </div>
+    <div>
+      <div class="eq"><h3>빛간섭단층촬영기(OCT)<small>촬영 약 1분</small></h3><p>망막과 시신경을 단면으로 촬영해 층별 두께를 잽니다. 황반 변성, 녹내장, 당뇨망막병증 여부를 눈 속을 열지 않고 확인합니다.</p></div>
+      <div class="eq"><h3>초광각 안저 카메라<small>촬영 약 3분</small></h3><p>동공을 넓히지 않고도 망막의 넓은 범위를 한 장에 담습니다. 망막열공 같은 주변부 문제를 찾을 때 먼저 씁니다.</p></div>
+      <div class="eq"><h3>각막 지형 · 두께 분석기<small>촬영 약 5분</small></h3><p>각막 앞면과 뒷면의 곡률, 가장 얇은 곳의 두께를 지도로 그립니다. 교정 수술이 가능한지, 원추각막이 의심되는지 이 검사로 먼저 가립니다.</p></div>
+      <div class="eq"><h3>안축장 측정기<small>측정 약 2분</small></h3><p>눈의 앞뒤 길이를 0.01mm 단위로 잽니다. 백내장 수술에 쓸 인공수정체 도수를 계산하고, 어린이 근시가 얼마나 진행하는지 해마다 비교합니다.</p></div>
+      <div class="eq"><h3>눈물막 분석기<small>검사 약 5분</small></h3><p>눈물막이 터지기까지 걸리는 시간과 눈꺼풀 속 마이봄샘의 모양을 촬영합니다. 인공눈물만으로 충분한지 치료가 더 필요한지 정하는 근거입니다.</p></div>
+      <div class="eq"><h3>수술실 장비<small>수술실 5층</small></h3><p>백내장 수술용 초음파 유화 흡인기와 수술 현미경, 시력 교정 수술용 엑시머 레이저가 5층 수술실에 있습니다. 수술은 하루 여덟 건까지만 잡습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="wrap">
+    <div class="sec-head"><h2>의료진</h2><p>세 분 모두 안과 전문의이고, 분야를 나눠 진료합니다. 같은 환자는 가능한 한 같은 원장이 이어서 봅니다.</p></div>
+    <div class="docs">
+      <div class="doc"><h3>오세진 <small>대표원장</small></h3><p>백내장, 망막 질환. 수술은 대표원장이 직접 집도합니다.</p><div class="dd">월 · 수 · 금 진료, 화 · 목 오전 수술</div></div>
+      <div class="doc"><h3>한지우 <small>원장</small></h3><p>시력 교정 수술 상담, 각막, 안구건조 진료를 맡습니다.</p><div class="dd">월 · 수 · 금 · 토 진료</div></div>
+      <div class="doc"><h3>문태하 <small>원장</small></h3><p>소아 근시, 약시, 사시 진료. 어린이 검사에 익숙한 검사 인력이 함께 합니다.</p><div class="dd">화 · 목 · 토 진료</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="exam">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>검사는 이 순서로 진행합니다</h2>
+      <p>단계를 누르면 그 단계에서 하는 일과 준비할 것이 나옵니다. 기본 검사는 약 35분이고, 동공을 넓히는 검사를 하면 1시간 30분쯤 걸립니다.</p>
+    </div>
+    <div class="stepper">
+      <div class="slist-wrap">
+        <div class="ph" style="aspect-ratio:16/10;margin-bottom:18px"><img src="/ai/photos/clearview-eye/vision.jpg" alt="시력 검사기 렌즈를 조절하는 의료진" width="1000" height="1498" loading="lazy" style="object-position:50% 35%"></div>
+        <ul class="slist" role="tablist" aria-orientation="vertical" aria-label="검사 단계" id="slist"></ul>
+      </div>
+      <div class="spanel" id="spanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="surgery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>수술 전후 안내</h2>
+      <p>수술 날짜가 정해지면 아래 내용을 문자로도 보내드립니다. 복용 중인 약은 수술 전 검사 때 모두 말씀해 주세요.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="수술 종류">
+      <button role="tab" aria-selected="true" id="tb0" aria-controls="tp" data-k="0">백내장 수술</button>
+      <button role="tab" aria-selected="false" id="tb1" aria-controls="tp" data-k="1" tabindex="-1">라식 · 라섹</button>
+    </div>
+    <div id="tp" role="tabpanel" aria-labelledby="tb0" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt" id="book">
+  <div class="wrap book-grid">
+    <div >
+      <div class="sec-head" style="margin-bottom:28px"><h2>진료시간과 오시는 길</h2></div>
+      <table class="hours" id="hours">
+        <tr data-d="1"><th>월</th><td>09:00 ~ 18:30</td></tr>
+        <tr data-d="2"><th>화</th><td>09:00 ~ 20:30 (야간진료)</td></tr>
+        <tr data-d="3"><th>수</th><td>09:00 ~ 18:30</td></tr>
+        <tr data-d="4"><th>목</th><td>09:00 ~ 20:30 (야간진료)</td></tr>
+        <tr data-d="5"><th>금</th><td>09:00 ~ 18:30</td></tr>
+        <tr data-d="6"><th>토</th><td>09:00 ~ 14:00</td></tr>
+        <tr data-d="0"><th>일 · 공휴일</th><td class="off">휴진</td></tr>
+      </table>
+      <p style="font-size:15px;color:var(--mute);margin:-8px 0 26px">점심시간은 평일 13:00~14:00입니다. 접수는 진료 마감 30분 전에 끝납니다.</p>
+      <div class="where">
+        <h3>찾아오시는 길</h3>
+        <ul>
+          <li>서울 송파구 문정로 31길 22, 5층 (엘리베이터는 건물 뒤편 로비)</li>
+          <li>문정 사거리 정류장에서 걸어서 4분, 큰길 쪽 은행 건물 오른쪽 골목입니다.</li>
+          <li>건물 지하 2층까지 주차할 수 있고, 진료 확인 후 2시간 무료입니다. 수술 날에는 하루 종일 무료입니다.</li>
+        </ul>
+        <div class="minimap">
+          <svg viewBox="0 0 400 190" role="img" aria-label="약도. 문정 사거리에서 문정로 31길로 들어와 오른쪽 5층 건물">
+            <rect width="400" height="190" fill="#eef4f8"/>
+            <g fill="#dde8f0"><rect x="10" y="10" width="150" height="70" rx="4"/><rect x="190" y="10" width="200" height="70" rx="4"/><rect x="10" y="116" width="150" height="64" rx="4"/><rect x="190" y="116" width="90" height="64" rx="4"/><rect x="310" y="116" width="80" height="64" rx="4"/></g>
+            <g fill="#fff"><rect x="0" y="86" width="400" height="24"/><rect x="164" y="0" width="22" height="190"/></g>
+            <text x="20" y="102" font-size="12" fill="#4f6376" font-family="IBM Plex Sans KR,sans-serif">문정로</text>
+            <rect x="286" y="110" width="20" height="80" fill="#fff"/>
+            <text x="272" y="176" font-size="11" fill="#4f6376" font-family="IBM Plex Sans KR,sans-serif" text-anchor="end">31길</text>
+            <path d="M175 98H296V150" fill="none" stroke="#0b7f86" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+            <rect x="310" y="116" width="80" height="64" rx="4" fill="#0d2d4b"/>
+            <text x="350" y="144" text-anchor="middle" font-size="13" font-weight="600" fill="#fff" font-family="IBM Plex Sans KR,sans-serif">또렷한 안과</text>
+            <text x="350" y="162" text-anchor="middle" font-size="11.5" fill="#bfd6e8" font-family="IBM Plex Sans KR,sans-serif">5층</text>
+            <circle cx="175" cy="98" r="9" fill="#fff" stroke="#4f6376" stroke-width="2"/>
+            <text x="196" y="52" font-size="12" fill="#4f6376" font-family="IBM Plex Sans KR,sans-serif">은행</text>
+            <text x="86" y="52" font-size="12" fill="#4f6376" text-anchor="middle" font-family="IBM Plex Sans KR,sans-serif">문정 사거리 정류장</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <form class="form" id="bookForm" novalidate>
+      <h3>진료 예약</h3>
+      <div class="f">
+        <label for="cat">진료 분야</label>
+        <select id="cat"><option>시력 교정 상담</option><option>백내장 진료</option><option>안구건조 진료</option><option>소아 안과 (예약 필수)</option><option>기본 안과 검진</option></select>
+      </div>
+      <div class="f"><span class="lg" id="lgd">날짜</span><div class="days" id="dayList" role="radiogroup" aria-labelledby="lgd"></div></div>
+      <div class="f"><span class="lg" id="lgt">시간</span><div class="slots" id="slotList" role="radiogroup" aria-labelledby="lgt"></div></div>
+      <div class="f"><label for="nm">이름</label><input id="nm" type="text" autocomplete="off"></div>
+      <div class="f"><label for="ph">연락처</label><input id="ph" type="tel" placeholder="010-0000-0000" autocomplete="off"></div>
+      <div class="f"><label class="chk"><input type="checkbox" id="lens"><span>렌즈를 끼고 있습니다. 검사 전 소프트렌즈는 2일, 하드렌즈는 2주 쉬어야 한다는 안내를 문자로 받겠습니다.</span></label></div>
+      <p class="summary" id="sum" aria-live="polite"></p>
+      <button class="btn" type="submit" style="width:100%">예약 신청하기</button>
+      <p class="fmsg" id="fMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b class="n">또렷한 안과의원</b>
+        대표 오세진 &nbsp;|&nbsp; 사업자등록번호 221-91-40716<br>
+        서울 송파구 문정로 31길 22, 5층<br>
+        대표 전화 02-412-0377 &nbsp;|&nbsp; 팩스 02-412-0378
+      </div>
+      <div>
+        평일 09:00~18:30 (화·목 20:30까지)<br>
+        토요일 09:00~14:00, 일·공휴일 휴진<br>
+        점심 13:00~14:00
+      </div>
+    </div>
+    <p class="disc">이 사이트의 내용은 일반적인 안내이며 진료를 대신하지 않습니다. 증상이 있으면 가까운 안과에서 진료를 받으세요.</p>
+    <div class="legal">
+      <span><a href="#top">이용약관</a> &nbsp; <a href="#top">개인정보 처리방침</a></span>
+      <span>© 2026 또렷한 안과의원</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document;
+  function $(i){return d.getElementById(i)}
+  var DOW=['일','월','화','수','목','금','토'];
+
+  /* ---- 진료 상태 (진료시간표 기준) ---- */
+  var HRS={0:null,1:[9,18.5],2:[9,20.5],3:[9,18.5],4:[9,20.5],5:[9,18.5],6:[9,14]};
+  function hh(n){var h=Math.floor(n),m=Math.round((n-h)*60);return ('0'+h).slice(-2)+':'+('0'+m).slice(-2)}
+  function status(){
+    var now=new Date(),day=now.getDay(),t=now.getHours()+now.getMinutes()/60,h=HRS[day],el=$('status');
+    var on=false,msg;
+    if(!h){msg='오늘은 휴진입니다. 다음 진료는 월요일 09:00'}
+    else if(t<h[0]){msg='오늘 진료는 '+hh(h[0])+'에 시작합니다'}
+    else if(t>=h[1]){msg='오늘 진료가 끝났습니다. 다음 진료 09:00'}
+    else if(day>=1&&day<=5&&t>=13&&t<14){msg='점심시간입니다. 14:00에 진료를 다시 시작합니다';on=true}
+    else{msg='지금 진료 중입니다. '+hh(h[1])+'까지 (접수는 30분 전까지)';on=true}
+    el.innerHTML='<i class="dot'+(on?'':' off')+'"></i><b>'+msg+'</b>';
+    var tr=d.querySelector('#hours tr[data-d="'+day+'"]');if(tr)tr.classList.add('today');
+  }
+  status();
+
+  /* ---- 시력 교정 비교 ---- */
+  var M=['안경','콘택트렌즈','라식','라섹','안내렌즈삽입술'];
+  var R=[
+    ['수술 여부',['없음','없음','수술','수술','수술']],
+    ['소요 시간(양안)',['검사 후 즉시','검사 후 즉시','수술 약 15분','수술 약 15분','수술 약 20분']],
+    ['일상 복귀',['즉시','즉시','다음 날부터 가능','3~7일 뒤. 시림과 이물감이 있습니다','2~3일 뒤']],
+    ['시력이 안정되는 때',['즉시','적응 1~2주','1주 안팎','1~4주','1주 안팎']],
+    ['각막이 얇은 경우',['관계없음','관계없음','남는 각막 두께가 모자라면 어렵습니다','라식보다 가능한 범위가 넓습니다','각막 두께와 관계없이 검토합니다']],
+    ['되돌릴 수 있나',['언제든 바꿉니다','언제든 중단합니다','되돌릴 수 없습니다','되돌릴 수 없습니다','렌즈를 꺼내는 수술이 가능합니다']],
+    ['유지 비용',['안경테와 렌즈 교체','렌즈 구입비, 월 2~4만 원','추가 비용 거의 없음','추가 비용 거의 없음','정기 검진만']],
+    ['예상 비용(양안)',['안경 5~30만 원','연 24~48만 원','150~220만 원','150~210만 원','400~600만 원']],
+    ['적용 나이',['제한 없음','만 8세부터 상담','만 19세 이상, 1년간 도수 변화가 적을 때','만 19세 이상, 1년간 도수 변화가 적을 때','만 21~45세를 권합니다']]
+  ];
+  function drawCmp(){
+    var on=[];d.querySelectorAll('.picker input').forEach(function(c){if(c.checked)on.push(+c.value)});
+    if(!on.length){$('cmp').innerHTML='<tbody><tr><td style="padding:28px">비교할 방법을 한 가지 이상 골라 주세요.</td></tr></tbody>';return}
+    var h='<thead><tr><th scope="col"></th>'+on.map(function(i){return '<th scope="col">'+M[i]+'</th>'}).join('')+'</tr></thead><tbody>';
+    R.forEach(function(r){h+='<tr><th scope="row">'+r[0]+'</th>'+on.map(function(i){return '<td>'+r[1][i]+'</td>'}).join('')+'</tr>'});
+    $('cmp').innerHTML=h+'</tbody>';
+  }
+  d.querySelector('.picker').addEventListener('change',drawCmp);drawCmp();
+
+  /* ---- 검사 순서 ---- */
+  var S=[
+    ['접수와 문진',3,'신분증을 확인하고 지금 쓰는 안약과 복용 약을 적습니다. 언제부터 어떻게 불편한지 간호사가 먼저 묻고 원장에게 전달합니다.','안경을 쓰시면 안경을, 렌즈를 끼시면 렌즈 케이스를 가져와 주세요. 쓰던 안경의 도수를 재는 데 씁니다.'],
+    ['자동 굴절 · 안압 검사',5,'기계 안의 그림을 보고 있으면 눈의 대략적인 도수와 곡률이 나옵니다. 이어서 공기가 한 번 나오는 비접촉식 안압 검사를 합니다. 아프지 않고 깜짝 놀랄 정도입니다.','눈을 깜빡이지 않고 정면의 불빛을 보는 것이 전부입니다. 소아는 같은 기계를 놀이처럼 설명하고 진행합니다.'],
+    ['시력 검사',5,'란돌트 고리와 글자 시표로 맨눈 시력과 교정 시력을 잽니다. 렌즈를 끼워 가며 가장 또렷한 도수를 찾고, 필요하면 색각과 입체시도 확인합니다.','한쪽 눈을 가릴 때 손으로 누르지 마세요. 눌린 눈은 몇 분간 흐려져 다음 측정이 틀어집니다.'],
+    ['안저 · OCT 촬영',10,'망막 사진과 단층 촬영을 합니다. 동공을 넓히지 않고도 대부분의 촬영이 가능합니다. 망막 주변부까지 자세히 봐야 하면 산동 안약을 넣고 30~40분을 기다립니다.','산동 안약을 넣은 날은 4~6시간 동안 눈이 부시고 가까운 글씨가 흐릿합니다. 운전은 피하시고 선글라스를 챙기세요.'],
+    ['세극등 현미경 진료',5,'원장이 현미경으로 각막, 결막, 수정체, 눈꺼풀을 직접 봅니다. 앞선 검사 결과를 함께 보면서 필요한 정밀검사를 정합니다.','이마와 턱을 받침에 대고 앞을 보시면 됩니다. 눈에 빛이 닿아도 열이 느껴지지는 않습니다.'],
+    ['정밀검사 (필요한 경우)',15,'각막 지형도, 눈물막 파괴 시간, 시야 검사, 안축장 측정 중 필요한 것만 합니다. 시력 교정 수술 상담이나 안구건조, 어린이 근시 추적에서 주로 합니다.','기본 검사에는 들어 있지 않아서 소요 시간 합계에 넣지 않았습니다. 필요한 경우 비용을 먼저 안내합니다.'],
+    ['결과 설명과 처방',7,'촬영한 사진을 모니터로 함께 보면서 눈 상태를 설명합니다. 안경 처방, 안약, 다음 방문 날짜를 정하고 검사 비용을 안내합니다.','궁금한 점은 이 단계에서 마음껏 물어보세요. 설명 내용은 문자로 정리해 보내드립니다.']
+  ];
+  var cur=0,list=$('slist'),panel=$('spanel');
+  var base=S.filter(function(x,i){return i!==5}),tot=base.reduce(function(a,b){return a+b[1]},0);
+  list.innerHTML=S.map(function(s,i){
+    return '<li role="presentation"><button role="tab" type="button" id="st'+i+'" aria-controls="spanel" data-i="'+i+'"><span class="n">'+(i+1)+'</span><span class="t">'+s[0]+'</span><span class="m">약 '+s[1]+'분</span></button></li>';
+  }).join('');
+  panel.setAttribute('aria-labelledby','st0');
+  function showStep(i,focus){
+    cur=i;var s=S[i];
+    list.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+    if(focus)$('st'+i).focus();
+    panel.setAttribute('aria-labelledby','st'+i);
+    var bar='',acc=0;
+    S.forEach(function(x,j){bar+='<i style="flex:'+x[1]+'" class="'+(j<i?'on':'')+(j===i?' cur':'')+'"></i>'});
+    S.forEach(function(x,j){if(j<=i&&j!==5)acc+=x[1]});
+    panel.innerHTML='<div class="k"><b>'+(i+1)+'</b><h3>'+s[0]+'</h3></div><p class="time">이 단계 약 '+s[1]+'분 · 여기까지 누적 약 '+acc+'분 (기본 검사 합계 약 '+tot+'분)</p><p>'+s[2]+'</p><div class="tip">'+s[3]+'</div><div class="bar-t" aria-hidden="true">'+bar+'</div><div class="bar-cap"><span>접수</span><span>결과 설명</span></div><div class="snav"><button type="button" class="btn ghost" id="pv"'+(i===0?' disabled':'')+'>이전 단계</button><button type="button" class="btn" id="nx"'+(i===S.length-1?' disabled':'')+'>다음 단계</button></div>';
+    $('pv').onclick=function(){showStep(cur-1)};$('nx').onclick=function(){showStep(cur+1)};
+  }
+  list.addEventListener('click',function(e){var b=e.target.closest('button');if(b)showStep(+b.dataset.i)});
+  list.addEventListener('keydown',function(e){
+    var k=e.key;if(k==='ArrowDown'||k==='ArrowRight'){e.preventDefault();showStep(Math.min(S.length-1,cur+1),true)}
+    else if(k==='ArrowUp'||k==='ArrowLeft'){e.preventDefault();showStep(Math.max(0,cur-1),true)}
+    else if(k==='Home'){e.preventDefault();showStep(0,true)}else if(k==='End'){e.preventDefault();showStep(S.length-1,true)}
+  });
+  showStep(0);
+  $('flow').innerHTML=S.map(function(x,i){return '<li><a href="#exam" data-i="'+i+'"><b>'+(i+1)+'</b><span>'+x[0]+'</span><small>약 '+x[1]+'분</small></a></li>'}).join('');
+  $('flow').addEventListener('click',function(e){var a=e.target.closest('a');if(a)showStep(+a.dataset.i)});
+
+  /* ---- 수술 전후 ---- */
+  var T=[
+    {tl:[['2주 전','정밀검사를 합니다. 안축장과 각막 곡률로 인공수정체 도수를 계산하고, 복용 중인 약을 모두 확인합니다.'],['전날','평소처럼 식사하셔도 됩니다. 눈 화장은 지우고 얼굴만 깨끗이 씻고 오세요.'],['수술 당일','안약으로 동공을 넓히고 마취한 뒤 15~20분 수술합니다. 회복실에서 30분 쉬고 귀가합니다. 보호자가 동행하면 안전합니다.'],['다음 날','진료실에서 시력과 안압을 확인하고 안약 사용법을 다시 설명합니다.'],['1주 뒤','염증과 시력을 확인합니다. 이때부터 가벼운 외출과 샤워는 자유롭습니다.'],['1개월 뒤','시력이 자리를 잡아서 최종 도수를 재고 필요하면 안경을 처방합니다.']],
+     care:[['수술 후 지켜 주세요',['안약은 정해진 시간에 넣고 하루 네 번까지 챙깁니다.','첫 일주일은 눈을 비비지 않고, 잘 때 보호 안대를 씁니다.','첫 일주일은 세수할 때 눈에 물이 들어가지 않게 합니다.']],['바로 연락하세요',['눈이 갑자기 아프고 시력이 확 떨어졌을 때','눈곱이 많아지고 심하게 충혈될 때','번쩍이는 빛이나 검은 점이 새로 생겼을 때. 연락처 02-412-0377, 야간에는 안내 문자의 번호로 하세요.']]]},
+    {tl:[['검사 전','소프트렌즈는 1주, 하드렌즈는 3주 쉬고 검사를 받습니다. 검사에서 각막 두께와 도수 변화를 확인합니다.'],['전날','눈 화장품, 향수, 로션을 쓰지 않습니다. 수술 후 쓸 인공눈물과 선글라스를 미리 준비합니다.'],['수술 당일','마취 안약을 넣고 레이저를 쏩니다. 라식은 양안 약 15분, 라섹은 비슷하지만 각막 겉을 벗겨 내서 더 오래 아플 수 있습니다.'],['다음 날','시력과 각막 상태를 확인합니다. 라섹은 치료용 콘택트렌즈를 끼고 있고 3~5일 뒤에 뺍니다.'],['1주 뒤','시력이 올라오는 시기입니다. 각막 표면이 아물었는지 확인하고 안약을 조정합니다.'],['1~3개월 뒤','시력과 눈물 양을 점검합니다. 안구건조 증상이 남아 있으면 치료를 이어 갑니다.']],
+     care:[['수술 후 지켜 주세요',['인공눈물은 하루 6회 이상, 눈이 뻑뻑하지 않아도 넣습니다.','한 달간 눈 화장과 수영, 사우나는 피합니다.','자외선이 센 날에는 선글라스를 씁니다.']],['바로 연락하세요',['찌르는 통증이 가라앉지 않고 점점 심해질 때','시력이 좋아지다가 다시 흐려질 때','눈부심이 갑자기 심해질 때. 연락처 02-412-0377']]]}
+  ];
+  function drawSurg(k){
+    var x=T[k];
+    $('tp').innerHTML='<ol class="tl">'+x.tl.map(function(t){return '<li><b>'+t[0]+'</b><p>'+t[1]+'</p></li>'}).join('')+'</ol><div class="care">'+x.care.map(function(c){return '<div><h3>'+c[0]+'</h3><ul>'+c[1].map(function(l){return '<li>'+l+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>';
+    $('tp').setAttribute('aria-labelledby','tb'+k);
+  }
+  var tbs=d.querySelectorAll('.tabs button');
+  function tab(k,f){tbs.forEach(function(b,i){b.setAttribute('aria-selected',i===k);b.tabIndex=i===k?0:-1});drawSurg(k);if(f)tbs[k].focus()}
+  tbs.forEach(function(b,i){
+    b.addEventListener('click',function(){tab(i)});
+    b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();tab(i?0:1,true)}});
+  });
+  drawSurg(0);
+
+  /* ---- 예약 ---- */
+  var chosenDay=null,chosenSlot=null;
+  function fmtD(dt){return (dt.getMonth()+1)+'월 '+dt.getDate()+'일('+DOW[dt.getDay()]+')'}
+  function build(){
+    var days=[],dt=new Date();dt.setHours(0,0,0,0);
+    var tomorrow=new Date(dt);tomorrow.setDate(tomorrow.getDate()+0);
+    var n=0,guard=0;
+    while(days.length<8&&guard<20){var c=new Date(dt);c.setDate(dt.getDate()+n);n++;guard++;if(c.getDay()!==0){
+      if(n===1){var nowH=new Date().getHours()+new Date().getMinutes()/60,hr=HRS[c.getDay()];if(!hr||nowH>hr[1]-1)continue}
+      days.push(c)}}
+    $('dayList').innerHTML=days.map(function(c,i){
+      return '<label class="pill"><input type="radio" name="day" value="'+i+'"><span>'+DOW[c.getDay()]+'<b>'+c.getDate()+'</b></span></label>';
+    }).join('');
+    $('dayList').dataset.ready='1';
+    $('dayList')._days=days;
+    $('dayList').querySelector('input').checked=true;chosenDay=days[0];slots();
+  }
+  function slots(){
+    var c=chosenDay,hr=HRS[c.getDay()],out='',seed=c.getDate()*7+c.getMonth()*3;
+    var last=hr[1]-.5;
+    for(var t=hr[0];t<=last;t+=.5){
+      if(c.getDay()>=1&&c.getDay()<=5&&t>=13&&t<14)continue;
+      var key=hh(t),full=((seed+Math.round(t*2)*5)%7===0)||((seed+Math.round(t*2))%11===0);
+      var today=new Date();today.setHours(0,0,0,0);
+      if(c.getTime()===today.getTime()){var nw=new Date().getHours()+new Date().getMinutes()/60;if(t<nw+.5)full=true}
+      out+='<label class="pill"><input type="radio" name="slot" value="'+key+'"'+(full?' disabled':'')+'><span>'+key+'</span></label>';
+    }
+    $('slotList').innerHTML=out;chosenSlot=null;
+    var f=$('slotList').querySelector('input:not(:disabled)');if(f){f.checked=true;chosenSlot=f.value}
+    sum();
+  }
+  function sum(){
+    var cat=$('cat').value;
+    $('sum').textContent=chosenDay&&chosenSlot?fmtD(chosenDay)+' '+chosenSlot+' · '+cat:'가능한 시간이 없습니다. 다른 날짜를 골라 주세요.';
+  }
+  $('dayList').addEventListener('change',function(e){chosenDay=this._days[+e.target.value];slots()});
+  $('slotList').addEventListener('change',function(e){chosenSlot=e.target.value;sum()});
+  $('cat').addEventListener('change',sum);
+  $('bookForm').addEventListener('submit',function(e){e.preventDefault();var m=$('fMsg');m.classList.add('show');if(!$('nm').value.trim()||$('ph').value.replace(/\D/g,'').length<9){m.textContent='이름과 연락처를 적어 주세요.';return}if(!chosenSlot){m.textContent='예약할 시간을 골라 주세요.';return}m.textContent='예약 신청이 접수되었습니다. 확인 문자를 보내 드리겠습니다.'});
+  build();
+
+  /* ---- nav ---- */
+  var bg=$('burger'),nv=$('nav');
+  bg.addEventListener('click',function(){var o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  nv.addEventListener('click',function(e){if(e.target.tagName==='A'){nv.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nv.classList.contains('open')){nv.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.focus()}});
+
+})();
+</script>
+
+<div class="qm"><a href="tel:024120377" aria-label="전화 02-412-0377">전화</a><a href="#book">예약</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

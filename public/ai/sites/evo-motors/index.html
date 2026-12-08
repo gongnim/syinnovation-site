@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>에보 모빌리티 | 전기차 월 구독 서비스</title>
+<meta name="description" content="보험, 정비, 홈 충전기 설치가 포함된 전기차 월 구독. 차종 3종, 트림·색상 선택, 주행거리와 기간에 따른 월 구독료 계산, 신청 절차와 지점을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bk:#0a1a2a; --bk2:#0f2438; --bk3:#143049; --wh:#eaf4ff; --mut:#9fb6ca; --line:#1f3d58;
+  --ice:#7de3ff; --ice-d:#0a6a8a;
+  --st:#e4ecf3; --st2:#d4e0ea; --ink:#0a1a2a; --mut2:#4a6076; --line2:#b8c8d6;
+  --r1:4px; --r2:10px; --r3:18px;
+  --disp:'Archivo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --body:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --wrap:1280px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:76px}
+body{font-family:var(--body);font-size:16px;line-height:1.7;color:var(--wh);background:var(--bk);word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:3px}
+.light :focus-visible{outline-color:var(--ice-d)}
+.wrap{width:min(var(--wrap),100% - 56px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.025em;line-height:1.18}
+h1{font-size:clamp(30px,3.9vw,52px);line-height:1.15;letter-spacing:-.03em}
+h2{font-size:clamp(26px,2.8vw,38px)}
+h3{font-size:20px}
+.n{font-family:var(--disp);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+section{padding:88px 0}
+.light{background:var(--st);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--r1);border:1px solid transparent;font-weight:700;font-size:15.5px;text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn-ice{background:var(--ice);color:#06222d}
+.btn-ice:hover{background:#aeefff}
+.btn-out{border-color:#46647f;color:var(--wh);background:transparent}
+.btn-out:hover{border-color:var(--ice);color:var(--ice)}
+.btn-dk{background:var(--ink);color:#fff}
+.btn-dk:hover{background:#1d3550}
+.btn-sm{min-height:42px;padding:0 20px;font-size:14.5px}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:60;background:rgba(10,26,42,.96);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;height:68px;gap:40px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:26px;letter-spacing:.02em;font-style:italic}
+.logo span{font-size:14px;color:var(--mut)}
+.nav{display:flex;gap:30px;flex:1}
+.nav a{font-size:15px;text-decoration:none;color:#cfe0ee;font-weight:500}
+.nav a:hover{color:var(--ice)}
+.burger{display:none;width:44px;height:44px;border:1px solid #34546f;border-radius:var(--r1);background:transparent;cursor:pointer;margin-left:auto}
+.burger span{display:block;width:18px;height:2px;background:#fff;margin:4px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 0;background:var(--bk)}
+.hero .wrap{position:relative}
+.hero-t{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center}
+.hero-t p{color:#b9cde0;font-size:16.5px;margin-bottom:26px}
+.hero-t .acts{display:flex;gap:10px;flex-wrap:wrap}
+.hero-stage{position:relative;margin-top:8px}
+.cv{display:block;width:100%;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.cv:active{cursor:grabbing}
+.hero .cv{aspect-ratio:2.2/1}
+.hint{position:absolute;right:0;bottom:56px;font-size:13.5px;color:#b9cde0;border:1px solid #34546f;border-radius:99px;padding:6px 16px;background:rgba(10,26,42,.7);pointer-events:none;margin:0}
+.pick{position:absolute;left:0;bottom:56px;display:flex;gap:6px}
+.pick button{border:1px solid #34546f;background:rgba(10,26,42,.7);color:#cfe0ee;padding:9px 18px;border-radius:99px;font-weight:600;font-size:14px;cursor:pointer}
+.pick button:hover{border-color:var(--ice);color:var(--ice)}
+.pick button[aria-pressed=true]{background:var(--ice);border-color:var(--ice);color:#06222d}
+.floor{height:1px;background:#34546f}
+.facts{display:flex;flex-wrap:wrap;gap:6px 32px;padding:18px 0 22px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.facts b{color:var(--wh);font-weight:700;margin-right:6px}
+
+/* lineup */
+.lineup{background:var(--bk2)}
+.hd{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:end;margin-bottom:48px}
+.hd p{color:var(--mut);font-size:16px}
+.light .hd p{color:var(--mut2)}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+@media (min-width:1101px){.cars .car:nth-child(2){margin-top:48px}.cars .car:nth-child(3){margin-top:96px}}
+.car{background:var(--bk3);border:1px solid var(--line);border-radius:var(--r3);overflow:hidden;display:flex;flex-direction:column}
+.car .cv{aspect-ratio:1.55/1}
+.car-b{padding:6px 26px 28px;display:flex;flex-direction:column;flex:1}
+.car-b h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.car-b h3 small{font-family:var(--body);font-size:14px;color:var(--mut);font-weight:500;letter-spacing:0}
+.car-b .pr{margin:6px 0 16px;color:var(--ice);font-size:17px;font-weight:700}
+.car-b dl{border-top:1px solid var(--line);margin-bottom:22px}
+.car-b dl div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.car-b dt{color:var(--mut)}
+.car-b dd{text-align:right;font-weight:500}
+.car-b .btn{margin-top:auto}
+
+/* config */
+.cfg{display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:start}
+.stage{position:relative;background:#12283c;border-radius:var(--r3);color:var(--wh);overflow:hidden}
+.stage .cv{aspect-ratio:1.45/1}
+.stage-top{position:absolute;left:26px;top:22px;pointer-events:none}
+.stage-top b{display:block;font-family:var(--disp);font-size:24px;font-weight:800;line-height:1.1}
+.stage-top span{font-size:14px;color:var(--mut)}
+.stage-top em{font-style:normal;display:block;margin-top:10px;font-size:14px;color:var(--ice)}
+.views{position:absolute;right:20px;top:20px;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.views button{border:1px solid #34546f;background:rgba(10,26,42,.65);color:#cfe0ee;padding:7px 14px;border-radius:99px;font-size:13.5px;font-weight:600;cursor:pointer}
+.views button:hover{border-color:var(--ice);color:var(--ice)}
+.swatches{display:flex;gap:12px;align-items:center;padding:16px 26px 22px;border-top:1px solid #1f3d58;flex-wrap:wrap}
+.sw{position:relative}
+.sw input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.sw i{display:block;width:34px;height:34px;border-radius:50%;border:2px solid #0a1a2a;box-shadow:0 0 0 1px #46647f}
+.sw input:checked+i{box-shadow:0 0 0 2px var(--ice)}
+.sw input:focus-visible+i{outline:3px solid #fff;outline-offset:3px}
+.swn{margin-left:8px;font-size:14.5px}
+.swn small{color:var(--mut);margin-left:6px}
+.panel{background:#fff;border-radius:var(--r3);padding:30px 30px 26px;color:var(--ink)}
+.fs{border:0;margin-bottom:22px}
+.fs legend{font-weight:800;font-size:15px;margin-bottom:10px;padding:0;font-family:var(--disp)}
+.opt{display:grid;gap:8px}
+.opt.c3{grid-template-columns:repeat(3,1fr)}
+.opt.c4{grid-template-columns:repeat(4,1fr)}
+.opt label{position:relative;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.opt span{display:block;padding:10px 12px;border:1px solid var(--line2);border-radius:var(--r1);font-weight:600;font-size:14.5px;line-height:1.4;background:#fff;transition:border-color .15s,background .15s}
+.opt span small{display:block;font-weight:400;color:var(--mut2);font-size:12.5px}
+.opt input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt input:checked+span small{color:#b9cde0}
+.opt input:focus-visible+span{outline:3px solid var(--ice-d);outline-offset:2px}
+.opt label:hover span{border-color:var(--ink)}
+.trim{grid-template-columns:1fr}
+.trim span{display:grid;grid-template-columns:1fr auto;column-gap:14px}
+.trim span b{grid-column:1;font-size:15px}
+.trim span small{grid-column:1}
+.trim span em{grid-column:2;grid-row:1/3;align-self:center;font-style:normal;white-space:nowrap;font-family:var(--disp);font-weight:700;font-size:14px}
+.sum{border-top:2px solid var(--ink);padding-top:16px}
+.sum .big{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.sum .big span{font-weight:700}
+.sum .big b{font-family:var(--disp);font-size:clamp(32px,3.4vw,44px);font-weight:800;line-height:1}
+.sum ul{list-style:none;margin:12px 0}
+.sum li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;font-size:14.5px;color:var(--mut2)}
+.sum li b{color:var(--ink);font-weight:600}
+.sum p{font-size:13.5px;color:var(--mut2);line-height:1.6;margin-bottom:6px}
+.sum .btn{width:100%;margin-top:14px}
+
+/* included */
+.inc{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.inc>div{padding:28px 32px 32px 0}
+.inc>div+div{padding-left:32px;border-left:1px solid var(--line2)}
+.inc h3{font-size:26px;margin-bottom:6px}
+.inc .sub{color:var(--mut2);margin-bottom:18px;font-size:15px}
+.inc ul{list-style:none}
+.inc li{padding:10px 0 10px 26px;border-top:1px solid var(--line2);position:relative;font-size:15.5px}
+.inc li:before{content:"";position:absolute;left:2px;top:17px;width:12px;height:6px;border-left:2px solid var(--ice-d);border-bottom:2px solid var(--ice-d);transform:rotate(-45deg)}
+.inc li small{display:block;color:var(--mut2);font-size:13.5px}
+.exc{display:grid;grid-template-columns:3fr 9fr;gap:32px;margin-top:40px;padding:24px 28px;background:var(--st2);border-radius:var(--r2)}
+.exc h3{font-size:20px}
+.exc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 32px;font-size:15px;color:#25394d}
+.exc li{padding-left:18px;position:relative}
+.exc li:before{content:"";position:absolute;left:0;top:14px;width:8px;height:2px;background:#4a6076}
+
+/* photos */
+.pic{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--r2)}
+.inc .pic{aspect-ratio:16/10;object-position:30% 55%;margin-bottom:22px}
+.band{margin-top:56px}.band .pic{aspect-ratio:21/7;object-position:50% 54%}
+.ct .l .pic{aspect-ratio:4/3;object-position:50% 62%;margin-top:32px}
+/* process */
+.proc{background:var(--bk2)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative;counter-reset:s}
+.steps:before{content:"";position:absolute;left:0;right:0;top:22px;height:1px;background:#34546f}
+.steps li{position:relative;padding:0 24px 0 0;counter-increment:s}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:45px;height:45px;border-radius:50%;background:var(--bk2);border:1px solid #34546f;font-family:var(--disp);font-weight:800;font-size:18px;color:var(--ice);margin-bottom:22px;position:relative}
+.steps h3{font-size:19px;margin-bottom:6px}
+.steps .d{font-family:var(--disp);font-size:13.5px;color:var(--ice);font-weight:700;margin-bottom:10px;display:block}
+.steps p{color:var(--mut);font-size:14.5px;line-height:1.65}
+
+/* branches */
+.br{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:stretch}
+.bl{list-style:none;border-top:2px solid var(--ink)}
+.bl button{width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line2);padding:18px 14px 18px 0;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.bl button:hover{background:rgba(16,19,22,.04)}
+.bl b{font-family:var(--disp);font-size:21px;font-weight:800}
+.bl small{color:var(--mut2);font-size:14px;grid-column:1}
+.bl .tag{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;font-weight:700;color:var(--ice-d);opacity:0}
+.bl button[aria-pressed=true]{background:#fff;padding-left:14px}
+.bl button[aria-pressed=true] .tag{opacity:1}
+.bd{margin-top:20px;font-size:15px;line-height:1.8}
+.bd dl div{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:6px 0}
+.bd dt{color:var(--mut2)}
+.map{background:#d3dfe9;border-radius:var(--r3);overflow:hidden;min-height:420px}
+.map svg{display:block;width:100%;height:100%}
+.pin{cursor:pointer}
+
+/* contact */
+.contact{background:var(--bk)}
+.ct{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.ct .l p{color:var(--mut);margin:18px 0 28px;font-size:16px}
+.ct .l dl div{display:grid;grid-template-columns:80px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.ct .l dt{color:var(--mut)}
+.fm{background:var(--bk2);border:1px solid var(--line);border-radius:var(--r3);padding:34px}
+.fm .g{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fm .full{grid-column:1/-1}
+.fld label{display:block;font-weight:600;font-size:14px;margin-bottom:6px;color:#cfe0ee}
+.fld input,.fld select,.fld textarea{width:100%;min-height:50px;padding:10px 14px;border:1px solid #34546f;border-radius:var(--r1);background:var(--bk);color:var(--wh)}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--ice)}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut)}
+.agree input{width:18px;height:18px;margin-top:4px;accent-color:var(--ice)}
+.fmsg{display:none;margin-top:14px;font-size:14.5px;font-weight:700;color:var(--ice)}.fmsg.on{display:block}
+
+footer{background:#061220;color:#8aa3b8;padding:56px 0 100px;font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:48px}
+footer .logo{margin-bottom:14px}
+footer ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;color:#dbe8f2}
+footer p{line-height:1.9}
+footer .cp{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px}
+
+.in-hero{animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.qk{position:fixed;right:18px;bottom:18px;z-index:55;background:var(--ice);color:#06222d;text-decoration:none;font-weight:700;font-size:14px;padding:11px 20px;border-radius:var(--r1);box-shadow:0 8px 24px rgba(0,0,0,.4);transition:background-color .15s}
+.qk:hover{background:#aeefff}
+@media (max-width:600px){.qk{display:none}}
+
+@media (max-width:1100px){
+  .cfg{grid-template-columns:1fr}
+  .cars{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr 1fr;row-gap:36px}
+  .steps:before{display:none}
+}
+@media (max-width:900px){
+  section{padding:76px 0}
+  .nav{display:none}
+  .burger{display:block}
+  .hdr.open .nav{display:flex;position:absolute;left:0;right:0;top:68px;background:var(--bk);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px 28px 20px}
+  .hdr.open .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .hdr #hdrCta{display:none}
+  .hero{padding-top:44px}
+  .hero-t,.hd,.br,.ct{grid-template-columns:1fr;gap:28px}
+  .hd{margin-bottom:32px}
+  .inc{grid-template-columns:1fr}
+  .inc>div,.inc>div+div{padding:24px 0;border-left:0;border-top:1px solid var(--line2)}
+  .exc{grid-template-columns:1fr}
+  .hint{display:none}
+  .hero .cv{aspect-ratio:1.5/1}
+  .pick{bottom:12px}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 40px)}
+  .cars{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .facts{flex-direction:column;gap:4px}
+  .exc ul{grid-template-columns:1fr}
+  .panel{padding:22px 18px}
+  .opt.c4{grid-template-columns:1fr 1fr}
+  .fm{padding:22px 18px}
+  .fm .g{grid-template-columns:1fr}
+  .stage-top{left:16px;top:14px}
+  .stage-top b{font-size:22px}
+  .views{position:static;padding:12px 16px 0;justify-content:flex-start}
+  .swatches{padding:14px 16px 18px}
+  .pick{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="에보 모빌리티 처음으로"><b>EVO</b><span>에보 모빌리티</span></a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#models">차종</a>
+      <a href="#config">구독료 계산</a>
+      <a href="#included">포함 내역</a>
+      <a href="#process">신청 절차</a>
+      <a href="#branches">지점</a>
+    </nav>
+    <a class="btn btn-ice btn-sm" href="#contact" id="hdrCta">상담 신청</a>
+    <button class="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-t in-hero">
+      <h1>전기차를 월 구독료 하나로 탑니다</h1>
+      <div>
+        <p>보험, 정비, 홈 충전기 설치가 구독료에 들어 있습니다. 차종과 트림, 색상을 고르고 주행거리와 기간을 정하면 월 구독료가 바로 나옵니다.</p>
+        <div class="acts"><a class="btn btn-ice" href="#config">구독료 계산하기</a><a class="btn btn-out" href="#models">차종 보기</a></div>
+      </div>
+    </div>
+    <div class="hero-stage">
+      <canvas class="cv" id="heroCv" tabindex="0" role="img" aria-label="에보 라인 3D 모델. 마우스로 끌어서 돌려 볼 수 있고 좌우 방향키로도 돌릴 수 있습니다."></canvas>
+      <div class="pick" role="group" aria-label="차종 바꾸기">
+        <button type="button" data-m="mono" aria-pressed="false">모노</button>
+        <button type="button" data-m="line" aria-pressed="true">라인</button>
+        <button type="button" data-m="terra" aria-pressed="false">테라</button>
+      </div>
+      <p class="hint" aria-hidden="true">끌어서 돌려 보기</p>
+    </div>
+    <div class="floor"></div>
+    <div class="facts">
+      <p><b class="n">월 399,000원부터</b>36개월, 연 1만 km 기준</p>
+      <p><b>보증금 0원</b>심사 승인 후 보증보험으로 대체</p>
+      <p><b>보험, 정비, 홈 충전기 설치 포함</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="lineup" id="models">
+  <div class="wrap">
+    <div class="hd">
+      <h2>차종은 세 가지입니다</h2>
+      <p>세 차는 같은 축척으로 놓았습니다. 차를 끌거나 마우스를 움직이면 방향이 바뀝니다. 주행거리는 복합 기준 1회 충전 거리입니다.</p>
+    </div>
+    <div class="cars" id="cars"></div>
+  </div>
+</section>
+
+<section class="light" id="config">
+  <div class="wrap">
+    <div class="hd">
+      <h2>구성하면 월 구독료가 바로 나옵니다</h2>
+      <p>트림, 색상, 연 주행거리, 계약 기간을 바꿔 보세요. 계약 전에는 얼마든지 다시 고를 수 있습니다.</p>
+    </div>
+    <div class="cfg">
+      <div class="stage">
+        <canvas class="cv" id="cfgCv" tabindex="0" role="img" aria-label="선택한 구성의 3D 모델. 끌어서 돌려 볼 수 있습니다."></canvas>
+        <div class="stage-top"><b id="stName">에보 라인</b><span id="stSub">중형 세단 · 스탠다드</span><em class="n" id="stRange"></em></div>
+        <div class="views" role="group" aria-label="보는 방향">
+          <button type="button" data-y="32">사선</button><button type="button" data-y="90">정면</button><button type="button" data-y="0">측면</button><button type="button" data-y="-90">후면</button>
+        </div>
+        <div class="swatches" role="radiogroup" aria-label="차량 색상" id="sws"></div>
+      </div>
+      <form class="panel" id="cfgForm" onsubmit="return false">
+        <fieldset class="fs"><legend>차종</legend><div class="opt c3" id="oModel"></div></fieldset>
+        <fieldset class="fs"><legend>트림</legend><div class="opt trim" id="oTrim"></div></fieldset>
+        <fieldset class="fs"><legend>연 주행거리</legend><div class="opt c4" id="oKm"></div></fieldset>
+        <fieldset class="fs"><legend>계약 기간</legend><div class="opt c4" id="oTerm"></div></fieldset>
+        <div class="sum" aria-live="polite">
+          <div class="big"><span>월 구독료</span><b class="n" id="mTot">0원</b></div>
+          <ul id="mLines"></ul>
+          <p id="mAll"></p>
+          <p id="mPen"></p>
+          <a class="btn btn-dk" href="#contact" id="toForm">이 구성으로 상담 신청</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="included" style="padding-top:0">
+  <div class="wrap">
+    <div class="hd">
+      <h2>구독료에 들어 있는 것</h2>
+      <p>세 가지는 월 구독료에 포함됩니다. 아래 별도 부담 항목만 따로 계산하시면 됩니다.</p>
+    </div>
+    <div class="inc">
+      <div>
+        <h3>보험</h3><p class="sub">종합보험을 에보가 가입합니다</p>
+        <ul>
+          <li>대인 무한, 대물 2억 원<small>자기신체 사고 1억 원</small></li>
+          <li>자기차량손해<small>자기부담금 사고당 30만 원</small></li>
+          <li>등록 운전자 2명까지<small>만 26세 이상, 추가 1명당 월 15,000원</small></li>
+          <li>긴급출동 연 6회</li>
+        </ul>
+      </div>
+      <div>
+        <h3>정비</h3><p class="sub">지점이나 방문 정비로 받습니다</p>
+        <ul>
+          <li>정기 점검 연 2회<small>브레이크, 서스펜션, 배터리 상태</small></li>
+          <li>소모품 교환<small>와이퍼, 에어컨 필터, 브레이크액</small></li>
+          <li>타이어 교체 1회<small>36개월 이상 계약</small></li>
+          <li>사고 수리와 대차</li>
+        </ul>
+      </div>
+      <div>
+        <img class="pic" src="/ai/photos/evo-motors/charging.jpg" alt="길가에 세운 전기차에 충전 케이블이 꽂혀 있다" width="1000" height="1500">
+        <h3>충전</h3><p class="sub">집에서 충전할 수 있게 설치합니다</p>
+        <ul>
+          <li>7kW 벽부형 충전기 1대 설치<small>기본 배선 공사 30m 포함</small></li>
+          <li>공용 충전 카드 발급<small>제휴 충전소 회원 단가 적용</small></li>
+          <li>계약 종료 시 충전기 철거</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exc">
+      <h3>별도 부담</h3>
+      <ul>
+        <li>충전 전기요금 (집, 공용 모두 실비)</li>
+        <li>통행료, 주차비, 과태료</li>
+        <li>운전자 과실로 생긴 타이어 파손 교체비</li>
+        <li>계약 주행거리를 넘은 거리 1km당 90원</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="proc" id="process">
+  <div class="wrap">
+    <div class="hd">
+      <h2>신청부터 인도까지 다섯 단계입니다</h2>
+      <p>서류는 신분증, 운전면허증, 소득 증빙 세 가지입니다. 전자계약이라 지점에 가지 않아도 계약까지 끝낼 수 있습니다.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="d">당일</span><h3>구성과 상담 신청</h3><p>이 페이지에서 고른 구성을 그대로 신청서에 담아 보냅니다.</p></li>
+      <li><span class="d">1영업일 안</span><h3>상담 전화</h3><p>구성 확인, 주행 패턴 질문, 충전기 설치 가능 여부를 묻습니다.</p></li>
+      <li><span class="d">1~2영업일</span><h3>심사</h3><p>서류 세 가지로 심사합니다. 승인되면 보증보험 가입 안내가 갑니다.</p></li>
+      <li><span class="d">당일</span><h3>전자계약</h3><p>구독 약관과 보험 가입을 한 번에 진행하고 등록 운전자를 정합니다.</p></li>
+      <li><span class="d">계약 후 7일 안팎</span><h3>충전기 설치, 인도</h3><p>충전기를 먼저 설치하고 지점 방문 또는 탁송으로 차를 인도합니다.</p></li>
+    </ol>
+    <div class="band"><img class="pic" src="/ai/photos/evo-motors/night.jpg" alt="비 온 뒤 밤 도로를 달리는 붉은색 전기차" width="1000" height="1503"></div>
+  </div>
+</section>
+
+<section class="light" id="branches">
+  <div class="wrap">
+    <div class="hd">
+      <h2>지점은 네 곳입니다</h2>
+      <p>시승은 전날까지 예약하면 지점에서 20분 동안 탈 수 있습니다. 목록에서 지점을 고르면 위치가 표시됩니다.</p>
+    </div>
+    <div class="br">
+      <div>
+        <ul class="bl" id="bl"></ul>
+        <div class="bd" id="bd"></div>
+      </div>
+      <div class="map">
+        <svg viewBox="0 0 640 460" role="img" aria-label="수도권 지점 약도. 한강을 중심으로 강남, 마포, 판교, 송도 지점의 위치를 표시한다." font-family="Noto Sans KR, sans-serif">
+          <rect width="640" height="460" fill="#dde7ef"/>
+          <g fill="none" stroke="#c9d6e1" stroke-width="1"><path d="M0 80h640M0 160h640M0 240h640M0 320h640M0 400h640M80 0v460M160 0v460M240 0v460M320 0v460M400 0v460M480 0v460M560 0v460"/></g>
+          <path d="M-10 230C80 200 150 190 230 210S380 270 470 240 600 200 650 210" fill="none" stroke="#b6d3de" stroke-width="34" stroke-linecap="round"/>
+          <path d="M-10 230C80 200 150 190 230 210S380 270 470 240 600 200 650 210" fill="none" stroke="#c7dfe8" stroke-width="22" stroke-linecap="round"/>
+          <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M120 20C130 120 160 300 150 450"/><path d="M330 10C320 120 340 330 330 450"/><path d="M20 330C200 350 400 320 630 300"/><path d="M250 20C300 100 420 120 620 90"/></g>
+          <g fill="none" stroke="#bccbd8" stroke-width="2.5"><path d="M0 120C150 140 300 90 640 150"/><path d="M450 0C440 150 470 300 460 460"/></g>
+          <g font-size="12" fill="#4a6076"><text x="540" y="262">한강</text><text x="22" y="22">N</text></g>
+          <g id="pins"></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap ct">
+    <div class="l">
+      <h2>상담 신청</h2>
+      <p>고른 구성이 아래 메시지 칸에 함께 들어갑니다. 평일 기준 1영업일 안에 전화드립니다.</p>
+      <dl>
+        <div><dt>전화</dt><dd class="n">02-555-0317</dd></div>
+        <div><dt>상담</dt><dd>평일 10:00~19:00, 토요일 10:00~17:00</dd></div>
+        <div><dt>시승</dt><dd>지점에서 전날까지 예약</dd></div>
+      </dl>
+      <img class="pic" src="/ai/photos/evo-motors/city.jpg" alt="고층 건물 사이 도로에 선 붉은색 전기차" width="1000" height="1500">
+    </div>
+    <form class="fm" id="inq" novalidate>
+      <div class="g">
+        <div class="fld"><label for="f-n">이름</label><input id="f-n" autocomplete="name"></div>
+        <div class="fld"><label for="f-t">연락처</label><input id="f-t" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+        <div class="fld"><label for="f-b">희망 지점</label><select id="f-b"></select></div>
+        <div class="fld"><label for="f-c">통화 가능 시간</label><select id="f-c"><option>평일 오전</option><option>평일 오후</option><option>평일 저녁 (18시 이후)</option><option>토요일</option></select></div>
+        <div class="fld full"><label for="f-m">메시지</label><textarea id="f-m" placeholder="출퇴근 거리, 주차 환경, 충전기 설치 가능 여부 등을 적어 주세요."></textarea></div>
+        <label class="agree full"><input type="checkbox"><span>상담 안내를 위한 개인정보 수집·이용에 동의합니다.</span></label>
+        <div class="full"><button class="btn btn-ice" type="submit">상담 신청하기</button><p class="fmsg" id="fmsg" role="status">상담 신청이 접수되었습니다. 1영업일 안에 전화드립니다.</p></div>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><b style="color:#fff">EVO</b><span>에보 모빌리티</span></a>
+      <ul><li><a href="#">이용약관</a></li><li><a href="#">개인정보 처리방침</a></li><li><a href="#">구독 약관</a></li></ul>
+    </div>
+    <p>에보 모빌리티 주식회사 · 대표 한도건 · 사업자등록번호 345-67-89012<br>서울 강남구 논현로85길 14 에보타워 3층 · 전화 02-555-0317<br>상담 평일 10:00~19:00, 토요일 10:00~17:00</p>
+    <p class="cp">© 에보 모빌리티 주식회사. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="qk" href="tel:025550317" aria-label="상담 전화 02-555-0317">상담 전화</a>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+/* ===== 모바일 메뉴 ===== */
+var hdr=$('#hdr'),burger=$('.burger');
+burger.addEventListener('click',function(){var o=hdr.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('#nav a').forEach(function(a){a.addEventListener('click',function(){hdr.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+/* ===== 차량 데이터 (미터) ===== */
+var MODELS={
+  mono:{name:'에보 모노',type:'소형 해치백',L:4.15,W:1.80,R:.325,gc:.16,rw:.73,fw:3.33,
+    s:[[0,.88],[.06,.96],[.2,1],[1.2,1],[2.4,.99],[3.05,.97],[3.5,.90],[3.85,.82],[4.08,.68],[4.15,.50]],
+    cab:{x0:.12,x1:3.05,r:[[.12,.98],[.3,1.25],[.6,1.45],[1.0,1.52],[1.7,1.55],[2.2,1.49],[2.65,1.27],[3.05,.97]],ra:.6,rb:2.2,bx:1.75},
+    doors:[.95,1.75,2.85],
+    spec:{bat:'56kWh',range:410,fast:'28분',trunk:'360L',size:'4,150 × 1,800 × 1,550'},base:[399000,439000,489000]},
+  line:{name:'에보 라인',type:'중형 세단',L:4.80,W:1.86,R:.335,gc:.15,rw:.95,fw:3.85,
+    s:[[0,.86],[.05,.98],[.25,1.02],[1,1.02],[2,1],[3.2,.98],[3.75,.92],[4.2,.82],[4.55,.70],[4.72,.60],[4.8,.50]],
+    cab:{x0:.3,x1:3.4,r:[[.3,1.02],[.7,1.2],[1.3,1.38],[2,1.45],[2.55,1.445],[2.95,1.3],[3.4,.96]],ra:1.3,rb:2.55,bx:2.1},
+    doors:[1.05,2.1,3.35],
+    spec:{bat:'77kWh',range:520,fast:'25분',trunk:'480L',size:'4,800 × 1,860 × 1,450'},base:[559000,609000,679000]},
+  terra:{name:'에보 테라',type:'중형 SUV',L:4.70,W:1.90,R:.36,gc:.20,rw:.95,fw:3.80,
+    s:[[0,.95],[.05,1.08],[.2,1.12],[1.5,1.1],[3,1.08],[3.45,1.06],[3.95,1.02],[4.4,.97],[4.62,.87],[4.7,.70]],
+    cab:{x0:.18,x1:3.5,r:[[.18,1.12],[.3,1.38],[.55,1.58],[1.2,1.66],[1.9,1.68],[2.45,1.62],[2.95,1.36],[3.5,1.04]],ra:.55,rb:2.45,bx:2.15},
+    doors:[1.1,2.15,3.4],
+    spec:{bat:'84kWh',range:470,fast:'24분',trunk:'620L',size:'4,700 × 1,900 × 1,680'},base:[649000,719000,799000]}
+};
+var ORDER=['mono','line','terra'];
+var COLORS=[
+  {n:'글래시어 화이트',c:[232,235,238],fee:0},
+  {n:'그래파이트',c:[56,62,69],fee:0},
+  {n:'딥 블루',c:[30,75,133],fee:0},
+  {n:'모스',c:[84,102,74],fee:10000},
+  {n:'클레이 레드',c:[166,63,44],fee:10000}
+];
+var TRIMS=[
+  {n:'스탠다드',d:'17인치 휠, 어댑티브 크루즈, 무선 폰 충전'},
+  {n:'컴포트',d:'열선·통풍 시트, 파노라마 선루프, 서라운드 뷰'},
+  {n:'프로',d:'대용량 배터리(주행거리 +60km), 19인치 휠, 헤드업 디스플레이'}
+];
+var KM=[[10000,.96,'1만 km'],[15000,1,'1.5만 km'],[20000,1.05,'2만 km'],[30000,1.13,'3만 km']];
+var TERM=[[12,1.14],[24,1.06],[36,1],[48,.96]];
+
+/* ===== 3D 엔진: 옆모습 곡선을 폭 방향으로 뽑아 면으로 만들고, 먼 면부터 칠한다 ===== */
+var D2R=Math.PI/180;
+function smooth(a,b,x){var t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)}
+function hermite(P){
+  var n=P.length,m=[],i;
+  for(i=0;i<n;i++){var a=P[Math.max(0,i-1)],b=P[Math.min(n-1,i+1)];m[i]=(b[1]-a[1])/(b[0]-a[0])}
+  return function(x){
+    if(x<=P[0][0])return P[0][1];if(x>=P[n-1][0])return P[n-1][1];
+    var k=0;while(P[k+1][0]<x)k++;
+    var x0=P[k][0],h=P[k+1][0]-x0,t=(x-x0)/h,t2=t*t,t3=t2*t;
+    return (2*t3-3*t2+1)*P[k][1]+(t3-2*t2+t)*h*m[k]+(-2*t3+3*t2)*P[k+1][1]+(t3-t2)*h*m[k+1];
+  };
+}
+var LP=[[0,0],[.80,0],[.93,.08],[.99,.25],[1,.5],[.985,.75],[.95,.9],[.86,.985],[.62,1],[0,1]];
+var CP=[[.84,0],[.825,.35],[.78,.78],[.70,.96],[.60,1],[0,1]];
+var meshes={};
+function build(key){
+  if(meshes[key])return meshes[key];
+  var M=MODELS[key],L=M.L,hw0=M.W/2,sF=hermite(M.s),rF=hermite(M.cab.r),V=[],Q=[],GR=[];
+  var G={body:0,glass:1,trim:2,dark:3,light:4,tail:5};
+  function av(x,y,z){V.push(x-L/2,y,z);return V.length/3-1}
+  function aq(a,b,c,d,g){Q.push([a,b,c,d]);GR.push(G[g])}
+  function wid(x){return hw0*(.80+.20*smooth(0,.6,x))*(.72+.28*smooth(0,1.0,L-x))}
+  function bot(x){return M.gc+.13*(1-smooth(0,.45,x))+.17*(1-smooth(0,.5,L-x))}
+  var NS=110,xs=[],j,k,i;
+  for(j=0;j<=NS;j++)xs.push(L*(1-Math.cos(Math.PI*j/NS))/2);
+  function lowerRing(x){
+    var b=bot(x),s=sF(x),hw=wid(x),ix=[],tg=[];
+    for(k=0;k<10;k++){ix.push(av(x,b+(s-b)*LP[k][1],hw*LP[k][0]));tg.push(k)}
+    for(k=8;k>=1;k--){ix.push(av(x,b+(s-b)*LP[k][1],-hw*LP[k][0]));tg.push(k)}
+    return {ix:ix,tg:tg};
+  }
+  var rings=xs.map(lowerRing),cx0=M.cab.x0,cx1=M.cab.x1;
+  for(j=0;j<NS;j++){
+    var A=rings[j],B=rings[j+1],xm=(xs[j]+xs[j+1])/2,inCab=xm>cx0&&xm<cx1,N=A.ix.length;
+    for(i=0;i<N;i++){
+      var i2=(i+1)%N,lo=Math.min(A.tg[i],A.tg[i2]),g='body';
+      if(lo===0)g='dark';else if(lo<=2)g='trim';
+      if(lo>=8&&inCab&&rF(xm)-sF(xm)>.01)continue;
+      if(xm>L-.16){if(lo===6||lo===7)g='light';else if(lo<=4)g='trim'}
+      if(xm<.12){if(lo>=7)g='tail'}
+      aq(A.ix[i],A.ix[i2],B.ix[i2],B.ix[i],g);
+    }
+  }
+  [0,NS].forEach(function(jj){
+    var R=rings[jj],front=jj===NS;
+    for(k=0;k<9;k++){
+      var l0=k===0?0:10+(8-k),l1=k+1===9?9:10+(8-(k+1)),g='body';
+      if(k<=2)g='trim';else if(k===6)g=front?'light':'tail';
+      aq(R.ix[k],R.ix[k+1],R.ix[l1],R.ix[l0],g);
+    }
+  });
+  var NC=96,cr=[];
+  for(j=0;j<=NC;j++){
+    var x=cx0+(cx1-cx0)*j/NC,s=sF(x),r=Math.max(rF(x),s),d=r-s,hw=wid(x),ix=[],cw=Math.min(1,d/.2)*.02;
+    for(k=0;k<6;k++)ix.push(av(x,s+d*CP[k][1]+(k===5?cw:0),hw*CP[k][0]));
+    for(k=4;k>=0;k--)ix.push(av(x,s+d*CP[k][1],-hw*CP[k][0]));
+    cr.push({ix:ix,d:d,x:x});
+  }
+  for(j=0;j<NC;j++){
+    var A2=cr[j],B2=cr[j+1],xm2=(A2.x+B2.x)/2,dm=(A2.d+B2.d)/2;
+    if(dm<.004)continue;
+    for(i=0;i<10;i++){
+      var kk=i<=4?i:9-i,g2='body';
+      if(kk<=2){if(dm>.1&&xm2>cx0+.16&&xm2<cx1-.12&&Math.abs(xm2-M.cab.bx)>.05)g2='glass'}
+      else if(kk===4){if(dm>.02&&(xm2<M.cab.ra||xm2>M.cab.rb))g2='glass'}
+      aq(A2.ix[i],A2.ix[i+1],B2.ix[i+1],B2.ix[i],g2);
+    }
+  }
+  var mx=cx1-.22,my=sF(mx)+.05,mz=wid(mx)*.80;
+  [1,-1].forEach(function(sg){
+    var xa=mx-.07,xb=mx+.07,ya=my-.02,yb=my+.05,za=mz*sg,zb=(mz+.20)*sg;
+    var p=[[xa,ya,za],[xb,ya,za],[xb,yb,za],[xa,yb,za],[xa,ya,zb],[xb,ya,zb],[xb,yb,zb],[xa,yb,zb]].map(function(q){return av(q[0],q[1],q[2])});
+    [[0,1,2,3],[4,5,6,7],[0,1,5,4],[3,2,6,7],[0,3,7,4],[1,2,6,5]].forEach(function(f){aq(p[f[0]],p[f[1]],p[f[2]],p[f[3]],'body')});
+  });
+  var nq=Q.length,NR=new Float32Array(nq*3),Pos=new Float32Array(V);
+  for(i=0;i<nq;i++){
+    var q=Q[i],a=q[0]*3,b=q[1]*3,c=q[2]*3,dd=q[3]*3;
+    var ux=Pos[c]-Pos[a],uy=Pos[c+1]-Pos[a+1],uz=Pos[c+2]-Pos[a+2],vx=Pos[dd]-Pos[b],vy=Pos[dd+1]-Pos[b+1],vz=Pos[dd+2]-Pos[b+2];
+    var nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx,ln=Math.sqrt(nx*nx+ny*ny+nz*nz)||1;nx/=ln;ny/=ln;nz/=ln;
+    var gx=(Pos[a]+Pos[b]+Pos[c]+Pos[dd])/4,gy=(Pos[a+1]+Pos[b+1]+Pos[c+1]+Pos[dd+1])/4-.7,gz=(Pos[a+2]+Pos[b+2]+Pos[c+2]+Pos[dd+2])/4;
+    if(nx*gx+ny*gy+nz*gz<0){nx=-nx;ny=-ny;nz=-nz}
+    NR[i*3]=nx;NR[i*3+1]=ny;NR[i*3+2]=nz;
+  }
+  var lines=[];
+  M.doors.forEach(function(dx){
+    var b=bot(dx),s=sF(dx),hw=wid(dx);
+    [1,-1].forEach(function(sg){
+      var pts=[];for(k=2;k<=7;k++)pts.push([dx-L/2,b+(s-b)*LP[k][1],sg*hw*LP[k][0]]);
+      lines.push({pts:pts,sg:sg});
+    });
+  });
+  var wheels=[];
+  [M.rw,M.fw].forEach(function(wx){[1,-1].forEach(function(sg){wheels.push({x:wx-L/2,y:M.R,sg:sg,zp:wid(wx)*.995,bot:bot(wx)})})});
+  var m={M:M,Pos:Pos,Q:Q,G:Uint8Array.from(GR),NR:NR,lines:lines,wheels:wheels,nq:nq,nv:V.length/3,
+    dep:new Float32Array(nq),n1:new Float32Array(nq),n2:new Float32Array(nq),n3:new Float32Array(nq)};
+  meshes[key]=m;return m;
+}
+function rgb(c,I,hl){return 'rgb('+Math.min(255,Math.round(c[0]*I+hl))+','+Math.min(255,Math.round(c[1]*I+hl))+','+Math.min(255,Math.round(c[2]*I+hl))+')'}
+function wrap180(a){return (a+540)%360-180}
+var LK=[-.45,.78,-.45],LF=[.85,.15,-.5],HV=[-.263,.456,-.848];
+
+function Viewer(cv,opt){
+  var v=this;
+  v.cv=cv;v.ctx=cv.getContext('2d');v.key=opt.model;v.color=opt.color||COLORS[0].c;
+  v.base=opt.yaw==null?32:opt.yaw;v.yaw=opt.from==null?v.base:opt.from;v.pitch=opt.pitch==null?10:opt.pitch;v.hov=0;
+  v.sc=opt.scale||.8;v.pend=false;v.drag=false;
+  v.resize();
+  if(window.ResizeObserver){new ResizeObserver(function(){v.resize()}).observe(cv)}else window.addEventListener('resize',function(){v.resize()});
+  cv.addEventListener('pointerdown',function(e){v.drag=true;v.lx=e.clientX;v.ly=e.clientY;try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+  cv.addEventListener('pointermove',function(e){
+    if(v.drag){v.base+=(e.clientX-v.lx)*.5;v.pitch=Math.max(2,Math.min(28,v.pitch+(e.clientY-v.ly)*.12));v.lx=e.clientX;v.ly=e.clientY;v.req()}
+    else if(e.pointerType!=='touch'){var r=cv.getBoundingClientRect();v.hov=((e.clientX-r.left)/r.width-.5)*18;v.req()}
+  });
+  function up(){v.drag=false}
+  cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  cv.addEventListener('pointerleave',function(){if(!v.drag){v.hov=0;v.req()}});
+  cv.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){v.base-=10;v.req();e.preventDefault()}else if(e.key==='ArrowRight'){v.base+=10;v.req();e.preventDefault()}});
+}
+Viewer.prototype.resize=function(){
+  var cv=this.cv,r=cv.getBoundingClientRect(),dpr=Math.min(2,window.devicePixelRatio||1);
+  if(!r.width)return;
+  this.w=r.width;this.h=r.height;this.dpr=dpr;cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);this.draw();
+};
+Viewer.prototype.req=function(){
+  if(this.pend)return;this.pend=true;var v=this;
+  function f(){v.pend=false;var t=v.base+v.hov,d=wrap180(t-v.yaw);
+    if(Math.abs(d)>.05){v.yaw+=d*.16;v.draw();v.req()}else{v.yaw=t;v.draw()}}
+  if(document.hidden)setTimeout(f,30);else requestAnimationFrame(f);
+};
+Viewer.prototype.set=function(o){if(o.model)this.key=o.model;if(o.color)this.color=o.color;this.draw()};
+Viewer.prototype.draw=function(){
+  if(!this.w)return;
+  var c=this.ctx,W=this.w,H=this.h,mesh=build(this.key),M=mesh.M,dpr=this.dpr,i;
+  c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+  var yaw=this.yaw*D2R,pit=this.pitch*D2R,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pit),sp=Math.sin(pit);
+  var ppm=W*this.sc/5.0,D=12,f=ppm*D,ox=W/2,oy=H*.5;
+  var nv=mesh.nv,P=mesh.Pos,CX=new Float32Array(nv),CY=new Float32Array(nv),CZ=new Float32Array(nv),SX=new Float32Array(nv),SY=new Float32Array(nv);
+  for(i=0;i<nv;i++){
+    var x=P[i*3],y=P[i*3+1]-.7,z=P[i*3+2],x1=x*cy+z*sy,z1=-x*sy+z*cy,y2=y*cp+z1*sp,z2=-y*sp+z1*cp,zc=D+z2,k=f/zc;
+    CX[i]=x1;CY[i]=y2;CZ[i]=zc;SX[i]=ox+x1*k;SY[i]=oy-y2*k;
+  }
+  function T(x,y,z){y-=.7;var x1=x*cy+z*sy,z1=-x*sy+z*cy,y2=y*cp+z1*sp,z2=-y*sp+z1*cp,k=f/(D+z2);return [ox+x1*k,oy-y2*k]}
+  function poly(pts,fill,stroke,lw){c.beginPath();c.moveTo(pts[0][0],pts[0][1]);for(var q=1;q<pts.length;q++)c.lineTo(pts[q][0],pts[q][1]);c.closePath();c.fillStyle=fill;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=lw||.6;c.stroke()}}
+  /* 바닥 그림자 */
+  for(i=0;i<6;i++){
+    var sc=1.06-i*.1,pts=[];
+    for(var a=0;a<40;a++){var t=a/40*Math.PI*2,ct=Math.cos(t),st=Math.sin(t),ex=Math.pow(Math.abs(ct),.55)*(ct<0?-1:1),ez=Math.pow(Math.abs(st),.55)*(st<0?-1:1);pts.push(T(ex*(M.L/2+.1)*sc,0,ez*(M.W/2+.05)*sc))}
+    poly(pts,'rgba(0,0,0,.12)');
+  }
+  /* 바퀴 바탕 (몸체 뒤에 깔림) */
+  mesh.wheels.forEach(function(w){
+    var za=w.sg*w.zp*.985,zb=w.sg*(w.zp*.985-.22),s;
+    [za,zb].forEach(function(zz){var pts=[];for(var a=0;a<26;a++){var t=a/26*Math.PI*2;pts.push(T(w.x+Math.cos(t)*M.R,w.y+Math.sin(t)*M.R,zz))}poly(pts,'#0e0f11','#0e0f11',1)});
+    for(var a2=0;a2<26;a2++){
+      var t0=a2/26*Math.PI*2,t1=(a2+1)/26*Math.PI*2,x0=w.x+Math.cos(t0)*M.R,y0=w.y+Math.sin(t0)*M.R,x1=w.x+Math.cos(t1)*M.R,y1=w.y+Math.sin(t1)*M.R;
+      poly([T(x0,y0,za),T(x1,y1,za),T(x1,y1,zb),T(x0,y0,zb)],'#141518','#141518',.8);
+    }
+  });
+  /* 몸체 */
+  var Q=mesh.Q,NR=mesh.NR,G=mesh.G,dep=mesh.dep,N1=mesh.n1,N2=mesh.n2,N3=mesh.n3,vis=[],base=this.color;
+  for(i=0;i<mesh.nq;i++){
+    var q=Q[i],a0=q[0],b0=q[1],c0=q[2],d0=q[3];
+    var nx=NR[i*3],ny=NR[i*3+1],nz=NR[i*3+2];
+    var n1=nx*cy+nz*sy,m1=-nx*sy+nz*cy,n2=ny*cp+m1*sp,m2=-ny*sp+m1*cp;
+    var gx=(CX[a0]+CX[b0]+CX[c0]+CX[d0])*.25,gy=(CY[a0]+CY[b0]+CY[c0]+CY[d0])*.25,gz=(CZ[a0]+CZ[b0]+CZ[c0]+CZ[d0])*.25;
+    if(n1*gx+n2*gy+m2*gz>=0)continue;
+    dep[i]=gz;N1[i]=n1;N2[i]=n2;N3[i]=m2;vis.push(i);
+  }
+  vis.sort(function(p,q){return dep[q]-dep[p]});
+  for(var vi=0;vi<vis.length;vi++){
+    i=vis[vi];var qq=Q[i],g=G[i],n1=N1[i],n2=N2[i],n3=N3[i];
+    var ndl=Math.max(0,n1*LK[0]+n2*LK[1]+n3*LK[2]),ndf=Math.max(0,n1*LF[0]+n2*LF[1]+n3*LF[2]),spc=Math.pow(Math.max(0,n1*HV[0]+n2*HV[1]+n3*HV[2]),48),sky=Math.max(0,n2);
+    var fill;
+    if(g===0){var I=.30+.62*ndl+.20*ndf+.10*(n2*.5+.5);fill=rgb(base,I,255*(.55*spc+.14*sky*sky))}
+    else if(g===1){var t=Math.min(1,.10+.78*sky*sky+.7*spc);fill='rgb('+Math.round(14+146*t)+','+Math.round(19+165*t)+','+Math.round(26+180*t)+')'}
+    else if(g===2){var kk=.5+.6*ndl;fill='rgb('+Math.round(40*kk)+','+Math.round(43*kk)+','+Math.round(48*kk)+')'}
+    else if(g===3){fill='#0c0d0f'}
+    else if(g===4){var k2=.88+.12*ndl;fill='rgb('+Math.round(236*k2)+','+Math.round(246*k2)+','+Math.round(255*k2)+')'}
+    else{var k3=.8+.2*ndl;fill='rgb('+Math.round(215*k3)+','+Math.round(30*k3)+','+Math.round(40*k3)+')'}
+    c.beginPath();c.moveTo(SX[qq[0]],SY[qq[0]]);c.lineTo(SX[qq[1]],SY[qq[1]]);c.lineTo(SX[qq[2]],SY[qq[2]]);c.lineTo(SX[qq[3]],SY[qq[3]]);c.closePath();
+    c.fillStyle=fill;c.fill();c.strokeStyle=fill;c.lineWidth=.7;c.stroke();
+  }
+  /* 문 틈 선 */
+  c.strokeStyle='rgba(8,10,12,.5)';c.lineWidth=1;
+  mesh.lines.forEach(function(ln){
+    if(ln.sg*cy*cp>-.05)return;
+    c.beginPath();ln.pts.forEach(function(p,q){var s=T(p[0],p[1],p[2]);if(q)c.lineTo(s[0],s[1]);else c.moveTo(s[0],s[1])});c.stroke();
+  });
+  /* 카메라 쪽 바퀴 */
+  mesh.wheels.forEach(function(w){
+    if(w.sg*cy*cp>-.08)return;
+    var zp=w.sg*w.zp,R=M.R;
+    function mk(r,zk,n,miny){var pts=[];for(var a=0;a<n;a++){var t=a/n*Math.PI*2,yy=w.y+Math.sin(t)*r;if(miny!==undefined&&yy<miny)yy=miny;pts.push(T(w.x+Math.cos(t)*r,yy,zp*zk))}return pts}
+    poly(mk(R+.045,1.0,34,w.bot),'#050607');
+    poly(mk(R,.99,34),'#17181b','#17181b',1);
+    poly(mk(R*.80,.985,34),'#23262a');
+    poly(mk(R*.74,.98,34),'#c3c9cf');
+    for(var s=0;s<5;s++){
+      var a0=(s*72+10)*D2R,a1=(s*72+72)*D2R-.14,pts=[],a,t;
+      for(a=0;a<=6;a++){t=a0+(a1-a0)*a/6;pts.push(T(w.x+Math.cos(t)*R*.66,w.y+Math.sin(t)*R*.66,zp*.975))}
+      for(a=6;a>=0;a--){t=a0+(a1-a0)*a/6;pts.push(T(w.x+Math.cos(t)*R*.24,w.y+Math.sin(t)*R*.24,zp*.975))}
+      poly(pts,'#30343a');
+    }
+    poly(mk(R*.15,.97,16),'#8b9199');
+  });
+};
+
+/* ===== 히어로 ===== */
+var hero=new Viewer($('#heroCv'),{model:'line',color:COLORS[0].c,yaw:32,from:-48,pitch:9,scale:.84});
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(reduce){hero.yaw=hero.base;hero.draw()}else{hero.draw();hero.req()}
+$$('.pick button').forEach(function(b){b.addEventListener('click',function(){
+  $$('.pick button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  hero.set({model:b.dataset.m});$('#heroCv').setAttribute('aria-label',MODELS[b.dataset.m].name+' 3D 모델. 마우스로 끌어서 돌려 볼 수 있고 좌우 방향키로도 돌릴 수 있습니다.');
+})});
+
+/* ===== 차종 카드 ===== */
+var carsEl=$('#cars');
+ORDER.forEach(function(k){
+  var M=MODELS[k],art=document.createElement('article');art.className='car';
+  art.innerHTML='<canvas class="cv" tabindex="0" role="img" aria-label="'+M.name+' 3D 모델"></canvas><div class="car-b"><h3>'+M.name+'<small>'+M.type+'</small></h3><p class="pr n">월 '+M.base[0].toLocaleString('ko-KR')+'원부터</p><dl><div><dt>배터리</dt><dd class="n">'+M.spec.bat+'</dd></div><div><dt>1회 충전 주행거리</dt><dd class="n">'+M.spec.range+'km</dd></div><div><dt>급속충전 10~80%</dt><dd class="n">'+M.spec.fast+'</dd></div><div><dt>트렁크</dt><dd class="n">'+M.spec.trunk+'</dd></div><div><dt>전장 × 전폭 × 전고</dt><dd class="n">'+M.spec.size+'mm</dd></div></dl><button type="button" class="btn btn-out" data-m="'+k+'">이 차로 구독료 계산</button></div>';
+  carsEl.appendChild(art);
+  var vw=new Viewer($('canvas',art),{model:k,yaw:34,pitch:8,scale:.8});vw.draw();
+});
+
+/* ===== 구성 선택기 ===== */
+var state={model:'line',trim:0,color:0,km:1,term:2};
+var cfg=new Viewer($('#cfgCv'),{model:'line',color:COLORS[0].c,yaw:32,pitch:10,scale:.8});
+$$('#cars .btn').forEach(function(b){b.addEventListener('click',function(){state.model=b.dataset.m;renderCfg();location.hash='config'})});
+function won(n){return n.toLocaleString('ko-KR')+'원'}
+function r1000(n){return Math.round(n/1000)*1000}
+function signed(n){return n===0?'0원':(n>0?'+':'−')+won(Math.abs(n))}
+function calcPrice(){
+  var M=MODELS[state.model],base=M.base[state.trim],mf=KM[state.km][1],tf=TERM[state.term][1];
+  var a=r1000(base*mf)-base,b=r1000((base+a)*tf)-(base+a),fee=COLORS[state.color].fee;
+  return {base:base,a:a,b:b,fee:fee,tot:base+a+b+fee,term:TERM[state.term][0]};
+}
+function radios(name,items,checked){
+  return items.map(function(it,i){return '<label><input type="radio" name="'+name+'" value="'+i+'"'+(i===checked?' checked':'')+'><span>'+it+'</span></label>'}).join('');
+}
+function renderCfg(){
+  var M=MODELS[state.model],b0=M.base[0];
+  $('#oModel').innerHTML=ORDER.map(function(k){return '<label><input type="radio" name="model" value="'+k+'"'+(k===state.model?' checked':'')+'><span>'+MODELS[k].name.replace('에보 ','')+'<small>'+MODELS[k].type+'</small></span></label>'}).join('');
+  $('#oTrim').innerHTML=radios('trim',TRIMS.map(function(t,i){return '<b>'+t.n+'</b><small>'+t.d+'</small><em>'+(i?'+'+(M.base[i]-b0).toLocaleString('ko-KR')+'원':'기본')+'</em>'}),state.trim);
+  $('#oKm').innerHTML=radios('km',KM.map(function(k){return k[2]}),state.km);
+  $('#oTerm').innerHTML=radios('term',TERM.map(function(t){return t[0]+'개월'}),state.term);
+  $('#sws').innerHTML=COLORS.map(function(c,i){return '<label class="sw"><input type="radio" name="color" value="'+i+'" aria-label="'+c.n+'"'+(i===state.color?' checked':'')+'><i style="background:rgb('+c.c.join(',')+')"></i></label>'}).join('')+'<span class="swn" id="swn"></span>';
+  update();
+}
+function update(){
+  var M=MODELS[state.model],c=COLORS[state.color],p=calcPrice(),rng=M.spec.range+(state.trim===2?60:0);
+  cfg.set({model:state.model,color:c.c});
+  $('#cfgCv').setAttribute('aria-label',M.name+' '+c.n+' 3D 모델. 끌어서 돌려 볼 수 있습니다.');
+  $('#stName').textContent=M.name;$('#stSub').textContent=M.type+' · '+TRIMS[state.trim].n;$('#stRange').textContent='1회 충전 '+rng+'km';
+  $('#swn').innerHTML=c.n+(c.fee?'<small>월 +'+c.fee.toLocaleString('ko-KR')+'원</small>':'');
+  $('#mTot').textContent=won(p.tot);
+  $('#mLines').innerHTML='<li>기본 구독료 <b class="n">'+won(p.base)+'</b></li><li>연 '+KM[state.km][2]+' 주행 <b class="n">'+signed(p.a)+'</b></li><li>'+p.term+'개월 계약 <b class="n">'+signed(p.b)+'</b></li><li>색상 <b class="n">'+signed(p.fee)+'</b></li>';
+  $('#mAll').textContent=p.term+'개월 동안 총 '+won(p.tot*p.term)+'을 내시게 됩니다. 보증금은 없습니다.';
+  var rest=Math.round(p.term/2),pen=Math.round(p.tot*rest*.3/1000)*1000;
+  $('#mPen').textContent='중도 해지 시 남은 개월 수 × 월 구독료의 30%를 냅니다. 계약 기간의 절반인 '+(p.term-rest)+'개월째에 해지하면 '+won(pen)+'입니다.';
+}
+$('#cfgForm').addEventListener('change',function(e){
+  var t=e.target,nm=t.name;
+  if(nm==='model')state.model=t.value;else if(nm==='trim')state.trim=+t.value;else if(nm==='km')state.km=+t.value;else if(nm==='term')state.term=+t.value;else return;
+  renderCfg();var el=$('input[name='+nm+']:checked');if(el)el.focus();
+});
+$('#sws').addEventListener('change',function(e){state.color=+e.target.value;update()});
+$$('.views button').forEach(function(b){b.addEventListener('click',function(){cfg.base=+b.dataset.y;cfg.hov=0;cfg.req()})});
+renderCfg();
+$('#toForm').addEventListener('click',function(){
+  var M=MODELS[state.model],p=calcPrice();
+  $('#f-m').value='[구독료 계산] '+M.name+' '+TRIMS[state.trim].n+', '+COLORS[state.color].n+', 연 '+KM[state.km][2]+', '+p.term+'개월, 월 '+won(p.tot);
+});
+
+/* ===== 지점 ===== */
+var BR=[
+  {n:'강남 전시장',a:'서울 강남구 논현로85길 14 에보타워 1층',t:'02-555-0317',s:'시승 3대 (모노, 라인, 테라)',x:360,y:262},
+  {n:'마포 센터',a:'서울 마포구 월드컵북로21길 30',t:'02-555-0342',s:'시승 2대 (모노, 라인)',x:222,y:168},
+  {n:'판교 센터',a:'경기 성남시 분당구 판교로12번길 9',t:'031-555-0361',s:'시승 3대 (모노, 라인, 테라)',x:430,y:352},
+  {n:'송도 센터',a:'인천 연수구 컨벤시아대로45번길 18',t:'032-555-0378',s:'시승 2대 (라인, 테라)',x:92,y:300}
+];
+var pins=$('#pins'),SVGNS='http://www.w3.org/2000/svg',bsel=0;
+$('#bl').innerHTML=BR.map(function(b,i){return '<li><button type="button" data-i="'+i+'" aria-pressed="false"><b>'+b.n+'</b><small>'+b.a+'</small><span class="tag">지도에 표시 중</span></button></li>'}).join('');
+$('#f-b').innerHTML=BR.map(function(b){return '<option>'+b.n+'</option>'}).join('');
+function drawPins(){
+  pins.innerHTML='';
+  BR.forEach(function(b,i){
+    var g=document.createElementNS(SVGNS,'g'),on=i===bsel;g.setAttribute('class','pin');
+    g.innerHTML=(on?'<circle cx="'+b.x+'" cy="'+(b.y-10)+'" r="26" fill="#0a6a8a" fill-opacity=".18"/>':'')+'<path d="M'+b.x+' '+(b.y+2)+'c-9-11-11-15-11-20a11 11 0 0 1 22 0c0 5-2 9-11 20z" fill="'+(on?'#0a1a2a':'#4a6076')+'"/><circle cx="'+b.x+'" cy="'+(b.y-18)+'" r="4.2" fill="'+(on?'#7de3ff':'#e8e7e2')+'"/><text x="'+(b.x+16)+'" y="'+(b.y-14)+'" font-size="'+(on?15:13)+'" font-weight="'+(on?800:500)+'" fill="#0a1a2a">'+b.n+'</text>';
+    g.addEventListener('click',function(){pick(i)});
+    pins.appendChild(g);
+  });
+}
+function pick(i){
+  bsel=i;var b=BR[i];
+  $$('#bl button').forEach(function(x,j){x.setAttribute('aria-pressed',j===i)});
+  $('#bd').innerHTML='<dl><div><dt>주소</dt><dd>'+b.a+'</dd></div><div><dt>전화</dt><dd class="n">'+b.t+'</dd></div><div><dt>영업</dt><dd>평일 10:00~19:00, 토요일 10:00~17:00<br>일요일·공휴일 휴무</dd></div><div><dt>시승</dt><dd>'+b.s+'</dd></div></dl>';
+  drawPins();
+}
+$$('#bl button').forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.i)})});
+pick(0);
+
+/* ===== 폼 ===== */
+$('#inq').addEventListener('submit',function(e){e.preventDefault();$('#fmsg').classList.add('on')});
+})();
+</script>
+</body>
+</html>

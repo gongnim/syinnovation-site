@@ -27,3 +27,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://syinnovation.net/sitemap-index.xml
+Sitemap: https://syinnovation.net/ai/sitemap-index.xml

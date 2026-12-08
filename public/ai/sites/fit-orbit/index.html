@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>핏오빗 | 성수동 소규모 그룹 피트니스 스튜디오</title>
+<meta name="description" content="핏오빗은 한 타임 정원 12명의 그룹 수업으로 운영하는 성수동 피트니스 스튜디오입니다. HIIT, 사이클, 나이트 서킷, 코어 수업 시간표와 회원권 요금을 확인하세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&display=swap">
+<style>
+@font-face{font-family:'Gmarket Sans';font-weight:400 700;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff')}@font-face{font-family:'Gmarket Body';font-weight:100 600;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format('woff')}@font-face{font-family:'Gmarket Body';font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format('woff')}
+:root{--bg:#0a0a0f;--bg2:#14141b;--fg:#f5f5f5;--mut:#9a9ca6;--neon:#c6ff3d;--line:rgba(245,245,245,.14);--disp:'Gmarket Sans','Malgun Gothic',sans-serif;--sans:'Archivo','Gmarket Body','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.7 var(--sans);word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
+a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}ul{list-style:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2}
+.sub{color:var(--mut);margin-top:10px;max-width:560px}
+.sec{padding:88px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;background:var(--neon);color:#0a0a0f;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--neon);border-radius:0;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:transparent;color:var(--neon)}.btn:active{transform:translateY(1px)}
+.btn.out{background:transparent;color:var(--fg);border-color:var(--fg)}.btn.out:hover{background:var(--fg);color:#0a0a0f}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,10,15,.94);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.logo{font:400 24px/1 var(--disp);text-decoration:none;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:22px;border:2px solid var(--neon);border-radius:50%;position:relative;display:block}
+.logo i::after{content:"";position:absolute;width:6px;height:6px;border-radius:50%;background:var(--neon);right:-4px;top:-1px}
+nav ul{display:flex;gap:6px;align-items:center}
+nav a{display:block;padding:8px 14px;font-weight:500;font-size:15px;text-decoration:none;position:relative}
+nav a:not(.cta)::after{content:"";position:absolute;left:14px;right:14px;bottom:3px;height:2px;background:var(--neon);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav a:not(.cta):hover::after{transform:scaleX(1)}
+nav a.cta{background:var(--neon);color:#0a0a0f;font-weight:700;margin-left:8px;transition:background .2s}
+nav a.cta:hover{background:var(--fg)}
+.mb{display:none;width:44px;height:44px;border:1px solid var(--line);align-items:center;justify-content:center}
+.mb span,.mb span::before,.mb span::after{display:block;width:20px;height:2px;background:var(--fg);position:relative;content:""}
+.mb span::before{position:absolute;top:-6px}.mb span::after{position:absolute;top:6px}
+@media(max-width:820px){.mb{display:flex}nav{position:absolute;left:0;right:0;top:64px;background:var(--bg);border-bottom:1px solid var(--line);display:none}nav.open{display:block}nav ul{flex-direction:column;align-items:stretch;padding:12px 24px 20px;gap:0}nav a{padding:14px 0;border-bottom:1px solid var(--line)}nav a.cta{margin:14px 0 0;text-align:center;border:0}nav a:not(.cta)::after{display:none}}
+/* hero */
+.hero{position:relative;min-height:min(760px,100svh);padding-top:64px;display:flex;align-items:flex-end;background:#0a0a0f url(/ai/photos/fit-orbit/core.jpg) center 40%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,15,.92) 0,rgba(10,10,15,.7) 45%,rgba(10,10,15,.25) 100%)}
+.hero .wrap{position:relative;padding:72px 0 72px;width:min(1200px,100% - 48px)}
+.hero h1{font-size:clamp(32px,4.4vw,52px);line-height:1.18;max-width:620px;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 em{font-style:normal;color:var(--neon)}
+.hero p{max-width:480px;margin-top:18px;color:#d9dadf;animation:rise .8s .12s cubic-bezier(.2,.8,.2,1) both}
+.hero .bt{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px;animation:rise .8s .22s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:820px){.hero{min-height:0}.hero::before{background:rgba(10,10,15,.78)}}
+/* classes */
+.cls{display:flex;gap:8px;margin-top:36px;height:480px}
+.cl{flex:1;min-width:0;position:relative;overflow:hidden;background:#000;text-align:left;transition:flex .5s cubic-bezier(.2,.8,.2,1);display:block;border:1px solid var(--line)}
+.cl.on{flex:4;border-color:var(--neon)}
+.cl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .4s,transform .6s}
+.cl.on img{opacity:.9}.cl:hover img{transform:scale(1.03)}
+.cl::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,15,.92),rgba(10,10,15,0) 60%)}
+.cl .v{position:absolute;left:18px;top:18px;z-index:2;writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.04em;font:400 22px/1 var(--disp);white-space:nowrap;transition:opacity .2s}
+.cl.on .v{opacity:0}
+.cl .bd{position:absolute;z-index:2;left:24px;right:24px;bottom:22px;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .4s;min-width:300px;pointer-events:none}
+.cl.on .bd{opacity:1;transform:none;transition-delay:.15s}
+.cl h3{font-size:30px;line-height:1.2}
+.cl p{margin-top:8px;max-width:460px;font-size:15px;color:#e5e6ea}
+.meta{display:flex;gap:18px;margin-top:12px;align-items:center;flex-wrap:wrap;font-weight:500;font-size:14px}
+.bars{display:inline-flex;gap:3px}.bars i{width:16px;height:8px;background:rgba(255,255,255,.25)}.bars i.f{background:var(--neon)}
+@media(max-width:820px){.cls{flex-direction:column;height:auto}.cl{flex:none;height:64px;transition:height .4s}.cl.on{flex:none;height:380px}.cl .v{writing-mode:horizontal-tb;top:20px}.cl.on .v{opacity:0}.cl .bd{min-width:0;left:18px;right:18px}}
+/* timetable */
+.alt{background:var(--bg2)}
+.tabs{display:flex;gap:6px;margin-top:32px;flex-wrap:wrap}
+.tab{min-width:64px;padding:10px 14px;border:1px solid var(--line);font:400 20px/1.1 var(--disp);position:relative;text-align:center;transition:background .2s,border-color .2s,color .2s}
+.tab small{display:block;font:400 12px var(--sans);color:var(--mut);margin-top:2px}
+.tab:hover{border-color:var(--neon)}
+.tab[aria-selected=true]{background:var(--neon);color:#0a0a0f;border-color:var(--neon)}.tab[aria-selected=true] small{color:#0a0a0f}
+.tab.today::after{content:"";position:absolute;right:5px;top:5px;width:6px;height:6px;border-radius:50%;background:var(--neon)}
+.tab[aria-selected=true].today::after{background:#0a0a0f}
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.fc{padding:6px 14px;border:1px solid var(--line);font-weight:500;font-size:14px;transition:background .2s,color .2s}
+.fc:hover{border-color:var(--fg)}.fc[aria-pressed=true]{background:var(--fg);color:#0a0a0f;border-color:var(--fg)}
+.rows{margin-top:22px;border-top:1px solid var(--line);min-height:260px}
+.row{display:grid;grid-template-columns:110px 1fr 120px 110px 130px;gap:16px;align-items:center;padding:16px 6px;border-bottom:1px solid var(--line);position:relative;transition:background .2s}
+.row:hover{background:rgba(198,255,61,.05)}
+.row .tm{font:400 30px/1 var(--disp)}
+.row .nm{font-weight:700;font-size:18px;line-height:1.35}.row .nm small{display:block;font-weight:400;font-size:14px;color:var(--mut)}
+.row .co{color:#d4d6dc;font-size:15px}
+.row .it{display:inline-flex;gap:3px}.row .it i{width:9px;height:16px;background:var(--line)}.row .it i.f{background:var(--neon)}
+.bk{padding:9px 12px;border:1px solid var(--fg);font-weight:700;font-size:14px;transition:background .2s,color .2s;width:100%}
+.bk:hover{background:var(--fg);color:#0a0a0f}.bk[aria-pressed=true]{background:var(--neon);border-color:var(--neon);color:#0a0a0f}
+.empty{padding:48px 6px;color:var(--mut)}
+.mylist{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-height:40px;font-size:14px;color:var(--mut)}
+.mylist button{padding:6px 12px;background:var(--bg);border:1px solid var(--neon);color:var(--fg);font-size:14px;transition:background .2s,color .2s}
+.mylist button:hover{background:var(--neon);color:#0a0a0f}
+@media(max-width:820px){.row{grid-template-columns:84px 1fr 108px;gap:6px 12px}.row .co{grid-column:2;grid-row:2}.row .it{grid-column:3;grid-row:1}.row .bk{grid-column:3;grid-row:2}.row .nm{grid-column:2;grid-row:1}.row .tm{font-size:26px}}
+@media(max-width:480px){.row{grid-template-columns:70px 1fr}.row .it{display:none}.row .bk{grid-column:1/-1;grid-row:3}}
+/* membership */
+.mem-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:36px;align-items:start}
+.pk{display:grid;gap:26px}
+.pk h3{font:700 14px var(--sans);color:var(--mut);margin-bottom:10px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1px solid var(--line)}
+.seg button{padding:14px 6px;font-weight:700;font-size:16px;line-height:1.35;transition:background .2s,color .2s}
+.seg button small{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.seg button:hover{background:rgba(198,255,61,.1)}
+.seg button[aria-pressed=true]{background:var(--neon);color:#0a0a0f}.seg button[aria-pressed=true] small{color:#0a0a0f}
+.freq{display:grid;gap:8px}
+.fq{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border:1px solid var(--line);text-align:left;width:100%;transition:border-color .2s,background .2s}
+.fq b{font-size:17px}.fq small{display:block;color:var(--mut);font-size:14px}
+.fq .rd{width:20px;height:20px;border-radius:50%;border:2px solid var(--mut);flex:none;transition:border-color .2s,background .2s}
+.fq:hover{border-color:var(--fg)}.fq[aria-pressed=true]{border-color:var(--neon);background:rgba(198,255,61,.06)}
+.fq[aria-pressed=true] .rd{border-color:var(--neon);background:var(--neon);box-shadow:inset 0 0 0 4px var(--bg2)}
+.sw{display:flex;gap:14px;align-items:center;cursor:pointer;padding:4px 0;font-weight:500}
+.sw input{position:absolute;opacity:0}
+.sw .tg{width:50px;height:28px;background:var(--line);position:relative;transition:background .25s;flex:none}
+.sw .tg::after{content:"";position:absolute;left:4px;top:4px;width:20px;height:20px;background:var(--fg);transition:transform .25s}
+.sw input:checked+.tg{background:var(--neon)}.sw input:checked+.tg::after{transform:translateX(22px);background:#0a0a0f}
+.sw input:focus-visible+.tg{outline:3px solid var(--neon);outline-offset:3px}
+.sw small{display:block;color:var(--mut);font-weight:400;font-size:14px}
+.card{background:var(--bg);border:1px solid var(--line);padding:32px;transition:transform .15s}
+.card .pl{font-weight:700;font-size:14px;color:var(--neon)}
+.price{font:400 56px/1.1 var(--disp);margin-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-variant-numeric:tabular-nums}
+.price small{font:500 17px var(--sans);color:var(--mut)}
+.card ul{margin-top:20px;border-top:1px solid var(--line)}
+.card li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card li span:first-child{color:var(--mut)}.card .sv{color:var(--neon)}
+.card .btn{width:100%;margin-top:22px}
+.fine{font-size:13px;color:var(--mut);margin-top:12px;line-height:1.6}
+@media(max-width:900px){.mem-g{grid-template-columns:1fr;gap:32px}}
+/* coaches */
+.co-l{margin-top:32px;border-top:1px solid var(--line)}
+.cr{display:grid;grid-template-columns:72px 200px 1fr;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .25s}
+.cr:hover{padding-left:12px}.cr:hover h3{color:var(--neon)}
+.cr .ix{font:400 18px var(--disp);color:var(--mut)}
+.cr h3{font-size:26px;transition:color .2s}.cr h3 small{font:400 15px var(--sans);color:var(--mut);margin-left:6px}
+.cr p b{display:block;font-weight:700;font-size:14px;color:var(--neon)}
+@media(max-width:700px){.cr{grid-template-columns:1fr;gap:4px}.cr .ix{display:none}}
+/* contact */
+.ct{background:var(--neon);color:#0a0a0f}
+.ct .sub{color:#2b2f1c}
+.ct-g{display:grid;grid-template-columns:5fr 7fr;gap:56px;margin-top:32px}
+.ct dl{display:grid;gap:12px}
+.ct dl div{display:flex;gap:16px;padding-bottom:12px;border-bottom:2px solid #0a0a0f}
+.ct dt{width:52px;flex:none;font-weight:700}
+.ct dd{font-weight:500}
+.fm{display:grid;gap:14px}
+.fm label{display:grid;gap:6px;font-weight:700;font-size:14px}
+.fm input,.fm select{width:100%;padding:13px 14px;background:transparent;border:2px solid #0a0a0f;font-size:16px;border-radius:0;transition:background .2s,color .2s}
+.fm input::placeholder{color:rgba(10,10,15,.5)}
+.fm input:focus,.fm select:focus{outline:none;background:#0a0a0f;color:var(--neon)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fm .btn{background:#0a0a0f;color:var(--neon);border-color:#0a0a0f}.fm .btn:hover{background:transparent;color:#0a0a0f}
+.er{font-weight:700;min-height:1.4em;color:#7a1d00}.res-m{font-weight:700;min-height:1.5em}
+@media(max-width:860px){.ct-g{grid-template-columns:1fr;gap:32px}.r2{grid-template-columns:1fr}}
+footer{background:#000;padding:40px 0 96px;font-size:14px;color:var(--mut)}
+footer .wrap{display:grid;gap:8px}
+footer b{color:var(--fg);font-family:var(--disp);font-weight:400;font-size:20px}
+footer .ln{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px}footer a{text-underline-offset:3px}footer a:hover{color:var(--neon)}
+.sy-qm{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;flex-direction:column;width:60px;background:var(--bg);border:1px solid var(--neon)}.sy-qm a{display:flex;align-items:center;justify-content:center;height:48px;font:700 13px/1 var(--sans);text-decoration:none;color:var(--fg);transition:background .2s,color .2s}.sy-qm a+a{border-top:1px solid var(--line);background:var(--neon);color:#0a0a0f}.sy-qm a:hover{background:var(--fg);color:#0a0a0f}@media(max-width:820px){.sy-qm{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.001s!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+  <a href="#top" class="logo" aria-label="핏오빗 처음으로"><i aria-hidden="true"></i>FIT ORBIT</a>
+  <button class="mb" id="mb" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span></button>
+  <nav id="nav" aria-label="주요 메뉴"><ul><li><a href="#classes">수업</a></li><li><a href="#table">시간표</a></li><li><a href="#member">회원권</a></li><li><a href="#coach">코치</a></li><li><a href="#trial" class="cta">첫 수업 신청</a></li></ul></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1>한 타임 12명,<br>코치가 수업 내내 <em>동작을 봅니다</em></h1>
+    <p>성수동 지하 1층의 그룹 수업 스튜디오입니다. HIIT, 사이클, 나이트 서킷, 코어 수업을 하루 5타임까지 운영하고, 운동이 처음인 분은 첫 수업부터 시작할 수 있습니다.</p>
+    <div class="bt"><a class="btn" href="#table">시간표 보기</a><a class="btn out" href="#trial">첫 수업 신청</a></div>
+  </div>
+</section>
+
+<section class="sec" id="classes">
+  <div class="wrap">
+    <h2>수업 네 가지</h2>
+    <p class="sub">수업을 누르면 내용과 강도를 볼 수 있습니다.</p>
+    <div class="cls" id="cls"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="table">
+  <div class="wrap">
+    <h2>이번 주 시간표</h2>
+    <p class="sub">요일을 고르고 듣고 싶은 수업을 일정에 담아 두세요. 예약은 첫 수업 신청 후 상담에서 확정합니다.</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="요일"></div>
+    <div class="flt" id="flt" role="group" aria-label="수업 종류 필터"></div>
+    <div class="rows" id="rows" role="tabpanel" aria-live="polite"></div>
+    <div class="mylist" id="mylist"></div>
+  </div>
+</section>
+
+<section class="sec" id="member">
+  <div class="wrap">
+    <h2>회원권 요금</h2>
+    <p class="sub">기간과 주당 횟수를 고르면 월 요금이 바로 계산됩니다.</p>
+    <div class="mem-g">
+      <div class="pk">
+        <div><h3>기간</h3><div class="seg" id="seg"></div></div>
+        <div><h3>주당 횟수</h3><div class="freq" id="freq"></div></div>
+        <label class="sw"><input type="checkbox" id="pt"><span class="tg" aria-hidden="true"></span><span>1:1 코칭 추가<small>월 2회, 40분씩 코치와 일정을 따로 잡습니다 (월 80,000원)</small></span></label>
+      </div>
+      <div class="card" id="card">
+        <div class="pl" id="plan">PLAN</div>
+        <div class="price"><span id="pv">0</span><small>원 / 월</small></div>
+        <ul><li><span>기간</span><b id="cT"></b></li><li><span>주당 횟수</span><b id="cF"></b></li><li><span>총 결제 금액</span><b id="cTot"></b></li><li><span>1개월권 대비</span><b class="sv" id="cSv"></b></li></ul>
+        <a href="#trial" class="btn">이 조건으로 첫 수업 신청</a>
+        <p class="fine">금액은 부가세 포함입니다. 중도 해지와 환불 기준은 상담 때 문서로 안내해 드립니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="coach">
+  <div class="wrap">
+    <h2>수업을 맡는 코치</h2>
+    <div class="co-l" id="col"></div>
+  </div>
+</section>
+
+<section class="sec ct" id="trial">
+  <div class="wrap">
+    <h2>첫 수업 신청</h2>
+    <p class="sub">운동복과 물만 챙겨 오세요. 수건과 샤워실은 스튜디오에 있습니다.</p>
+    <div class="ct-g">
+      <dl><div><dt>주소</dt><dd>서울 성동구 왕십리로 14길 8, 지하 1층</dd></div><div><dt>운영</dt><dd>월–금 06:30–21:30<br>토 09:00–13:00, 일 휴무</dd></div><div><dt>전화</dt><dd>02-555-0142</dd></div><div><dt>시설</dt><dd>샤워실, 개인 사물함, 수건 대여</dd></div></dl>
+      <form class="fm" id="fm" novalidate>
+        <div class="r2"><label>이름<input id="fn" autocomplete="off" placeholder="홍길동"></label><label>연락처<input id="fp" inputmode="tel" placeholder="010-0000-0000"></label></div>
+        <label>듣고 싶은 첫 수업<select id="fs"></select></label>
+        <div class="er" id="fe" role="alert"></div>
+        <button class="btn" type="submit" id="fb">첫 수업 신청하기</button>
+        <p class="res-m" id="fr" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <b>FIT ORBIT</b>
+  <span>상호 핏오빗 | 대표 오지훈 | 사업자등록번호 214-81-58203</span>
+  <span>서울 성동구 왕십리로 14길 8, 지하 1층 | 전화 02-555-0142</span>
+  <div class="ln"><a href="#top">이용약관</a><a href="#top">개인정보 처리방침</a><span>&copy; FIT ORBIT. All rights reserved.</span></div>
+</div></footer>
+
+<script>
+(function(){
+'use strict';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,HOVER=matchMedia('(hover:hover)').matches;
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const fmt=n=>Math.round(n).toLocaleString('ko-KR');
+/* mobile menu */
+const mb=$('#mb'),nav=$('#nav');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+$$('a',nav).forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+
+const CL={hiit:{n:'오빗 HIIT',m:45,i:5,img:'hiit',d:'에어바이크, 로잉, 케틀벨을 40초 하고 20초 쉬는 식으로 돌립니다. 시간은 코치가 재 주니 쉬는 타이밍을 고민하지 않아도 됩니다.',t:'체력을 짧고 강하게 쓰고 싶은 분'},
+cyc:{n:'사이클 45',m:45,i:4,img:'hero',d:'스튜디오 한쪽에 실내 사이클 12대를 놓았습니다. 음악 박자에 맞춰 언덕과 스프린트를 번갈아 탑니다.',t:'무릎 부담 없이 심폐를 쓰고 싶은 분'},
+night:{n:'나이트 서킷',m:50,i:3,img:'night',d:'조명을 낮추고 하는 저녁 서킷입니다. 메디신볼, 케틀벨, 밴드를 여섯 구간으로 돌려 하루 일과 끝에 몸을 풉니다.',t:'퇴근 후 땀을 빼고 싶은 분'},
+core:{n:'코어 & 모빌리티',m:40,i:2,img:'mobility',d:'복부, 허리, 고관절을 매트 위에서 천천히 씁니다. 땀보다 가동 범위와 호흡을 봅니다.',t:'오래 앉아 일해서 몸이 뻐근한 분'}};
+const CK=Object.keys(CL);
+const COACH=[['오민재','HIIT, 나이트 서킷','수업 중 숨 쉬는 타이밍과 쉬는 시간을 가장 자세히 챙깁니다.'],['한서윤','코어 & 모빌리티','관절이 굳은 이유를 같이 찾고, 집에서 할 동작을 한 가지씩 알려 드립니다.'],['정도현','사이클, 첫 수업','처음 오시는 분의 첫 수업을 주로 맡습니다. 기구 세팅을 직접 해 드립니다.'],['윤하린','코어 & 모빌리티, 나이트 서킷','어려운 동작은 쉬운 버전을 바로 보여 드립니다.']];
+const S={1:[['06:30','core','한서윤'],['07:30','hiit','오민재'],['12:10','cyc','정도현'],['19:00','cyc','정도현'],['20:10','night','오민재']],
+2:[['06:30','cyc','정도현'],['07:30','core','윤하린'],['12:10','hiit','오민재'],['19:00','hiit','오민재'],['20:10','night','윤하린']],
+3:[['06:30','hiit','오민재'],['07:30','core','한서윤'],['12:10','cyc','정도현'],['19:00','core','윤하린'],['20:10','night','오민재']],
+4:[['06:30','core','윤하린'],['07:30','cyc','정도현'],['12:10','core','한서윤'],['19:00','hiit','오민재'],['20:10','night','윤하린']],
+5:[['06:30','hiit','오민재'],['07:30','cyc','정도현'],['12:10','core','윤하린'],['19:00','cyc','정도현'],['20:10','core','한서윤']],
+6:[['09:00','hiit','오민재'],['10:15','cyc','정도현'],['11:30','core','한서윤']],0:[]};
+const DN=['일','월','화','수','목','금','토'],ORDER=[1,2,3,4,5,6,0];
+
+/* classes */
+const cls=$('#cls');
+CK.forEach((k,i)=>{const c=CL[k],b=document.createElement('button');b.type='button';b.className='cl'+(i===0?' on':'');b.setAttribute('aria-expanded',i===0);b.setAttribute('aria-label',c.n);
+b.innerHTML='<img src="/ai/photos/fit-orbit/'+c.img+'.jpg" alt="'+c.n+' 수업 장면" loading="lazy"><span class="v">'+c.n+'</span><div class="bd"><h3>'+c.n+'</h3><p>'+c.d+'</p><div class="meta"><span>'+c.m+'분</span><span class="bars" role="img" aria-label="강도 '+c.i+'/5">'+[1,2,3,4,5].map(x=>'<i class="'+(x<=c.i?'f':'')+'"></i>').join('')+'</span><span>'+c.t+'</span></div></div>';
+const open=()=>$$('.cl',cls).forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-expanded',x===b)});
+b.addEventListener('click',open);if(HOVER)b.addEventListener('pointerenter',open);cls.appendChild(b)});
+
+/* timetable */
+const tabs=$('#tabs'),flt=$('#flt'),rows=$('#rows'),mylist=$('#mylist');const today=new Date().getDay();let day=today===0?1:today,fil='all';const booked=new Map();
+ORDER.forEach(d=>{const b=document.createElement('button');b.type='button';b.className='tab'+(d===today?' today':'');b.setAttribute('role','tab');b.dataset.d=d;b.innerHTML=DN[d]+'<small>'+(S[d].length?S[d].length+'타임':'휴무')+'</small>';b.addEventListener('click',()=>{day=d;tt()});b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const i=ORDER.indexOf(d),n=ORDER[(i+(e.key==='ArrowRight'?1:ORDER.length-1))%ORDER.length];day=n;tt();$('.tab[data-d="'+n+'"]').focus()}});tabs.appendChild(b)});
+[['all','전체']].concat(CK.map(k=>[k,CL[k].n])).forEach(f=>{const b=document.createElement('button');b.type='button';b.className='fc';b.dataset.k=f[0];b.textContent=f[1];b.addEventListener('click',()=>{fil=f[0];tt()});flt.appendChild(b)});
+function tt(){$$('.tab').forEach(t=>{const on=+t.dataset.d===day;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});$$('.fc').forEach(f=>f.setAttribute('aria-pressed',f.dataset.k===fil));
+const l=S[day].filter(r=>fil==='all'||r[1]===fil);
+if(!S[day].length){rows.innerHTML='<div class="empty">일요일은 쉽니다. 다른 요일을 골라 주세요.</div>';return}
+if(!l.length){rows.innerHTML='<div class="empty">이 요일에는 선택하신 수업이 없습니다. 다른 요일을 눌러 보세요.</div>';return}
+rows.innerHTML=l.map(r=>{const c=CL[r[1]],key=day+'-'+r[0],on=booked.has(key);return'<div class="row"><div class="tm">'+r[0]+'</div><div class="nm">'+c.n+'<small>'+c.m+'분 · '+c.t+'</small></div><div class="co">'+r[2]+' 코치</div><div class="it" role="img" aria-label="강도 '+c.i+'/5">'+[1,2,3,4,5].map(x=>'<i class="'+(x<=c.i?'f':'')+'"></i>').join('')+'</div><button type="button" class="bk" data-k="'+key+'" aria-pressed="'+on+'">'+(on?'담김':'일정에 담기')+'</button></div>'}).join('')}
+rows.addEventListener('click',e=>{const b=e.target.closest('.bk');if(!b)return;const k=b.dataset.k,[d,t]=k.split('-');if(booked.has(k))booked.delete(k);else{const r=S[d].find(x=>x[0]===t);booked.set(k,DN[d]+' '+t+' '+CL[r[1]].n)}b.setAttribute('aria-pressed',booked.has(k));b.textContent=booked.has(k)?'담김':'일정에 담기';mine()});
+function mine(){const n=booked.size;mylist.innerHTML=n?'<span>내 일정</span>':'<span>담아 둔 수업이 아직 없습니다.</span>';booked.forEach((v,k)=>{const b=document.createElement('button');b.type='button';b.textContent=v+' ×';b.setAttribute('aria-label',v+' 일정에서 빼기');b.addEventListener('click',()=>{booked.delete(k);tt();mine()});mylist.appendChild(b)})}
+tt();mine();
+
+/* membership */
+const TERMS=[[1,'1개월',0],[3,'3개월',.05],[6,'6개월',.1]],FREQ=[['2','주 2회','원하는 요일에 두 번',89000],['3','주 3회','가장 많이 선택하는 구성',119000],['0','무제한','하루 한 타임, 매일도 가능',149000]];
+let term=1,freq=1,pt=false;const seg=$('#seg'),fq=$('#freq');
+TERMS.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=t[1]+'<small>'+(t[2]?'월 요금 '+Math.round(t[2]*100)+'% 낮음':'약정 없음')+'</small>';b.addEventListener('click',()=>{term=i;plan()});seg.appendChild(b)});
+FREQ.forEach((f,i)=>{const b=document.createElement('button');b.type='button';b.className='fq';b.innerHTML='<span><b>'+f[1]+'</b><small>'+f[2]+'</small></span><span class="rd" aria-hidden="true"></span>';b.addEventListener('click',()=>{freq=i;plan()});fq.appendChild(b)});
+$('#pt').addEventListener('change',e=>{pt=e.target.checked;plan()});
+function plan(){$$('button',seg).forEach((b,i)=>b.setAttribute('aria-pressed',i===term));$$('.fq').forEach((b,i)=>b.setAttribute('aria-pressed',i===freq));
+const base=FREQ[freq][3]+(pt?80000:0),mo=Math.round(base*(1-TERMS[term][2])/1000)*1000,tot=mo*TERMS[term][0],full=base*TERMS[term][0];
+$('#pv').textContent=fmt(mo);
+$('#plan').textContent=TERMS[term][1]+' · '+FREQ[freq][1]+(pt?' + 1:1 코칭':'');
+$('#cT').textContent=TERMS[term][1];$('#cF').textContent=FREQ[freq][1]+(pt?' + 1:1 코칭':'');$('#cTot').textContent=fmt(tot)+'원';$('#cSv').textContent=full-tot>0?fmt(full-tot)+'원 낮음':'해당 없음'}
+plan();
+const card=$('#card');if(HOVER&&!RM&&innerWidth>900){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;card.style.transform='perspective(900px) rotateY('+(x-.5)*6+'deg) rotateX('+(.5-y)*6+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')}
+
+/* coaches */
+const col=$('#col');COACH.forEach((c,i)=>{const d=document.createElement('div');d.className='cr';d.innerHTML='<span class="ix">0'+(i+1)+'</span><h3>'+c[0]+'<small>코치</small></h3><p><b>'+c[1]+'</b>'+c[2]+'</p>';col.appendChild(d)});
+
+/* form */
+const fs=$('#fs');CK.forEach(k=>{const o=document.createElement('option');o.textContent=CL[k].n;fs.appendChild(o)});const o0=document.createElement('option');o0.textContent='코치와 상담 후 정하겠습니다';fs.appendChild(o0);
+$('#fm').addEventListener('submit',e=>{e.preventDefault();const n=$('#fn').value.trim(),p=$('#fp').value.replace(/\D/g,''),er=$('#fe');if(!n){er.textContent='이름을 적어 주세요.';$('#fn').focus();return}if(p.length<9){er.textContent='연락처를 숫자로 9자리 이상 적어 주세요.';$('#fp').focus();return}
+er.textContent='';$('#fb').textContent='접수되었습니다';$('#fr').textContent=n+'님, 첫 수업 신청이 접수되었습니다. 확인 후 연락드리겠습니다.'});
+})();
+</script>
+<div class="sy-qm"><a href="tel:025550142">전화</a><a href="#trial">신청</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#d4ff3a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

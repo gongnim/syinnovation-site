@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>팀아워 | 출퇴근 기록에서 초과근무와 급여 명세까지 이어지는 근태 관리</title>
+<meta name="description" content="팀아워는 출퇴근 기록으로 주간 근무시간과 초과근무를 계산하고, 그 시간을 급여 명세로 넘기는 근태·급여 관리 서비스입니다.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+@font-face{font-family:'Katuri';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_13@1.0/Katuri.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --ink:#1a1a2e; --org:#ff7a00; --org-d:#a84a00; --org-t:#fff1e2; --mute:#575770; --line:#e2e2ea; --soft:#f5f5f9; --navy2:#2a2a47;
+  --r:14px;
+  --head:'Katuri','Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+  --body:'Pretendard Variable',Pretendard,system-ui,'Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--ink);font:400 16px/1.7 var(--body);word-break:keep-all;overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1280px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:400;letter-spacing:-.02em;line-height:1.3}
+h1{font-size:clamp(30px,3.6vw,46px)}
+h2{font-size:clamp(26px,2.6vw,34px)}
+h3{font-size:18px}
+.small{font-size:13px;color:var(--mute)}
+.num{font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
+.btn-org{background:var(--org);color:var(--ink)}
+.btn-org:hover{background:#ff8d26;box-shadow:0 6px 0 -2px #c85f00}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--navy2)}
+.btn:active{transform:translateY(1px)}
+.link{font-weight:700;text-decoration:underline;text-decoration-color:var(--org);text-decoration-thickness:3px;text-underline-offset:6px}
+.link:hover{text-decoration-color:var(--ink)}
+
+/* header (not fixed) */
+.top .wrap{display:flex;align-items:center;gap:32px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:400 25px/1 var(--head);text-decoration:none}
+.mark{width:26px;height:26px;border-radius:8px;background:var(--org);position:relative;flex:none}
+.mark::before,.mark::after{content:"";position:absolute;left:12px;top:5px;width:3px;height:9px;border-radius:2px;background:var(--ink);transform-origin:50% 100%}
+.mark::before{height:8px}
+.mark::after{height:6px;top:8px;left:12px;transform:rotate(90deg);transform-origin:50% 0;top:13px;left:11px}
+.nav{display:flex;gap:28px;margin-left:auto;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--org)}
+.top .btn{min-height:40px;padding:0 18px;font-size:14px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1.5px solid var(--ink)}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto}
+.mpanel{display:none}
+
+/* hero */
+.hero{padding:30px 0 0}
+.hero-top{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:end;margin-bottom:34px;animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hero-top p{color:var(--mute);margin-bottom:16px;max-width:430px}
+.hero-act{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.app{display:grid;grid-template-columns:232px 1fr;border:1px solid #cfcfdb;border-radius:var(--r) var(--r) 0 0;border-bottom:0;overflow:hidden;background:#fff;box-shadow:0 30px 60px -34px rgba(26,26,46,.55);animation:rise .7s .12s ease both}
+.side{background:var(--ink);color:#e8e8f2;padding:20px 14px;display:flex;flex-direction:column;min-height:720px}
+.side .co{padding:4px 10px 18px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:14px}
+.side .co b{display:block;font-size:15px;color:#fff}
+.side .co span{font-size:12px;color:#b2b2c8}
+.side ul{list-style:none;display:grid;gap:2px}
+.side a{display:block;padding:10px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;color:#d6d6e6}
+.side a:hover{background:rgba(255,255,255,.08)}
+.side a[aria-current=page]{background:var(--org);color:var(--ink)}
+.side .me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:12px 10px 0;border-top:1px solid rgba(255,255,255,.14);font-size:13px}
+.side .me i{width:34px;height:34px;border-radius:50%;background:#44446a;display:grid;place-items:center;font-style:normal;font-weight:700;color:#fff}
+.side .me small{display:block;color:#b2b2c8;font-size:11px}
+.main{padding:22px 26px 0;min-width:0;background:#fff}
+.m-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.m-head h2{font-size:22px}
+.m-head .small{margin-top:2px}
+.kpis{display:flex;gap:0;margin:18px 0 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpis>div{padding:12px 28px 12px 0;margin-right:28px;border-right:1px solid var(--line)}
+.kpis>div:last-child{border-right:0}
+.kpis small{display:block;font-size:12px;color:var(--mute)}
+.kpis b{font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.kpis b span{font-size:13px;font-weight:600;color:var(--mute);margin-left:3px}
+.kpis .warn b{color:var(--org-d)}
+.tw{overflow-x:auto}
+table.att{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
+.att th{font-size:12px;font-weight:600;color:var(--mute);text-align:center;padding:8px 4px;border-bottom:2px solid var(--ink);white-space:nowrap}
+.att th:first-child{text-align:left}
+.att td{padding:0;border-bottom:1px solid var(--line);text-align:center;height:48px}
+.att td.who{text-align:left;padding-right:8px}
+.att th.who{border-bottom:1px solid var(--line);height:48px}
+.who button{display:block;width:100%;text-align:left;padding:5px 8px;border-radius:8px}
+.who button:hover,.who button[aria-pressed=true]{background:var(--soft)}
+.who button[aria-pressed=true]{box-shadow:inset 3px 0 var(--org)}
+.who b{display:block;font-size:14px;line-height:1.3}
+.who small{font-size:11.5px;color:var(--mute);line-height:1.2}
+.cell{width:100%;height:46px;font-variant-numeric:tabular-nums;font-size:14px;border-radius:8px}
+.cell:hover{background:var(--soft)}
+.cell.sel{background:var(--org-t);box-shadow:inset 0 0 0 2px var(--org)}
+.cell.none{color:#6b6b82}
+.cell.long{font-weight:800}
+.tot{width:210px;padding:0 10px!important;text-align:left}
+.tot .t{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-weight:700;font-size:14px}
+.meter{position:relative;height:8px;border-radius:4px;background:#e7e7ef;margin-top:5px}
+.meter i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--ink);transition:width .4s}
+.meter i.ot{background:var(--org);border-radius:0 4px 4px 0}
+.meter u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.45}
+.stt{width:158px;padding:0 6px!important;text-align:left}
+.chip{display:inline-block;padding:3px 9px;border-radius:6px;font-size:12px;font-weight:700;white-space:nowrap}
+.chip.ok{background:var(--soft);color:var(--mute)}
+.chip.ot{background:var(--org-t);color:var(--org-d)}
+.chip.near{background:var(--org-t);color:var(--org-d);box-shadow:inset 0 0 0 1.5px var(--org)}
+.chip.over{background:var(--org);color:var(--ink)}
+.rec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto auto;gap:10px;align-items:end;margin:18px 0 0;padding:16px;background:var(--soft);border-radius:var(--r)}
+.rec label span{display:block;font-size:12px;color:var(--mute);margin-bottom:3px}
+.rec select,.rec input{width:100%;height:42px;border-radius:9px;border:1.5px solid #cfcfdb;padding:0 10px;background:#fff;font-size:14.5px;font-variant-numeric:tabular-nums}
+.rec select:focus,.rec input:focus{border-color:var(--ink);outline:0}
+.rec .btn{min-height:42px;padding:0 18px;font-size:14px}
+.rec .btn-del{background:#fff;border:1.5px solid #cfcfdb;color:var(--ink)}
+.rec-msg{font-size:13px;min-height:22px;margin:6px 2px 0;color:var(--mute)}
+.rec-msg.err{color:#b3261e;font-weight:600}
+.legend{font-size:12.5px;color:var(--mute);padding:6px 0 18px}
+
+/* sections */
+section{padding:96px 0;scroll-margin-top:12px}
+.row{display:grid;grid-template-columns:330px 1fr;gap:64px;align-items:start}
+.row>div:first-child p{color:var(--mute);margin-top:14px}
+.row>div:first-child .small{margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.pay{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:start}
+.form{display:grid;gap:14px}
+.form label span.l{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:4px}
+.form input,.form select,.form textarea{width:100%;height:44px;border-radius:9px;border:1.5px solid #cfcfdb;padding:0 12px;background:#fff;font-size:15px;font-variant-numeric:tabular-nums}
+.form textarea{height:104px;padding:10px 12px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--ink);outline:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.chk input{width:20px;height:20px;margin-top:3px;accent-color:var(--ink)}
+.slip-wrap{perspective:1400px}
+.slip{background:#fff;border:1px solid #cfcfdb;border-radius:6px;padding:28px 28px 24px;box-shadow:0 2px 0 #cfcfdb,0 3px 0 #fff,0 4px 0 #cfcfdb,0 30px 50px -28px rgba(26,26,46,.55);transform:rotateY(-5deg) rotateX(2deg);transform-origin:left center;transition:transform .35s}
+.slip:hover{transform:none}
+.slip h3{font-size:20px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.slip h3 small{font:400 13px var(--body);color:var(--mute)}
+.slip .who2{display:flex;justify-content:space-between;padding:12px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.slip .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding-top:12px}
+.slip h4{font-size:12px;color:var(--mute);font-weight:600;margin-bottom:6px}
+.slip dl div{display:flex;justify-content:space-between;gap:8px;padding:5px 0;font-size:14px;border-bottom:1px dotted #cfcfdb}
+.slip dd{font-variant-numeric:tabular-nums}
+.slip .sum{display:flex;justify-content:space-between;font-weight:700;padding-top:8px;font-size:14px}
+.slip .net{margin-top:18px;padding:16px 18px;background:var(--ink);color:#fff;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+.slip .net b{font:400 28px/1.1 var(--head);color:#ffb366;font-variant-numeric:tabular-nums}
+.slip .foot{font-size:12px;color:var(--mute);margin-top:12px}
+.rate{display:inline-flex;align-items:center;gap:2px;font-size:11.5px;color:var(--mute)}
+.rate input{width:50px;height:22px;padding:0 4px;font-size:11.5px;border-radius:5px;border:1px solid #cfcfdb;text-align:right}
+
+.steps{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px}
+.stabs{display:grid;gap:8px;align-content:start}
+.stabs button{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:10px;width:100%;text-align:left;padding:16px 18px;border-radius:var(--r);border:1.5px solid var(--line);transition:background .15s,border-color .15s}
+.stabs button:hover{border-color:var(--ink)}
+.stabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stabs .n{font:400 26px/1 var(--head);color:var(--org-d)}
+.stabs button[aria-selected=true] .n{color:#ffb366}
+.stabs b{font-size:16px}
+.stabs small{font-size:12.5px;opacity:.8}
+.spanel{border:1.5px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:1fr}
+.spanel img{width:100%;height:230px;object-fit:cover;object-position:50% 40%}
+.spanel .tx{padding:26px 28px 28px}
+.spanel .tx h3{font-size:22px;margin-bottom:8px}
+.spanel .tx>p{color:var(--mute)}
+.spanel dl{display:grid;grid-template-columns:96px 1fr;gap:8px 16px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px}
+.spanel dt{font-weight:700}
+.spanel dd{color:var(--mute)}
+
+.contact{background:var(--ink);color:#fff}
+.contact .row{align-items:start}
+.contact .row>div:first-child p{color:#c3c3d6}
+.contact .row>div:first-child .small{color:#c3c3d6;border-top-color:rgba(255,255,255,.2)}
+.contact .form span.l{color:#e6e6f0}
+.contact .form input,.contact .form select,.contact .form textarea{background:#23233d;border-color:#4a4a6c;color:#fff}
+.contact .form input:focus,.contact .form select:focus,.contact .form textarea:focus{border-color:var(--org)}
+.contact ::placeholder{color:#9b9bb4}
+.contact :focus-visible{outline-color:#fff}
+.radios{display:flex;flex-wrap:wrap;gap:8px}
+.radios label{position:relative}
+.radios input{position:absolute;opacity:0;inset:0;width:100%;height:100%}
+.radios span{display:block;padding:9px 14px;border-radius:9px;border:1.5px solid #4a4a6c;font-size:14px;font-weight:600;cursor:pointer}
+.radios input:checked+span{background:var(--org);color:var(--ink);border-color:var(--org)}
+.radios input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.done{min-height:24px;font-weight:700;color:#ffb366}
+.done.err{color:#ffb4ab}
+footer{padding:36px 0 90px;font-size:13px;color:var(--mute)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:24px}
+footer b{color:var(--ink)}
+footer ul{list-style:none;display:flex;gap:18px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.quick{position:fixed;right:18px;bottom:18px;z-index:40}
+.quick a{display:flex;align-items:center;height:52px;padding:0 20px;border-radius:12px;background:var(--org);color:var(--ink);font-weight:800;font-size:14.5px;text-decoration:none;box-shadow:0 10px 24px -8px rgba(26,26,46,.55)}
+.quick a:hover{background:#ff8d26}
+
+@media (max-width:1100px){
+  .row{grid-template-columns:1fr;gap:28px}
+  .pay,.steps{grid-template-columns:1fr}
+  .slip{transform:none}
+  .hero-top{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:860px){
+  .dbr{display:none}
+  .nav,.top .btn{display:none}
+  .burger{display:block}
+  .mpanel.open{display:grid;gap:0;padding:8px 24px 16px;border-bottom:1px solid var(--line)}
+  .mpanel a{padding:14px 0;font:400 20px var(--head);text-decoration:none;border-bottom:1px solid var(--line)}
+  .app{grid-template-columns:1fr}
+  .side{min-height:0;flex-direction:row;align-items:center;padding:10px 12px;gap:10px;overflow-x:auto}
+  .side .co,.side .me{display:none}
+  .side ul{display:flex;gap:4px}
+  .side a{white-space:nowrap}
+  .main{padding:18px 16px 0}
+  .kpis{flex-wrap:wrap}
+  .kpis>div{padding:10px 16px 10px 0;margin-right:16px}
+  .rec{grid-template-columns:1fr 1fr}
+  .rec .btn{grid-column:span 1}
+  section{padding:68px 0}
+  .slip{transform:none;padding:20px 16px}
+  .slip .cols{grid-template-columns:1fr;gap:14px}
+  .stabs button{grid-template-columns:36px 1fr}
+  .stabs button small{grid-column:2}
+  footer .wrap{grid-template-columns:1fr}
+  .spanel dl{grid-template-columns:1fr;gap:2px}
+  .spanel dt{margin-top:8px}
+  .two{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.slip{transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="팀아워 처음으로"><span class="mark"></span>팀아워</a>
+    <nav class="nav" aria-label="주 메뉴"><a href="#payroll">급여 명세</a><a href="#steps">도입 절차</a><a href="#contact">문의</a></nav>
+    <a class="btn btn-ink" href="#contact">도입 상담</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mp"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mpanel" id="mp" aria-label="모바일 메뉴"><a href="#payroll">급여 명세</a><a href="#steps">도입 절차</a><a href="#contact">도입 상담</a></nav>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <h1>출퇴근을 적으면 주간 근무시간과<br class="dbr"> 초과근무가 바로 계산됩니다</h1>
+      <div>
+        <p>엑셀로 모으던 근태 기록을 한 화면에 모았습니다. 아래 화면에서 직원과 요일을 눌러 기록을 고쳐 보세요.</p>
+        <div class="hero-act"><a class="btn btn-org" href="#contact">도입 상담</a><a class="link" href="#payroll">급여 명세 보기</a></div>
+      </div>
+    </div>
+
+    <div class="app" role="group" aria-label="팀아워 근태 현황 화면">
+      <aside class="side">
+        <div class="co"><b>하늘정밀 주식회사</b><span>서울 본사 · 직원 8명</span></div>
+        <ul>
+          <li><a href="#main" aria-current="page">근태 현황</a></li>
+          <li><a href="#payroll">급여 명세</a></li>
+          <li><a href="#steps">도입 절차</a></li>
+          <li><a href="#contact">문의</a></li>
+        </ul>
+        <div class="me"><i aria-hidden="true">장</i><div>장민서<small>인사팀 · 관리자</small></div></div>
+      </aside>
+      <div class="main">
+        <div class="m-head">
+          <div><h2>이번 주 근태 현황</h2><p class="small">12.07(월) ~ 12.12(토) · 휴게시간은 4시간 초과 30분, 8시간 초과 1시간을 자동으로 뺍니다</p></div>
+        </div>
+        <div class="kpis" aria-live="polite">
+          <div><small>팀 근무시간 합계</small><b id="kTot">0<span>시간</span></b></div>
+          <div class="warn"><small>주 40시간 초과</small><b id="kOt">0<span>명</span></b></div>
+          <div class="warn"><small>가장 길게 일한 직원</small><b id="kMax">-</b></div>
+        </div>
+        <div class="tw"><table class="att" id="att"><caption class="sr" style="position:absolute;left:-9999px">직원별 요일 근무시간(시간)과 주간 합계</caption>
+          <thead><tr><th scope="col">직원</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th><th scope="col">토</th><th scope="col" style="text-align:left;padding-left:10px">주간 합계 <span style="font-weight:400">(눈금 40·52)</span></th><th scope="col" style="text-align:left;padding-left:6px">상태</th></tr></thead>
+          <tbody id="attBody"></tbody></table></div>
+        <form class="rec" id="recForm" novalidate>
+          <label><span>직원</span><select id="rEmp"></select></label>
+          <label><span>요일</span><select id="rDay"><option value="0">월</option><option value="1">화</option><option value="2">수</option><option value="3">목</option><option value="4">금</option><option value="5">토</option></select></label>
+          <label><span>출근</span><input type="time" id="rIn" value="09:00"></label>
+          <label><span>퇴근</span><input type="time" id="rOut" value="18:00"></label>
+          <button class="btn btn-ink" type="submit">기록 저장</button>
+          <button class="btn btn-del" type="button" id="rDel">이 요일 지우기</button>
+        </form>
+        <p class="rec-msg" id="rMsg" role="status">직원 이름이나 표의 칸을 누르면 아래 입력란에 불러옵니다.</p>
+        <p class="legend">초과근무는 주 40시간을 넘긴 시간입니다. 52시간을 넘기면 상태에 표시됩니다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="payroll">
+  <div class="wrap row">
+    <div>
+      <h2>근무시간이 그대로<br>급여 명세로 넘어갑니다</h2>
+      <p>위 표에서 계산한 연장 시간이 연장근로수당 칸에 들어갑니다. 수당과 공제율은 회사 기준에 맞게 바꿔 쓰세요.</p>
+      <p class="small">통상시급은 기본급 ÷ 209시간, 연장근로수당은 연장 시간 × 통상시급 × 1.5로 계산합니다. 소득세는 간이세액표에서 찾은 금액을 직접 넣습니다.</p>
+    </div>
+    <div class="pay">
+      <form class="form" id="payForm" onsubmit="return false">
+        <label><span class="l">직원</span><select id="pEmp"></select></label>
+        <div class="two">
+          <label><span class="l">기본급</span><input id="pBase" inputmode="numeric"></label>
+          <label><span class="l">직책수당</span><input id="pRole" inputmode="numeric" value="100000"></label>
+        </div>
+        <div class="two">
+          <label><span class="l">식대 (비과세)</span><input id="pMeal" inputmode="numeric" value="200000"></label>
+          <label><span class="l">연장 시간(이번 주)</span><input id="pOt" inputmode="decimal"></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="pSync" checked><span>연장 시간을 근태 현황에서 가져오기</span></label>
+        <label><span class="l">소득세 <em style="font-style:normal;font-weight:400;color:var(--mute)">간이세액표 금액</em></span><input id="pTax" inputmode="numeric"></label>
+      </form>
+      <div class="slip-wrap">
+        <div class="slip" aria-live="polite">
+          <h3>급여 명세서 <small>2026년 12월분</small></h3>
+          <div class="who2"><span id="sName" class="num"></span><span id="sTeam" class="small"></span></div>
+          <div class="cols">
+            <div><h4>지급</h4><dl id="sPay"></dl><div class="sum"><span>지급 합계</span><span id="sPaySum" class="num"></span></div></div>
+            <div><h4>공제</h4><dl id="sCut"></dl><div class="sum"><span>공제 합계</span><span id="sCutSum" class="num"></span></div></div>
+          </div>
+          <div class="net"><span>실수령액</span><b id="sNet">0원</b></div>
+          <p class="foot">4대 보험은 식대를 뺀 지급액에 공제율을 곱해 계산합니다. 공제율은 칸에서 바로 고칠 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="steps" style="background:var(--soft)">
+  <div class="wrap row">
+    <div>
+      <h2>도입은 네 단계로<br>진행합니다</h2>
+      <p>기존 근태 방식은 그대로 두고 시작합니다. 한 달 동안 두 방식의 결과를 나란히 놓고 맞춰 본 뒤 옮깁니다.</p>
+    </div>
+    <div class="steps">
+      <div class="stabs" role="tablist" aria-label="도입 단계" id="stabs"></div>
+      <div class="spanel" id="spanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap row">
+    <div>
+      <h2>도입 상담 신청</h2>
+      <p>직원 수와 지금 쓰는 근태 방식을 알려 주시면 영업일 기준 하루 안에 메일로 일정을 드립니다.</p>
+      <p class="small">상담 시간 평일 09:30 ~ 18:00<br>전화 02-555-0173 · hello@teamhour.example</p>
+    </div>
+    <form class="form" id="cForm" novalidate>
+      <div class="two">
+        <label><span class="l">회사명</span><input id="cCo" autocomplete="organization"></label>
+        <label><span class="l">담당자</span><input id="cNm" autocomplete="name"></label>
+      </div>
+      <div class="two">
+        <label><span class="l">이메일</span><input id="cMail" type="email" autocomplete="email" placeholder="name@example.com"></label>
+        <label><span class="l">직원 수</span><select id="cSize"><option>10명 미만</option><option>10~49명</option><option>50~299명</option><option>300명 이상</option></select></label>
+      </div>
+      <fieldset style="border:0;padding:0"><legend class="l" style="font-size:13px;font-weight:600;margin-bottom:6px">지금 쓰는 근태 방식</legend>
+        <div class="radios">
+          <label><input type="radio" name="how" value="xls" checked><span>엑셀</span></label>
+          <label><input type="radio" name="how" value="dev"><span>지문·카드 단말기</span></label>
+          <label><input type="radio" name="how" value="app"><span>다른 앱</span></label>
+          <label><input type="radio" name="how" value="paper"><span>종이 출근부</span></label>
+        </div></fieldset>
+      <label><span class="l">문의 내용</span><textarea id="cMsg" placeholder="교대 근무, 재택 근무 등 확인하고 싶은 것"></textarea></label>
+      <button class="btn btn-org" type="submit" style="justify-self:start;min-width:160px">상담 신청</button>
+      <div class="done" id="cDone" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><b>주식회사 팀아워</b> · 대표 임도현 · 사업자등록번호 107-86-31924</p>
+      <p>서울 영등포구 선유로31길 12 · 전화 02-555-0173 · hello@teamhour.example</p>
+      <p style="margin-top:8px">© 2026 Teamhour Inc. · 서비스 v2.14 · 2026.12.02 업데이트</p>
+    </div>
+    <ul><li><a href="#main">이용약관</a></li><li><a href="#main"><b>개인정보 처리방침</b></a></li></ul>
+  </div>
+</footer>
+
+<div class="quick"><a href="#contact">도입 상담</a></div>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#ff7a00"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  'use strict';
+  var $=function(s){return document.querySelector(s)};
+  var won=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'};
+  var num=function(el){return parseInt(String(el.value).replace(/[^\d]/g,''),10)||0};
+  var fmtIn=function(el){var v=num(el);el.value=v?v.toLocaleString('ko-KR'):''};
+  var h1=function(x){return (Math.round(x*10)/10).toString()};
+
+  /* menu */
+  var burger=$('#burger'),mp=$('#mp');
+  function setMenu(o){mp.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')}
+  burger.addEventListener('click',function(){setMenu(!mp.classList.contains('open'))});
+  mp.addEventListener('click',function(e){if(e.target.tagName==='A')setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  /* data */
+  var EMP=[
+    {n:'박지훈',t:'생산1팀',pay:3400000,role:150000},
+    {n:'이서연',t:'생산1팀',pay:3050000,role:0},
+    {n:'최도윤',t:'품질관리',pay:3300000,role:100000},
+    {n:'정하은',t:'품질관리',pay:2950000,role:0},
+    {n:'김민재',t:'물류',pay:2900000,role:0},
+    {n:'오세아',t:'물류',pay:2800000,role:0},
+    {n:'한유진',t:'경영지원',pay:3200000,role:100000},
+    {n:'윤태오',t:'설비',pay:3500000,role:150000}
+  ];
+  var DAYS=['월','화','수','목','금','토'];
+  function R(a,b){return {i:a,o:b}}
+  var REC=[
+    [R('09:00','20:00'),R('09:00','20:30'),R('09:00','20:00'),R('09:00','19:30'),R('09:00','20:00'),R('09:00','15:00')],
+    [R('09:00','18:00'),R('09:00','18:00'),R('09:00','18:00'),R('09:00','18:00'),R('09:00','18:00'),null],
+    [R('08:30','19:00'),R('08:30','19:00'),R('08:30','19:00'),R('08:30','19:00'),R('08:30','18:00'),null],
+    [R('09:00','17:30'),R('09:00','17:30'),R('09:00','17:30'),R('09:00','17:30'),R('09:00','17:30'),null],
+    [R('07:00','16:00'),R('07:00','16:00'),R('07:00','16:00'),R('07:00','16:00'),R('07:00','16:00'),R('07:00','12:00')],
+    [R('10:00','19:00'),R('10:00','19:00'),R('10:00','19:00'),R('10:00','19:00'),null,null],
+    [R('09:00','18:30'),R('09:00','18:30'),R('09:00','18:30'),R('09:00','18:30'),R('09:00','18:30'),null],
+    [R('09:00','21:00'),R('09:00','21:00'),R('09:00','21:00'),R('09:00','20:00'),R('09:00','19:00'),null]
+  ];
+  function mins(s){var p=s.split(':');return (+p[0])*60+(+p[1])}
+  function hrs(r){
+    if(!r)return 0;
+    var span=(mins(r.o)-mins(r.i))/60; if(span<=0)return 0;
+    return span-(span>8?1:span>4?.5:0);
+  }
+  function total(i){return REC[i].reduce(function(a,r){return a+hrs(r)},0)}
+
+  var selE=0, selD=0;
+  var body=$('#attBody'), rEmp=$('#rEmp'), rDay=$('#rDay');
+  EMP.forEach(function(e,i){
+    var o=document.createElement('option');o.value=i;o.textContent=e.n+' · '+e.t;rEmp.appendChild(o);
+    var p=o.cloneNode(true);$('#pEmp').appendChild(p);
+  });
+
+  function status(t){
+    if(t>52)return ['over','52시간 초과 '+h1(t-52)+'h'];
+    if(t===52)return ['near','52시간 도달'];
+    if(t>=48)return ['near','한도까지 '+h1(52-t)+'h'];
+    if(t>40)return ['ot','초과근무 +'+h1(t-40)+'h'];
+    return ['ok','정상'];
+  }
+  function renderAtt(){
+    body.innerHTML='';
+    var sum=0,nOt=0,mx=-1,mxN='';
+    EMP.forEach(function(e,i){
+      var t=total(i);sum+=t;if(t>40)nOt++;if(t>mx){mx=t;mxN=e.n}
+      var tr=document.createElement('tr');
+      var th=document.createElement('th');th.scope='row';th.className='who';th.style.fontWeight=400;th.style.textAlign='left';
+      th.innerHTML='<button type="button" aria-pressed="'+(i===selE)+'"><b>'+e.n+'</b><small>'+e.t+'</small></button>';
+      th.firstChild.addEventListener('click',function(){selE=i;syncForm();renderAtt()});
+      tr.appendChild(th);
+      DAYS.forEach(function(d,j){
+        var r=REC[i][j],td=document.createElement('td'),b=document.createElement('button');
+        b.type='button';b.className='cell'+(r?'':' none')+(r&&hrs(r)>=10?' long':'')+((i===selE&&j===selD)?' sel':'');
+        b.textContent=r?h1(hrs(r)):'-';
+        b.setAttribute('aria-label',e.n+' '+d+'요일 '+(r?r.i+'부터 '+r.o+'까지 '+h1(hrs(r))+'시간':'기록 없음'));
+        b.addEventListener('click',function(){selE=i;selD=j;syncForm();renderAtt()});
+        td.appendChild(b);tr.appendChild(td);
+      });
+      var tt=document.createElement('td');tt.className='tot';
+      var pctFill=Math.min(100,Math.min(t,40)/56*100), pctOt=Math.max(0,Math.min(t,56)-40)/56*100;
+      tt.innerHTML='<div class="t"><span>'+h1(t)+'시간</span></div><div class="meter"><i style="width:'+pctFill+'%"></i>'+(pctOt?'<i class="ot" style="left:'+(40/56*100)+'%;width:'+pctOt+'%"></i>':'')+'<u style="left:'+(40/56*100)+'%"></u><u style="left:'+(52/56*100)+'%"></u></div>';
+      tr.appendChild(tt);
+      var st=status(t),ts=document.createElement('td');ts.className='stt';
+      ts.innerHTML='<span class="chip '+st[0]+'">'+st[1]+'</span>';tr.appendChild(ts);
+      body.appendChild(tr);
+    });
+    $('#kTot').innerHTML=h1(sum)+'<span>시간</span>';
+    $('#kOt').innerHTML=nOt+'<span>명</span>';
+    $('#kMax').innerHTML=mxN+'<span>'+h1(mx)+'시간</span>';
+    payroll();
+  }
+  function syncForm(){
+    rEmp.value=selE;rDay.value=selD;
+    var r=REC[selE][selD];
+    $('#rIn').value=r?r.i:'09:00';$('#rOut').value=r?r.o:'18:00';
+    setMsg(EMP[selE].n+' '+DAYS[selD]+'요일 '+(r?'기록을 불러왔습니다.':'기록이 없습니다. 시간을 넣고 저장하세요.'));
+  }
+  function setMsg(t,err){var m=$('#rMsg');m.textContent=t;m.className='rec-msg'+(err?' err':'')}
+  rEmp.addEventListener('change',function(){selE=+rEmp.value;syncForm();renderAtt()});
+  rDay.addEventListener('change',function(){selD=+rDay.value;syncForm();renderAtt()});
+  $('#recForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var a=$('#rIn').value,b=$('#rOut').value;
+    if(!a||!b){setMsg('출근과 퇴근 시간을 모두 넣어 주세요.',1);return}
+    if(mins(b)<=mins(a)){setMsg('퇴근 시간이 출근 시간보다 늦어야 합니다.',1);$('#rOut').focus();return}
+    selE=+rEmp.value;selD=+rDay.value;
+    REC[selE][selD]=R(a,b);
+    renderAtt();
+    setMsg(EMP[selE].n+' '+DAYS[selD]+'요일 '+a+'~'+b+' 저장. 이번 주 합계 '+h1(total(selE))+'시간.');
+  });
+  $('#rDel').addEventListener('click',function(){
+    selE=+rEmp.value;selD=+rDay.value;REC[selE][selD]=null;renderAtt();
+    setMsg(EMP[selE].n+' '+DAYS[selD]+'요일 기록을 지웠습니다. 이번 주 합계 '+h1(total(selE))+'시간.');
+  });
+
+  /* payroll */
+  var pE=0, taxTouched=false;
+  var RATES={np:4.75,hi:3.595,lt:13.14,ei:0.9};
+  function loadEmp(){
+    var e=EMP[pE];
+    $('#pBase').value=e.pay.toLocaleString('ko-KR');
+    $('#pRole').value=e.role.toLocaleString('ko-KR');$('#pMeal').value=(200000).toLocaleString('ko-KR');
+    taxTouched=false;
+    payroll();
+  }
+  function payroll(){
+    var e=EMP[pE];
+    var base=num($('#pBase')),role=num($('#pRole')),meal=num($('#pMeal'));
+    if($('#pSync').checked){$('#pOt').value=h1(Math.max(0,total(pE)-40))}
+    var ot=parseFloat($('#pOt').value)||0;
+    var hourly=base/209, otPay=Math.round(ot*hourly*1.5);
+    var gross=base+role+meal+otPay;
+    var ins=gross-meal;
+    var np=Math.floor(ins*RATES.np/100/10)*10, hi=Math.floor(ins*RATES.hi/100/10)*10, lt=Math.floor(hi*RATES.lt/100/10)*10, ei=Math.floor(ins*RATES.ei/100/10)*10;
+    if(!taxTouched){$('#pTax').value=Math.round(ins*0.03/10)*10;fmtIn($('#pTax'))}
+    var tax=num($('#pTax')), ltax=Math.floor(tax*0.1/10)*10;
+    var cut=np+hi+lt+ei+tax+ltax;
+    function dr(l,v,key){return '<div><dt>'+l+(key?' <span class="rate"><input data-k="'+key+'" value="'+RATES[key]+'" inputmode="decimal" aria-label="'+l+' 공제율(%)">%</span>':'')+'</dt><dd>'+won(v)+'</dd></div>'}
+    $('#sName').textContent=e.n;$('#sTeam').textContent=e.t+' · 통상시급 '+won(hourly);
+    $('#sPay').innerHTML=dr('기본급',base)+dr('직책수당',role)+dr('식대',meal)+dr('연장근로수당 ('+h1(ot)+'h)',otPay);
+    $('#sCut').innerHTML=dr('국민연금',np,'np')+dr('건강보험',hi,'hi')+dr('장기요양',lt,'lt')+dr('고용보험',ei,'ei')+dr('소득세',tax)+dr('지방소득세',ltax);
+    $('#sPaySum').textContent=won(gross);$('#sCutSum').textContent=won(cut);
+    $('#sNet').textContent=won(gross-cut);
+  }
+  $('#pEmp').addEventListener('change',function(){pE=+this.value;loadEmp()});
+  ['pBase','pRole','pMeal'].forEach(function(id){$('#'+id).addEventListener('input',function(){var s=this.selectionStart,l=this.value.length;fmtIn(this);payroll()})});
+  $('#pOt').addEventListener('input',function(){$('#pSync').checked=false;payroll()});
+  $('#pSync').addEventListener('change',payroll);
+  $('#pTax').addEventListener('input',function(){taxTouched=true;fmtIn(this);payroll()});
+  $('#sCut').addEventListener('change',function(e){
+    var k=e.target.dataset.k;if(!k)return;
+    var v=parseFloat(String(e.target.value).replace(',','.'));
+    if(isFinite(v)&&v>=0&&v<=30)RATES[k]=v;
+    payroll();
+  });
+
+  /* steps */
+  var STEPS=[
+    {t:'현황 파악',d:'상담 1회',h:'근무 형태와 급여일을 확인합니다',p:'교대 근무, 재택, 외근처럼 회사마다 다른 근무 형태를 먼저 적어 둡니다. 급여 마감일과 수당 항목도 이때 정합니다.',a:'직원 수, 근무 형태, 지금 쓰는 근태 방식',b:'근무 규칙표와 도입 일정 초안'},
+    {t:'직원과 규칙 등록',d:'약 1주',h:'엑셀 명부를 올리고 근무 규칙을 넣습니다',p:'직원 명부를 엑셀로 올리면 부서와 기본급이 한 번에 들어갑니다. 소정근로시간, 휴게시간, 연장·야간 기준은 팀아워 담당자가 같이 입력합니다.',a:'직원 명부 엑셀, 급여 항목 목록',b:'직원 등록, 규칙 입력, 관리자 계정 발급'},
+    {t:'병행 운영',d:'한 달',h:'기존 방식과 결과를 나란히 비교합니다',p:'한 달 동안은 기존 근태표도 그대로 씁니다. 월말에 두 결과의 근무시간과 수당을 맞춰 보고, 다른 부분은 규칙을 고칩니다.',a:'기존 근태표와 급여 결과',b:'차이 목록과 규칙 수정'},
+    {t:'전환과 급여 마감',d:'다음 달부터',h:'팀아워 기록으로 급여를 마감합니다',p:'다음 달부터 팀아워의 근무시간으로 급여 명세를 만듭니다. 첫 마감일에는 담당자가 화면을 같이 보며 확인합니다.',a:'급여 마감일 일정',b:'첫 마감 동행, 이후 문의 응대'}
+  ];
+  var sTabs=$('#stabs'),sPanel=$('#spanel'),sBtn=[],sIdx=0;
+  STEPS.forEach(function(s,i){
+    var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.id='st'+i;
+    b.innerHTML='<span class="n">'+(i+1)+'</span><span><b>'+s.t+'</b></span><small>'+s.d+'</small>';
+    b.addEventListener('click',function(){stepSel(i)});
+    b.addEventListener('keydown',function(e){
+      if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();stepSel((i+1)%STEPS.length,1)}
+      if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();stepSel((i+STEPS.length-1)%STEPS.length,1)}
+    });
+    sTabs.appendChild(b);sBtn.push(b);
+  });
+  function stepSel(i,focus){
+    sIdx=i;var s=STEPS[i];
+    sBtn.forEach(function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+    sPanel.setAttribute('aria-labelledby','st'+i);
+    sPanel.innerHTML='<img src="/ai/photos/teamhour-hr/clocks.jpg" alt="책상 위에 놓인 세 개의 탁상시계" width="1000" height="667" loading="lazy"><div class="tx"><h3>'+s.h+'</h3><p>'+s.p+'</p><dl><dt>회사가 준비</dt><dd>'+s.a+'</dd><dt>팀아워가 진행</dt><dd>'+s.b+'</dd></dl></div>';
+    if(focus)sBtn[i].focus();
+  }
+
+  /* contact */
+  $('#cForm').addEventListener('submit',function(e){
+    e.preventDefault();var d=$('#cDone');d.className='done err';
+    if(!$('#cCo').value.trim()){d.textContent='회사명을 적어 주세요.';$('#cCo').focus();return}
+    if(!/^\S+@\S+\.\S+$/.test($('#cMail').value.trim())){d.textContent='답장 받을 이메일을 확인해 주세요.';$('#cMail').focus();return}
+    d.className='done';d.textContent='문의가 접수되었습니다. 확인 후 연락드리겠습니다.';e.target.reset();
+  });
+
+  renderAtt();syncForm();loadEmp();stepSel(0);
+})();
+</script>
+</body>
+</html>

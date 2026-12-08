@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>메디비전 | 의료영상 판독을 돕는 AI 뷰어</title>
+<meta name="description" content="MRI·CT 영상에서 의사가 먼저 볼 후보 영역을 표시하는 판독 보조 소프트웨어. 병원 PACS와 연결해 쓰는 영상 뷰어와 도입 절차를 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#0f1c24;--p1:#14262f;--p2:#1a3140;--ln:rgba(227,238,243,.13);--ln2:rgba(227,238,243,.24);
+  --tx:#e3eef3;--mut:#9fb6c2;--ac:#4dd4ac;--acd:#0f1c24;--r:8px;
+  --f:'Pretendard Variable',Pretendard,system-ui,-apple-system,'Malgun Gothic',sans-serif;
+  --e:'Oxanium','Pretendard Variable',Pretendard,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.72 var(--f);word-break:keep-all;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;text-align:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:clamp(20px,4vw,48px)}
+.e{font-family:var(--e);letter-spacing:.02em}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.25;font-weight:700;word-break:keep-all}
+h1{font-size:clamp(28px,3vw,42px)}
+h2{font-size:clamp(26px,2.6vw,36px)}
+h3{font-size:18px}
+.mut{color:var(--mut)}
+.small{font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:var(--r);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--ln2);transition:background .2s,color .2s,border-color .2s,transform .15s}
+.btn:hover{border-color:var(--ac);color:var(--ac)}
+.btn:active{transform:translateY(1px)}
+.btn.pri{background:var(--ac);color:var(--acd);border-color:var(--ac)}
+.btn.pri:hover{background:#7be6c6;color:var(--acd)}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:rgba(15,28,36,.96);border-bottom:1px solid var(--ln)}
+.hd .in{display:flex;align-items:center;gap:32px;height:68px}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none}
+.logo b{font-size:20px;font-weight:800;letter-spacing:-.03em}
+.logo i{font:600 11px var(--e);letter-spacing:.14em;color:var(--ac);font-style:normal}
+.nav{display:flex;gap:28px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none;color:var(--mut);padding:6px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--tx);border-color:var(--ac)}
+.lang{font:600 12px var(--e);letter-spacing:.08em;color:var(--mut)}
+.lang b{color:var(--tx)}
+.hd .btn{height:38px;padding:0 16px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--ln2);border-radius:var(--r);margin-left:auto;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:12px;width:18px;height:2px;background:var(--tx);content:"";transition:transform .2s}
+.burger span{top:20px}.burger span::before{top:-6px;left:0}.burger span::after{top:6px;left:0}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.mnav{display:none}
+
+/* hero */
+.hero{padding:36px 0 72px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:40px;align-items:start}
+.hero .txt{padding-top:20px;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .txt p{margin:18px 0 26px;color:var(--mut);font-size:16px}
+.hero .txt .acts{display:flex;flex-wrap:wrap;gap:10px}
+.hero .txt dl{margin-top:34px;border-top:1px solid var(--ln);font-size:13px}
+.hero .txt dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--ln)}
+.hero .txt dt{color:var(--mut)}
+.hero .txt dd{font-family:var(--e);font-weight:600;letter-spacing:.03em;text-align:right}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.stage{perspective:1600px;animation:rise .8s .12s cubic-bezier(.2,.7,.2,1) both}
+.viewer{background:var(--p1);border:1px solid var(--ln2);border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.65),0 2px 0 rgba(255,255,255,.04) inset;transform-style:preserve-3d;transition:transform .25s ease-out}
+.vbar{display:flex;align-items:center;gap:14px;padding:0 14px;height:42px;border-bottom:1px solid var(--ln);font-size:12.5px;color:var(--mut)}
+.vbar .dots{display:flex;gap:6px}
+.vbar .dots i{width:9px;height:9px;border-radius:50%;background:var(--ln2)}
+.vbar b{color:var(--tx);font-weight:600}
+.vbar .sp{margin-left:auto;font-family:var(--e);letter-spacing:.06em}
+.vbody{display:grid;grid-template-columns:96px minmax(0,1fr) 268px;min-height:560px}
+.series{border-right:1px solid var(--ln);padding:12px 10px;display:flex;flex-direction:column;gap:10px}
+.series .h{font:600 11px var(--e);letter-spacing:.1em;color:var(--mut);padding:0 2px}
+.th{display:block;width:100%;aspect-ratio:1;border:1px solid var(--ln);border-radius:6px;background-color:#000;background-repeat:no-repeat;position:relative;overflow:hidden;transition:border-color .2s}
+.th:hover{border-color:var(--ln2)}
+.th[aria-pressed=true]{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac)}
+.th span{position:absolute;left:4px;bottom:3px;font:600 10px var(--e);color:#fff;text-shadow:0 1px 2px #000}
+.canvas{padding:12px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.vp{position:relative;flex:1;min-height:440px;background:#000;border-radius:6px;overflow:hidden;touch-action:none;cursor:default;outline-offset:-2px}
+.vp.can-pan{cursor:grab}.vp.panning{cursor:grabbing}
+.layer{position:absolute;inset:0;transform-origin:50% 50%;will-change:transform}
+.img{position:absolute;inset:0;background-repeat:no-repeat;transition:filter .12s}
+.cand{position:absolute;border:2px dashed var(--ac);border-radius:6px;display:none;cursor:pointer;background:rgba(77,212,172,.06)}
+.showc .cand{display:block}
+.cand b{position:absolute;left:-2px;top:-22px;background:var(--ac);color:var(--acd);font:700 11px/18px var(--e);padding:0 6px;border-radius:3px 3px 3px 0;letter-spacing:.04em}
+.cand.ok{border-style:solid}
+.cand.no{opacity:.28;border-color:var(--mut)}
+.cand.on{box-shadow:0 0 0 4px rgba(77,212,172,.3)}
+.hud{position:absolute;pointer-events:none;font:600 11px/1.5 var(--e);letter-spacing:.05em;color:#cfeee4;text-shadow:0 1px 2px #000}
+.hud.tl{left:10px;top:8px}.hud.br{right:10px;bottom:8px;text-align:right}
+.status{display:flex;gap:18px;flex-wrap:wrap;font:600 12px var(--e);letter-spacing:.05em;color:var(--mut)}
+.status b{color:var(--tx);font-weight:600}
+.tools{border-left:1px solid var(--ln);padding:14px 16px;display:flex;flex-direction:column;gap:16px;font-size:13.5px}
+.tools h3{font-size:12px;font-family:var(--e);letter-spacing:.1em;color:var(--mut);font-weight:600;margin-bottom:8px}
+.row{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:10px;margin-bottom:8px}
+.row label{color:var(--mut)}
+.row output{font:600 12px var(--e);text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:24px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--ln2)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--ln2)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--ac);border:2px solid var(--p1);margin-top:-6px}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--ac);border:2px solid var(--p1)}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:9px 0;border-top:1px solid var(--ln)}
+.sw{width:36px;height:20px;border-radius:10px;background:var(--ln2);position:relative;flex:none;transition:background .2s}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--tx);transition:transform .2s,background .2s}
+.tg[aria-checked=true] .sw{background:var(--ac)}
+.tg[aria-checked=true] .sw::after{transform:translateX(16px);background:var(--acd)}
+.cl{list-style:none;display:flex;flex-direction:column;gap:8px}
+.cl li{border:1px solid var(--ln);border-radius:6px;padding:9px 10px;transition:border-color .2s,background .2s}
+.cl li.on{border-color:var(--ac);background:rgba(77,212,172,.07)}
+.cl .t{display:flex;justify-content:space-between;gap:8px;font-weight:600;cursor:pointer;width:100%}
+.cl .t em{font:600 11px var(--e);font-style:normal;color:var(--mut);letter-spacing:.05em}
+.cl li[data-s=ok] .t em{color:var(--ac)}
+.cl .a{display:flex;gap:6px;margin-top:8px}
+.cl .a button{flex:1;text-align:center;height:30px;border:1px solid var(--ln2);border-radius:5px;font-size:12.5px;font-weight:600;transition:background .2s,border-color .2s}
+.cl .a button:hover{border-color:var(--ac)}
+.cl .a button[aria-pressed=true]{background:var(--ac);color:var(--acd);border-color:var(--ac)}
+.reset{height:36px;border:1px solid var(--ln2);border-radius:var(--r);font-weight:600;font-size:13px;text-align:center;margin-top:auto;transition:border-color .2s}
+.reset:hover{border-color:var(--ac);color:var(--ac)}
+.note{font-size:12px;color:var(--mut);line-height:1.6}
+
+/* sections */
+.sec{padding:96px 0;border-top:1px solid var(--ln)}
+.scope{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.scope .l p{margin-top:16px;color:var(--mut);max-width:46ch}
+.scope .l p+p{margin-top:12px}
+.tbl{margin-top:30px;border-top:1px solid var(--ln2);font-size:15px}
+.tbl div{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--ln)}
+.tbl dt{font-weight:600}
+.tbl dt.y{color:var(--ac)}
+.tbl dd{color:var(--mut)}
+.pics{position:relative;min-height:560px}
+.pics .a{position:absolute;right:0;top:0;width:86%;border-radius:10px;overflow:hidden;border:1px solid var(--ln2)}
+.pics .b{position:absolute;left:0;bottom:0;width:52%;border-radius:10px;overflow:hidden;border:6px solid var(--bg);box-shadow:0 24px 48px -16px rgba(0,0,0,.7)}
+.pics img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pics .a{aspect-ratio:4/3.2}.pics .b{aspect-ratio:1/1}
+.pics .a:hover img,.pics .b:hover img{transform:scale(1.03)}
+.proc{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:center}
+.steps{list-style:none;margin-top:30px;counter-reset:s;border-top:1px solid var(--ln2)}
+.steps li{display:grid;grid-template-columns:56px 1fr 96px;gap:14px;padding:18px 0;border-bottom:1px solid var(--ln);align-items:baseline}
+.steps .n{font:700 22px var(--e);color:var(--ac)}
+.steps h3{margin-bottom:2px}
+.steps p{color:var(--mut);font-size:15px}
+.steps .w{font:600 12px var(--e);color:var(--mut);text-align:right;letter-spacing:.04em}
+.proc .ph{border-radius:10px;overflow:hidden;border:1px solid var(--ln2);aspect-ratio:4/5}
+.proc .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;transition:transform .6s}
+.proc .ph:hover img{transform:scale(1.03)}
+.link{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
+.spec{border-top:1px solid var(--ln2)}
+.spec details{border-bottom:1px solid var(--ln)}
+.spec summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;cursor:pointer;font-weight:600;font-size:17px}
+.spec summary::-webkit-details-marker{display:none}
+.spec summary::after{content:"+";font:500 22px var(--e);color:var(--ac);transition:transform .2s}
+.spec details[open] summary::after{transform:rotate(45deg)}
+.spec details p{padding:0 40px 20px 0;color:var(--mut)}
+.contact{background:var(--p1)}
+.contact .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px}
+.cinfo{margin-top:28px;border-top:1px solid var(--ln2);font-size:15px}
+.cinfo div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln)}
+.cinfo dt{color:var(--mut)}
+form{display:grid;gap:14px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld label{display:block;font-size:13px;color:var(--mut);margin-bottom:6px}
+.fld input,.fld select,.fld textarea{width:100%;background:var(--bg);border:1px solid var(--ln2);border-radius:var(--r);padding:11px 12px;font-size:15px;transition:border-color .2s}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--ac);outline:none;box-shadow:0 0 0 3px rgba(77,212,172,.25)}
+.fld select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--mut)}
+.agree input{width:18px;height:18px;margin-top:2px;accent-color:var(--ac)}
+.done{display:none;border:1px solid var(--ac);border-radius:var(--r);padding:14px 16px;color:var(--ac);font-weight:600}
+.done.show{display:block}
+.err{color:#ff9c9c;font-size:13px;min-height:0}
+footer{border-top:1px solid var(--ln);padding:44px 0 96px;font-size:13px;color:var(--mut)}
+footer .t{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer address{font-style:normal;line-height:1.9}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--tx)}
+.quick{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;flex-direction:column;border:1px solid var(--ln2);background:var(--p1);border-radius:10px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.quick a{display:block;padding:11px 16px;font-size:13px;font-weight:600;text-decoration:none;text-align:center;border-bottom:1px solid var(--ln);transition:background .2s,color .2s}
+.quick a:last-child{border:0;background:var(--ac);color:var(--acd)}
+.quick a:first-child:hover{background:var(--p2)}
+.quick .e{font-size:12px;color:var(--mut);font-weight:500}
+
+@media (max-width:1180px){
+  .vbody{grid-template-columns:84px minmax(0,1fr)}
+  .tools{grid-column:1/-1;border-left:0;border-top:1px solid var(--ln);display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .tools .reset{margin-top:0;align-self:end}
+}
+@media (max-width:980px){
+  .nav,.hd .btn,.hd .lang{display:none}
+  .burger{display:block}
+  .mnav{position:fixed;inset:68px 0 0;background:var(--bg);z-index:49;padding:20px;flex-direction:column}
+  .mnav.open{display:flex}
+  .mnav a{padding:16px 0;border-bottom:1px solid var(--ln);font-size:18px;font-weight:600;text-decoration:none}
+  .hero .grid,.scope,.proc,.link,.contact .grid{grid-template-columns:1fr;gap:36px}
+  .hero{padding-top:20px}
+  .pics{min-height:0;display:grid;gap:14px}
+  .pics .a,.pics .b{position:relative;width:100%;border:1px solid var(--ln2);box-shadow:none}
+  .pics .b{width:70%}
+  .sec{padding:64px 0}
+  .proc .ph{aspect-ratio:4/3}
+}
+@media (max-width:760px){
+  .vbody{grid-template-columns:1fr}
+  .series{flex-direction:row;border-right:0;border-bottom:1px solid var(--ln);align-items:center}
+  .series .h{display:none}
+  .th{width:68px;flex:none}
+  .vp{min-height:320px}
+  .tools{grid-template-columns:1fr}
+  .steps li{grid-template-columns:44px 1fr}
+  .steps .w{grid-column:2;text-align:left}
+  form .two{grid-template-columns:1fr}
+  .quick{flex-direction:row;right:12px;bottom:12px}
+  .quick a{border-bottom:0;border-right:1px solid var(--ln)}
+  .quick .e{display:none}
+  .vbar .sp{display:none}
+  .tbl div{grid-template-columns:90px 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="wrap in">
+    <a class="logo" href="#top" aria-label="메디비전 처음으로"><b>메디비전</b><i>MEDIVISION</i></a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#viewer">판독 뷰어</a><a href="#scope">보조의 범위</a><a href="#process">도입 절차</a><a href="#link">병원 연동</a><a href="#contact">문의</a>
+    </nav>
+    <span class="lang" aria-label="언어"><b>KR</b> / EN</span>
+    <a class="btn pri" href="#contact">도입 문의</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴">
+  <a href="#viewer">판독 뷰어</a><a href="#scope">보조의 범위</a><a href="#process">도입 절차</a><a href="#link">병원 연동</a><a href="#contact">문의</a>
+</nav>
+
+<main id="top">
+<section class="hero" id="viewer">
+  <div class="wrap grid">
+    <div class="txt">
+      <h1>판독 전에, 먼저 볼 영역을 표시해 둡니다</h1>
+      <p>MRI와 CT 영상 위에 의사가 확인할 후보 영역을 겹쳐 보여 주는 판독 보조 소프트웨어입니다. 후보를 채택할지는 항상 판독하는 의사가 정합니다.</p>
+      <div class="acts"><a class="btn pri" href="#contact">도입 문의</a><a class="btn" href="#process">도입 절차 보기</a></div>
+      <dl>
+        <div><dt>지원 영상</dt><dd>MRI · CT</dd></div>
+        <div><dt>연동</dt><dd>PACS · DICOM</dd></div>
+        <div><dt>설치 형태</dt><dd>병원 내부망</dd></div>
+      </dl>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="viewer" id="viewerBox">
+        <div class="vbar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>환자 <b id="pid">A-0012</b></span>
+          <span id="vmod">MRI T2 · 축상면</span>
+          <span class="sp" id="vser">SERIES 1 / 3</span>
+        </div>
+        <div class="vbody">
+          <div class="series" role="group" aria-label="시리즈 선택">
+            <div class="h">SERIES</div>
+            <button class="th" data-i="0" aria-pressed="true" aria-label="시리즈 1 MRI 뇌 축상면"><span>1</span></button>
+            <button class="th" data-i="1" aria-pressed="false" aria-label="시리즈 2 CT 필름"><span>2</span></button>
+            <button class="th" data-i="2" aria-pressed="false" aria-label="시리즈 3 MRI 무릎"><span>3</span></button>
+          </div>
+          <div class="canvas">
+            <div class="vp showc" id="vp" tabindex="0" role="img" aria-label="영상 뷰어. 화살표 키로 이동, 플러스와 마이너스 키로 확대와 축소">
+              <div class="layer" id="layer">
+                <div class="img" id="img"></div>
+                <div id="cands"></div>
+              </div>
+              <div class="hud tl" id="hudtl">R · SL 12</div>
+              <div class="hud br" id="hudbr">W 100 / L 50</div>
+            </div>
+            <div class="status"><span>확대 <b id="sz">100%</b></span><span>밝기 <b id="sb">0</b></span><span>대비 <b id="sc">100</b></span><span>후보 <b id="sn">2</b>곳 표시 중</span></div>
+          </div>
+          <div class="tools">
+            <div>
+              <h3>화면 조정</h3>
+              <div class="row"><label for="rb">밝기</label><input type="range" id="rb" min="-50" max="50" value="0"><output id="ob">0</output></div>
+              <div class="row"><label for="rc">대비</label><input type="range" id="rc" min="50" max="200" value="100"><output id="oc">100</output></div>
+              <div class="row"><label for="rz">확대</label><input type="range" id="rz" min="100" max="300" value="100"><output id="oz">100%</output></div>
+              <button class="tg" id="tinv" role="switch" aria-checked="false"><span>흑백 반전</span><i class="sw"></i></button>
+              <button class="tg" id="tcand" role="switch" aria-checked="true"><span>의사가 확인할 후보 영역</span><i class="sw"></i></button>
+            </div>
+            <div>
+              <h3>후보 영역 확인</h3>
+              <ul class="cl" id="cl"></ul>
+              <p class="note" style="margin-top:10px">표시는 확인 순서를 돕는 참고용입니다. 진단은 의사의 판독으로 확정합니다.</p>
+            </div>
+            <button class="reset" id="reset">화면 초기화</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="scope">
+  <div class="wrap scope">
+    <div class="l">
+      <h2>판독을 대신하지 않고, 확인 순서를 돕습니다</h2>
+      <p>영상 한 건에 슬라이스가 수백 장이면 어디부터 볼지가 먼저 문제가 됩니다. 메디비전은 후보 영역을 겹쳐 표시하고, 의사가 각 후보를 확인함 또는 제외로 남기게 합니다.</p>
+      <p>제품의 사용 목적과 인허가 범위는 도입 협의 때 문서로 함께 확인합니다.</p>
+      <dl class="tbl">
+        <div><dt class="y">하는 일</dt><dd>후보 영역 표시, 확인·제외 기록, 시리즈 간 이동, 밝기·대비·확대 조정</dd></div>
+        <div><dt>하지 않는 일</dt><dd>진단명 제시, 판독문 자동 작성, 의사 확인 없는 결과 전달</dd></div>
+        <div><dt>기록</dt><dd>누가 어떤 후보를 확인했는지 접근 기록과 함께 남깁니다</dd></div>
+      </dl>
+    </div>
+    <div class="pics">
+      <div class="a"><img src="/ai/photos/medivision-ai/13176452.jpg" alt="CT 검사실 전경" width="1000" height="667" loading="lazy"></div>
+      <div class="b"><img src="/ai/photos/medivision-ai/33764121.jpg" alt="MRI 검사실" width="1000" height="667" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap proc">
+    <div>
+      <h2>도입은 병원 환경을 확인하는 것부터 시작합니다</h2>
+      <ol class="steps">
+        <li><span class="n">01</span><div><h3>사전 상담</h3><p>쓰는 장비, PACS 종류, 판독 과목을 듣습니다.</p></div><span class="w">1회 통화</span></li>
+        <li><span class="n">02</span><div><h3>환경 확인</h3><p>내부망 구성과 영상 전달 방식을 방문해 확인합니다.</p></div><span class="w">방문 1회</span></li>
+        <li><span class="n">03</span><div><h3>시범 운영</h3><p>과거 영상을 비식별로 옮겨 판독의와 뷰어를 맞춥니다.</p></div><span class="w">협의 후 결정</span></li>
+        <li><span class="n">04</span><div><h3>현장 설치</h3><p>서버 설치, PACS 연결, 계정 발급을 같은 날 진행합니다.</p></div><span class="w">1~2일</span></li>
+        <li><span class="n">05</span><div><h3>사용자 교육</h3><p>판독의와 방사선사 각각 맞춰 한 번씩 교육합니다.</p></div><span class="w">직군별 1회</span></li>
+      </ol>
+    </div>
+    <div class="ph"><img src="/ai/photos/medivision-ai/4226219.jpg" alt="필름 영상을 살펴보는 의료진" width="1000" height="667" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="sec" id="link">
+  <div class="wrap link">
+    <div>
+      <h2>병원 안에서 쓰는 방식</h2>
+      <p class="mut" style="margin-top:16px;max-width:42ch">영상이 병원 밖으로 나가지 않는 구성을 기본으로 합니다. 항목을 눌러 자세한 내용을 확인하세요.</p>
+    </div>
+    <div class="spec">
+      <details open><summary>PACS 연결</summary><p>DICOM 표준으로 기존 PACS에서 영상을 받아 뷰어에 띄웁니다. 영상 원본은 PACS에 그대로 두고, 후보 표시와 확인 기록만 메디비전 서버에 저장합니다.</p></details>
+      <details><summary>내부망 설치</summary><p>서버는 병원 내부망에 설치합니다. 외부 연결이 필요한 업데이트는 병원 보안 담당자와 시점과 경로를 정해서 진행합니다.</p></details>
+      <details><summary>개인정보 처리</summary><p>화면에는 환자 이름 대신 식별 번호를 표시하도록 설정할 수 있습니다. 시범 운영 단계에서는 비식별 처리한 영상만 사용합니다.</p></details>
+      <details><summary>계정과 접근 기록</summary><p>판독의, 방사선사, 관리자 계정을 나누어 발급합니다. 열람과 확인 기록은 계정별로 남고 관리자가 내려받을 수 있습니다.</p></details>
+      <details><summary>장애 대응</summary><p>뷰어에 문제가 생겨도 PACS의 기본 뷰어로 판독을 이어갈 수 있게 연결을 유지합니다. 장애 접수 방법은 설치 때 문서로 전달합니다.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2>도입 상담 신청</h2>
+      <p class="mut" style="margin-top:16px;max-width:42ch">병원과 사용 중인 장비를 알려 주시면 영업일 기준 이틀 안에 연락드립니다. 도입 안내서가 필요하면 문의 종류에서 선택해 주세요.</p>
+      <dl class="cinfo">
+        <div><dt>전화</dt><dd>02-555-0142</dd></div>
+        <div><dt>이메일</dt><dd>hello@medivision.example</dd></div>
+        <div><dt>상담 시간</dt><dd>평일 09:30 ~ 18:00</dd></div>
+        <div><dt>주소</dt><dd>서울 강남구 테헤란로 48길 12, 6층</dd></div>
+      </dl>
+    </div>
+    <form id="cf" novalidate>
+      <div class="two">
+        <div class="fld"><label for="f1">병원·기관명</label><input id="f1" required autocomplete="organization"></div>
+        <div class="fld"><label for="f2">담당자 이름</label><input id="f2" required autocomplete="name"></div>
+      </div>
+      <div class="two">
+        <div class="fld"><label for="f3">연락처</label><input id="f3" type="tel" required autocomplete="tel" inputmode="tel"></div>
+        <div class="fld"><label for="f4">이메일</label><input id="f4" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="fld"><label for="f5">문의 종류</label><select id="f5"><option>도입 상담</option><option>도입 안내서 요청</option><option>시범 운영 문의</option><option>기타</option></select></div>
+      <div class="fld"><label for="f6">쓰고 계신 영상 장비와 PACS</label><textarea id="f6" placeholder="예: 3T MRI 1대, CT 2대, PACS 제조사"></textarea></div>
+      <label class="agree"><input type="checkbox" id="f7"><span>개인정보 수집·이용에 동의합니다. 상담 연락 목적으로만 쓰고 상담이 끝나면 파기합니다.</span></label>
+      <div class="err" id="err" role="alert"></div>
+      <div><button class="btn pri" type="submit">상담 신청하기</button></div>
+      <div class="done" id="done" role="status">문의가 접수되었습니다. 확인 후 연락드리겠습니다.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap t">
+    <address>
+      <b style="color:var(--tx)">주식회사 메디비전</b><br>
+      대표 한서윤 · 사업자등록번호 214-87-60319<br>
+      서울 강남구 테헤란로 48길 12, 6층 · 02-555-0142<br>
+      © Medivision Inc.
+    </address>
+    <div>
+      <nav><a href="#">이용약관</a><a href="#"><b>개인정보 처리방침</b></a><a href="#contact">도입 안내서 요청</a></nav>
+      <p style="margin-top:14px">최근 업데이트 2026.12.08</p>
+    </div>
+  </div>
+</footer>
+
+<div class="quick" aria-label="빠른 메뉴"><a href="tel:025550142">전화<br><span class="e">02-555-0142</span></a><a href="#contact">도입 문의</a></div>
+
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#08080c;color:#f5f3ec;font:700 13px/1 'Pretendard Variable',Pretendard,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#4dd4ac"></span>시안<span style="opacity:.6">← 목록</span></a>
+
+<script>
+(function(){
+  var P='/ai/photos/medivision-ai/';
+  var S=[
+    {pid:'A-0012',mod:'MRI T2 · 축상면',ser:'SERIES 1 / 3',img:P+'7089020.jpg',size:'215% auto',pos:'15.4% 43%',tl:'R · SL 12',
+     c:[{x:56,y:30,w:17,h:17,t:'우측 앞쪽 영역'},{x:24,y:58,w:15,h:15,t:'좌측 뒤쪽 영역'}]},
+    {pid:'A-0031',mod:'CT · 필름 사본',ser:'SERIES 2 / 3',img:P+'5723883.jpg',size:'cover',pos:'50% 50%',tl:'L · SL 08',
+     c:[{x:30,y:46,w:20,h:20,t:'중앙 영역'},{x:62,y:14,w:16,h:16,t:'우측 위 영역'},{x:12,y:12,w:15,h:15,t:'좌측 위 영역'}]},
+    {pid:'A-0047',mod:'MRI T1 · 축상면',ser:'SERIES 3 / 3',img:P+'7089298.jpg',size:'165% auto',pos:'52% 48%',tl:'R · SL 21',
+     c:[{x:44,y:56,w:20,h:18,t:'후방 영역'}]}
+  ];
+  var st={i:0,b:0,c:100,z:100,inv:false,show:true,tx:0,ty:0,states:[{},{},{}],sel:-1};
+  var $=function(id){return document.getElementById(id)};
+  var vp=$('vp'),layer=$('layer'),img=$('img'),cands=$('cands'),cl=$('cl');
+  document.querySelectorAll('.th').forEach(function(b){var s=S[+b.dataset.i];b.style.backgroundImage='url('+s.img+')';b.style.backgroundSize=s.size==='cover'?'cover':'260% auto';b.style.backgroundPosition=s.pos==='50% 50%'?'center':'22% 42%'});
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+  function limit(){var k=st.z/100,w=vp.clientWidth,h=vp.clientHeight;var mx=(k-1)*w/2,my=(k-1)*h/2;st.tx=clamp(st.tx,-mx,mx);st.ty=clamp(st.ty,-my,my)}
+  function render(){
+    limit();
+    layer.style.transform='translate('+st.tx+'px,'+st.ty+'px) scale('+st.z/100+')';
+    img.style.filter='brightness('+(1+st.b/100)+') contrast('+st.c/100+')'+(st.inv?' invert(1)':'');
+    $('ob').textContent=(st.b>0?'+':'')+st.b;$('oc').textContent=st.c;$('oz').textContent=st.z+'%';
+    $('sb').textContent=(st.b>0?'+':'')+st.b;$('sc').textContent=st.c;$('sz').textContent=st.z+'%';
+    vp.classList.toggle('showc',st.show);vp.classList.toggle('can-pan',st.z>100);
+    $('tcand').setAttribute('aria-checked',st.show);$('tinv').setAttribute('aria-checked',st.inv);
+    var s=S[st.i],stt=st.states[st.i],shown=0;
+    s.c.forEach(function(c,j){if(stt[j]!=='no')shown++});
+    $('sn').textContent=st.show?shown:0;
+  }
+  function build(){
+    var s=S[st.i];
+    img.style.backgroundImage='url('+s.img+')';img.style.backgroundSize=s.size;img.style.backgroundPosition=s.pos;
+    $('pid').textContent=s.pid;$('vmod').textContent=s.mod;$('vser').textContent=s.ser;$('hudtl').textContent=s.tl;
+    $('hudbr').textContent='W '+Math.round(st.c)+' / L 50';
+    cands.innerHTML='';cl.innerHTML='';
+    s.c.forEach(function(c,j){
+      var d=document.createElement('div');d.className='cand';d.style.cssText='left:'+c.x+'%;top:'+c.y+'%;width:'+c.w+'%;height:'+c.h+'%';
+      d.innerHTML='<b>'+(j+1)+'</b>';d.dataset.j=j;d.addEventListener('click',function(e){e.stopPropagation();pick(j)});
+      cands.appendChild(d);
+      var li=document.createElement('li');li.dataset.j=j;
+      li.innerHTML='<button class="t" type="button"><span>후보 '+(j+1)+' · '+c.t+'</span><em></em></button><div class="a"><button type="button" data-a="ok" aria-pressed="false">확인함</button><button type="button" data-a="no" aria-pressed="false">제외</button></div>';
+      li.querySelector('.t').addEventListener('click',function(){pick(j)});
+      li.querySelectorAll('.a button').forEach(function(b){b.addEventListener('click',function(){setS(j,b.dataset.a)})});
+      cl.appendChild(li);
+    });
+    paintC();document.querySelectorAll('.th').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.i===st.i)});
+  }
+  function paintC(){
+    var stt=st.states[st.i];
+    [].forEach.call(cands.children,function(d,j){d.classList.toggle('ok',stt[j]==='ok');d.classList.toggle('no',stt[j]==='no');d.classList.toggle('on',st.sel===j)});
+    [].forEach.call(cl.children,function(li,j){
+      li.classList.toggle('on',st.sel===j);li.dataset.s=stt[j]||'';
+      li.querySelector('em').textContent=stt[j]==='ok'?'확인함':stt[j]==='no'?'제외':'확인 대기';
+      li.querySelectorAll('.a button').forEach(function(b){b.setAttribute('aria-pressed',stt[j]===b.dataset.a)});
+    });
+    render();
+  }
+  function setS(j,a){var o=st.states[st.i];o[j]=o[j]===a?undefined:a;if(!o[j])delete o[j];st.sel=j;paintC()}
+  function pick(j){st.sel=st.sel===j?-1:j;paintC()}
+  function sync(){$('rb').value=st.b;$('rc').value=st.c;$('rz').value=st.z}
+  $('rb').addEventListener('input',function(e){st.b=+e.target.value;render()});
+  $('rc').addEventListener('input',function(e){st.c=+e.target.value;$('hudbr').textContent='W '+st.c+' / L 50';render()});
+  $('rz').addEventListener('input',function(e){st.z=+e.target.value;render()});
+  $('tinv').addEventListener('click',function(){st.inv=!st.inv;render()});
+  $('tcand').addEventListener('click',function(){st.show=!st.show;render()});
+  $('reset').addEventListener('click',function(){st.b=0;st.c=100;st.z=100;st.inv=false;st.show=true;st.tx=0;st.ty=0;st.sel=-1;sync();$('hudbr').textContent='W 100 / L 50';paintC()});
+  document.querySelectorAll('.th').forEach(function(b){b.addEventListener('click',function(){st.i=+b.dataset.i;st.tx=0;st.ty=0;st.sel=-1;build()})});
+  /* pan */
+  var drag=null;
+  vp.addEventListener('pointerdown',function(e){if(st.z<=100)return;drag={x:e.clientX,y:e.clientY,tx:st.tx,ty:st.ty};vp.classList.add('panning');vp.setPointerCapture(e.pointerId)});
+  vp.addEventListener('pointermove',function(e){if(!drag)return;st.tx=drag.tx+e.clientX-drag.x;st.ty=drag.ty+e.clientY-drag.y;render()});
+  function end(){drag=null;vp.classList.remove('panning')}
+  vp.addEventListener('pointerup',end);vp.addEventListener('pointercancel',end);
+  vp.addEventListener('keydown',function(e){
+    var k=e.key,m=24,h=true;
+    if(k==='ArrowLeft')st.tx+=m;else if(k==='ArrowRight')st.tx-=m;else if(k==='ArrowUp')st.ty+=m;else if(k==='ArrowDown')st.ty-=m;
+    else if(k==='+'||k==='='){st.z=Math.min(300,st.z+20)}else if(k==='-'){st.z=Math.max(100,st.z-20)}else h=false;
+    if(h){e.preventDefault();sync();render()}
+  });
+  window.addEventListener('resize',render);
+  build();sync();
+
+  /* mouse tilt, desktop only */
+  var box=$('viewerBox'),stage=$('stage');
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:981px)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(fine){
+    stage.addEventListener('pointermove',function(e){var r=stage.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;box.style.transform='rotateY('+(x*2.2).toFixed(2)+'deg) rotateX('+(-y*1.6).toFixed(2)+'deg)'});
+    stage.addEventListener('pointerleave',function(){box.style.transform=''});
+  }
+
+  /* menu */
+  var bg=$('burger'),mn=$('mnav');
+  function tog(o){bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');mn.classList.toggle('open',o);document.body.classList.toggle('lock',o)}
+  bg.addEventListener('click',function(){tog(bg.getAttribute('aria-expanded')!=='true')});
+  mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){tog(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')tog(false)});
+
+  /* form */
+  $('cf').addEventListener('submit',function(e){
+    e.preventDefault();var er=$('err'),dn=$('done');dn.classList.remove('show');er.textContent='';
+    var need=['f1','f2','f3','f4'];
+    for(var i=0;i<need.length;i++){if(!$(need[i]).value.trim()){er.textContent='병원명, 이름, 연락처, 이메일을 모두 입력해 주세요.';$(need[i]).focus();return}}
+    if(!$('f7').checked){er.textContent='개인정보 수집·이용에 동의해 주세요.';$('f7').focus();return}
+    dn.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>

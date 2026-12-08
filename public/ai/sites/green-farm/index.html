@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>초록들녘 | 밭에서 딴 날 포장하는 친환경 농산물</title>
+<meta name="description" content="초록들녘은 계약 농가가 새벽에 수확한 채소와 과일을 그날 포장해 다음 날 아침 7시 전에 문 앞까지 보내는 산지 직송 쇼핑몰입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@700;800&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8ec;--ink:#1f2d17;--ink2:#4b5d40;--acc:#3a7d22;--accd:#2c6218;--card:#fbfdf7;--line:#d3e0c3;--soft:#e6f0d8;--r:10px;--w:1200px;--hf:'Gothic A1','Malgun Gothic',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Gowun Dodum','Malgun Gothic',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.7;word-break:keep-all}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #1f2d17;outline-offset:2px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+header.top{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.hd{display:flex;align-items:center;gap:32px;height:64px}
+.logo{font-family:var(--hf);font-weight:800;font-size:24px;text-decoration:none;color:var(--accd);letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo i{width:22px;height:22px;border-radius:50% 0 50% 0;background:var(--acc);display:block}
+nav.m{display:flex;gap:24px;flex:1;font-size:16px}
+nav.m a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.m a:hover{border-color:var(--acc)}
+.cartbtn{display:flex;align-items:center;gap:8px;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:9px 18px;font-size:15px}
+.cartbtn:hover{background:var(--accd)}
+.cartbtn span{background:#fff;color:var(--accd);border-radius:999px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:13px}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px}
+.burger svg{margin:auto}
+.hero{padding:44px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+h1{font-family:var(--hf);font-size:40px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+.hero p.lead{font-size:17px;color:var(--ink2);margin:16px 0 24px;max-width:30em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;border-radius:999px;padding:12px 24px;font-size:16px;text-decoration:none;transition:background-color .15s,transform .15s}
+.btn:hover{background:var(--accd)}
+.btn:active{transform:scale(.98)}
+.btn.line{background:transparent;color:var(--accd)}
+.btn.line:hover{background:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.facts{margin-top:24px;font-size:13px;line-height:1.6;color:var(--ink2)}
+.stack{position:relative;aspect-ratio:1/1.05;perspective:1000px}
+.stack .a{position:absolute;right:0;top:0;width:72%;height:88%;border-radius:var(--r);overflow:hidden;box-shadow:0 18px 40px -12px rgba(31,45,23,.35);transform:rotateY(-4deg) rotateX(2deg);transition:transform .4s}
+.stack .b{position:absolute;left:0;bottom:0;width:52%;height:46%;border-radius:var(--r);overflow:hidden;border:6px solid var(--bg);box-shadow:0 14px 30px -10px rgba(31,45,23,.35);transform:rotateY(5deg);transition:transform .4s}
+.stack:hover .a{transform:rotateY(0) rotateX(0)}
+.stack:hover .b{transform:rotateY(0) translateY(-4px)}
+.stack img{width:100%;height:100%;object-fit:cover}
+section.sec{padding:48px 0}
+.shop{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+h2{font-family:var(--hf);font-size:30px;line-height:1.3;letter-spacing:-.025em;font-weight:800}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 18px;font-size:15px}
+.tab:hover{border-color:var(--acc)}
+.tab[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.bar select{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 12px;font-size:15px}
+.cnt{color:var(--ink2);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 20px}
+.pc{display:flex;flex-direction:column}
+.pc .ph{display:block;border:0;padding:0;background:var(--soft);border-radius:var(--r);overflow:hidden;aspect-ratio:1/1;position:relative}
+.pc .ph img{width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1));transition:transform .35s}
+.pc .ph:hover img{transform:scale(calc(var(--z,1)*1.04))}
+.pc .tag{position:absolute;left:10px;top:10px;background:var(--bg);border-radius:999px;font-size:13px;padding:2px 10px;color:var(--accd)}
+.pc h3{font-family:var(--hf);font-size:17px;font-weight:700;margin:12px 0 0;line-height:1.4}
+.pc .meta{font-size:14px;color:var(--ink2)}
+.pc .pr{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.pc .pr b{font-size:18px;font-weight:400}
+.pc .pr small{font-size:14px;color:var(--ink2);margin-left:4px}
+.add{border:1px solid var(--acc);color:var(--accd);background:transparent;border-radius:999px;padding:6px 16px;font-size:14px;transition:background-color .15s,color .15s}
+.add:hover{background:var(--acc);color:#fff}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story img{border-radius:var(--r);width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.story p{color:var(--ink2);margin-top:14px;max-width:34em}
+.story ul{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
+.story li{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.story li b{font-weight:400;width:88px;flex:none;color:var(--accd)}
+.dl .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-weight:400}
+th{color:var(--ink2);width:34%}
+.note{margin-top:14px;font-size:14px;color:var(--ink2)}
+.ret p{margin-top:10px;color:var(--ink2);font-size:15px}
+footer{background:var(--ink);color:#cfdcc0;padding:40px 0 100px;font-size:14px;line-height:1.8}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
+footer b{font-family:var(--hf);font-weight:700;color:#fff;font-size:18px;display:block;margin-bottom:6px}
+footer a{color:#e9f3dc}
+footer .l{display:flex;gap:16px;margin-top:8px}
+/* dialogs */
+dialog{margin:auto;border:0;border-radius:14px;padding:0;background:var(--bg);color:var(--ink);max-width:min(920px,calc(100vw - 24px));width:100%;max-height:calc(100vh - 24px);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(31,45,23,.55)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line)}
+.dh h3{font-family:var(--hf);font-size:21px;font-weight:700}
+.x{background:none;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:20px;line-height:1}
+.x:hover{background:var(--soft)}
+.pd{display:grid;grid-template-columns:1fr 1fr}
+.pd .im{background:var(--soft);min-height:380px;position:relative;overflow:hidden}
+.pd .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pd .tx{padding:24px 28px 28px;display:flex;flex-direction:column;gap:14px}
+.pd h3{font-family:var(--hf);font-size:26px;font-weight:800;line-height:1.3}
+.pd .ds{color:var(--ink2);font-size:15px}
+.pd dl{display:grid;grid-template-columns:72px 1fr;gap:4px 12px;font-size:14px;color:var(--ink2)}
+.pd dd{color:var(--ink)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 14px;font-size:15px;text-align:left}
+.opt[aria-pressed=true]{border-color:var(--acc);background:var(--soft);box-shadow:inset 0 0 0 1px var(--acc)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.qty button{width:36px;height:36px;border:0;background:none;font-size:18px;border-radius:50%}
+.qty button:hover{background:var(--soft)}
+.qty output{min-width:28px;text-align:center}
+.tot{display:flex;justify-content:space-between;align-items:center;font-size:15px;margin-top:auto;padding-top:8px}
+.tot b{font-weight:400;font-size:24px;color:var(--accd)}
+.steps{display:flex;gap:8px;padding:12px 24px;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink2)}
+.steps span{padding:2px 12px;border-radius:999px}
+.steps .on{background:var(--ink);color:#fff}
+.cbody{display:grid;grid-template-columns:1.5fr 1fr;gap:0}
+.clist{padding:8px 24px;overflow:auto;max-height:55vh}
+.ci{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.ci img{width:72px;height:72px;object-fit:cover;border-radius:8px}
+.ci h4{font-weight:400;font-size:16px;line-height:1.4}
+.ci small{color:var(--ink2);font-size:14px;display:block}
+.ci .rt{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.ci .rm{background:none;border:0;color:var(--ink2);font-size:13px;text-decoration:underline;padding:0}
+.empty{padding:48px 0;text-align:center;color:var(--ink2)}
+.sum{background:var(--card);border-left:1px solid var(--line);padding:20px 24px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.sum .r{display:flex;justify-content:space-between}
+.sum .t{border-top:1px solid var(--line);padding-top:12px;font-size:17px}
+.sum .t b{font-weight:400;font-size:24px;color:var(--accd)}
+.free{font-size:14px;color:var(--ink2)}
+.meter{height:6px;border-radius:3px;background:var(--soft);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.form{padding:20px 24px;display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--ink2)}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:10px 12px;font-size:16px;color:var(--ink)}
+.pay{display:flex;gap:8px;flex-wrap:wrap}
+.pay label{flex-direction:row;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px 14px;background:var(--card);color:var(--ink)}
+.done{padding:48px 24px;text-align:center}
+.done h3{font-family:var(--hf);font-size:26px;font-weight:800;margin-bottom:8px}
+.done p{color:var(--ink2)}
+.fl{display:flex;gap:10px;justify-content:flex-end;padding:0 24px 20px}
+.cbar{position:fixed;right:14px;bottom:14px;z-index:40;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 22px;display:none;align-items:center;gap:16px;box-shadow:0 10px 30px -8px rgba(0,0,0,.45);font-size:15px}
+.cbar.on{display:flex}
+.cbar .btn{padding:9px 20px;font-size:15px}
+.err{color:#a3301d;font-size:14px;grid-column:1/-1;min-height:0}
+.mnav{display:none}
+@media(max-width:900px){
+ .hd{gap:12px}nav.m{display:none}.logo{flex:1}.burger{display:grid}
+ .mnav.on{display:flex;flex-direction:column;border-top:1px solid var(--line);padding:8px 24px 16px}
+ .mnav a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+ .hero .wrap,.story .wrap,.dl .wrap,footer .wrap{grid-template-columns:1fr;gap:28px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}
+ h1{font-size:28px}h1 br{display:none}h2{font-size:26px}
+ .stack{max-width:420px}
+ .pd{grid-template-columns:1fr}.pd .im{min-height:0;aspect-ratio:4/3}
+ .cbody{grid-template-columns:1fr}.sum{border-left:0;border-top:1px solid var(--line)}
+ .form{grid-template-columns:1fr}
+ .cbar{left:14px;right:14px;bottom:58px;justify-content:space-between}
+ .pc .pr{flex-direction:column;align-items:flex-start;gap:6px}
+}
+.qk{position:fixed;right:18px;bottom:18px;z-index:39;background:var(--ink);color:#fff;text-decoration:none;font-size:14px;padding:10px 18px;border-radius:999px;box-shadow:0 8px 22px -8px rgba(0,0,0,.45);transition:background-color .15s}
+.qk:hover{background:var(--acc)}
+body:has(.cbar.on) .qk{display:none}
+@media(max-width:600px){.qk{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap hd">
+  <a class="logo" href="#top"><i></i>초록들녘</a>
+  <nav class="m" aria-label="주요 메뉴">
+   <a href="#shop" data-cat="전체">전체 상품</a>
+   <a href="#shop" data-cat="잎채소">잎채소</a>
+   <a href="#shop" data-cat="뿌리·열매">뿌리·열매</a>
+   <a href="#shop" data-cat="꾸러미">꾸러미</a>
+   <a href="#story">산지 이야기</a>
+   <a href="#delivery">배송 안내</a>
+  </nav>
+  <button class="cartbtn" id="openCart" aria-label="장바구니 열기">장바구니 <span id="cnt">0</span></button>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button>
+ </div>
+ <nav class="mnav" id="mnav" aria-label="모바일 메뉴">
+  <a href="#shop" data-cat="전체">전체 상품</a><a href="#shop" data-cat="잎채소">잎채소</a><a href="#shop" data-cat="뿌리·열매">뿌리·열매</a><a href="#shop" data-cat="꾸러미">꾸러미</a><a href="#story">산지 이야기</a><a href="#delivery">배송 안내</a>
+ </nav>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>새벽에 딴 채소를 그날 포장해<br>다음 날 아침 문 앞에 둡니다</h1>
+   <p class="lead">경기 이천과 강원 홍천의 계약 농가에서 새벽에 딴 잎채소, 뿌리채소, 과일을 서울 강동 물류동에서 그날 포장해 다음 날 아침 7시 전에 보냅니다. 수확부터 도착까지 하루 남짓 걸립니다.</p>
+   <div class="btns"><a class="btn" href="#shop">오늘 수확한 상품 보기</a><a class="btn line" href="#delivery">배송 지역 확인</a></div>
+   <p class="facts">주문 마감 오후 3시 · 30,000원 이상 무료배송</p>
+  </div>
+  <div class="stack" aria-hidden="false">
+   <div class="a"><img src="/ai/photos/green-farm/40728713.jpg" alt="바구니에 담은 가지, 토마토, 파프리카" width="750" height="1000"></div>
+   <div class="b"><img src="/ai/photos/green-farm/7728371.jpg" alt="모종 밭에 물을 주는 농부" width="1000" height="667"></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec shop" id="shop">
+ <div class="wrap">
+  <div class="sh"><h2>이번 주 상품</h2><div class="tabs" id="tabs" role="group" aria-label="카테고리"></div></div>
+  <div class="bar"><span class="cnt" id="pcount"></span><label>정렬 <select id="sort"><option value="rec">추천순</option><option value="lo">낮은 가격순</option><option value="hi">높은 가격순</option><option value="name">이름순</option></select></label></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="sec story" id="story">
+ <div class="wrap">
+  <img src="/ai/photos/green-farm/7728371.jpg" alt="작업대 위 모종에 호스로 물을 주는 농부" width="1000" height="667">
+  <div>
+   <h2>이천과 홍천, 농가 두 곳에서 받습니다</h2>
+   <p>수확은 새벽 4시에 시작하고, 오전 중에 물류동으로 들어옵니다. 오후 3시까지 들어온 주문을 선별해 소분하고, 저녁 8시에 냉장 차량이 출발합니다. 모양이 고르지 않은 채소도 같은 값에 담되, 상품 설명에 적어 둡니다.</p>
+   <ul>
+    <li><b>수확</b>당일 새벽, 농가에서 직접</li>
+    <li><b>포장</b>당일 오후, 서울 강동 물류동</li>
+    <li><b>출발</b>저녁 8시, 냉장 차량</li>
+    <li><b>도착</b>다음 날 아침 7시 전</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec dl shop" id="delivery">
+ <div class="wrap">
+  <div>
+   <h2>배송 안내</h2>
+   <p class="note" style="font-size:16px;margin-top:12px">새벽배송은 서울 전 지역과 경기 일부(하남, 성남, 구리, 고양)에서 받을 수 있습니다. 그 밖의 지역은 택배로 이틀 안에 도착하며 신선 포장재가 들어갑니다.</p>
+   <div class="ret" style="margin-top:28px">
+    <h2 style="font-size:22px">교환과 환불</h2>
+    <p>신선식품이라 단순 변심 반품은 어렵습니다. 받으신 날 안에 사진을 찍어 고객센터로 알려 주시면 상태를 확인하고 교환이나 환불로 처리합니다.</p>
+   </div>
+  </div>
+  <table>
+   <tr><th>주문 마감</th><td>매일 오후 3시</td></tr>
+   <tr><th>새벽배송</th><td>다음 날 오전 7시 전, 문 앞에 두고 갑니다</td></tr>
+   <tr><th>택배 지역</th><td>주문 후 이틀 안, 오전 중 도착</td></tr>
+   <tr><th>배송비</th><td>30,000원 이상 무료, 미만 3,000원</td></tr>
+   <tr><th>제주·도서</th><td>배송하지 않습니다</td></tr>
+   <tr><th>일요일</th><td>수확이 없어 일요일 도착 주문은 월요일에 보냅니다</td></tr>
+  </table>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <b>초록들녘</b>
+   주식회사 초록들녘 · 대표 권도영<br>
+   사업자등록번호 107-86-31520 · 통신판매업 신고 제2026-서울강동-0231호<br>
+   서울 강동구 천호대로 1091길 8, 물류동 2층
+   <div class="l"><a href="#">이용약관</a><a href="#">개인정보 처리방침</a><a href="#delivery">반품 안내</a></div>
+  </div>
+  <div>
+   <b>고객센터 02-555-0142</b>
+   평일 09:00~17:00 (점심 12:00~13:00), 주말 휴무<br>
+   help@green-field.example<br>
+   © 2026 초록들녘
+  </div>
+ </div>
+</footer>
+
+<div class="cbar" id="cbar"><span id="cbarTxt"></span><button class="btn" id="cbarGo">주문하기</button></div>
+
+<dialog id="pdlg" aria-labelledby="pdName">
+ <div class="dh"><span class="cnt">상품 상세</span><button class="x" data-close aria-label="닫기">×</button></div>
+ <div class="pd">
+  <div class="im"><img id="pdImg" alt="" width="750" height="1000"></div>
+  <div class="tx">
+   <h3 id="pdName"></h3>
+   <p class="ds" id="pdDesc"></p>
+   <dl><dt>산지</dt><dd id="pdOrigin"></dd><dt>배송</dt><dd>새벽배송, 다음 날 오전 7시 전</dd><dt>보관</dt><dd id="pdKeep"></dd></dl>
+   <div><div class="cnt" style="margin-bottom:6px">용량 선택</div><div class="opts" id="pdOpts"></div></div>
+   <div><div class="cnt" style="margin-bottom:6px">수량</div><div class="qty"><button id="pq-" aria-label="수량 줄이기">−</button><output id="pq" aria-live="polite">1</output><button id="pq+" aria-label="수량 늘리기">+</button></div></div>
+   <div class="tot"><span>합계</span><b id="pdTot"></b></div>
+   <button class="btn" id="pdAdd">장바구니에 담기</button>
+  </div>
+ </div>
+</dialog>
+
+<dialog id="cdlg" aria-labelledby="cTitle">
+ <div class="dh"><h3 id="cTitle">장바구니</h3><button class="x" data-close aria-label="닫기">×</button></div>
+ <div class="steps" id="steps"><span class="on">1 장바구니</span><span>2 주문 정보</span><span>3 접수 완료</span></div>
+ <div id="cview"></div>
+</dialog>
+
+<a class="qk" href="tel:025550142" aria-label="고객센터 전화 02-555-0142">고객센터</a>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+<script>
+(function(){
+var P=[
+{id:1,n:'시금치',c:'잎채소',img:'38571502',pos:'50% 50%',z:1,o:[['300g',4900],['600g',8900]],org:'경기 이천',keep:'냉장 3~4일',d:'뿌리째 가까이 붙은 겨울 시금치입니다. 잎이 짧고 두꺼워 데치면 단맛이 납니다.'},
+{id:2,n:'청경채',c:'잎채소',img:'37113938',pos:'45% 55%',z:1.1,o:[['400g',3900],['800g',6900]],org:'강원 홍천',keep:'냉장 4~5일',d:'수경으로 키워 흙이 거의 묻지 않습니다. 볶음과 국물 요리에 줄기째 쓰세요.'},
+{id:3,n:'어린 청경채',c:'잎채소',img:'40723837',pos:'50% 50%',z:1,o:[['200g',3500],['400g',6000]],org:'강원 홍천',keep:'냉장 3일',d:'본잎이 자라기 전에 수확한 크기입니다. 데치지 않고 샐러드에 넣어도 질기지 않습니다.'},
+{id:4,n:'모둠 쌈채소',c:'잎채소',img:'40999119',pos:'50% 40%',z:1,o:[['300g',5500],['500g',8500]],org:'경기 이천',keep:'냉장 3일',d:'적상추, 청상추, 케일, 치커리를 섞어 담습니다. 구성은 그날 수확한 것에 따라 바뀝니다.'},
+{id:5,n:'곱슬 상추',c:'잎채소',img:'11509871',pos:'90% 50%',z:1.6,o:[['200g',3200],['400g',5600]],org:'경기 이천',keep:'냉장 3일',d:'잎 가장자리가 물결처럼 말려 있어 쌈으로 싸면 양념이 잘 붙습니다.'},
+{id:6,n:'브로콜리',c:'뿌리·열매',img:'11509871',pos:'10% 50%',z:1.6,o:[['1송이',3800],['2송이',7200]],org:'강원 홍천',keep:'냉장 5일',d:'송이가 단단하게 모여 있습니다. 줄기도 껍질만 벗기면 같이 드실 수 있습니다.'},
+{id:7,n:'알타리무',c:'뿌리·열매',img:'25255163',pos:'40% 70%',z:1.1,o:[['1단 약 1kg',5900],['2단 약 2kg',11000]],org:'경기 이천',keep:'냉장 5일, 김치는 바로 담그세요',d:'잎이 달린 채로 보냅니다. 무와 잎을 따로 두면 오래 갑니다.'},
+{id:8,n:'방울토마토',c:'뿌리·열매',img:'40728713',pos:'80% 96%',z:2.2,o:[['500g',7900],['1kg',14000]],org:'강원 홍천',keep:'상온 2일 후 냉장',d:'붉은 것과 노란 것을 섞어 담았습니다. 꼭지를 따지 않고 보내니 먹기 직전에 씻으세요.'},
+{id:9,n:'파프리카',c:'뿌리·열매',img:'40728713',pos:'60% 78%',z:2,o:[['3개',5500],['6개',10000]],org:'강원 홍천',keep:'냉장 7일',d:'빨강과 노랑을 섞습니다. 속이 두꺼워 굽거나 볶을 때 물이 덜 나옵니다.'},
+{id:11,n:'제철 채소 꾸러미',c:'꾸러미',img:'40728713',pos:'50% 50%',z:1,o:[['소 2~3인',19900],['중 4인 이상',29900]],org:'이천·홍천',keep:'꺼내서 냉장 보관',d:'그 주에 많이 나는 채소 6~8가지를 담습니다. 구성은 주문 전날 오후에 공지합니다.'},
+{id:12,n:'샐러드 꾸러미',c:'꾸러미',img:'11509871',pos:'50% 50%',z:1,o:[['2인 2~3회분',12900],['4인 4~5회분',22900]],org:'이천·홍천',keep:'냉장 3일',d:'생으로 먹는 잎채소와 브로콜리를 씻어 소분해 담았습니다. 드레싱은 들어 있지 않습니다.'}
+];
+var CATS=['전체','잎채소','뿌리·열매','꾸러미'];
+var FREE=30000,FEE=3000;
+var cart=[],cat='전체',sortBy='rec',cur=null;
+var $=function(s,r){return(r||document).querySelector(s)};
+var won=function(n){return n.toLocaleString('ko-KR')+'원'};
+var imgSrc=function(p){return '/ai/photos/green-farm/'+p.img+'.jpg'};
+function thumb(p,w,h){return '<img src="'+imgSrc(p)+'" alt="'+p.n+'" loading="lazy" width="'+(w||600)+'" height="'+(h||600)+'" style="object-position:'+p.pos+';transform:scale('+p.z+')">'}
+
+function renderTabs(){
+ $('#tabs').innerHTML=CATS.map(function(c){return '<button class="tab" aria-pressed="'+(c===cat)+'" data-c="'+c+'">'+c+'</button>'}).join('');
+}
+function renderGrid(){
+ var l=P.filter(function(p){return cat==='전체'||p.c===cat});
+ if(sortBy==='lo')l.sort(function(a,b){return a.o[0][1]-b.o[0][1]});
+ if(sortBy==='hi')l.sort(function(a,b){return b.o[0][1]-a.o[0][1]});
+ if(sortBy==='name')l.sort(function(a,b){return a.n.localeCompare(b.n,'ko')});
+ $('#pcount').textContent='상품 '+l.length+'개';
+ $('#grid').innerHTML=l.map(function(p){return '<article class="pc"><button class="ph" data-open="'+p.id+'" aria-label="'+p.n+' 상세 보기">'+
+  '<img src="'+imgSrc(p)+'" alt="" loading="lazy" width="600" height="600" style="object-position:'+p.pos+';transform-origin:'+p.pos+';--z:'+p.z+'"><span class="tag">새벽배송</span></button>'+
+  '<h3>'+p.n+'</h3><div class="meta">'+p.org+' · '+p.o[0][0]+'</div>'+
+  '<div class="pr"><span><b>'+won(p.o[0][1])+'</b></span><button class="add" data-add="'+p.id+'" aria-label="'+p.n+' 장바구니에 담기">담기</button></div></article>'}).join('');
+}
+/* detail */
+var dOpt=0,dQty=1;
+function openDetail(id){
+ cur=P.find(function(p){return p.id==id});dOpt=0;dQty=1;
+ $('#pdImg').src=imgSrc(cur);$('#pdImg').alt=cur.n;$('#pdImg').style.objectPosition=cur.pos;$('#pdImg').style.transform='scale('+(cur.z>1.2?1.25:cur.z)+')';
+ $('#pdName').textContent=cur.n;$('#pdDesc').textContent=cur.d;$('#pdOrigin').textContent=cur.org;$('#pdKeep').textContent=cur.keep;
+ drawDetail();$('#pdlg').showModal();sync();
+}
+function drawDetail(){
+ $('#pdOpts').innerHTML=cur.o.map(function(o,i){return '<button class="opt" aria-pressed="'+(i===dOpt)+'" data-oi="'+i+'">'+o[0]+' · '+won(o[1])+'</button>'}).join('');
+ $('#pq').textContent=dQty;$('#pdTot').textContent=won(cur.o[dOpt][1]*dQty);
+}
+function addItem(pid,oi,q){
+ var f=cart.find(function(i){return i.p===pid&&i.o===oi});
+ if(f)f.q=Math.min(20,f.q+q);else cart.push({p:pid,o:oi,q:q});
+ sync();
+}
+function pOf(id){return P.find(function(p){return p.id===id})}
+function sub(){return cart.reduce(function(s,i){return s+pOf(i.p).o[i.o][1]*i.q},0)}
+function fee(s){return s===0||s>=FREE?0:FEE}
+function sync(){
+ var n=cart.reduce(function(s,i){return s+i.q},0);
+ $('#cnt').textContent=n;
+ var b=$('#cbar');b.classList.toggle('on',n>0&&!$('#cdlg').open&&!$('#pdlg').open);
+ $('#cbarTxt').textContent='장바구니 '+n+'개 · '+won(sub()+fee(sub()));
+ if($('#cdlg').open&&step===0)drawCart();
+}
+/* cart dialog */
+var step=0;
+function setSteps(){Array.prototype.forEach.call($('#steps').children,function(s,i){s.classList.toggle('on',i===step)})}
+function drawCart(){
+ step=0;setSteps();
+ var s=sub(),f=fee(s),left=Math.max(0,FREE-s);
+ var v=$('#cview');
+ if(!cart.length){v.innerHTML='<div class="empty">담은 상품이 없습니다.<br><button class="btn line" style="margin-top:16px" data-close>상품 보러 가기</button></div>';return}
+ v.innerHTML='<div class="cbody"><div class="clist">'+cart.map(function(i,ix){var p=pOf(i.p),o=p.o[i.o];
+  return '<div class="ci"><img src="'+imgSrc(p)+'" alt="" style="object-position:'+p.pos+'"><div><h4>'+p.n+'</h4><small>'+o[0]+' · '+won(o[1])+'</small><div class="qty" style="margin-top:6px"><button data-dec="'+ix+'" aria-label="'+p.n+' 수량 줄이기">−</button><output>'+i.q+'</output><button data-inc="'+ix+'" aria-label="'+p.n+' 수량 늘리기">+</button></div></div><div class="rt"><b style="font-weight:400">'+won(o[1]*i.q)+'</b><button class="rm" data-rm="'+ix+'">삭제</button></div></div>'}).join('')+'</div>'+
+  '<div class="sum"><div class="r"><span>상품 금액</span><span>'+won(s)+'</span></div><div class="r"><span>배송비</span><span>'+(f?won(f):'무료')+'</span></div>'+
+  '<div class="meter" aria-hidden="true"><i style="width:'+Math.min(100,s/FREE*100)+'%"></i></div><div class="free">'+(left?won(left)+' 더 담으면 무료배송':'무료배송이 적용되었습니다')+'</div>'+
+  '<div class="r t"><span>결제 금액</span><b>'+won(s+f)+'</b></div><button class="btn" data-next>주문하기</button></div></div>';
+}
+function drawForm(){
+ step=1;setSteps();
+ var s=sub(),f=fee(s);
+ $('#cview').innerHTML='<form class="form" id="oform" novalidate>'+
+ '<label>받는 분<input name="n" required autocomplete="name"></label><label>연락처<input name="t" required inputmode="tel" placeholder="010-0000-0000" autocomplete="tel"></label>'+
+ '<label class="full">주소<input name="a" required autocomplete="street-address" placeholder="서울 강동구 천호대로 1091길 8"></label>'+
+ '<label>상세 주소<input name="a2"></label><label>배송 요청<select name="m"><option>문 앞에 두고 가 주세요</option><option>경비실에 맡겨 주세요</option><option>벨을 눌러 주세요</option></select></label>'+
+ '<div class="full"><div class="cnt" style="margin-bottom:6px">결제 방법</div><div class="pay"><label><input type="radio" name="p" checked>신용·체크카드</label><label><input type="radio" name="p">계좌이체</label><label><input type="radio" name="p">휴대폰 결제</label></div></div>'+
+ '<div class="err" id="oerr" role="alert"></div>'+
+ '<div class="full r" style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px"><span>결제 금액 <b style="font-weight:400;font-size:22px;color:var(--accd)">'+won(s+f)+'</b></span><span style="display:flex;gap:8px"><button type="button" class="btn line" data-back>이전</button><button class="btn" type="submit">결제하기</button></span></div></form>';
+}
+function drawDone(){
+ step=2;setSteps();
+ var no='GF'+Math.floor(100000+Math.random()*900000);
+ $('#cview').innerHTML='<div class="done"><h3>주문이 접수되었습니다</h3><p>주문번호 '+no+'<br>내일 아침 7시 전에 문 앞으로 보내 드립니다. 상세 내역은 문자로 안내합니다.</p><button class="btn" style="margin-top:20px" data-close>쇼핑 계속하기</button></div>';
+ cart=[];sync();
+}
+function openCart(){step=0;drawCart();$('#cdlg').showModal();$('#cbar').classList.remove('on')}
+
+document.addEventListener('click',function(e){
+ var t=e.target.closest('button,a');if(!t)return;
+ if(t.dataset.c){cat=t.dataset.c;renderTabs();renderGrid();return}
+ if(t.dataset.cat){cat=t.dataset.cat;renderTabs();renderGrid();$('#mnav').classList.remove('on');return}
+ if(t.dataset.open){openDetail(t.dataset.open);return}
+ if(t.dataset.add){addItem(+t.dataset.add,0,1);t.textContent='담았습니다';setTimeout(function(){t.textContent='담기'},1200);return}
+ if(t.dataset.oi){dOpt=+t.dataset.oi;drawDetail();return}
+ if(t.id==='pq+'){dQty=Math.min(20,dQty+1);drawDetail();return}
+ if(t.id==='pq-'){dQty=Math.max(1,dQty-1);drawDetail();return}
+ if(t.id==='pdAdd'){addItem(cur.id,dOpt,dQty);$('#pdlg').close();openCart();return}
+ if(t.dataset.inc){cart[+t.dataset.inc].q=Math.min(20,cart[+t.dataset.inc].q+1);sync();return}
+ if(t.dataset.dec){var i=cart[+t.dataset.dec];i.q=Math.max(1,i.q-1);sync();return}
+ if(t.dataset.rm){cart.splice(+t.dataset.rm,1);sync();return}
+ if(t.dataset.next!==undefined){drawForm();return}
+ if(t.dataset.back!==undefined){drawCart();return}
+ if(t.hasAttribute('data-close')){var d=t.closest('dialog');if(d)d.close();else $('#cdlg').close();return}
+ if(t.id==='openCart'||t.id==='cbarGo'){openCart();return}
+ if(t.id==='burger'){var m=$('#mnav');var on=m.classList.toggle('on');t.setAttribute('aria-expanded',on);return}
+});
+document.addEventListener('submit',function(e){
+ if(e.target.id!=='oform')return;e.preventDefault();
+ var f=e.target,msg='';
+ if(!f.n.value.trim())msg='받는 분 이름을 입력해 주세요.';
+ else if(!/^[0-9\-\s]{9,13}$/.test(f.t.value.trim()))msg='연락처를 숫자로 입력해 주세요.';
+ else if(!f.a.value.trim())msg='배송 주소를 입력해 주세요.';
+ if(msg){$('#oerr').textContent=msg;return}
+ drawDone();
+});
+$('#sort').addEventListener('change',function(e){sortBy=e.target.value;renderGrid()});
+['#pdlg','#cdlg'].forEach(function(s){var d=$(s);d.addEventListener('click',function(e){if(e.target===d)d.close()});d.addEventListener('close',sync)});
+renderTabs();renderGrid();sync();
+})();
+</script>
+</body>
+</html>

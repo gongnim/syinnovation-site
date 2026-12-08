@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>하프문 브루어리 | 성수동 수제맥주 양조장 펍, 탭 리스트와 양조장 투어</title>
+<meta name="description" content="하프문 브루어리는 지하 1층 양조장에서 담근 맥주를 1층 펍 탭으로 바로 올리는 성수동 수제맥주 펍입니다. 오늘의 탭 리스트, 안주, 양조장 투어, 단체 예약, 영업시간을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--navy:#14213d;--navy2:#0f1a31;--navy3:#1d2f55;--ink:#fff;--mut:#b9c3d8;--org:#fca311;--orgd:#d98700;--line:rgba(255,255,255,.2);--head:'Black Han Sans','Noto Sans KR','Malgun Gothic',sans-serif;--sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--navy);color:var(--ink);font:400 16px/1.7 var(--sans);word-break:keep-all;overflow-wrap:break-word;padding-top:64px}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+h1,h2{font-family:var(--head);font-weight:400;line-height:1.2;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.2vw,40px)}
+h3{font-weight:700;line-height:1.35}
+.skip{position:absolute;left:-999px;top:8px;background:var(--org);color:var(--navy);padding:10px 14px;z-index:100}
+.skip:focus{left:8px}
+
+.hd{position:fixed;inset:0 0 auto 0;height:64px;z-index:50;background:var(--navy2);border-bottom:1px solid var(--line)}
+.hd .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 21px/1 var(--head)}
+.logo small{font:500 11px/1 var(--sans);letter-spacing:.08em;color:var(--mut);display:block;margin-top:3px}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{padding:8px 13px;text-decoration:none;font-size:15px;font-weight:500;border-radius:4px;transition:background .2s}
+.nav a:hover{background:var(--navy3)}
+.nav a.btn{margin-left:8px;background:var(--org);color:var(--navy);font-weight:700;padding:9px 18px}
+.nav a.btn:hover{background:#ffb83d}
+.burger{display:none;width:44px;height:44px}
+.burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2px;background:var(--ink);margin:auto;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+@media(max-width:900px){
+  .burger{display:block}
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--navy2);padding:8px 24px 20px;border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+  .nav a{padding:13px 4px;min-height:44px}
+  .nav a.btn{margin:10px 0 0;text-align:center}
+}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid var(--org);background:var(--org);color:var(--navy);transition:background .2s,color .2s,transform .15s}
+.btn:hover{background:#ffb83d;border-color:#ffb83d}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--navy)}
+.btn.dark{background:var(--navy);border-color:var(--navy);color:var(--ink)}
+.btn.dark:hover{background:var(--navy3);border-color:var(--navy3)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - 64px),700px)}
+.poster{background:var(--org);color:var(--navy);padding:48px 48px 48px max(24px,calc((100vw - 1200px)/2));display:flex;flex-direction:column;justify-content:center}
+.poster h1{font-size:clamp(36px,3.9vw,56px);line-height:1.15}
+.poster p{margin-top:18px;max-width:440px;font-weight:500}
+.poster .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.taps{padding:36px max(24px,calc((100vw - 1200px)/2)) 36px 40px;background:var(--navy)}
+.taps-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.taps-h h2{font-size:26px}
+.taps-h span{font-size:13px;color:var(--mut)}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 8px;align-items:center}
+.chip{padding:5px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:14px;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--org)}
+.chip[aria-pressed=true]{background:var(--org);color:var(--navy);border-color:var(--org);font-weight:700}
+.sel{margin-left:auto;background:var(--navy2);border:1.5px solid var(--line);border-radius:4px;padding:5px 10px;font-size:14px}
+.thead,.tap-row{display:grid;grid-template-columns:34px minmax(0,1fr) 78px 84px;gap:10px;align-items:center}
+.thead{font-size:12px;color:var(--mut);padding:6px 4px;border-bottom:2px solid var(--org)}
+.thead span:nth-child(3),.thead span:nth-child(4){text-align:right}
+.tap{border-bottom:1px solid var(--line)}
+.tap-row{width:100%;text-align:left;padding:9px 4px;transition:background .15s}
+.tap-row:hover{background:var(--navy3)}
+.tap .no{font:400 18px var(--head);color:var(--org)}
+.tap .nm{font-weight:700;line-height:1.3}
+.tap .nm small{display:block;font-weight:400;font-size:12.5px;color:var(--mut)}
+.tap .abv,.tap .pr{text-align:right;font-variant-numeric:tabular-nums;font-size:15px}
+.tap.out .nm,.tap.out .pr,.tap.out .abv{opacity:.45}
+.soldout{display:inline-block;margin-left:8px;padding:0 8px;border:1px solid var(--org);color:var(--org);border-radius:999px;font-size:11px;font-weight:700;vertical-align:1px}
+.tap-more{display:none;padding:0 4px 14px 44px;font-size:14.5px;color:#dbe2f0}
+.tap.open .tap-more{display:block}
+.ibu{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:13px;color:var(--mut)}
+.ibu .bar{width:140px;height:6px;background:rgba(255,255,255,.18);border-radius:3px;overflow:hidden}
+.ibu .bar i{display:block;height:100%;background:var(--org)}
+.empty{padding:24px 4px;color:var(--mut)}
+.taps .note{font-size:13px;color:var(--mut);margin-top:12px}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.poster{padding:40px 24px}.taps{padding:32px 24px}}
+@media(max-width:480px){.thead,.tap-row{grid-template-columns:30px minmax(0,1fr) 56px 66px;gap:6px}.sel{margin-left:0}}
+
+/* band */
+.band{display:grid;grid-template-columns:5fr 3fr 4fr;gap:0;height:300px}
+.band img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.band figure{overflow:hidden}
+.band figure:hover img{transform:scale(1.03)}
+@media(max-width:700px){.band{grid-template-columns:1fr 1fr;height:auto}.band figure{height:170px}.band figure:first-child{grid-column:1/-1;height:200px}}
+
+section.s{padding:76px 0}
+.alt{background:var(--navy2)}
+.light{background:#fff;color:var(--navy)}
+.light .mut{color:#47536b}
+
+/* food */
+.grid2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:start}
+.food p.lead{margin-top:14px;color:var(--mut)}
+.box{margin-top:22px;padding:16px 18px;border-left:4px solid var(--org);background:var(--navy3);font-size:15px}
+.box b{display:block;margin-bottom:2px}
+.food-ph{margin-top:22px;border-radius:6px;overflow:hidden;aspect-ratio:3/2}
+.food-ph img{width:100%;height:100%;object-fit:cover}
+.menu h3{display:flex;justify-content:space-between;font-size:15px;color:var(--org);padding-bottom:8px;border-bottom:2px solid var(--org)}
+.menu ul+h3{margin-top:30px}
+.menu li{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.menu .n{font-weight:700;font-size:17px}
+.menu .dots{border-bottom:1px dotted rgba(255,255,255,.35);transform:translateY(-4px)}
+.menu .p{font-variant-numeric:tabular-nums;font-weight:700}
+.menu .d{grid-column:1/-1;font-size:14px;color:var(--mut)}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* tour */
+.tour-ph{margin:22px 0;border-radius:6px;overflow:hidden;aspect-ratio:16/9}
+.tour-ph img{width:100%;height:100%;object-fit:cover}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:2px solid var(--navy)}
+.facts div{padding:10px 0;border-bottom:1px solid rgba(20,33,61,.2)}
+.facts dt{font-size:13px;color:#47536b}
+.facts dd{font-weight:700;font-size:15px}
+.booking{background:var(--navy);color:var(--ink);padding:30px;border-radius:8px;display:grid;gap:18px;align-self:start}
+.booking h3{font:400 24px var(--head)}
+.fld .l,.fld label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.dates,.slots{display:flex;gap:8px;flex-wrap:wrap}
+.pick{padding:8px 14px;border:1.5px solid var(--line);border-radius:4px;text-align:center;line-height:1.3;font-weight:700;font-size:14.5px;transition:background .2s,border-color .2s}
+.pick small{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.pick:hover{border-color:var(--org)}
+.pick[aria-pressed=true]{background:var(--org);color:var(--navy);border-color:var(--org)}
+.pick[aria-pressed=true] small{color:var(--navy)}
+.stepper{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:4px;width:fit-content}
+.stepper button{width:44px;height:44px;font-size:20px}
+.stepper button:hover{background:var(--navy3)}
+.stepper output{min-width:56px;text-align:center;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.inp{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:4px;background:var(--navy2);color:var(--ink);font-size:16px;color-scheme:dark}
+.inp:focus{outline:none;border-color:var(--org)}
+textarea.inp{min-height:84px;resize:vertical}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-top:1px solid var(--line);color:var(--mut);font-size:14.5px}
+.sum b{font:400 24px var(--head);color:var(--org)}
+.booking .btn{width:100%}
+.msg{font-size:14px;font-weight:700;color:var(--org);min-height:1.4em}
+@media(max-width:520px){.two,.facts{grid-template-columns:1fr}}
+
+/* group */
+.gtable{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}
+.gtable th,.gtable td{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.gtable thead th{font-size:13px;color:var(--org);border-bottom:2px solid var(--org)}
+.gtable td:first-child{font-weight:700;white-space:nowrap}
+.gtable small{display:block;font-weight:400;color:var(--mut)}
+.gform{background:var(--navy3);padding:30px;border-radius:8px;display:grid;gap:16px;align-self:start}
+.gform h3{font:400 24px var(--head)}
+.gform .btn{width:100%}
+
+/* hours */
+.htab{width:100%;border-collapse:collapse;margin-top:20px;border-top:2px solid var(--org)}
+.htab th,.htab td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.htab th{width:50px;font-weight:700}
+.htab tr.today{background:var(--org);color:var(--navy);font-weight:700}
+.htab tr.today th,.htab tr.today td{font-weight:700;padding-inline:12px}
+.htab tr.off td{color:var(--mut)}
+.hnote{font-size:14px;color:var(--mut);margin-top:10px}
+.addr{display:grid;grid-template-columns:70px 1fr;gap:6px 12px;margin-top:20px;font-size:15px}
+.addr dt{font-weight:700}
+.mapbox{background:#fbf6e8;border-radius:8px;overflow:hidden}
+.mapbox svg{display:block;width:100%;height:auto}
+
+footer{background:var(--navy2);padding:44px 0 90px;font-size:14px;color:var(--mut)}
+footer .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+footer b{color:var(--ink)}
+footer .logo{margin-bottom:12px;color:var(--ink)}
+.legal{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;font-size:13px}
+.legal a{color:var(--ink)}
+@media(max-width:700px){footer .grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* quick menu */
+.qm{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;border-radius:4px;overflow:hidden;background:#fca311;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.qm a{display:block;padding:14px 0;text-align:center;text-decoration:none;font:700 13px/1.2 var(--sans);color:#14213d;transition:opacity .2s}
+.qm a+a{border-top:1px solid rgba(20,33,61,.3)}
+.qm a:hover{opacity:.82}
+@media(max-width:640px){.qm{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#taps">본문으로 건너뛰기</a>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="하프문 브루어리 처음으로">
+      <svg width="30" height="30" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15" stroke="#fca311" stroke-width="2.4"/><path d="M17 2a15 15 0 0 1 0 30z" fill="#fca311"/></svg>
+      <span>하프문 브루어리<small>HALFMOON BREWERY</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#taps">탭 리스트</a>
+      <a href="#food">안주</a>
+      <a href="#tour">양조장 투어</a>
+      <a href="#group">단체 예약</a>
+      <a href="#hours">영업시간</a>
+      <a class="btn" href="#tour">투어 예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="poster">
+    <h1>양조 탱크<br>바로 위층에서<br>갓 따른 맥주</h1>
+    <p>지하 1층에서 담근 맥주를 1층 펍의 탭으로 곧장 올립니다. 오늘 열린 탭은 열 개이고, 안주는 주문을 받은 뒤 주방에서 조리합니다.</p>
+    <div class="cta">
+      <a class="btn dark" href="#tour">양조장 투어 예약</a>
+      <a class="btn ghost" style="color:var(--navy);border-color:var(--navy)" href="#hours">영업시간</a>
+    </div>
+  </div>
+  <div class="taps" id="taps">
+    <div class="taps-h"><h2>오늘의 탭 리스트</h2><span id="countTxt"></span></div>
+    <div class="ctrl">
+      <div class="chips" id="styleChips" role="group" aria-label="스타일 필터" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+      <label class="sr" for="sort" style="position:absolute;left:-999px">정렬</label>
+      <select class="sel" id="sort">
+        <option value="no">탭 번호순</option>
+        <option value="abv">도수 낮은 순</option>
+        <option value="abvd">도수 높은 순</option>
+        <option value="ibu">쓴맛 약한 순</option>
+        <option value="ibud">쓴맛 강한 순</option>
+        <option value="price">가격 낮은 순</option>
+      </select>
+    </div>
+    <div class="thead" aria-hidden="true"><span>탭</span><span>맥주</span><span>도수</span><span>가격</span></div>
+    <div id="tapList"></div>
+    <p class="note">행을 누르면 설명과 쓴맛(IBU)이 열립니다. 가격은 부가세 포함이며, 도수가 높은 두 종류는 300ml와 400ml로 따릅니다.</p>
+  </div>
+</div>
+
+<div class="band">
+  <figure><img src="/ai/photos/halfmoon-brewery/glasses.jpg" alt="나무 테이블 위의 앰버색과 황금색 맥주 두 잔" width="1000" height="667"></figure>
+  <figure><img src="/ai/photos/halfmoon-brewery/flight.jpg" alt="나무 트레이에 담긴 시음 잔 다섯 개" width="1000" height="761"></figure>
+  <figure><img src="/ai/photos/halfmoon-brewery/front.jpg" alt="크래프트 비어 간판이 달린 펍 입구" width="1000" height="667"></figure>
+</div>
+
+<section class="s alt" id="food">
+  <div class="wrap grid2 food">
+    <div>
+      <h2>안주</h2>
+      <p class="lead">주방은 1층 펍 안쪽 오픈 키친입니다. 소시지는 매주 화요일에 만들고, 튀김은 주문이 들어오면 기름에 넣습니다. 맥주 없이 안주만 시키실 수는 없습니다.</p>
+      <div class="box"><b>맥주와 같이 시키는 법</b>짠 안주에는 필스너나 헤페바이젠, 기름진 안주에는 페일 에일이나 IPA가 잘 맞습니다. 정하기 어려우시면 직원에게 물어보세요.</div>
+      <div class="food-ph"><img src="/ai/photos/halfmoon-brewery/bar.jpg" alt="벽돌 바 앞 의자에 앉아 맥주를 마시는 손님들" width="1000" height="668"></div>
+    </div>
+    <div class="menu">
+      <h3><span>구이와 튀김</span><span>가격(원)</span></h3>
+      <ul>
+        <li><span class="n">수제 소시지 플래터</span><span class="dots"></span><span class="p">18,000</span><span class="d">돼지 목살 소시지 세 종류와 사워크라우트, 홀그레인 머스터드</span></li>
+        <li><span class="n">벚나무 훈연 닭다리</span><span class="dots"></span><span class="p">16,000</span><span class="d">벚나무 칩으로 훈연한 뒤 오븐에 마무리, 맥주 소스를 곁들입니다</span></li>
+        <li><span class="n">감자튀김과 흑맥주 소스</span><span class="dots"></span><span class="p">8,000</span><span class="d">그믐 스타우트를 졸여 만든 소스</span></li>
+        <li><span class="n">오징어 튀김</span><span class="dots"></span><span class="p">13,000</span><span class="d">페일 에일 반죽을 입혀 튀깁니다</span></li>
+      </ul>
+      <h3><span>나눠 먹는 것</span><span>가격(원)</span></h3>
+      <ul>
+        <li><span class="n">치즈 보드</span><span class="dots"></span><span class="p">17,000</span><span class="d">치즈 세 종류, 몰트 크래커, 무화과 잼</span></li>
+        <li><span class="n">비어 치즈 퐁듀</span><span class="dots"></span><span class="p">14,000</span><span class="d">바게트와 데친 브로콜리, 소시지 조각을 찍어 드세요</span></li>
+        <li><span class="n">화덕 피자 마르게리타</span><span class="dots"></span><span class="p">15,000</span><span class="d">토마토 소스, 모차렐라, 바질</span></li>
+        <li><span class="n">화덕 피자 페퍼로니</span><span class="dots"></span><span class="p">17,000</span><span class="d">페퍼로니와 꿀을 조금 뿌립니다</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="s light" id="tour">
+  <div class="wrap grid2">
+    <div>
+      <h2>양조장 투어</h2>
+      <p class="mut" style="margin-top:14px;max-width:520px">지하 1층 양조장을 직접 걸어 다니며 맥아 분쇄실, 당화조, 발효 탱크를 보고, 마지막에 탱크에서 바로 받은 맥주를 마십니다. 양조사가 직접 안내합니다.</p>
+      <div class="tour-ph"><img src="/ai/photos/halfmoon-brewery/board.jpg" alt="탭 핸들 앞 칠판에 맥주 이름과 도수가 빼곡히 적혀 있다" width="1000" height="663"></div>
+      <dl class="facts">
+        <div><dt>진행</dt><dd>토요일, 일요일 14:00와 16:00</dd></div>
+        <div><dt>소요 시간</dt><dd>약 60분</dd></div>
+        <div><dt>참가비</dt><dd>1인 15,000원, 시음 4잔 포함</dd></div>
+        <div><dt>인원</dt><dd>회차당 최대 12명, 만 19세 이상</dd></div>
+        <div><dt>취소</dt><dd>전날 18시까지 무료</dd></div>
+        <div><dt>복장</dt><dd>바닥이 젖을 수 있어 굽 있는 신발은 피해 주세요</dd></div>
+      </dl>
+    </div>
+    <form class="booking" id="tourForm" novalidate>
+      <h3>투어 예약</h3>
+      <div class="fld"><span class="l" id="dl">날짜</span><div class="dates" id="dates" role="group" aria-labelledby="dl"></div></div>
+      <div class="fld"><span class="l" id="tl">회차</span><div class="slots" id="slots" role="group" aria-labelledby="tl"></div></div>
+      <div class="fld"><span class="l" id="pl">인원</span>
+        <div class="stepper"><button type="button" id="minus" aria-label="인원 줄이기">&minus;</button><output id="pc" aria-labelledby="pl">2</output><button type="button" id="plus" aria-label="인원 늘리기">+</button></div>
+      </div>
+      <div class="two">
+        <div class="fld"><label for="tn">이름</label><input class="inp" id="tn" autocomplete="name"></div>
+        <div class="fld"><label for="tp">연락처</label><input class="inp" id="tp" type="tel" autocomplete="tel" placeholder="010-0000-0000"></div>
+      </div>
+      <div class="sum"><span id="sumTxt">날짜와 회차를 골라 주세요</span><b id="sumPrice">30,000원</b></div>
+      <button class="btn" type="submit">투어 예약하기</button>
+      <p class="msg" id="tourMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="s" id="group">
+  <div class="wrap grid2">
+    <div>
+      <h2>단체 예약</h2>
+      <p style="margin-top:14px;color:var(--mut);max-width:520px">10명부터 단체로 받습니다. 인원에 따라 앉는 자리가 달라지고, 안주는 미리 정하시면 시간에 맞춰 내갑니다.</p>
+      <table class="gtable">
+        <thead><tr><th>인원</th><th>자리와 조건</th></tr></thead>
+        <tbody>
+          <tr><td>10~19명<small>단체석</small></td><td>2층 단체석을 쓰고, 안주는 플래터 두 개를 먼저 고르시면 됩니다. 예약 시 1인 5,000원 보증금을 받으며 방문하시면 결제 금액에서 빼 드립니다.</td></tr>
+          <tr><td>20~40명<small>대관</small></td><td>화요일부터 목요일 17시~23시에 1층 전체를 빌릴 수 있습니다. 대관료는 따로 없고 1인당 음료와 안주 합쳐 35,000원 이상이 기준입니다.</td></tr>
+          <tr><td>양조장 포함<small>투어 단체</small></td><td>토·일요일 투어 회차를 통째로 예약하실 수 있습니다. 12명이 넘으면 두 회차로 나누어 진행합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <form class="gform" id="groupForm" novalidate>
+      <h3>단체 예약 문의</h3>
+      <div class="two">
+        <div class="fld"><label for="gn">단체명 또는 이름</label><input class="inp" id="gn"></div>
+        <div class="fld"><label for="gp">연락처</label><input class="inp" id="gp" type="tel" placeholder="010-0000-0000"></div>
+      </div>
+      <div class="two">
+        <div class="fld"><label for="gd">희망 날짜</label><input class="inp" id="gd" type="date"></div>
+        <div class="fld"><label for="gc">인원</label><select class="inp" id="gc"><option>10~19명</option><option>20~29명</option><option>30~40명</option></select></div>
+      </div>
+      <div class="fld"><label for="gm">요청 사항</label><textarea class="inp" id="gm" placeholder="시작 시간, 좋아하시는 맥주 스타일, 알레르기 등"></textarea></div>
+      <button class="btn" type="submit">문의 보내기</button>
+      <p class="msg" id="groupMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="s alt" id="hours">
+  <div class="wrap grid2" style="grid-template-columns:minmax(0,5fr) minmax(0,6fr)">
+    <div>
+      <h2>영업시간</h2>
+      <table class="htab" id="htab">
+        <tr data-d="2"><th>화</th><td>17:00 – 24:00</td></tr>
+        <tr data-d="3"><th>수</th><td>17:00 – 24:00</td></tr>
+        <tr data-d="4"><th>목</th><td>17:00 – 24:00</td></tr>
+        <tr data-d="5"><th>금</th><td>17:00 – 01:00</td></tr>
+        <tr data-d="6"><th>토</th><td>13:00 – 01:00</td></tr>
+        <tr data-d="0"><th>일</th><td>13:00 – 23:00</td></tr>
+        <tr class="off" data-d="1"><th>월</th><td>정기 휴무</td></tr>
+      </table>
+      <p class="hnote">주문은 마감 한 시간 전까지 받습니다. 공휴일에는 일요일 시간으로 엽니다.</p>
+      <dl class="addr">
+        <dt>주소</dt><dd>서울 성동구 뚝섬로7길 19, 지하 1층~1층</dd>
+        <dt>전화</dt><dd>02-555-0187</dd>
+        <dt>오는 길</dt><dd>서울숲역 4번 출구에서 도보 6분. 건물 뒤편에 주차 4대 자리가 있고, 맥주를 드시는 분은 대리운전을 이용해 주세요.</dd>
+      </dl>
+    </div>
+    <div class="mapbox">
+      <svg viewBox="0 0 560 460" role="img" aria-label="하프문 브루어리 약도. 서울숲역 4번 출구에서 뚝섬로를 따라 동쪽으로 걷다 7길로 꺾으면 오른쪽 건물 지하 1층에 있습니다.">
+        <rect width="560" height="460" fill="#fbf6e8"/>
+        <g fill="#dccfb0" stroke="#14213d" stroke-width="2">
+          <rect x="24" y="24" width="150" height="110"/><rect x="200" y="24" width="140" height="110"/><rect x="366" y="24" width="170" height="110"/>
+          <rect x="24" y="190" width="150" height="100"/><rect x="366" y="190" width="170" height="100"/>
+          <rect x="24" y="346" width="150" height="90"/><rect x="200" y="346" width="140" height="90"/><rect x="366" y="346" width="170" height="90"/>
+        </g>
+        <rect x="200" y="190" width="140" height="100" fill="#14213d" stroke="#14213d" stroke-width="2"/>
+        <path d="M270 190a30 30 0 0 1 0 60z" fill="#fca311"/><circle cx="270" cy="220" r="30" fill="none" stroke="#fca311" stroke-width="2.4"/>
+        <g fill="#14213d" font-family="Noto Sans KR,Malgun Gothic,sans-serif" font-weight="700">
+          <text x="58" y="318" font-size="15">뚝섬로</text>
+          <text x="400" y="318" font-size="15">뚝섬로</text>
+          <text x="184" y="168" font-size="13" transform="rotate(-90 190 160)">7길</text>
+          <text x="214" y="282" font-size="14" fill="#fff">하프문 브루어리</text>
+        </g>
+        <circle cx="48" cy="164" r="13" fill="#fca311" stroke="#14213d" stroke-width="2"/><text x="43" y="169" font-size="13" font-weight="800" fill="#14213d" font-family="Noto Sans KR,sans-serif">4</text>
+        <text x="66" y="168" font-size="13" font-weight="700" fill="#14213d" font-family="Noto Sans KR,Malgun Gothic,sans-serif">서울숲역 4번 출구</text>
+        <path d="M60 164H187V190" stroke="#d98700" stroke-width="3.5" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/>
+        <path d="M187 164H270V186" stroke="#d98700" stroke-width="3.5" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/>
+        <text x="390" y="420" font-size="12" fill="#47536b" font-family="Noto Sans KR,Malgun Gothic,sans-serif">약도는 실제 축척과 다릅니다</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15" stroke="#fca311" stroke-width="2.4"/><path d="M17 2a15 15 0 0 1 0 30z" fill="#fca311"/></svg><span>하프문 브루어리<small>HALFMOON BREWERY</small></span></a>
+        <div><b>상호</b> (주)하프문양조 &nbsp; <b>대표</b> 한도윤</div>
+        <div><b>사업자등록번호</b> 214-87-60315 &nbsp; <b>주류제조 면허</b> 서울성동 제2024-9호</div>
+        <div><b>주소</b> 서울 성동구 뚝섬로7길 19, 지하 1층~1층</div>
+      </div>
+      <div>
+        <div><b>전화</b> 02-555-0187</div>
+        <div><b>이메일</b> hello@halfmoon-brewery.example</div>
+        <div>만 19세 미만은 입장하실 수 없습니다. 지나친 음주는 건강을 해칩니다.</div>
+      </div>
+    </div>
+    <div class="legal"><a href="#" data-x>이용약관</a><a href="#" data-x>개인정보 처리방침</a><span>© 2026 하프문 브루어리. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var won=function(n){return n.toLocaleString('ko-KR')+'원'};
+
+  var burger=$('#burger'),nav=$('#nav');
+  burger.addEventListener('click',function(){
+    var o=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',o);
+    burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');
+  });
+  $$('a',nav).forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','메뉴 열기')})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.focus()}});
+  $$('[data-x]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+
+  var BEERS=[
+    {no:1,name:'초승',en:'Crescent Pils',style:'라거',kind:'필스너',abv:4.8,ibu:28,price:6500,size:'500ml',desc:'독일산 필스너 맥아에 사츠 홉. 목 넘김이 깨끗한 라거입니다.'},
+    {no:2,name:'하현',en:'Waning Hefe',style:'밀맥주',kind:'헤페바이젠',abv:5.0,ibu:12,price:6500,size:'500ml',desc:'밀 맥아 절반. 바나나와 정향 향이 나고 탁합니다.'},
+    {no:3,name:'상현',en:'Waxing Pale',style:'에일',kind:'페일 에일',abv:5.2,ibu:35,price:7000,size:'500ml',desc:'시트라와 카스케이드 홉. 자몽 껍질 같은 쌉쌀함이 남습니다.'},
+    {no:4,name:'달빛 앰버',en:'Moonlit Amber',style:'에일',kind:'앰버 에일',abv:5.4,ibu:24,price:7000,size:'500ml',desc:'구운 카라멜 맥아를 써서 토스트와 캐러멜 맛이 납니다.'},
+    {no:5,name:'보름',en:'Full Moon WCIPA',style:'IPA',kind:'웨스트코스트 IPA',abv:6.8,ibu:62,price:8000,size:'500ml',desc:'맑고 쓴 IPA. 소나무와 감귤 껍질 향, 끝맛이 마릅니다.'},
+    {no:6,name:'달무리',en:'Halo NEIPA',style:'IPA',kind:'뉴잉글랜드 IPA',abv:6.2,ibu:38,price:8500,size:'500ml',desc:'오트밀을 넣어 부드럽고 탁합니다. 망고와 복숭아 향.'},
+    {no:7,name:'만월',en:'Double Full DIPA',style:'IPA',kind:'더블 IPA',abv:8.0,ibu:75,price:9000,size:'400ml',desc:'홉을 두 배로 넣었습니다. 쓴맛이 길고 알코올 온기가 있습니다.',out:true},
+    {no:8,name:'그믐',en:'New Moon Oatmeal',style:'스타우트',kind:'오트밀 스타우트',abv:5.5,ibu:30,price:7500,size:'500ml',desc:'커피와 다크 초콜릿 맛. 오트밀 덕에 질감이 부드럽습니다.'},
+    {no:9,name:'월식',en:'Eclipse Imperial',style:'스타우트',kind:'임페리얼 스타우트',abv:9.2,ibu:55,price:9500,size:'300ml',desc:'오크칩에 넉 달 숙성. 건포도와 바닐라 향, 천천히 마시는 맥주입니다.'},
+    {no:10,name:'은하수',en:'Milky Way Sour',style:'사워',kind:'살구 사워 에일',abv:4.4,ibu:8,price:7500,size:'500ml',desc:'살구를 넣어 발효했습니다. 새콤하고 도수가 낮아 가볍게 마십니다.'}
+  ];
+  var STYLES=['전체','라거','밀맥주','에일','IPA','스타우트','사워'];
+  var st={style:'전체',sort:'no'};
+  var sc=$('#styleChips'),opened={};
+  STYLES.forEach(function(t){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=t;b.setAttribute('aria-pressed',String(st.style===t));
+    b.addEventListener('click',function(){st.style=t;$$('.chip',sc).forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');render()});
+    sc.appendChild(b);
+  });
+  $('#sort').addEventListener('change',function(e){st.sort=e.target.value;render()});
+  function render(){
+    var list=BEERS.filter(function(b){return st.style==='전체'||b.style===st.style});
+    var s={no:function(a,b){return a.no-b.no},abv:function(a,b){return a.abv-b.abv},abvd:function(a,b){return b.abv-a.abv},ibu:function(a,b){return a.ibu-b.ibu},ibud:function(a,b){return b.ibu-a.ibu},price:function(a,b){return a.price-b.price}}[st.sort];
+    list.sort(s);
+    var box=$('#tapList');box.innerHTML='';
+    if(!list.length){box.innerHTML='<p class="empty">조건에 맞는 맥주가 오늘은 걸려 있지 않습니다.</p>'}
+    list.forEach(function(b){
+      var art=document.createElement('div');art.className='tap'+(b.out?' out':'')+(opened[b.no]?' open':'');
+      art.innerHTML='<button type="button" class="tap-row" aria-expanded="'+(!!opened[b.no])+'"><span class="no">'+(b.no<10?'0':'')+b.no+'</span>'+
+        '<span class="nm">'+b.name+(b.out?'<span class="soldout">오늘은 다 나감</span>':'')+'<small>'+b.kind+' · '+b.en+'</small></span>'+
+        '<span class="abv">'+b.abv.toFixed(1)+'%</span><span class="pr">'+b.price.toLocaleString('ko-KR')+'</span></button>'+
+        '<div class="tap-more">'+b.desc+'<div class="ibu"><span>쓴맛 IBU '+b.ibu+'</span><span class="bar"><i style="width:'+Math.min(100,b.ibu)+'%"></i></span><span>'+b.size+'</span></div></div>';
+      var btn=$('.tap-row',art);
+      btn.addEventListener('click',function(){opened[b.no]=!opened[b.no];art.classList.toggle('open',opened[b.no]);btn.setAttribute('aria-expanded',!!opened[b.no])});
+      box.appendChild(art);
+    });
+    $('#countTxt').textContent='열 개 중 '+list.length+'개 표시';
+  }
+  render();
+
+  var dow=['일','월','화','수','목','금','토'];
+  var dates=[],d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+1);
+  while(dates.length<6){if(d.getDay()===0||d.getDay()===6)dates.push(new Date(d));d.setDate(d.getDate()+1)}
+  var times=['14:00','16:00'];
+  var sel={date:null,time:null,n:2};
+  var dBox=$('#dates'),sBox=$('#slots');
+  function seats(dt,t){return 12-((dt.getDate()*5+(t==='14:00'?3:7))%9)}
+  dates.forEach(function(dt){
+    var b=document.createElement('button');b.type='button';b.className='pick';b.setAttribute('aria-pressed','false');
+    b.innerHTML=(dt.getMonth()+1)+'월 '+dt.getDate()+'일<small>'+dow[dt.getDay()]+'요일</small>';
+    b.addEventListener('click',function(){sel.date=dt;sel.time=null;$$('.pick',dBox).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');drawSlots();sum()});
+    dBox.appendChild(b);
+  });
+  function drawSlots(){
+    sBox.innerHTML='';
+    if(!sel.date){sBox.innerHTML='<span style="font-size:14px;color:var(--mut)">날짜를 먼저 골라 주세요</span>';return}
+    times.forEach(function(t){
+      var n=seats(sel.date,t),b=document.createElement('button');b.type='button';b.className='pick';b.setAttribute('aria-pressed',String(sel.time===t));
+      b.innerHTML=t+'<small>잔여 '+n+'석</small>';
+      b.addEventListener('click',function(){sel.time=t;if(sel.n>n)sel.n=n;$('#pc').textContent=sel.n;$$('.pick',sBox).forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');sum()});
+      sBox.appendChild(b);
+    });
+  }
+  function maxN(){return sel.date&&sel.time?seats(sel.date,sel.time):12}
+  $('#minus').addEventListener('click',function(){if(sel.n>1){sel.n--;$('#pc').textContent=sel.n;sum()}});
+  $('#plus').addEventListener('click',function(){if(sel.n<maxN()){sel.n++;$('#pc').textContent=sel.n;sum()}});
+  function sum(){
+    $('#sumPrice').textContent=won(sel.n*15000);
+    $('#sumTxt').textContent=sel.date&&sel.time?(sel.date.getMonth()+1)+'월 '+sel.date.getDate()+'일 '+sel.time+', '+sel.n+'명':(sel.date?'회차를 골라 주세요':'날짜와 회차를 골라 주세요');
+  }
+  drawSlots();sum();
+  $('#tourForm').addEventListener('submit',function(e){
+    e.preventDefault();var m=$('#tourMsg'),n=$('#tn').value.trim(),p=$('#tp').value.replace(/\D/g,'');
+    if(!sel.date||!sel.time){m.textContent='날짜와 회차를 골라 주세요.';return}
+    if(!n){m.textContent='이름을 적어 주세요.';return}
+    if(p.length<9){m.textContent='연락처를 숫자로 9자리 이상 적어 주세요.';return}
+    m.textContent='투어 예약이 접수되었습니다. 확인 문자를 보내 드립니다.';
+  });
+  $('#groupForm').addEventListener('submit',function(e){
+    e.preventDefault();var m=$('#groupMsg');
+    if(!$('#gn').value.trim()||$('#gp').value.replace(/\D/g,'').length<9){m.textContent='단체명과 연락처를 적어 주세요.';return}
+    m.textContent='문의가 접수되었습니다. 확인 후 연락드리겠습니다.';
+  });
+
+  var td=$('#htab tr[data-d="'+new Date().getDay()+'"]');if(td)td.classList.add('today');
+})();
+</script>
+<div class="qm"><a href="tel:025550187" aria-label="전화 02-555-0187">전화</a><a href="#tour">투어</a></div>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>

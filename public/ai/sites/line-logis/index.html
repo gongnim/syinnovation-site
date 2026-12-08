@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script id="sy-calm">(function(){var R=window.IntersectionObserver;if(R){window.IntersectionObserver=function(cb){var s=this;this.observe=function(el){setTimeout(function(){try{cb([{isIntersecting:true,intersectionRatio:1,target:el,boundingClientRect:el.getBoundingClientRect(),time:0}],s)}catch(e){}},0)};this.unobserve=function(){};this.disconnect=function(){};this.takeRecords=function(){return[]}}}var A=EventTarget.prototype.addEventListener;EventTarget.prototype.addEventListener=function(t,f,o){if(t==='scroll'&&(this===window||this===document||this===document.documentElement||this===document.body))return;return A.call(this,t,f,o)};document.documentElement.classList.add('sy-boot');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sy-boot')},350)})})();</script>
+<style id="sy-calm-css">html{scroll-behavior:auto!important}html.sy-boot *,html.sy-boot *::before,html.sy-boot *::after{transition:none!important;animation-duration:.001s!important;animation-delay:0s!important}</style>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>라인로지스 | 화물 운송, 창고 보관, 풀필먼트와 운송장 조회</title>
+<meta name="description" content="라인로지스는 수도권에서 전국 주요 도시까지 정기 노선으로 화물을 운송하고, 창고 보관과 풀필먼트를 운영합니다. 구간별 소요 일수, 운송장 조회, 운임 문의, 물류센터 위치를 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1e40af;--blue-d:#172e80;--navy:#0e1740;--lime:#fbbf24;
+  --ink:#0e1530;--muted:#4a5270;--bg:#f2f4fa;--white:#fff;--line:#d3d9ea;
+  --r1:4px;--r2:10px;
+  --sans:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --lat:'Bebas Neue','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --pad:clamp(20px,5vw,60px);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.72 var(--sans);word-break:keep-all;-webkit-font-smoothing:antialiased}
+p{margin:0}a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--lat);letter-spacing:-.03em}
+html{font-synthesis-weight:none}
+h1{font-weight:800;font-size:clamp(28px,3.3vw,44px);line-height:1.22}
+h2{font-weight:800;font-size:clamp(24px,2.6vw,34px);line-height:1.28}
+h3{font-weight:700;font-size:20px;line-height:1.4}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.num{font-family:var(--lat);font-weight:700;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.on-blue :focus-visible,.navy :focus-visible{outline-color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border:2px solid var(--blue);background:var(--blue);color:#fff;font:700 16px/1 var(--sans);text-decoration:none;border-radius:var(--r1);cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.btn.lime{background:var(--lime);border-color:var(--lime);color:var(--navy)}
+.btn.lime:hover{background:#fcd34d;border-color:#fcd34d}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{background:#fff;color:var(--blue)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 23px/1 var(--sans);letter-spacing:-.04em;color:var(--blue)}
+.logo svg{width:32px;height:28px}
+.nav{display:flex;gap:30px}
+.nav a{text-decoration:none;font-weight:700;font-size:15px;padding:6px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-color:var(--lime)}
+.top .btn{min-height:42px;padding:0 20px;font-size:14px}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;padding:0}
+.burger span{display:block;width:22px;height:3px;background:var(--blue);margin:5px auto;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;padding:clamp(36px,4.5vw,64px) 0 clamp(40px,5vw,72px)}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero .lead{margin-top:18px;font-size:16.5px;color:#dbe3ff;max-width:30em}
+.hero-ph{margin:0}
+.hero-ph img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r2)}
+.qs{margin-top:28px;background:#fff;color:var(--ink);padding:16px 18px 18px;border-radius:var(--r2);max-width:560px}
+.qtabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.qtabs button{border:0;background:none;padding:10px 14px;font:700 15px var(--sans);color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px}
+.qtabs button:hover{color:var(--ink)}
+.qtabs button[aria-selected=true]{color:var(--blue);border-bottom-color:var(--blue)}
+.qs label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.qs .row{display:flex;gap:10px}
+.qs input{flex:1;min-width:0;min-height:52px;padding:0 14px;border:2px solid #aab4d4;border-radius:var(--r1);font:700 22px var(--lat);letter-spacing:.03em;color:var(--ink)}
+.qs input:focus{border-color:var(--blue)}
+.qs input::placeholder{font-weight:600;color:#7a83a3}
+.qs .btn{min-height:52px}
+.qs .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qs .r2 select{min-height:48px}
+.qres{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+.qres b{font:700 28px/1 var(--lat);color:var(--blue)}
+.qres span{font-size:14px;color:var(--muted)}
+.qres a{font-weight:700;font-size:14px;color:var(--blue)}
+.qs [hidden]{display:none!important}
+.hero h1,.hero .lead,.qs,.hero-ph{animation:up .8s ease both}.hero .lead{animation-delay:.1s}.qs{animation-delay:.2s}.hero-ph{animation-delay:.15s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+
+section{padding:clamp(48px,6vw,84px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head p{max-width:28em;color:var(--muted)}
+
+/* services */
+.sv{border-top:3px solid var(--ink)}
+.svr{display:grid;grid-template-columns:1.1fr 1.3fr;gap:clamp(20px,3vw,48px);padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+.svr h3{font-size:22px;font-weight:800}
+.svr .d{margin-top:10px;color:var(--muted);max-width:26em}
+.svr dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:10px 16px;font-size:15px}
+.svr dt{font-weight:700;color:var(--blue)}
+.svr dd{margin:0}
+
+.pic{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--r2)}
+.svband{margin-bottom:32px}.svband .pic{aspect-ratio:21/7;object-position:50% 55%}
+.cn .pic{aspect-ratio:3/4;object-position:50% 60%;margin-top:0}
+.cn .ph2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+.cn .ph2 .pic{aspect-ratio:4/5}
+/* routes */
+.rt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tw{overflow-x:auto;border-top:3px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:15px 16px 15px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:14px;font-weight:700;color:var(--muted);white-space:nowrap}
+tbody th{font-size:17px;color:var(--ink);white-space:nowrap}
+.bar{display:flex;align-items:center;gap:12px;min-width:200px}
+.bar i{display:block;height:12px;background:var(--blue);border-radius:2px}
+.bar i.x{background:var(--lime);outline:1px solid #d9a21b}
+.bar b{font:700 24px/1 var(--lat);white-space:nowrap}
+.bar b small{font:700 14px var(--sans)}
+.yes{display:inline-block;padding:2px 10px;background:#e1e8ff;color:var(--blue-d);font-weight:700;font-size:14px;border-radius:2px}
+.no{color:#69718f;font-size:14px}
+.tnote{margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* track */
+.navy{background:var(--navy);color:#e9edff}
+.navy h2{color:#fff}
+.tr{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,80px);align-items:start}
+.tr .lead{margin-top:16px;color:#aab4d8;max-width:24em}
+.tf{margin-top:28px}
+.tf label{display:block;font-weight:700;margin-bottom:8px;color:#fff;font-size:15px}
+.tf .row{display:flex;gap:10px}
+.tf input{flex:1;min-width:0;min-height:56px;padding:0 16px;border:2px solid #3b4672;border-radius:var(--r1);background:#141b44;color:#fff;font:700 26px var(--lat);letter-spacing:.03em}
+.tf input::placeholder{color:#7482b3;font-weight:600}
+.tf input:focus{border-color:var(--lime)}
+.tf .btn{min-height:56px}
+.ex{margin-top:16px;font-size:14px;color:#aab4d8}
+.ex button{margin:6px 8px 0 0;min-height:40px;padding:0 14px;background:transparent;border:1.5px solid #3b4672;color:#e9edff;font:700 18px var(--lat);cursor:pointer;border-radius:var(--r1)}
+.ex button:hover{border-color:var(--lime);color:var(--lime)}
+.out{background:#fff;color:var(--ink);border-radius:var(--r2);padding:28px;min-height:200px}
+.out .empty{color:var(--muted);padding:12px 0}
+.out .err{color:#a1281f;font-weight:700}
+.sum{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:16px}
+.sum .no2{font:700 28px/1.2 var(--lat);letter-spacing:.01em}
+.sum .st{font-weight:800;font-size:22px;color:var(--blue)}
+.sum .st.done{color:#176b36}
+.stp{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);position:relative}
+.stp li{position:relative;text-align:center;font-size:13px;font-weight:700;color:#7a83a3;padding-top:34px;line-height:1.35}
+.stp li::before{content:"";position:absolute;top:8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#fff;border:3px solid #c3cae2;z-index:1}
+.stp li::after{content:"";position:absolute;top:14px;left:-50%;width:100%;height:4px;background:#c3cae2}
+.stp li:first-child::after{display:none}
+.stp li.d{color:var(--ink)}
+.stp li.d::before{background:var(--blue);border-color:var(--blue)}
+.stp li.d::after{background:var(--blue)}
+.stp li.c{color:var(--blue)}
+.stp li.c::before{background:var(--lime);border-color:var(--blue);box-shadow:0 0 0 4px rgba(16,56,200,.15)}
+.stp li.c::after{background:var(--blue)}
+.meta{margin:28px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 24px;font-size:15px}
+.meta div{border-top:1px solid var(--line);padding-top:10px}
+.meta dt{font-size:13px;font-weight:700;color:var(--muted)}
+.meta dd{margin:2px 0 0;font-weight:700}
+.log{list-style:none;margin:24px 0 0;padding:0;border-top:2px solid var(--ink)}
+.log li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.log time{font:600 14px var(--lat);color:var(--muted);white-space:nowrap}
+.log b{display:block}
+.log span{color:var(--muted);font-size:14px}
+
+/* rate */
+.rate{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,72px);align-items:start;margin-top:8px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.fg .full{grid-column:1/-1}
+.fl{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+select,input[type=text],input[type=tel],input[type=number],input[type=date],textarea{width:100%;min-height:48px;padding:0 12px;border:2px solid #b9c1dc;background:#fff;color:var(--ink);font:400 16px var(--sans);border-radius:var(--r1)}
+textarea{padding:10px 12px;min-height:100px;resize:vertical;line-height:1.6}
+select:focus,input:focus,textarea:focus{border-color:var(--blue)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--blue);flex:none}
+#rf .btn{width:100%;min-height:54px}
+.msg{margin-top:12px;font-weight:700;color:var(--blue);min-height:22px}
+.est{background:var(--blue);color:#fff;padding:28px;border-radius:var(--r2);}
+.est h3{font-size:18px;color:#dbe3ff}
+.est .big{margin-top:12px;font:700 clamp(34px,3.6vw,46px)/1.1 var(--lat);color:var(--lime);letter-spacing:-.02em}
+.est .big small{font:700 20px var(--sans);color:#fff;margin-left:4px}
+.est dl{margin:20px 0 0;border-top:1px solid rgba(255,255,255,.3);padding-top:16px;display:grid;grid-template-columns:96px 1fr;gap:10px 14px;font-size:15px}
+.est dt{color:#c4cffb}
+.est dd{margin:0;font-weight:700}
+.est p{margin-top:16px;font-size:14px;color:#c4cffb}
+
+/* centers */
+.cn{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.plan{border:2px solid var(--ink);background:#fff;overflow:hidden}
+.plan svg{display:block;width:100%;height:auto}
+.ctab h3{font-size:20px}
+.cl{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.cl li{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px 20px}
+.cl li.main h3::after{content:"본센터";margin-left:10px;padding:2px 9px;background:var(--lime);color:var(--navy);font-size:13px;font-weight:800;border-radius:2px;vertical-align:2px}
+.cl p{font-size:15px;color:var(--muted);grid-column:1/-1}
+.cl a{font:700 21px var(--lat);color:var(--blue);text-decoration:none;align-self:center}
+.cl a:hover{text-decoration:underline}
+.how{margin-top:28px;font-size:15px}
+.how dt{font-weight:700;color:var(--blue);margin-top:12px}
+.how dd{margin:2px 0 0}
+
+footer{background:var(--navy);color:#aab4d8;padding:44px 0 90px;font-size:14px;line-height:1.9}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:28px}
+footer b{display:block;color:#fff;font:800 20px var(--sans);margin-bottom:6px}
+footer a{color:#e9edff;margin-left:20px}
+footer .cp{display:block;margin-top:10px;color:#7f8bb8}
+
+
+.qk{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 18px;border-radius:var(--r2);box-shadow:0 8px 22px rgba(30,64,175,.4);transition:background-color .15s}
+.qk:hover{background:#1a3590}
+@media (max-width:700px){.qk{display:none}}
+@media (prefers-reduced-motion:reduce){
+  
+  .hero h1,.hero .lead,.qs,.hero-ph{animation:none}
+}
+@media (max-width:1040px){
+  .hero .grid,.tr,.rate,.cn{grid-template-columns:minmax(0,1fr)}
+  .est{position:static}
+  .svr{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav{position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px var(--pad) 18px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .top .btn.hd{display:none}
+}
+@media (max-width:700px){
+  .stp{grid-template-columns:1fr;gap:0}
+  .stp li{text-align:left;padding:0 0 20px 36px;font-size:15px}
+  .stp li::before{left:0;top:2px;margin-left:0}
+  .stp li::after{left:9px;top:-18px;width:4px;height:100%}
+  .stp li:first-child::after{display:none}
+  .fg{grid-template-columns:1fr}
+  .meta{grid-template-columns:1fr}
+  .log li{grid-template-columns:1fr;gap:2px}
+  .qs .row,.tf .row{flex-direction:column}
+  .tw table{min-width:560px}
+  .svr dl{grid-template-columns:90px 1fr}
+  .out{padding:20px}
+  footer .wrap{grid-template-columns:1fr}
+  footer a{margin:0 20px 0 0}
+  .est dl{grid-template-columns:80px 1fr}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="라인로지스 처음으로">
+      <svg viewBox="0 0 32 28" aria-hidden="true"><path d="M2 26L14 2h6L8 26z" fill="#1e40af"/><path d="M12 26L24 2h6L18 26z" fill="#1e40af"/><path d="M7 26L19 2h2L9 26z" fill="#fbbf24" opacity="0"/></svg>
+      라인로지스
+    </a>
+    <nav class="nav" id="nav" aria-label="주 메뉴">
+      <a href="#service">서비스</a>
+      <a href="#route">운송 구간</a>
+      <a href="#track">화물 조회</a>
+      <a href="#rate">운임 문의</a>
+      <a href="#center">물류센터</a>
+    </nav>
+    <a class="btn hd" href="#rate">운임 문의</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero on-blue">
+  <div class="wrap grid">
+    <div>
+      <h1>화물이 지금 어느 단계인지<br><em>번호 하나로</em> 확인합니다</h1>
+      <p class="lead">수도권에서 출발해 전국 주요 도시까지 정기 노선으로 운행합니다. 집하는 평일 오후 5시까지 접수하고, 접수부터 배송 완료까지 7단계를 조회할 수 있습니다.</p>
+      <div class="qs">
+        <div class="qtabs" role="tablist" aria-label="조회 종류">
+          <button type="button" role="tab" id="qt1" aria-selected="true" aria-controls="qs" data-t="trk">운송장 조회</button>
+          <button type="button" role="tab" id="qt2" aria-selected="false" aria-controls="qr" tabindex="-1" data-t="rate">구간 소요일 조회</button>
+        </div>
+        <form id="qs" role="tabpanel" aria-labelledby="qt1">
+          <label for="qsIn">운송장 번호 12자리</label>
+          <div class="row"><input id="qsIn" inputmode="numeric" autocomplete="off" placeholder="6401-0000-0000"><button class="btn" type="submit">조회</button></div>
+        </form>
+        <div id="qr" role="tabpanel" aria-labelledby="qt2" hidden>
+          <div class="r2"><div><label for="hFrom">출발</label><select id="hFrom"></select></div><div><label for="hTo">도착</label><select id="hTo"></select></div></div>
+          <div class="qres" aria-live="polite"><div><b id="hDays">-</b> <span id="hCut"></span></div><a href="#rate">운임 문의하기</a></div>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-ph"><img src="/ai/photos/line-logis/hero.jpg" alt="고속도로를 달리는 컨테이너 트레일러" width="1000" height="667"></figure>
+  </div>
+</div>
+
+<section id="service" style="padding-top:clamp(24px,4vw,56px)">
+  <div class="wrap">
+    <div class="head"><h2>서비스</h2><p>화물 운송이 기본이고, 창고 보관과 풀필먼트는 운송과 묶어서도 따로도 이용할 수 있습니다.</p></div>
+    <div class="svband"><img class="pic" src="/ai/photos/line-logis/road.jpg" alt="가로수 길을 달리는 노란색 화물 트럭" width="1000" height="667"></div>
+    <div class="sv">
+      <article class="svr">
+        <div><h3>화물 운송</h3><p class="d">서울, 인천, 경기 출발 정기 노선으로 파레트와 박스 화물을 보냅니다. 노선과 소요 일수는 아래 운송 구간 표에서 확인하세요.</p></div>
+        <dl>
+          <dt>차량</dt><dd>1톤부터 25톤까지 카고, 윙바디, 탑차. 냉장·냉동 탑차는 별도 배차</dd>
+          <dt>화물 단위</dt><dd>파레트 단위, 박스 단위. 택배 상자 한두 개는 받지 않습니다.</dd>
+          <dt>집하 마감</dt><dd>평일 17:00. 마감 이후 접수분은 다음 영업일에 집하합니다.</dd>
+          <dt>급송</dt><dd>대전, 청주, 대구, 부산은 전용 차량 급송이 가능합니다.</dd>
+        </dl>
+      </article>
+      <article class="svr">
+        <div><h3>창고·보관</h3><p class="d">인천 본센터와 부산 센터에 상온 창고가 있습니다. 파레트를 랙에 올려 보관하고, 입출고는 운송과 같은 차량으로 처리합니다.</p></div>
+        <dl>
+          <dt>보관 방식</dt><dd>상온 랙 보관, 파레트 단위. 냉장·냉동은 센터에 문의</dd>
+          <dt>요금 기준</dt><dd>파레트 1장당 일 단위. 입출고비는 별도</dd>
+          <dt>입출고 시간</dt><dd>평일 08:00 ~ 18:00. 야간 입고는 사전 예약</dd>
+          <dt>재고 확인</dt><dd>입출고 내역을 매일 오전 이메일로 보내 드립니다.</dd>
+        </dl>
+      </article>
+      <article class="svr">
+        <div><h3>풀필먼트</h3><p class="d">쇼핑몰 주문이 들어오면 보관 중인 상품을 꺼내 포장하고 택배로 내보냅니다. 반품이 돌아오면 검수까지 센터에서 처리합니다.</p></div>
+        <dl>
+          <dt>처리 순서</dt><dd>입고 검수, 보관, 피킹, 포장, 출고, 반품 검수</dd>
+          <dt>주문 마감</dt><dd>평일 14:00까지 들어온 주문은 당일 출고합니다.</dd>
+          <dt>주문 연동</dt><dd>쇼핑몰 주문 파일(엑셀)이나 연동 프로그램으로 받습니다.</dd>
+          <dt>포장</dt><dd>박스 크기별 포장, 완충재, 송장 부착, 사은품 동봉</dd>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="route" class="rt">
+  <div class="wrap">
+    <div class="head"><h2>운송 구간과 소요 일수</h2><p>수도권 출발 일반 화물 기준이며, 소요 일수는 영업일로 셉니다. 반대로 수도권으로 올 때도 같습니다.</p></div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>도착 지역</th><th>일반 화물 소요</th><th>급송</th><th>집하 마감</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">대전 · 세종</th><td><div class="bar"><i style="width:56px"></i><b>1<small>일</small></b></div></td><td><span class="yes">가능</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">청주</th><td><div class="bar"><i style="width:56px"></i><b>1<small>일</small></b></div></td><td><span class="yes">가능</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">전주</th><td><div class="bar"><i style="width:56px"></i><b>1<small>일</small></b></div></td><td><span class="no">불가</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">광주</th><td><div class="bar"><i style="width:56px"></i><b>1<small>일</small></b></div></td><td><span class="no">불가</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">대구</th><td><div class="bar"><i style="width:56px"></i><b>1<small>일</small></b></div></td><td><span class="yes">가능</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">부산</th><td><div class="bar"><i style="width:56px"></i><i class="x" style="width:56px;margin-left:-8px"></i><b>1 ~ 2<small>일</small></b></div></td><td><span class="yes">가능</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">울산 · 포항</th><td><div class="bar"><i style="width:112px"></i><b>2<small>일</small></b></div></td><td><span class="no">불가</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">창원 · 마산</th><td><div class="bar"><i style="width:112px"></i><b>2<small>일</small></b></div></td><td><span class="no">불가</span></td><td>평일 17:00</td></tr>
+          <tr><th scope="row">강릉 · 속초</th><td><div class="bar"><i style="width:112px"></i><b>2<small>일</small></b></div></td><td><span class="no">불가</span></td><td>평일 16:00</td></tr>
+          <tr><th scope="row">제주</th><td><div class="bar"><i style="width:168px"></i><b>3<small>일 (선박)</small></b></div></td><td><span class="no">불가</span></td><td>평일 15:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tnote">부산의 앞쪽 막대는 익일 오후 도착, 뒤쪽 막대는 모레 오전 도착입니다. 제주는 기상으로 선박이 결항하면 하루 이상 늦어질 수 있습니다. 도서 산간 지역은 별도 문의해 주십시오.</p>
+  </div>
+</section>
+
+<section id="track" class="navy">
+  <div class="wrap tr">
+    <div>
+      <h2>화물 조회</h2>
+      <p class="lead">운송장 번호 12자리를 입력하면 현재 단계와 지나온 거점이 나옵니다.</p>
+      <form class="tf" id="tf">
+        <label for="tIn">운송장 번호</label>
+        <div class="row"><input id="tIn" inputmode="numeric" autocomplete="off" placeholder="6401-0000-0000" maxlength="14"><button class="btn lime" type="submit">조회</button></div>
+        <div class="ex">최근 조회한 번호 <br>
+          <button type="button" data-n="640122081735">6401-2208-1735</button><button type="button" data-n="640133509021">6401-3350-9021</button><button type="button" data-n="640144170066">6401-4417-0066</button>
+        </div>
+      </form>
+    </div>
+    <div class="out" id="out" aria-live="polite"><p class="empty">번호를 입력하고 조회를 누르면 이곳에 결과가 나옵니다.</p></div>
+  </div>
+</section>
+
+<section id="rate">
+  <div class="wrap">
+    <div class="head"><h2>운임 문의</h2><p>구간과 화물을 고르면 소요 일수와 추천 차종이 오른쪽에 나옵니다. 운임은 중량, 부피, 구간으로 산정해 영업일 1일 이내에 회신합니다.</p></div>
+    <div class="rate">
+      <form id="rf"  novalidate>
+        <div class="fg">
+          <div><label class="fl" for="rFrom">출발 지역</label><select id="rFrom"></select></div>
+          <div><label class="fl" for="rTo">도착 지역</label><select id="rTo"></select></div>
+          <div><label class="fl" for="rType">화물 종류</label>
+            <select id="rType"><option value="pal">일반 파레트 화물</option><option value="box">박스 화물</option><option value="cold">냉장·냉동 화물</option><option value="heavy">중량물·장척물</option></select></div>
+          <div><label class="fl" for="rW">총 중량 (kg)</label><input type="number" id="rW" min="1" max="30000" value="800" inputmode="numeric"></div>
+          <div><label class="fl" for="rP">파레트 또는 박스 수량</label><input type="number" id="rP" min="1" value="2" inputmode="numeric"></div>
+          <div><label class="fl" for="rD">희망 집하일</label><input type="date" id="rD"></div>
+          <div><label class="fl" for="rCo">회사명</label><input type="text" id="rCo" autocomplete="organization"></div>
+          <div><label class="fl" for="rTel">담당자 연락처</label><input type="tel" id="rTel" autocomplete="tel" placeholder="010-0000-0000"></div>
+          <div class="full"><label class="fl" for="rM">요청 사항</label><textarea id="rM" placeholder="상하차 장소의 지게차 유무, 도착지 하차 가능 시간, 정기 운송 여부 등"></textarea></div>
+          <div class="full"><label class="chk"><input type="checkbox" id="rA"><span>운임 회신을 위한 개인정보(회사명, 연락처) 수집에 동의합니다.</span></label></div>
+          <div class="full"><button class="btn" type="submit">운임 문의 보내기</button><p class="msg" id="rMsg" role="status"></p></div>
+        </div>
+      </form>
+      <aside class="est" aria-live="polite">
+        <h3>예상 운송 정보</h3>
+        <div class="big"><span id="eDays">-</span></div>
+        <dl>
+          <dt>구간</dt><dd id="eRoute">-</dd>
+          <dt>추천 차종</dt><dd id="eTruck">-</dd>
+          <dt>집하 마감</dt><dd id="eCut">-</dd>
+          <dt>회신</dt><dd>영업일 1일 이내</dd>
+        </dl>
+        <p id="eNote"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="center" class="rt">
+  <div class="wrap">
+    <div class="head"><h2>물류센터 위치</h2></div>
+    <div class="cn">
+      <div>
+        <div class="ph2"><img class="pic" src="/ai/photos/line-logis/yard.jpg" alt="컨테이너를 실은 트럭이 센터 마당에 서 있다" width="1000" height="1334"><img class="pic" src="/ai/photos/line-logis/highway.jpg" alt="국도를 달리는 화물 트럭" width="1000" height="1781"></div>
+        <ul class="cl">
+          <li class="main"><h3>인천 본센터</h3><a href="tel:0325550171">032-555-0171</a><p>인천 서구 물류로128번길 33 · 평일 08:00 ~ 19:00 · 집하, 보관, 풀필먼트</p></li>
+          <li><h3>대전 허브 터미널</h3><a href="tel:0425550132">042-555-0132</a><p>대전 대덕구 허브로 77 · 평일 08:00 ~ 19:00 · 간선 환적, 중부권 배송</p></li>
+          <li><h3>대구 센터</h3><a href="tel:0535550148">053-555-0148</a><p>대구 달서구 서부물류로 20길 14 · 평일 08:00 ~ 18:00 · 집하, 배송</p></li>
+          <li><h3>부산 센터</h3><a href="tel:0515550164">051-555-0164</a><p>부산 강서구 신항로210번길 9 · 평일 08:00 ~ 18:00 · 집하, 보관, 배송</p></li>
+        </ul>
+        <dl class="how">
+          <dt>인천 본센터 오시는 길</dt><dd>고속도로 IC에서 물류로를 따라 3분, 두 번째 사거리에서 우회전하면 정문입니다.</dd>
+          <dt>차량 진입</dt><dd>25톤 트레일러까지 진입할 수 있습니다. 상하차 도착 30분 전에 전화해 주십시오.</dd>
+          <dt>방문 접수</dt><dd>직접 가져오시는 화물은 정문 옆 접수동에서 받습니다. 대형 화물은 사전 예약을 부탁드립니다.</dd>
+        </dl>
+      </div>
+      <div class="plan">
+        <svg viewBox="0 0 640 520" role="img" aria-label="인천 본센터 배치도. 정문에서 들어와 접수동과 창고동, 하역장이 있고 IC 방향은 위쪽">
+          <rect width="640" height="520" fill="#eef1f9"/>
+          <g fill="#fff"><rect x="0" y="30" width="640" height="46"/><rect x="560" y="0" width="46" height="520"/></g>
+          <g stroke="#b5bfdc" stroke-width="1.5" stroke-dasharray="10 8"><path d="M0 53H640"/><path d="M583 0V520"/></g>
+          <text x="24" y="58" font-size="15" font-weight="700" fill="#4a5270" font-family="Noto Sans KR,sans-serif">물류로</text>
+          <g transform="translate(583 22)"><path d="M0 -14L12 6H-12Z" fill="#1e40af"/></g>
+          <text x="520" y="22" text-anchor="end" font-size="14" font-weight="700" fill="#1e40af" font-family="Noto Sans KR,sans-serif">IC 방향</text>
+          <rect x="40" y="110" width="440" height="250" fill="#c9d1ea"/>
+          <rect x="40" y="110" width="440" height="250" fill="none" stroke="#0e1530" stroke-width="3"/>
+          <g stroke="#0e1530" stroke-width="1.5" fill="#fff"><path d="M60 110h0"/>
+            <rect x="70" y="352" width="34" height="14"/><rect x="118" y="352" width="34" height="14"/><rect x="166" y="352" width="34" height="14"/><rect x="214" y="352" width="34" height="14"/><rect x="262" y="352" width="34" height="14"/><rect x="310" y="352" width="34" height="14"/><rect x="358" y="352" width="34" height="14"/><rect x="406" y="352" width="34" height="14"/></g>
+          <g stroke="#7d89b5" stroke-width="1.5" fill="none"><path d="M70 150H450M70 190H450M70 230H450M70 270H450M70 310H450" stroke-dasharray="4 6"/></g>
+          <text x="260" y="238" text-anchor="middle" font-size="22" font-weight="900" fill="#0e1530" font-family="Noto Sans KR,sans-serif">창고동 · 풀필먼트</text>
+          <text x="260" y="262" text-anchor="middle" font-size="14" fill="#4a5270" font-family="Noto Sans KR,sans-serif">랙 보관, 피킹, 포장</text>
+          <text x="260" y="344" text-anchor="middle" font-size="13" font-weight="700" fill="#0e1530" font-family="Noto Sans KR,sans-serif">상하차 도크</text>
+          <rect x="500" y="110" width="46" height="110" fill="#1e40af"/>
+          <text x="523" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Noto Sans KR,sans-serif" transform="rotate(90 523 162)">접수동</text>
+          <rect x="40" y="400" width="440" height="90" fill="#e1e6f4" stroke="#b5bfdc" stroke-width="1.5"/>
+          <text x="260" y="450" text-anchor="middle" font-size="15" font-weight="700" fill="#4a5270" font-family="Noto Sans KR,sans-serif">차량 대기장 · 회차 공간</text>
+          
+          <path d="M583 76V230" stroke="#1e40af" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/>
+          <path d="M583 230H496V420H440" stroke="#1e40af" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/>
+          <g transform="translate(583 240)"><rect x="-34" y="-14" width="68" height="28" rx="3" fill="#fbbf24"/><text y="6" text-anchor="middle" font-size="15" font-weight="900" fill="#0e1740" font-family="Noto Sans KR,sans-serif">정문</text></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>라인로지스</b>
+      상호 라인로지스 주식회사 | 대표 최도현 | 사업자등록번호 131-86-00924<br>
+      화물운송사업 허가 제2026-0417호 | 인천 서구 물류로128번길 33<br>
+      대표 전화 032-555-0171 | 운임 문의 quote@linelogis.example
+      <span class="cp">&copy; 2026 Line Logis Co., Ltd. All rights reserved.</span>
+    </div>
+    <div><a href="#">이용약관</a><a href="#">개인정보 처리방침</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* menu */
+  var burger=$('#burger'),nav=$('#nav');
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')});
+  $$('a',nav).forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
+
+  /* tracking */
+  var STEPS=['접수','집하','터미널 입고','간선 운송','도착 터미널','배송 출발','배송 완료'];
+  var DB={
+    '640122081735':{item:'전자부품 12박스',qty:'12박스 / 184kg',from:'인천 서구',to:'부산 강서구',cur:4,status:'간선 운송 중',eta:'12월 8일(화) 오후 도착 예정',
+      log:[['12.07 15:20','접수 완료','온라인 접수'],['12.07 16:42','집하 완료','인천 본센터'],['12.07 19:05','터미널 입고','인천 본센터'],['12.08 01:30','간선 운송 중','대전 허브 터미널 통과']]},
+    '640133509021':{item:'식품 포장재 4파레트',qty:'4파레트 / 1,260kg',from:'경기 평택',to:'대구 달서구',cur:7,status:'배송 완료',eta:'12월 5일(금) 11:12 배송 완료',done:true,
+      log:[['12.03 10:10','접수 완료','전화 접수'],['12.03 17:30','집하 완료','경기 평택 방문 집하'],['12.03 21:40','터미널 입고','인천 본센터'],['12.04 02:15','간선 운송 중','대구 센터 방향'],['12.04 06:50','도착 터미널','대구 센터 하차'],['12.05 08:40','배송 출발','대구 센터'],['12.05 11:12','배송 완료','수령인 확인 (현장 담당자)']]},
+    '640144170066':{item:'기계 부품 2파레트',qty:'2파레트 / 640kg',from:'서울 금천구',to:'광주 북구',cur:1,status:'접수 완료, 집하 대기',eta:'12월 9일(수) 10:00 ~ 12:00 집하 예정',
+      log:[['12.08 09:12','접수 완료','온라인 접수, 차량 배정 중']]}
+  };
+  var out=$('#out');
+  function norm(v){return String(v).replace(/\D/g,'')}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function fmt(n){return n.slice(0,4)+'-'+n.slice(4,8)+'-'+n.slice(8)}
+  function show(raw){
+    var n=norm(raw);
+    if(n.length!==12){out.innerHTML='<p class="err">운송장 번호는 숫자 12자리입니다.</p><p class="empty">형식: 6401-0000-0000</p>';return}
+    var d=DB[n];
+    if(!d){out.innerHTML='<p class="err">'+fmt(n)+' 번호로 조회되는 화물이 없습니다.</p><p class="empty">번호를 다시 확인하시거나 집하 담당 센터로 문의해 주십시오. 접수 후 한두 시간은 조회되지 않을 수 있습니다.</p>';return}
+    var li=STEPS.map(function(s,i){var k=i+1<d.cur?'d':(i+1===d.cur?(d.done?'d':'c'):'');return '<li class="'+k+'">'+s+'</li>'}).join('');
+    var lg=d.log.slice().reverse().map(function(l){return '<li><time>'+l[0]+'</time><div><b>'+esc(l[1])+'</b><span>'+esc(l[2])+'</span></div></li>'}).join('');
+    out.innerHTML='<div class="sum"><div><span style="font-size:13px;font-weight:700;color:var(--muted)">운송장 번호</span><div class="no2">'+fmt(n)+'</div></div><div class="st'+(d.done?' done':'')+'">'+d.status+'</div></div>'+
+      '<ol class="stp" aria-label="진행 단계">'+li+'</ol>'+
+      '<dl class="meta"><div><dt>품명</dt><dd>'+esc(d.item)+'</dd></div><div><dt>수량 · 중량</dt><dd>'+esc(d.qty)+'</dd></div><div><dt>출발</dt><dd>'+esc(d.from)+'</dd></div><div><dt>도착</dt><dd>'+esc(d.to)+'</dd></div><div style="grid-column:1/-1"><dt>예정</dt><dd>'+esc(d.eta)+'</dd></div></dl>'+
+      '<ul class="log">'+lg+'</ul>';
+  }
+  function fmtInput(el){var n=norm(el.value).slice(0,12);el.value=n.length>8?fmt(n):(n.length>4?n.slice(0,4)+'-'+n.slice(4):n)}
+  var tIn=$('#tIn'),qsIn=$('#qsIn');
+  tIn.addEventListener('input',function(){fmtInput(tIn)});qsIn.addEventListener('input',function(){fmtInput(qsIn)});
+  $('#tf').addEventListener('submit',function(e){e.preventDefault();show(tIn.value)});
+  $('#qs').addEventListener('submit',function(e){e.preventDefault();tIn.value=qsIn.value;show(qsIn.value);$('#track').scrollIntoView({behavior:'auto'})});
+  $$('.ex button').forEach(function(b){b.addEventListener('click',function(){tIn.value=fmt(b.dataset.n);show(b.dataset.n)})});
+
+  /* rate */
+  var R=[
+    {n:'수도권 (서울·인천·경기)',lo:0,hi:0,cut:'평일 17:00'},{n:'대전 · 세종',lo:1,hi:1,cut:'평일 17:00'},{n:'청주',lo:1,hi:1,cut:'평일 17:00'},
+    {n:'전주',lo:1,hi:1,cut:'평일 17:00'},{n:'광주',lo:1,hi:1,cut:'평일 17:00'},{n:'대구',lo:1,hi:1,cut:'평일 17:00'},
+    {n:'부산',lo:1,hi:2,cut:'평일 17:00'},{n:'울산 · 포항',lo:2,hi:2,cut:'평일 17:00'},{n:'창원 · 마산',lo:2,hi:2,cut:'평일 17:00'},
+    {n:'강릉 · 속초',lo:2,hi:2,cut:'평일 16:00'},{n:'제주',lo:3,hi:3,cut:'평일 15:00'}
+  ];
+  var rFrom=$('#rFrom'),rTo=$('#rTo');
+  R.forEach(function(r,i){[rFrom,rTo].forEach(function(s){var o=document.createElement('option');o.value=i;o.textContent=r.n;s.appendChild(o)})});
+  rFrom.value=0;rTo.value=6;
+  var min=new Date();min.setDate(min.getDate()+1);
+  function ymd(d){var z=function(n){return (n<10?'0':'')+n};return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())}
+  $('#rD').min=ymd(min);$('#rD').value=ymd(min);
+  function truck(w,type){
+    if(type==='cold')return w<=1000?'1톤 냉장·냉동 탑차':(w<=3000?'2.5톤 냉장·냉동 탑차':'5톤 냉장·냉동 탑차 이상');
+    if(type==='heavy')return w<=5000?'5톤 윙바디 또는 카고 (장척물은 카고)':(w<=11000?'11톤 카고':'25톤 카고·트레일러');
+    if(w<=1000)return '1톤 카고 또는 탑차';if(w<=2500)return '2.5톤 윙바디';if(w<=5000)return '5톤 윙바디';if(w<=11000)return '11톤 윙바디';return '25톤 윙바디';
+  }
+  function est(){
+    var a=R[rFrom.value],b=R[rTo.value],w=+$('#rW').value||0,type=$('#rType').value,lo,hi,d,note='';
+    if(rFrom.value===rTo.value){d='당일 ~ 1일';note='같은 지역 안의 운송은 별도 차량으로 배정합니다.'}
+    else{
+      if(rFrom.value==='0'){lo=b.lo;hi=b.hi}else if(rTo.value==='0'){lo=a.lo;hi=a.hi}else{lo=a.lo+b.lo;hi=a.hi+b.hi;note='수도권 허브를 거쳐 가는 구간이라 소요 일수가 더해집니다. 직송이 필요하면 요청 사항에 적어 주십시오.'}
+      d=lo===hi?lo+'일':lo+' ~ '+hi+'일';
+    }
+    if(rTo.value==='10'||rFrom.value==='10')note=(note?note+' ':'')+'제주 구간은 선박 사정에 따라 지연될 수 있습니다.';
+    var cut=(rFrom.value==='0'?b:a).cut;
+    $('#eDays').innerHTML=d.replace(/(\d+)/g,'$1')+'<small>'+(rFrom.value===rTo.value?'':'(영업일)')+'</small>';
+    $('#eRoute').textContent=a.n+' → '+b.n;
+    $('#eTruck').textContent=w>0?truck(w,type):'중량을 입력해 주세요';
+    $('#eCut').textContent=(rTo.value==='10'||rFrom.value==='10'?'평일 15:00':cut);
+    $('#eNote').textContent=note+(type==='cold'?' 냉장·냉동 화물은 온도 기록지를 함께 보내 드립니다.':'');
+  }
+  $$('#rf select,#rf input').forEach(function(i){i.addEventListener('input',est);i.addEventListener('change',est)});
+  est();
+  $('#rf').addEventListener('submit',function(e){e.preventDefault();$('#rMsg').textContent='운임 문의가 접수되었습니다. 영업일 1일 이내에 회신드립니다.'});
+
+
+  /* hero quick lookup */
+  var qtabs=$$('.qtabs button'),qs=$('#qs'),qr=$('#qr');
+  function qshow(i){qtabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});qs.hidden=i!==0;qr.hidden=i!==1}
+  qtabs.forEach(function(t,i){t.addEventListener('click',function(){qshow(i)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();qshow(1-i);qtabs[1-i].focus()}})});
+  var hFrom=$('#hFrom'),hTo=$('#hTo');
+  R.forEach(function(r,i){[hFrom,hTo].forEach(function(sel){var o=document.createElement('option');o.value=i;o.textContent=r.n;sel.appendChild(o)})});
+  hFrom.value=0;hTo.value=6;
+  function hq(){
+    var a=R[hFrom.value],b=R[hTo.value],lo,hi;
+    if(hFrom.value===hTo.value){$('#hDays').textContent='당일 ~ 1일';$('#hCut').textContent='같은 지역은 별도 차량으로 배정합니다';return}
+    if(hFrom.value==='0'){lo=b.lo;hi=b.hi}else if(hTo.value==='0'){lo=a.lo;hi=a.hi}else{lo=a.lo+b.lo;hi=a.hi+b.hi}
+    $('#hDays').textContent=(lo===hi?lo:lo+' ~ '+hi)+'일';
+    $('#hCut').textContent='영업일 기준 · 집하 마감 '+((hTo.value==='10'||hFrom.value==='10')?'평일 15:00':(hFrom.value==='0'?b:a).cut);
+  }
+  hFrom.addEventListener('change',hq);hTo.addEventListener('change',hq);hq();
+})();
+</script>
+<a class="qk" href="tel:0325550171" aria-label="대표 전화 032-555-0171">전화 문의</a>
+<a href="/ai/demo" id="sy-demo-badge" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:999px;background:#0b0f17;color:#f5f3ec;font:600 13px/1 system-ui,'Malgun Gothic',sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)"><span style="width:8px;height:8px;border-radius:50%;background:#f6882a"></span>시안<span style="opacity:.6">← 목록</span></a>
+</body>
+</html>
