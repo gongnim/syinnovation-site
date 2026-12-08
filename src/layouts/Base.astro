@@ -34,13 +34,17 @@ const org = {
   '@type': 'Organization', '@id': abs('/#org'), name: siteName, alternateName: en ? [company.name, company.en.legal] : [company.nameEn, '주식회사 신영이노베이션'],
   legalName: en ? company.en.legal : '주식회사 신영이노베이션', url: abs(en ? '/en' : '/'), logo: abs('/images/og/logo-512.png'), email: company.email,
   slogan: company.motto,
+  sameAs: ['https://www.youtube.com/@SYINNOVATION'],
   // founding date as the site's own news states it (2023-10-25); the old site's JSON-LD had the same
   foundingDate: '2023-10-25',
   description: en ? 'SYINNOVATION builds Trust Gateway, a security solution developed on Zero Trust principles, and offers PI by AI, process innovation with AI.' : '제로트러스트 원칙을 적용한 보안 솔루션 Trust Gateway를 만들고, AI 프로세스 혁신을 함께하는 기업입니다.',
   address: { '@type': 'PostalAddress', streetAddress: en ? '11F, 78 Mapo-daero' : '마포대로 78, 11층', addressLocality: en ? 'Mapo-gu' : '마포구', addressRegion: en ? 'Seoul' : '서울특별시', addressCountry: 'KR' },
 };
+// the page is rebuilt with the newest news on it, so the build day is the day it was last updated
+const built = new Date().toISOString().slice(0, 10);
 const graph = [
-  ...(home ? [org, { '@type': 'WebSite', '@id': abs('/#site'), url: abs(en ? '/en' : '/'), name: siteName, inLanguage: en ? 'en' : 'ko', publisher: { '@id': abs('/#org') } }] : []),
+  ...(home ? [org, { '@type': 'WebSite', '@id': abs('/#site'), url: abs(en ? '/en' : '/'), name: siteName, inLanguage: en ? 'en' : 'ko', publisher: { '@id': abs('/#org'), '@type': 'Organization', name: siteName } },
+    { '@type': 'WebPage', '@id': abs(here) + '#webpage', url: canonical, name: fullTitle, description, inLanguage: lang, isPartOf: { '@id': abs('/#site') }, about: { '@id': abs('/#org') }, dateModified: built }] : []),
   ...(ld ? [ld].flat() : []),
 ];
 ---
@@ -56,6 +60,7 @@ const graph = [
     <!-- kept out of search results until this site replaces the old one at syinnovation.net (launched in src/data/site.ts) -->
     <meta name="robots" content={launched && alternates ? 'index, follow, max-image-preview:large' : 'noindex, nofollow'} />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title="신영이노베이션 보안뉴스" href="/rss.xml" />
     {alternates && <>
       <link rel="alternate" hreflang="ko" href={ko} />
       <link rel="alternate" hreflang="en" href={enUrl} />

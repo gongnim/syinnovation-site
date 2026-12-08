@@ -1,0 +1,21 @@
+# 신영이노베이션 (SYINNOVATION)
+
+> 신영이노베이션은 제로트러스트 원칙을 적용한 보안 솔루션 Trust Gateway를 만들고, AI 프로세스 혁신(PI by AI)을 함께하는 기업입니다. 서울 마포구 제2서울핀테크랩에 있습니다.
+
+## 제품과 서비스
+- [Trust Gateway](https://syinnovation.net/trust-gateway): 휴대폰과 PC를 함께 확인하고, 접속하는 매 순간 다중 신호 교차 검증으로 판단하는 제로트러스트 보안 솔루션
+- [IT 컨설팅·개발](https://syinnovation.net/consulting): AI로 업무 프로세스를 바꾸는 컨설팅과 개발
+- [회사 소개](https://syinnovation.net/company): 회사와 팀 소개
+
+## 보안뉴스
+- [보안 취약점 소식](https://syinnovation.net/news/vulnerabilities): 새로 알려진 취약점과 해결 방법을 제품별로 정리
+- [보안사고 분석](https://syinnovation.net/news/press): 국내외 보안사고를 사실 관계 중심으로 정리
+- [RSS 피드](https://syinnovation.net/rss.xml): 보안뉴스와 보안사고 새 글
+
+## 자료
+- [자료실](https://syinnovation.net/library): 회사 소개서와 자료
+- [영상](https://syinnovation.net/library/videos): 가이드 영상과 보안뉴스 쇼츠
+- [문의하기](https://syinnovation.net/contact)
+
+## English
+- [SYINNOVATION (English)](https://syinnovation.net/en): Trust Gateway zero trust security and PI by AI
