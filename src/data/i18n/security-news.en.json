@@ -523,5 +523,20 @@
     "title": "US delivery app DoorDash says attackers using AI tools took users' names, contact details and delivery addresses",
     "summary": "US delivery app DoorDash said outside attackers used automated AI tools to get into its systems and took users' names, email addresses, phone numbers and delivery addresses, and that passwords and payment details were not exposed (according to DoorDash).",
     "org": "DoorDash"
+  },
+  "http://www.newstomato.com/ReadNews.aspx?no=1323503": {
+    "title": "Korea Securities Depository's agency website hacked, some individual shareholders' addresses apparently leaked",
+    "summary": "Korea Securities Depository (KSD) found signs of an outside hack on its securities agency website on December 8, and some individual shareholders' address information was apparently leaked (according to KSD, as reported by Newstomato and MTN).",
+    "org": "Korea Securities Depository (KSD)"
+  },
+  "https://www.hankyung.com/article/2026120865667": {
+    "title": "NHN Payco hacked: personal data of individual and merchant members leaked",
+    "summary": "NHN Payco said an external attack leaked personal data of about 5.7 million individual members and about 360,000 merchant members (according to the company). Some outlets added the two figures and reported about 6.06 million people.",
+    "org": "NHN Payco"
+  },
+  "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/": {
+    "title": "US State Department overseas payment system hacked, offline for about two weeks",
+    "summary": "The US State Department's unclassified overseas payment system, SHIFTS, was breached and taken offline, with payments handled through a workaround (according to NBC News and the department).",
+    "org": "U.S. State Department"
   }
 }

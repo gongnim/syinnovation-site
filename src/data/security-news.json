@@ -23,19 +23,46 @@
     "date": "2026-12-08",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "예탁결제원도 해킹 공격 받아…일부 개인정보 유출 정황",
+    "title": "한국예탁결제원 증권대행 홈페이지 해킹, 일부 개인주주 주소 유출 정황",
     "source": "뉴스토마토",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jM1VTSnN1VkY4SU9NdEowaEFLTld5N0NvVEhrSXBZcDdLTHNDbm1xRWluSkxyUF91MFZqRHI2WjRBN01vZ05jN0pZLTFOai1DckFDRndMVlp4QThDbW1HYQ?oc=5",
-    "auto": true
+    "url": "http://www.newstomato.com/ReadNews.aspx?no=1323503",
+    "slug": "ksd-2026-12",
+    "org": "한국예탁결제원",
+    "aka": [
+      "예탁결제원",
+      "예탁원",
+      "KSD",
+      "Korea Securities Depository"
+    ],
+    "summary": "한국예탁결제원이 12월 8일 증권대행 홈페이지에서 외부 해킹 정황을 확인했고, 일부 개인주주의 주소 정보가 유출된 것으로 파악됐습니다(예탁결제원 발표, 뉴스토마토·머니투데이방송 보도 기준).",
+    "image": "/images/security/auto/2026-12-08-ksd-2026-12.jpg",
+    "credit": {
+      "name": "Burst",
+      "url": "https://www.pexels.com/photo/low-angle-photo-of-glass-building-374122/",
+      "id": 374122
+    }
   },
   {
     "date": "2026-12-08",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "NHN페이코 606만명 정보 유출…주소·계좌번호·연락처 포함",
-    "source": "한겨레",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XRjJyR21qRmtkRkVoM1B0ZllFRXNNWnB4ZC1vR2NSWGxuSXZXc18zNWJUSFRxUXllMEhweWhBX2QxTXdQb0ZXSEl0STEwMkVwbm5EMXFjNUlObUl3YlpXcDdWTFFsMXM?oc=5",
-    "auto": true
+    "title": "NHN페이코, 해킹으로 개인회원·가맹점회원 개인정보 유출",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/2026120865667",
+    "slug": "nhn-payco-2026-12",
+    "org": "NHN페이코",
+    "aka": [
+      "NHN Payco",
+      "페이코",
+      "PAYCO"
+    ],
+    "summary": "NHN페이코가 외부 공격으로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 개인정보가 유출됐다고 밝혔습니다(회사 발표 기준). 일부 언론은 두 수를 합쳐 약 606만 명으로 보도했습니다.",
+    "image": "/images/security/auto/2026-12-08-nhn-payco-2026-12.jpg",
+    "credit": {
+      "name": "Ivan S",
+      "url": "https://www.pexels.com/photo/credit-cards-and-a-smartphone-on-a-white-wall-7621381/",
+      "id": 7621381
+    }
   },
   {
     "date": "2026-12-08",
@@ -44,7 +71,8 @@
     "title": "경찰, ‘NHN페이코 개인정보 유출’ 수사 착수",
     "source": "KBS 뉴스",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV2tmSDh5N2hVUGZ2R2hiR0lFQTBCTGZ4eXlKejh1QmwyUC1sX21mR3I5MDhiOW8wRHR4bXplWEkzbkRLdVZYUjFac1hqSUhzb3R2WVpUTk5Nb28?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-08",
@@ -53,7 +81,8 @@
     "title": "한국예탁결제원도 해킹 공격당해…개인주주 정보 유출",
     "source": "news.sbs.co.kr",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xZkpmcUdQa3Y4Q0EzWlpIcHFLRGM4WVNUemxhc3FPSjUyeXE0VHhVS1V5ZWoxQS1MLUJ4dFVoWi1NX3YyTGFhc0pjMlI5b2RuNG1rMnUyazh5UGhnRWVOcTFZWlZnUQ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-08",
@@ -88,22 +117,30 @@
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/secure-login-screen-with-developer-credentials-41507192/",
       "id": 41507192
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-08",
-    "region": "국내",
+    "region": "해외",
     "type": "해킹",
-    "title": "미 국무부 해외 결제망 해킹으로 2주째 폐쇄…연방기관 연쇄 침해",
-    "source": "OBC 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0T29ZUjJwTzVLS0xjTnJsWFdzNmIyc0VaZXlsX1R4eS1uTVBXTThTNGxNQ1Z2bmZEWEhMeU4wRFA2WGpEbEVSQnNNaGkwZGlzWG82MFZlLU9NR1F3eEZEMWNHMjc4ZXk1TGc?oc=5",
-    "auto": true,
+    "title": "미 국무부 해외 결제 시스템 해킹, 약 2주째 가동 중단",
+    "source": "Federal News Network",
+    "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/",
     "image": "/images/security/auto/2026-12-08-00630afd.jpg",
     "credit": {
       "name": "Marek Prášil",
       "url": "https://www.pexels.com/photo/close-up-of-color-palette-code-on-screen-37227160/",
       "id": 37227160
-    }
+    },
+    "slug": "us-state-dept-2026-12",
+    "org": "미국 국무부",
+    "aka": [
+      "U.S. State Department",
+      "국무부",
+      "SHIFTS"
+    ],
+    "summary": "미국 국무부의 비기밀 해외 결제 시스템 SHIFTS가 해킹당해 가동이 중단됐고 결제는 우회 방식으로 처리 중입니다(NBC 뉴스·국무부 확인 기준)."
   },
   {
     "date": "2026-12-08",

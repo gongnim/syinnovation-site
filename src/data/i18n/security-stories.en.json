@@ -4910,5 +4910,182 @@
         "url": "https://techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit"
       }
     ]
+  },
+  "ksd-2026-12": {
+    "overview": [
+      "Signs of an outside hack were found on the securities agency website of Korea Securities Depository (KSD). Companies that appointed KSD as their shareholder register agent, and their shareholders, use the site to check cash dividends and heir financial transactions (according to MTN).",
+      "KSD said it had found signs that the address information of some individual shareholders was leaked. The exact scale and the people affected are still being confirmed (according to KSD).",
+      "No direct damage to investors' financial assets has been disclosed so far (according to Newstomato)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "event": "Around 11:17 a.m., signs of an outside hack were detected on the securities agency website. KSD blocked three IP addresses suspected of the attack (according to Edaily and MTN)."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "At 12:07 p.m., KSD shut off access to the website entirely to prevent further damage (according to Edaily and MTN)."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "KSD informed the Financial Services Commission, the Personal Information Protection Commission and other authorities, and said it would notify affected shareholders individually once they are identified (according to Newstomato)."
+      }
+    ],
+    "impact": [
+      "Signs were found that the address information of some individual shareholders was leaked (according to KSD).",
+      "The number of people and records affected has not been disclosed, and KSD is investigating the scope.",
+      "No direct damage to investors' financial assets has been disclosed (according to Newstomato).",
+      "KSD urged the public to watch out for impersonation text messages and calls that exploit the incident."
+    ],
+    "cause": [
+      "KSD said only that signs of an outside hack were detected on the securities agency website. The intrusion route and the attack method have not been disclosed, and the investigation is ongoing. Asia Economy reported that it has not yet been confirmed whether AI was used in the attack."
+    ],
+    "response": [
+      "KSD blocked the three IP addresses suspected of the attack and shut off access to the securities agency website. A KSD official explained that attempts to break into other websites were also made but were blocked (according to Newstomato and MTN).",
+      "KSD informed the Financial Services Commission, the Personal Information Protection Commission and others, and is checking for further damage. It said it will notify shareholders individually once they are identified."
+    ],
+    "sources": [
+      {
+        "outlet": "Newstomato",
+        "date": "2026-12-08",
+        "url": "http://www.newstomato.com/ReadNews.aspx?no=1323503"
+      },
+      {
+        "outlet": "MTN (Money Today Broadcasting)",
+        "date": "2026-12-08",
+        "url": "https://news.mtn.co.kr/article/2026120816562484933"
+      },
+      {
+        "outlet": "Edaily",
+        "date": "2026-12-08",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03909766645676552"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-08",
+        "url": "https://view.asiae.co.kr/article/2026120817380195130"
+      }
+    ]
+  },
+  "nhn-payco-2026-12": {
+    "overview": [
+      "NHN Payco, the operator of the Payco payment service, announced on December 8 that an external attack had leaked personal data. About 5.7 million individual members and about 360,000 merchant members were affected (according to the company). The Korea Economic Daily reported 5.7 million, the individual-member figure, while Money Today and Jaekyung Ilbo added the two and reported about 6.06 million people.",
+      "For individual members, date of birth, gender, nationality and the connecting information (CI) leaked unencrypted. Name, address, mobile phone number and bank account number leaked in encrypted form. For some members, the resident registration number and a copy of the ID card (encrypted), plus workplace details, source of funds and transaction purpose (unencrypted), were also included.",
+      "For merchant members, the representative's name, business registration number, business name and settlement account details leaked. For some, the representative's home address and an encrypted resident registration number were included. The company said login IDs and passwords, payment passwords and card information did not leak (according to the company)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-29",
+        "event": "At around 05:25, an external attack began on the infrastructure service NHN Payco uses. The attacker exploited a software vulnerability to gain administrator privileges and installed malware in the server management area (according to the company)."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "Between 14:00 and 18:00, personal data stored on the servers was sent outside (according to the company)."
+      },
+      {
+        "date": "2026-12-06",
+        "event": "NHN Payco confirmed the unauthorized access, the malware and the data leak. On the same day its subsidiary NHN Cloud also announced a breach at its Gwangju data center (according to the Korea Economic Daily)."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "NHN Payco posted a notice of the leak on its website and apologized. It began notifying affected customers individually by text message."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "Financial authorities began an on-site inspection, reportedly scheduled to run through December 14 (according to Jaekyung Ilbo)."
+      }
+    ],
+    "impact": [
+      "Data of about 5.7 million individual members and about 360,000 merchant members leaked (according to the company). Added together, that is about 6.06 million people (according to Money Today and Jaekyung Ilbo).",
+      "Date of birth, gender, nationality and the connecting information (CI) leaked unencrypted.",
+      "For some members, the resident registration number and a copy of the ID card leaked in encrypted form. Workplace details, source of funds and transaction purpose were also included.",
+      "Login credentials, payment passwords and card information did not leak, and the keys to decrypt the encrypted data were not taken, the company said (according to the company)."
+    ],
+    "cause": [
+      "The attacker reportedly exploited a software vulnerability in an infrastructure service to gain administrator privileges and installed malware in the server management area (according to the company). The attacker has not been identified.",
+      "The Korea Economic Daily and Jaekyung Ilbo reported that the incident is linked to the breach at the Gwangju data center of the subsidiary NHN Cloud. NHN Cloud's stated time of first intrusion matches the start of this attack (according to the Korea Economic Daily). Some reports do not mention NHN Cloud, so the link cannot be treated as confirmed."
+    ],
+    "response": [
+      "NHN Payco blocked communication with the external servers used in the attack, isolated the compromised equipment and removed the malware. It deleted permissions that appeared to have been misused, replaced management accounts and credentials, and patched the vulnerability (according to the company).",
+      "It reported the incident to the Financial Services Commission and the Financial Supervisory Service, and filed a report with the Personal Information Protection Commission (according to the company). It told affected customers by text message which items leaked and how to protect themselves, and made a lookup available on its website and app.",
+      "CEO Jung Seung-gyu issued an apology and promised to handle damage claims, provide compensation and review security across the board. The company also opened a dedicated desk for leak inquiries, impersonation reports and damage claims."
+    ],
+    "sources": [
+      {
+        "outlet": "The Korea Economic Daily",
+        "date": "2026-12-08",
+        "url": "https://www.hankyung.com/article/2026120865667"
+      },
+      {
+        "outlet": "Money Today",
+        "date": "2026-12-08",
+        "url": "https://www.mt.co.kr/tech/2026/12/08/2026120814171931611"
+      },
+      {
+        "outlet": "Jaekyung Ilbo",
+        "date": "2026-12-08",
+        "url": "https://news.jkn.co.kr/post/1151669"
+      },
+      {
+        "outlet": "Wikitree",
+        "date": "2026-12-08",
+        "url": "https://www.wikitree.co.kr/articles/1181385"
+      }
+    ]
+  },
+  "us-state-dept-2026-12": {
+    "overview": [
+      "The US State Department's overseas payment system was hacked. The system is called SHIFTS (Secure HTTP Internet File Transfer System) and is unclassified. NBC News first reported it on December 7, 2026 (US time), and a State Department official confirmed the breach (according to Federal News Network).",
+      "SHIFTS is used to pay foreign companies that provide services to overseas embassy staff. It is also reported to cover housing, transportation, schooling and salaries for embassy staff, and payments for CIA, FBI and Defense Department personnel posted abroad (according to Latin Times).",
+      "The breach reportedly happened about two weeks before the NBC report. The system was still offline on December 7. What data was taken and who was behind the attack have not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-23",
+        "event": "The SHIFTS breach reportedly happened about two weeks before NBC's report. The exact date has not been disclosed, so this date is approximate."
+      },
+      {
+        "date": "2026-12-07",
+        "event": "NBC News first reported the breach of the State Department's overseas payment system (US time). The department confirmed inappropriate activity on one unclassified system."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "Federal News Network and other outlets followed up. SHIFTS was still offline, and no restart date had been given."
+      }
+    ],
+    "impact": [
+      "With SHIFTS offline, payments for overseas posts are being handled through a workaround (according to Federal News Network).",
+      "Some outlets said there is no backup for the payment tool (Latin Times, citing the Daily Beast).",
+      "A former State Department official warned that manual handling could delay payments (according to Latin Times).",
+      "Whether any data was taken has not been disclosed.",
+      "An anonymous source worried that exposed account lists could reveal intelligence cover companies. The department has not confirmed this (according to Latin Times)."
+    ],
+    "cause": [
+      "The department said there was a vulnerability and that it has been patched. The type of vulnerability has not been disclosed.",
+      "Latin Times reported that the breach began with a phishing attack. Other outlets did not mention this, so it is unconfirmed.",
+      "The attacker has not been identified. It is also unclear whether AI-driven attack tools were used (according to Federal News Network)."
+    ],
+    "response": [
+      "A State Department official said the breach was found quickly and the vulnerability was patched. The department is looking for other weaknesses and is using a workaround so payments keep moving at the needed speed.",
+      "A department spokesperson said it will strengthen monitoring and segment its network, and is working with other federal partners.",
+      "Incidents at other federal bodies were reported around the same time. Treasury's FinCEN took some systems offline in late November, and recent incidents at the FBI, CIA and Agriculture Department were also reported. No public evidence links them to the SHIFTS breach (according to Latin Times)."
+    ],
+    "sources": [
+      {
+        "outlet": "Federal News Network",
+        "date": "2026-12-08",
+        "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/"
+      },
+      {
+        "outlet": "A News",
+        "date": "2026-12-08",
+        "url": "https://www.anews.com.tr/world/2026/12/08/us-state-department-shuts-down-global-payment-system-after-hack-report"
+      },
+      {
+        "outlet": "Latin Times",
+        "date": "2026-12-08",
+        "url": "https://www.latintimes.com/hackers-breach-state-department-shifts-payment-system-602383"
+      }
+    ]
   }
 }
