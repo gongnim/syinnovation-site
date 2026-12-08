@@ -36,6 +36,8 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+      # the sitemap that is live now, to tell IndexNow below which pages are new or changed (if it cannot be fetched, every page is sent)
+      - run: curl -sf https://syinnovation.net/sitemap-0.xml -o old-sitemap.xml || true
       - run: npm run build
       - name: Old addresses and folders
         run: |
@@ -58,3 +60,9 @@ jobs:
       - id: retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
+      # IndexNow (Bing, Naver, Yandex): tell them which pages are new or changed once the deploy is live. A failure here
+      # never fails the deploy.
+      - name: IndexNow
+        if: steps.deployment.outcome == 'success' || steps.retry.outcome == 'success'
+        continue-on-error: true
+        run: sleep 45 && node scripts/indexnow.mjs
