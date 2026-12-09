@@ -5087,5 +5087,236 @@
         "url": "https://www.latintimes.com/hackers-breach-state-department-shifts-payment-system-602383"
       }
     ]
+  },
+  "hyundai-card-2026-12": {
+    "overview": [
+      "Hyundai Card has found signs that personal data on its merchant owners leaked. The scale is about 800,000 records, counted by merchant owner with duplicates removed (according to the company). The exact scope is still under investigation.",
+      "The items suspected to have leaked are the owners’ names, mobile and home phone numbers, home addresses, email addresses and encrypted bank account numbers. Hyundai Card said resident registration numbers and card payment data were neither viewed nor leaked (according to the company).",
+      "The page involved looks up point accrual rates by merchant. It lets anyone check a merchant’s name, address, phone number and accrual rate without logging in or verifying identity (according to Bloter and Seoul Economic Daily). That route has now been blocked."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "event": "Hyundai Card found abnormal bulk lookups on the merchant accrual rate page and detected signs of a leak (according to the company)."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "Hyundai Card disclosed the suspected leak, reported it to the Financial Supervisory Service and filed a report with the Personal Information Protection Commission."
+      }
+    ],
+    "impact": [
+      "About 800,000 records, counted by merchant owner without duplicates, show signs of leakage (according to the company).",
+      "Names, phone numbers, home addresses, email addresses and encrypted account numbers are suspected to be included (according to the company).",
+      "The company said resident registration numbers and card payment data were not leaked.",
+      "No secondary damage has been confirmed so far (according to the company)."
+    ],
+    "cause": [
+      "A lookup page that can be used without logging in has been identified as the point of attack. There was reportedly an attempt to collect information in bulk with automated tools (according to Sisa Journal). It has not been disclosed how personal data unrelated to the service could be retrieved through the page."
+    ],
+    "response": [
+      "Hyundai Card blocked the IP addresses used for the abnormal access, including proxy addresses, and tightened security monitoring. It is notifying the affected merchant owners individually by email and text message (according to the company).",
+      "CEO Cho Chang-hyun issued an apology. Hyundai Card said it would compensate any financial losses under the relevant laws and procedures. It also said it would strengthen anomaly detection and vulnerability checks (according to Bloter)."
+    ],
+    "sources": [
+      {
+        "outlet": "Bloter",
+        "date": "2026-12-08",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680766"
+      },
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-08",
+        "url": "https://www.sedaily.com/article/20124363"
+      },
+      {
+        "outlet": "Kukinews",
+        "date": "2026-12-09",
+        "url": "https://www.kukinews.com/article/view/kuk202612090015"
+      },
+      {
+        "outlet": "Sisa Journal",
+        "date": "2026-12-09",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=396951"
+      }
+    ]
+  },
+  "soop-2026-12": {
+    "overview": [
+      "SOOP, the live-streaming platform formerly known as AfreecaTV, suffered an outside hack that exposed members’ personal data. The attacker reached a database through the partner management function of its online shop, SOOPtore (according to the company). A total of 668 people are affected, excluding duplicates (according to the company’s count).",
+      "The exposed items differ from member to member. They include account IDs, SOOPtore nicknames, member numbers, order history, payment amounts and records of points earned and used. Some authentication tokens used to link external services were also exposed (according to Business Post and Asia Time).",
+      "SOOP said resident registration numbers, bank account and card numbers, delivery addresses, phone numbers, email addresses and account passwords were not exposed. It said the leaked tokens had already expired or been revoked and can no longer be used (according to the company)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "event": "At about 8 a.m., an outside attacker accessed the database through the SOOPtore partner management function (according to the company)."
+      },
+      {
+        "date": "2026-12-06",
+        "event": "SOOP confirmed the data leak at about 3 p.m. It fixed the vulnerability and blocked the attacking IP address."
+      },
+      {
+        "date": "2026-12-07",
+        "event": "At 12:24 a.m., SOOP reported the breach to the Korea Internet & Security Agency (KISA)."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "SOOP posted a notice about the leak on its website and apologized."
+      }
+    ],
+    "impact": [
+      "668 members are affected, excluding duplicates (according to the company’s count).",
+      "Depending on the member, IDs, nicknames, member numbers, order history, payment amounts and point records were exposed (according to Business Post).",
+      "No cases of secondary damage have been officially reported (according to Asia Time)."
+    ],
+    "cause": [
+      "The attacker exploited a security flaw in the SOOPtore partner management function. The method was SQL injection, in which manipulated input runs database commands (according to the company). The detailed circumstances are still under investigation."
+    ],
+    "response": [
+      "On the day of the attack, SOOP fixed the vulnerability and blocked the attacking IP address. It revoked the leaked authentication tokens and replaced the secret key used to authenticate partner apps (according to the company).",
+      "SOOP reported the incident to KISA and notified affected members individually by email. It apologized to users and said it would strengthen measures to prevent a recurrence and protect personal data (according to the company)."
+    ],
+    "sources": [
+      {
+        "outlet": "Business Post",
+        "date": "2026-12-09",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454072"
+      },
+      {
+        "outlet": "The Korea Economic Daily",
+        "date": "2026-12-09",
+        "url": "https://www.hankyung.com/article/202612099844i"
+      },
+      {
+        "outlet": "Asia Time",
+        "date": "2026-12-09",
+        "url": "https://www.asiatime.co.kr/article/20261209500447"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-09",
+        "url": "https://view.asiae.co.kr/article/2026120914585797054"
+      }
+    ]
+  },
+  "taiwanlife-2026-12": {
+    "overview": [
+      "Hackers broke into the mobile insurance proposal system of Taiwan Life, a Taiwanese insurer. Its parent, CTBC Financial Holding, disclosed on 6 December 2026 that there had been unauthorised queries. On 8 December the Financial Supervisory Commission (FSC) said a preliminary count showed 545,329 personal data records had leaked. The number of affected policyholders is still being checked.",
+      "At the same briefing the FSC also described a hack of Shin Kong Life's electronic policy download system. That case was reported on 29 November and involves 540 policyholders (according to the FSC). The two are separate incidents on different systems. No announcement has said the same attacker was behind both."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-29",
+        "event": "Shin Kong Life reported abnormal access to its electronic policy download system to the authorities. This is a separate case from Taiwan Life."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "Taiwan Life's security monitoring found abnormal access to the web server of its mobile proposal system, and the company reported it to the authorities."
+      },
+      {
+        "date": "2026-12-06",
+        "event": "CTBC Financial Holding filed a material disclosure saying about 540,000 customer records had been accessed abnormally."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "At its regular briefing the FSC gave a preliminary count of 545,329 leaked records and the suspected intrusion route."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "The FSC said it would have insurers submit customer protection plans within a month."
+      }
+    ],
+    "impact": [
+      "A preliminary count puts the leaked data at 545,329 records (according to the FSC).",
+      "The fields are names, national ID numbers, dates of birth, phone numbers and addresses (according to the FSC).",
+      "The number of affected policyholders and policies has not been confirmed (according to CNA).",
+      "The company warned that the data could be misused for impersonation and fraud (according to Economic Daily News)."
+    ],
+    "cause": [
+      "According to the FSC's early account, the attacker exploited a flaw in the mobile insurance proposal system. The attacker is believed to have planted a backdoor on the web server, then connected to the database and queried customer data. An outside digital forensics firm is investigating the exact attack path. The attacker has not been identified."
+    ],
+    "response": [
+      "Taiwan Life suspended the affected system functions and blocked the abnormal access. It brought in outside security experts to investigate. It posted a notice on its website and said it would inform affected policyholders. It also said it would tighten identity checks and transaction monitoring for affected policies.",
+      "The FSC ordered Taiwan Life to submit a report by 15 December. It said any violations would be handled under the Personal Data Protection Act and the Insurance Act. On 9 December it said it would have insurers submit customer protection plans within a month (according to TVBS)."
+    ],
+    "sources": [
+      {
+        "outlet": "CNA (Central News Agency)",
+        "date": "2026-12-08",
+        "url": "https://www.cna.com.tw/news/afe/202612080295.aspx"
+      },
+      {
+        "outlet": "Yonhap News (via Korean Center)",
+        "date": "2026-12-09",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451776"
+      },
+      {
+        "outlet": "TVBS",
+        "date": "2026-12-09",
+        "url": "https://news.tvbs.com.tw/money/4062993"
+      },
+      {
+        "outlet": "Economic Daily News (UDN)",
+        "date": "2026-12-06",
+        "url": "https://udn.com/news/story/7239/9923456"
+      }
+    ]
+  },
+  "woolworths-2026-12": {
+    "overview": [
+      "Woolworths, Australia's largest grocer, said on 4 December 2026 that hackers had gained unauthorised access to a database of about 14 million customers and members. On 8 December it said criminals appeared to be active in additional systems and isolated them. Online shopping and the rewards service went offline as a result and had not been restored on 9 December.",
+      "The shutdown covers online supermarket shopping in Australia and New Zealand and group services such as Big W (according to ABC News). Physical stores remain open. The company has not said whether the 8 December activity is connected to the first breach."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "event": "Woolworths announced unauthorised access to data on about 14 million customers and members."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "Woolworths found suspicious activity in further systems, isolated them and paused online sales and delivery."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Online services stayed down for a second day. Chief executive Amanda Bardwell apologised and said she could not yet give a restoration time."
+      }
+    ],
+    "impact": [
+      "A database covering about 14 million customers and members was accessed without authorisation (according to the company).",
+      "The data accessed includes names, dates of birth, addresses, email addresses and phone numbers. The company said credit card details, bank details and passwords were not affected (according to Reuters).",
+      "Online orders that cannot be filled are being refunded automatically (according to the company).",
+      "Some distribution centres are working with manual processes (according to ABC News).",
+      "Some of the data has allegedly been offered for sale on the dark web; this has not been confirmed (according to ABC News)."
+    ],
+    "cause": [
+      "How the attackers got in and who they are has not been established. The chief executive said the investigation is at a very early stage and the matter is subject to a criminal investigation (according to ABC News).",
+      "It has not been confirmed that artificial intelligence (AI) tools were used. One security expert suggested an AI agent may have helped, but the company has not confirmed this (according to ABC News). Home Affairs Minister Tony Burke said AI-enabled hacking is rising around the world (according to Yonhap News)."
+    ],
+    "response": [
+      "Woolworths isolated the affected systems and took its online services down. It is investigating with government agencies including the Australian Signals Directorate (ASD) and with outside security experts. It says services will not reopen until the systems are confirmed to be safe.",
+      "The government held an emergency meeting with major supermarket companies on 9 December. Its cyber security and intelligence agencies are also investigating (according to Yonhap News)."
+    ],
+    "sources": [
+      {
+        "outlet": "Yonhap News (via Nate)",
+        "date": "2026-12-09",
+        "url": "https://m.news.nate.com/view/20261209n19329"
+      },
+      {
+        "outlet": "ABC News",
+        "date": "2026-12-09",
+        "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+      },
+      {
+        "outlet": "ABC News (live blog)",
+        "date": "2026-12-09",
+        "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+      },
+      {
+        "outlet": "Insurance Journal (Reuters)",
+        "date": "2026-12-04",
+        "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+      }
+    ]
   }
 }

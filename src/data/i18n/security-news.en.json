@@ -538,5 +538,25 @@
     "title": "US State Department overseas payment system hacked, offline for about two weeks",
     "summary": "The US State Department's unclassified overseas payment system, SHIFTS, was breached and taken offline, with payments handled through a workaround (according to NBC News and the department).",
     "org": "U.S. State Department"
+  },
+  "https://www.bloter.net/news/articleView.html?idxno=680766": {
+    "title": "Hyundai Card: signs that about 800,000 records on merchant owners leaked",
+    "org": "Hyundai Card",
+    "summary": "About 800,000 records of merchant owners’ personal data appear to have leaked through a Hyundai Card page for looking up merchants’ point accrual rates (according to the company)."
+  },
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454072": {
+    "title": "SOOP: hack of its SOOPtore online shop exposes data of 668 members",
+    "org": "SOOP",
+    "summary": "An outside attack on SOOPtore, the online shop run by SOOP, exposed IDs, order information, account-linking tokens and other data of 668 members (according to the company)."
+  },
+  "https://www.cna.com.tw/news/afe/202612080295.aspx": {
+    "title": "Taiwan Life hack: about 545,000 personal data records estimated leaked",
+    "summary": "Hackers broke into Taiwan Life's mobile insurance proposal system, and a preliminary count puts the leaked personal data at 545,329 records (according to Taiwan's Financial Supervisory Commission).",
+    "org": "Taiwan Life"
+  },
+  "https://m.news.nate.com/view/20261209n19329": {
+    "title": "Woolworths, Australia's largest grocer, keeps online shopping shut for a second day after hack",
+    "summary": "Woolworths isolated systems showing further suspected intrusion, leaving online sales and delivery halted for a second day (according to the company and Yonhap News).",
+    "org": "Woolworths"
   }
 }

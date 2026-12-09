@@ -23,25 +23,47 @@
     "date": "2026-12-09",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출",
-    "source": "MBC 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QbEgwX1VmQ1B3ZUdNaVVoc0kyN2xuYVBGd0JlR3ZUVW1CMVNTQll6SXY4ZzdNd3pjSjZhbTU4WnNMcFdXX0NtMUpJWVE3UzhKN1I2ZG1oZFhkZngtM3BHTHFxckEtTUxoYUw5SC1ZcnJHQWto0gF0QVVfeXFMT0VYd1FaV2Jkc04xR1VWemw2SVdvUjBBUExoWWZSZlo0V2Z4UWx4ckxhMEZDTHI1ZU8tMS1USHMwbDJsV3V2cExlMk95TVJaZ2VkemdyU2trSnN6RW1tQVo4eUhZbTVQcmtNUllxNlZaX1VBNzk?oc=5",
-    "auto": true,
+    "title": "대만생명 모바일 가입설계 시스템 해킹, 개인정보 54만5천여 건 유출 추정",
+    "source": "중앙통신사(CNA)",
+    "url": "https://www.cna.com.tw/news/afe/202612080295.aspx",
     "image": "/images/security/auto/2026-12-09-02ffe776.jpg",
     "credit": {
       "name": "Kindel Media",
       "url": "https://www.pexels.com/photo/woman-working-on-laptop-in-an-office-7688366/",
       "id": 7688366
-    }
+    },
+    "slug": "taiwanlife-2026-12",
+    "org": "대만생명",
+    "aka": [
+      "台灣人壽",
+      "Taiwan Life",
+      "대만생명보험",
+      "대만 생명보험사"
+    ],
+    "summary": "대만생명의 모바일 보험 가입설계 시스템이 해킹당해 개인정보 54만5,329건이 유출된 것으로 1차 집계됐습니다(대만 금융감독관리위원회 발표 기준)."
   },
   {
     "date": "2026-12-09",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "SOOP 해킹 공격 받아 회원 개인정보 유출, \"숲토어 제휴사 관리 허점 악용\"",
+    "title": "SOOP, 쇼핑몰 숲토어 해킹으로 회원 668명 개인정보 유출",
     "source": "비즈니스포스트",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TOTN5VkFUQXRFTVdDejZ3RnhEa2MtV3NkVmV3ZTVDaGtPZjNCYmhJcDVCX1N3Z0h5S3d2bU5MT01vRjNjX3lWaGRjNWluNkpSX3JabVJ6RlViblBFNjg1WS1wdWFvVmw2U1lfb2ZNeTQxbTQ?oc=5",
-    "auto": true
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454072",
+    "slug": "soop-2026-12",
+    "org": "SOOP",
+    "aka": [
+      "숲",
+      "아프리카TV",
+      "AfreecaTV",
+      "숲토어"
+    ],
+    "summary": "SOOP의 온라인몰 숲토어를 노린 외부 공격으로 회원 668명의 아이디와 주문 정보, 연동용 인증 토큰 등이 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-09-363d0a53.jpg",
+    "credit": {
+      "name": "Andrea Piacquadio",
+      "url": "https://www.pexels.com/photo/happy-black-lady-with-laptop-opening-parcel-3960574/",
+      "id": 3960574
+    }
   },
   {
     "date": "2026-12-09",
@@ -70,37 +92,51 @@
     "title": "SOOP, 해킹 공격에 이용자 개인정보 유출…주문 내역·결제 금액 등",
     "source": "Chosunbiz",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlVRQlBSUXJEQi1oS3VWQU1jbWYtTkFnbUN3b0g2cWM3UUp2TTc5VHB0NWhrWjFKLWY5OVBXdXJ1ZW5Helh2ZW1zLXFaLVNhdnZVT0pYQmFKRmVTYVNkWGc0TWliQzRxWlEyUXlGeU5kaDlUWjFweVdJbWE1Rmwwa2xB0gGWAUFVX3lxTE12ejZ3M2wyX01aUElwaGR0TkhVVWQ5QlZrRXROUm9mUG96ZExxWnFaQndVUkZsWkdQZGp3SEN3Q2E5cTg3ZlIxUkpPYnlqTnJCSk1EUWZvQ3JObmh4T0FvbFkxQWVhSmRseUNLTWpNd3UzbnZ6R3lDRTQ0VEFkWDZ0T1N5ZWtoMGp5cF92c2xZbHAtUVctUQ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-09",
     "region": "해외",
     "type": "해킹",
-    "title": "호주도 AI 해킹 대란…최대 유통업체 온라인쇼핑 이틀째 마비",
+    "title": "호주 최대 유통업체 울워스, 해킹 여파로 온라인 쇼핑 이틀째 중단",
     "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZXpOc3VpTnhYWGxlYk5fMnB6azFkZ0hnWFdKckNnTWIxa0c0Slp0SW1iZDA3dTFoSjh5eXhCT3BJMEh5Ylh1ZWtmTTFrYks4YVlOQmNPRGdMcXPSAWBBVV95cUxQMk95NFN5R211QlAwSUlMS1VzVnQzOW1PTFZ3YncyR3pxbkE0cGViNktNMFlESE5JUUh1akI1ODhWOWlPVGRTc3JtZmc5M1k0SlUwc0d4R0t6SXVEQTZfckQ?oc=5",
-    "auto": true,
+    "url": "https://m.news.nate.com/view/20261209n19329",
     "image": "/images/security/auto/2026-12-09-fe1979be.jpg",
     "credit": {
       "name": "Nataliya Vaitkevich",
       "url": "https://www.pexels.com/photo/a-miniature-shopping-cart-on-macbook-laptop-6214472/",
       "id": 6214472
-    }
+    },
+    "slug": "woolworths-2026-12",
+    "org": "울워스",
+    "aka": [
+      "Woolworths",
+      "Woolworths Group",
+      "호주 최대 유통업체",
+      "Big W"
+    ],
+    "summary": "호주 최대 유통업체 울워스가 추가 침입 정황이 확인된 시스템을 격리하면서 온라인 판매와 배송이 이틀째 중단됐습니다(회사 발표·연합뉴스 보도 기준)."
   },
   {
     "date": "2026-12-08",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "현대카드, 해킹에 개인정보 80만건 유출…비로그인 페이지에 '구멍'",
+    "title": "현대카드, 해킹으로 가맹점주 개인정보 80만여 건 유출 정황",
     "source": "블로터",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45R0w5c3pDLVV2aW5HbDJwMV81Zm9leUJ4OGlYbXd0MlZpMmFKbUVIUzNCNUQtZ09SQlpHR2pfRHZmZ0Q1Mm4yWlRYcTNmd3JEakRKbGhaME5jYThfbmFKVEluRmFhVW1fbE54MNIBbEFVX3lxTE45R0w5c3pDLVV2aW5HbDJwMV81Zm9leUJ4OGlYbXd0MlZpMmFKbUVIUzNCNUQtZ09SQlpHR2pfRHZmZ0Q1Mm4yWlRYcTNmd3JEakRKbGhaME5jYThfbmFKVEluRmFhVW1fbE54MA?oc=5",
-    "auto": true,
+    "url": "https://www.bloter.net/news/articleView.html?idxno=680766",
     "image": "/images/security/auto/2026-12-08-4f2334f0.jpg",
     "credit": {
       "name": "kaboompics",
       "url": "https://www.pexels.com/photo/making-a-payment-with-a-debit-card-4968635/",
       "id": 4968635
-    }
+    },
+    "slug": "hyundai-card-2026-12",
+    "org": "현대카드",
+    "aka": [
+      "Hyundai Card"
+    ],
+    "summary": "현대카드의 가맹점 적립률 조회 페이지를 통해 가맹점주 개인정보 약 80만 건이 유출된 정황이 확인됐습니다(회사 발표 기준)."
   },
   {
     "date": "2026-12-08",
