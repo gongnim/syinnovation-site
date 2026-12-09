@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-09",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "자고 일어나면 개인정보 유출…금융계·산업계 안 뚫린 곳 없다 [굿모닝 MBN]",
+    "source": "MBN News",
+    "url": "https://www.youtube.com/watch?v=lhC1p9jYeGg",
+    "youtube": "lhC1p9jYeGg",
+    "auto": true
+  },
+  {
+    "date": "2026-12-09",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "세종 로컬푸드 시스템 서버 외부 공격으로 개인정보 유출",
+    "source": "대전MBC 뉴스",
+    "url": "https://www.youtube.com/watch?v=7OmdjohoQEg",
+    "youtube": "7OmdjohoQEg",
+    "auto": true
+  },
+  {
+    "date": "2026-12-09",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "SOOP, 해킹 공격에 이용자 개인정보 유출…주문 내역·결제 금액 등",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlVRQlBSUXJEQi1oS3VWQU1jbWYtTkFnbUN3b0g2cWM3UUp2TTc5VHB0NWhrWjFKLWY5OVBXdXJ1ZW5Helh2ZW1zLXFaLVNhdnZVT0pYQmFKRmVTYVNkWGc0TWliQzRxWlEyUXlGeU5kaDlUWjFweVdJbWE1Rmwwa2xB0gGWAUFVX3lxTE12ejZ3M2wyX01aUElwaGR0TkhVVWQ5QlZrRXROUm9mUG96ZExxWnFaQndVUkZsWkdQZGp3SEN3Q2E5cTg3ZlIxUkpPYnlqTnJCSk1EUWZvQ3JObmh4T0FvbFkxQWVhSmRseUNLTWpNd3UzbnZ6R3lDRTQ0VEFkWDZ0T1N5ZWtoMGp5cF92c2xZbHAtUVctUQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-09",
+    "region": "해외",
+    "type": "해킹",
+    "title": "호주도 AI 해킹 대란…최대 유통업체 온라인쇼핑 이틀째 마비",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZXpOc3VpTnhYWGxlYk5fMnB6azFkZ0hnWFdKckNnTWIxa0c0Slp0SW1iZDA3dTFoSjh5eXhCT3BJMEh5Ylh1ZWtmTTFrYks4YVlOQmNPRGdMcXPSAWBBVV95cUxQMk95NFN5R211QlAwSUlMS1VzVnQzOW1PTFZ3YncyR3pxbkE0cGViNktNMFlESE5JUUh1akI1ODhWOWlPVGRTc3JtZmc5M1k0SlUwc0d4R0t6SXVEQTZfckQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-09-fe1979be.jpg",
+    "credit": {
+      "name": "Nataliya Vaitkevich",
+      "url": "https://www.pexels.com/photo/a-miniature-shopping-cart-on-macbook-laptop-6214472/",
+      "id": 6214472
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "현대카드, 해킹에 개인정보 80만건 유출…비로그인 페이지에 '구멍'",
+    "source": "블로터",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45R0w5c3pDLVV2aW5HbDJwMV81Zm9leUJ4OGlYbXd0MlZpMmFKbUVIUzNCNUQtZ09SQlpHR2pfRHZmZ0Q1Mm4yWlRYcTNmd3JEakRKbGhaME5jYThfbmFKVEluRmFhVW1fbE54MNIBbEFVX3lxTE45R0w5c3pDLVV2aW5HbDJwMV81Zm9leUJ4OGlYbXd0MlZpMmFKbUVIUzNCNUQtZ09SQlpHR2pfRHZmZ0Q1Mm4yWlRYcTNmd3JEakRKbGhaME5jYThfbmFKVEluRmFhVW1fbE54MA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-08-4f2334f0.jpg",
+    "credit": {
+      "name": "kaboompics",
+      "url": "https://www.pexels.com/photo/making-a-payment-with-a-debit-card-4968635/",
+      "id": 4968635
+    }
+  },
+  {
     "date": "2026-12-08",
     "region": "국내",
     "type": "해킹",

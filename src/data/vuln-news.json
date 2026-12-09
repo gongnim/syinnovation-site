@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-07",
+    "title": "MS 익스체인지 OWA 제로데이 악용 중…패치 대신 5월 완화책을 다시 켰다",
+    "source": "위키트리",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53WFBuOHl6WEkxVURSS2xaUW9haTFPVXNyQmNyRkEtMzlyVExUQUdBODNFVjQwNWthUnV5MnZ3NzJPNmxUZjItdkNSOTZKZHBVNGpfYzRn?oc=5",
+    "sources": [
+      {
+        "source": "디지털포커스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13RXRBWXNYVnR0NnNBaURQX2xjRWFqNS1GVF81cmhodktSOFBpZFpORVZhcU00czBScXhGTExxR09WTVFobmc2ZXl4ci0zNmlCVVhFcDNqSS1oUmtQS0ZMSl9SSDBFMDl2WnRQZFdyeEI?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "MS 익스체인지 OWA",
+    "nameEn": "MS OWA",
+    "slug": "2026-12-07-ms-owa-zero-day"
+  },
+  {
+    "date": "2026-12-07",
     "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SdVJVRzdQbGNzbjBMb2owMDB4RDlCcUVwUUlGSjdyX0ZIVGQ1R0dPY0dvTmswYWNOVkQ1clZfeHpDMkZYOEd1UUozaVIzeWcwbUo4V3I5SWlyZEFXeTJlS1dGUDVLZUpCSEdCLQ?oc=5",
