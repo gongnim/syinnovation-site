@@ -54,11 +54,13 @@ nav a.cta:hover{background:var(--accd)}
 .hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(calc(100svh - 64px),720px)}
 .hero-ph{position:relative;overflow:hidden;background:#d9c7a4}
 .hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-tx{padding:44px max(24px,calc((100vw - 1180px)/2)) 44px 56px;display:flex;flex-direction:column;justify-content:center;max-width:690px}
+.hero-tx{padding:44px clamp(32px,4.5vw,72px);display:flex;flex-direction:column;justify-content:center}
 .today{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--accd);font-weight:700;margin-bottom:14px}
 .today::before{content:"";width:8px;height:8px;border-radius:50%;background:#3c8a4a}
 .today.closed::before{background:var(--acc)}
-.hero h1{font-size:clamp(28px,3.1vw,40px);line-height:1.3}
+.hero h1{font-size:clamp(26px,2.7vw,38px);line-height:1.3;word-break:keep-all}
+.hero h1 span{display:block}
+@media(min-width:900px){.hero h1 span{white-space:nowrap}}
 .lead{margin-top:14px;color:var(--mut);max-width:520px}
 .sched{margin-top:24px;border-top:2px solid var(--ink)}
 .sched li{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:baseline;padding:11px 2px;border-bottom:1px solid var(--line);transition:opacity .2s}
@@ -174,6 +176,7 @@ footer a{margin-right:14px;color:var(--bg)}
 .qm a:hover{opacity:.82}
 @media(max-width:640px){.qm{display:none}}
 </style>
+<style id="sy-ko-wrap">h1,h2,h3,h4{word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}p,li,dd,figcaption{word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}</style>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -198,7 +201,7 @@ footer a{margin-right:14px;color:var(--bg)}
   <div class="hero-ph"><img src="/ai/photos/bread-salt/hero.jpg" alt="나무 선반에 칸칸이 놓인 캄파뉴와 호밀빵" width="1000" height="720"></div>
   <div class="hero-tx">
     <p class="today" id="todayState">영업 정보를 확인하는 중</p>
-    <h1>소금빵은 7시 반,<br>크루아상은 9시 반에 나옵니다</h1>
+    <h1><span>소금빵은 7시&nbsp;반,</span> <span>크루아상은 9시&nbsp;반에 나옵니다</span></h1>
     <p class="lead">하루 다섯 번 오븐을 열고, 나오는 시간에 맞춰 칠판에 빵 이름을 적습니다. 다음 날 찾을 빵은 전날 저녁 6시까지 예약받습니다.</p>
     <ol class="sched" id="sched" aria-live="polite"></ol>
     <div class="clock">
