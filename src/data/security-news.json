@@ -2,6 +2,50 @@
   {
     "date": "2026-12-09",
     "region": "국내",
+    "type": "해킹",
+    "title": "\"뚫는 데 3시간도 안 걸려\"…전 세계 덮친 'AI 해킹 공포' [에디터픽]",
+    "source": " YTN",
+    "url": "https://www.youtube.com/watch?v=JWr9TcmA8G4",
+    "youtube": "JWr9TcmA8G4",
+    "auto": true
+  },
+  {
+    "date": "2026-12-09",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "\"개인정보 유출과 비교도 못 해\" 사실상 국가 위기..전문가 작심",
+    "source": "OBS뉴스",
+    "url": "https://www.youtube.com/watch?v=601UCIXfJOo",
+    "youtube": "601UCIXfJOo",
+    "auto": true
+  },
+  {
+    "date": "2026-12-09",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "대만 생명보험사 2곳 해킹으로 고객정보 54만 5천여 유출",
+    "source": "MBC 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QbEgwX1VmQ1B3ZUdNaVVoc0kyN2xuYVBGd0JlR3ZUVW1CMVNTQll6SXY4ZzdNd3pjSjZhbTU4WnNMcFdXX0NtMUpJWVE3UzhKN1I2ZG1oZFhkZngtM3BHTHFxckEtTUxoYUw5SC1ZcnJHQWto0gF0QVVfeXFMT0VYd1FaV2Jkc04xR1VWemw2SVdvUjBBUExoWWZSZlo0V2Z4UWx4ckxhMEZDTHI1ZU8tMS1USHMwbDJsV3V2cExlMk95TVJaZ2VkemdyU2trSnN6RW1tQVo4eUhZbTVQcmtNUllxNlZaX1VBNzk?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-09-02ffe776.jpg",
+    "credit": {
+      "name": "Kindel Media",
+      "url": "https://www.pexels.com/photo/woman-working-on-laptop-in-an-office-7688366/",
+      "id": 7688366
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "SOOP 해킹 공격 받아 회원 개인정보 유출, \"숲토어 제휴사 관리 허점 악용\"",
+    "source": "비즈니스포스트",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TOTN5VkFUQXRFTVdDejZ3RnhEa2MtV3NkVmV3ZTVDaGtPZjNCYmhJcDVCX1N3Z0h5S3d2bU5MT01vRjNjX3lWaGRjNWluNkpSX3JabVJ6RlViblBFNjg1WS1wdWFvVmw2U1lfb2ZNeTQxbTQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-09",
+    "region": "국내",
     "type": "개인정보 유출",
     "title": "자고 일어나면 개인정보 유출…금융계·산업계 안 뚫린 곳 없다 [굿모닝 MBN]",
     "source": "MBN News",
