@@ -85,7 +85,9 @@
     "auto": true,
     "name": "MS 익스체인지 OWA",
     "nameEn": "MS OWA",
-    "slug": "2026-12-07-ms-owa-zero-day"
+    "slug": "2026-12-07-ms-owa-zero-day",
+    "youtube": "xeg8sUMUbMY",
+    "youtubeDate": "2026-12-10"
   },
   {
     "date": "2026-12-07",
@@ -327,7 +329,9 @@
     "status": "",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-02-php-vulnerability"
+    "slug": "2026-12-02-php-vulnerability",
+    "youtube": "WSe6SINQGmU",
+    "youtubeDate": "2026-11-20"
   },
   {
     "date": "2026-12-01",
