@@ -87,7 +87,12 @@
     "title": "KISA, MS 보안 취약점 1329개 목록 공개…윈도우·쉐어포인트 등 긴급 패치 권고",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82dXhEeHdUQzdqS1hfdzkwSFRNam4zdXVLOTJyNjhqVFVhVHlkWE5VVU5iQWVxRW9lcGpMTjJ3N1JFOHFZeU00TmZrOG5MMUlsVTlQSlk3cXpNOXVUYncwTkxkUnpxVEFDTVlMMQ?oc=5",
-    "sources": [],
+    "sources": [
+      {
+        "source": "애플경제",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mY3J1dEV5V2tKa1dCYU0xTWFUQWdPQ2h5OFhMdmZ3bE1RVk5USzg5VHFyelVoaHk4YlgybmF1MUQxZGpPOWR6V2xyeWdfZi1Ma3k3ZUR3WWRlSUtiOURvUk92My1pTGR5cERGaVlhQQ?oc=5"
+      }
+    ],
     "products": [
       "windows"
     ],
