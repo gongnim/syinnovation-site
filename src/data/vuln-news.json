@@ -16,7 +16,9 @@
     "status": "패치 나옴",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-10-vulnerability"
+    "slug": "2026-12-10-vulnerability",
+    "youtube": "CDoccJXx9Io",
+    "youtubeDate": "2026-12-10"
   },
   {
     "date": "2026-12-10",
@@ -37,7 +39,9 @@
       "date": "2026-12-09"
     },
     "auto": true,
-    "slug": "2026-12-10-windows-vulnerability"
+    "slug": "2026-12-10-windows-vulnerability",
+    "youtube": "_jxYIsufBug",
+    "youtubeDate": "2026-12-10"
   },
   {
     "date": "2026-12-09",
@@ -58,7 +62,9 @@
     "auto": true,
     "name": "SAP 제품",
     "nameEn": "SAP",
-    "slug": "2026-12-09-sap-vulnerability"
+    "slug": "2026-12-09-sap-vulnerability",
+    "youtube": "3_JqOOjARcQ",
+    "youtubeDate": "2026-12-10"
   },
   {
     "date": "2026-12-07",
@@ -143,7 +149,9 @@
     },
     "auto": true,
     "name": "IBM·빔·팀뷰어·장고",
-    "slug": "2026-12-05-vulnerability"
+    "slug": "2026-12-05-vulnerability",
+    "youtube": "vKmVXymALMw",
+    "youtubeDate": "2026-12-10"
   },
   {
     "date": "2026-12-04",
@@ -200,7 +208,9 @@
     "status": "패치 나옴",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-03-android-rce"
+    "slug": "2026-12-03-android-rce",
+    "youtube": "ZbL71BUGIgc",
+    "youtubeDate": "2026-12-10"
   },
   {
     "date": "2026-12-03",
