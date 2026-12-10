@@ -1,6 +1,64 @@
 [
   {
     "date": "2026-12-10",
+    "title": "SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wMHM3aG5ocExkc0pZWVNfMjdONmlvNk02emI0UHNrXzdTREdWQ3pJaU5VV1I1UWJEcXdMVzlqS014cE14V3djWFUya1ZrbWNiWXJkclN0WGltMEV1UXUyTnFfZVlzWWNBdWZYRQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "조치 권고",
+    "fixed": [],
+    "notice": {
+      "title": "SAP 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
+      "date": "2026-12-09"
+    },
+    "auto": true,
+    "name": "SAP 기업",
+    "nameEn": "SAP",
+    "slug": "2026-12-10-sap-vulnerability"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "마이크로소프트 .NET 프레임워크 취약점, 이미 공격에 악용 중",
+    "source": "디지털포커스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VTWEteGpPdnV0b1l1dGEtMnVpbmprbmlUc1UybkdhNmhFWnRlQ3hRWm11Q2wyUnpEeFMzVFhHWGlPclZqY0tpYkVwbFFjMnNIMXdiTUpSb3ppR1pqQmROZWRUalYtZVJuU1A3ZmsybUU?oc=5",
+    "sources": [
+      {
+        "source": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1haktFNmtkMGhHTVpmd2FUM1dPY0tzcUZUdXE3T2EzSXBqNkI0Rk5nTk9fWmItU19RcGJqNWtFMTBCbjQxeVpSczBoV2RaSEJmd3p5VkdYWFE0aE5hU1HSAV5BVV95cUxNYWpLRTZrZDBoR01aZndhVDNXT2NLc3FGVHVxN09hM0lwajZCNEZOZ05PX1piLVNfUXBiajVrRTEwQm40MXlaUnMwaFdkWkhCZnd6eVZHWFhRNGhOYVNR?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "마이크로소프트 .NET 프레임워크",
+    "nameEn": "Microsoft .NET",
+    "slug": "2026-12-10-microsoft-net-vulnerability"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "MS 보안 패치 공개 36시간 만에 서버 1579대 해킹",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hWU8tWW5wV0ZTdG1yaFVzdDVDR0xDUEJvc0doSzlrWG9wd0FwNXNKTVJ0S3RsMWFlX19tNUktNWROelZGOG96bHJLcWFCaHB4MXJfUFUwenRFUV9Ud2JNREtHckxOdw?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "MS",
+    "nameEn": "MS",
+    "slug": "2026-12-10-ms-vulnerability"
+  },
+  {
+    "date": "2026-12-10",
     "title": "원격접속 솔루션 팀뷰어, 위험도 10점 만점 해킹 취약점 발견…긴급 패치 필요",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZ0lkcEpBX0loZkZpTTN2T0w3czRmRmdQdHZqRU12Y0VQUEl5bGg0ZmtWdExqdW93cjJYNE1uVHJMd3BtUGxtWnVoMmU3MUEzZFZfajRjR3pnR1BFSFlZVGF4Y3lTYmt5U3cxQw?oc=5",
@@ -8,6 +66,10 @@
       {
         "source": "Martin Cid Magazine",
         "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNMWVGZ2NjR3hna2xFY0xNSDZieGJNb3RVeTlzcGlOa0tjYWRzUms1UmRycHVWNDQ3c29wbmNKNEFQNkUxcEJyMURta3ZINVdTU3ZRSXpHQlFkMUxFY3Q3WVh3XzFKTUY1d1lING0tRHA3S0tNWDNQWTRDdHhVeGlpRmJXTzlZRUxkT29Pcks0cEVhXy1XNHE4WFhXcm9LWG5Eano4WUhMTFlWbTAxakxrWkxLc3JPc2E3UjU5U3M2ckVVZHoteDZzc3dqeWJRaHVTZEpRUWVIY1ZfR1BCbVZ3Z3E4ZFBRaUE2WDM4c0FWdXVtV2JmTExJY2pIaGJ1U0ZOWGJWU1EwczZWQXVqYnVhMlo1Y2Z3YV9HdWlQdU1BNUNmeHdRTWNR?oc=5"
+      },
+      {
+        "source": "아이티데일리",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4aVlLSEtJTnpwakxudXc5SzRPU3N3d2pFOHpOSDNzMUlkT1RMYnlITHc4UmZrQnh5VllnQ0NuQUFGUWhiZWxRZjd0TzA1bzF4Q2ZDU2hTR0N2bUtaNWxVTFlQdG5YNjFi?oc=5"
       }
     ],
     "products": [],
