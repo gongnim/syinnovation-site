@@ -74,7 +74,7 @@ export const tgUses = [
 export const useCases = (lang: Lang) => tgUses.map((u) => (lang === 'en' ? { ...u, g: partsEn[u.g] ?? u.g, ...usesEn[u.id] } : u));
 
 // a menu item: label is Korean, en the English label (docs/i18n-terms.md); hrefs are Korean paths, made English by menu()
-export type MenuItem = { href: string; label: string; en: string; children?: MenuItem[] };
+export type MenuItem = { href: string; label: string; en: string; newTab?: boolean; children?: MenuItem[] };
 
 // 자료실 has three pages; the header shows them as its sub-menu and each page shows them as tabs
 export const libraryNav: MenuItem[] = [
@@ -98,7 +98,8 @@ export const nav: MenuItem[] = [
   // user, 2026-12-08: the sample sites live in this site's /ai folder (Korean only), reached from this menu
   { href: '/consulting', label: 'AI 프로세스 혁신', en: 'PI by AI', children: [
     { href: '/consulting', label: '서비스 소개', en: 'Overview' },
-    { href: '/ai/demo', label: '시안 보러 가기', en: 'Sample sites (Korean)' },
+    // user, 2026-12-10: opens in a new tab
+    { href: '/ai/demo', label: '시안 보러 가기', en: 'Sample sites (Korean)', newTab: true },
   ] },
   { href: '/news', label: '소식', en: 'News', children: newsNav },
   { href: '/library', label: '자료실', en: 'Resources', children: libraryNav },

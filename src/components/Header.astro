@@ -28,7 +28,7 @@ const KEY = href('/trust-gateway', lang); // the main product turns brand orange
                 {n.label}<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
               </button>
               <div class="sub-panel" id={`sub-${n.en.toLowerCase().replace(/\s+/g, '-')}`}>
-                {n.children.map((c) => <a href={c.href} aria-current={path === bare(c.href) ? 'page' : undefined} {...newMark(c.href)}>{c.label}</a>)}
+                {n.children.map((c) => <a href={c.href} target={c.newTab ? '_blank' : undefined} rel={c.newTab ? 'noopener' : undefined} aria-current={path === bare(c.href) ? 'page' : undefined} {...newMark(c.href)}>{c.label}</a>)}
               </div>
             </div>
           : <a href={n.href} class:list={{ key: n.href === KEY && isOn(n.href) }} aria-current={isOn(n.href) ? 'page' : undefined}>{n.label}</a>)}
@@ -50,7 +50,7 @@ const KEY = href('/trust-gateway', lang); // the main product turns brand orange
     {nav.map((n) => n.children
       ? <div class="mobile-group">
           <span class="mobile-head">{n.label}</span>
-          {n.children.map((c) => <a href={c.href} class="mobile-sub" aria-current={path === bare(c.href) ? 'page' : undefined} {...newMark(c.href)}>{c.label}</a>)}
+          {n.children.map((c) => <a href={c.href} class="mobile-sub" target={c.newTab ? '_blank' : undefined} rel={c.newTab ? 'noopener' : undefined} aria-current={path === bare(c.href) ? 'page' : undefined} {...newMark(c.href)}>{c.label}</a>)}
         </div>
       : <a href={n.href} class:list={{ key: n.href === KEY && isOn(n.href) }} aria-current={isOn(n.href) ? 'page' : undefined}>{n.label}</a>)}
     <div class="mobile-lang">{en
