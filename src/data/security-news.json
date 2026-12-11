@@ -2,6 +2,24 @@
   {
     "date": "2026-12-11",
     "region": "국내",
+    "type": "개인정보 유출",
+    "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZmZsSi10eXljUDl4MzlmN0ZmUjNJclJxU0hHTGJVbFRSbWdWSlRMWnNteVo5UkxPUkU3R2MxMjJhenJLc3FkMWNMRDZVMFBMZUl6dmhheE94dmJQOERnUnJDd2xvbk5LTzVzYg?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-11",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRXA0VFI0MEVmOWFzM0NxUlFtWXdrQmFWZDlkYlZQY1dMd1VuNVJzZ3lDVWJqY0Q5eENoLTNlRlAyWDRpQllYbVhxVXVtd0NSb3JVZWhVVFFfanM5V3JyQXdwc3VMX1cxSEp4LQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-11",
+    "region": "국내",
     "type": "해킹",
     "title": "AI 해킹 위협…\"방어 넘어 피해 최소화 노력 필요\"",
     "source": "뉴시스",
