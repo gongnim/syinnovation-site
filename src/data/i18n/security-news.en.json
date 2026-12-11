@@ -558,5 +558,20 @@
     "title": "Woolworths, Australia's largest grocer, keeps online shopping shut for a second day after hack",
     "summary": "Woolworths isolated systems showing further suspected intrusion, leaving online sales and delivery halted for a second day (according to the company and Yonhap News).",
     "org": "Woolworths"
+  },
+  "https://view.asiae.co.kr/article/2026121015073324044": {
+    "title": "Coway: data of about 78,000 customers leaked from sales agents' mobile ordering service",
+    "org": "Coway",
+    "summary": "Personal data of about 78,000 Coway customers was leaked after abnormal external access to the mobile ordering service used by its sales agents (according to the company)."
+  },
+  "https://www.sedaily.com/article/20125307": {
+    "title": "Job applicants' personal data leaked after ISU System recruiting service was hacked",
+    "summary": "ISU System, which operates recruiting systems for other companies, was hit by a cyberattack that leaked job applicants' personal information, including about 3,000 job application file names at EcoPro (according to Seoul Economic Daily).",
+    "org": "ISU System"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210157": {
+    "title": "Lotte ON: personal data of about 7.14 million members leaked after unauthorized logins",
+    "summary": "Personal information of about 7.14 million individual members of Lotte ON, Lotte Shopping's e-commerce platform, was leaked through unauthorized logins from outside (according to the company).",
+    "org": "Lotte ON"
   }
 }

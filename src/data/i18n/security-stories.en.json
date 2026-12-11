@@ -5318,5 +5318,173 @@
         "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
       }
     ]
+  },
+  "coway-2026-12": {
+    "overview": [
+      "Coway said on December 10, 2026 that customer data had leaked from the mobile ordering service used by its sales agents. The cause was abnormal access from outside. About 78,000 customers have been confirmed as affected so far (according to the company).",
+      "The leaked items include names, mobile phone numbers, partial addresses down to the street name, order information and the name of the assigned sales agent. For about 900 of those customers, date of birth, gender, address, card company and bank names and card expiry dates were also included. Card and account numbers appeared only as encrypted values or with just the first digits shown (according to the company).",
+      "Coway said resident registration numbers were not leaked. The company apologized to everyone affected."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "event": "From about 2:13 a.m., an outside attacker reportedly began collecting customer lists (according to NBN TV and JKN)."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "At about 12:14 a.m., Coway confirmed a leak caused by abnormal access (according to the company)."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "The attacker's access was blocked at about 12:44 a.m. Emergency measures, including replacing credentials and signing keys, were completed at about 7:40 a.m. (according to NBN TV)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Coway announced the leak and apologized."
+      }
+    ],
+    "impact": [
+      "About 78,000 customers are affected (according to the company).",
+      "About 900 of them also had date of birth, gender, card company and bank names, card expiry dates and other details leaked (according to the company).",
+      "The 5,164 customers with no contact details on file were notified through a website notice (according to NBN TV and JKN).",
+      "Resident registration numbers were not leaked (according to the company)."
+    ],
+    "cause": [
+      "An outside attacker reportedly exploited an authentication vulnerability in the mobile ordering system for sales agents. The requests were reportedly disguised as agents' normal lookups in order to collect customer lists (according to NBN TV and JKN). Details of the vulnerability and the identity of the attacker have not been disclosed."
+    ],
+    "response": [
+      "Coway blocked the abnormal access path and replaced authentication credentials and signing keys. It reported the incident to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission (according to the company).",
+      "Customers with contact details on file are being told by text message and other means which of their items leaked. A dedicated call center is also in operation (according to the company).",
+      "Coway said it will re-examine its security systems and management processes. It also asked customers to watch for contacts impersonating the company or a sales agent, such as requests to change the payment account (according to JKN)."
+    ],
+    "sources": [
+      {
+        "outlet": "The Asia Business Daily",
+        "date": "2026-12-10",
+        "url": "https://view.asiae.co.kr/article/2026121015073324044"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-10",
+        "url": "https://zdnet.co.kr/view/?no=20261210145449"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-10",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028779"
+      },
+      {
+        "outlet": "JKN",
+        "date": "2026-12-10",
+        "url": "https://news.jkn.co.kr/post/1156474"
+      }
+    ]
+  },
+  "isu-system-2026-12": {
+    "overview": [
+      "ISU System, the system integration (SI) affiliate of ISU Group, was hit by an outside cyberattack. ISU System operates recruiting systems on behalf of companies. The attack leaked personal information of job applicants.",
+      "At EcoPro, about 3,000 job application file names were leaked (according to Seoul Economic Daily). The file names contained applicants' names and phone numbers. ISU System also said it confirmed that personal information in some file names of attachments submitted by applicants had been leaked (according to CEO Score Daily).",
+      "EcoPro and HMM temporarily suspended their job application services. Hyundai Corporation Group changed how it accepts applications (according to CEO Score Daily). Whether information of applicants to HMM or Hyundai Corporation Group was leaked has not been confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "event": "In the early hours, personal information was leaked in a cyberattack on ISU System (according to Seoul Economic Daily and CEO Score Daily)."
+      },
+      {
+        "date": "2026-11-27",
+        "event": "ISU System detected signs of an anomaly and reported it to the Korea Internet & Security Agency (KISA) in the evening (according to Seoul Economic Daily)."
+      },
+      {
+        "date": "2026-11-28",
+        "event": "From Nov 28 to 30, it analyzed the attack with a security firm and confirmed that personal information had been leaked (according to Seoul Economic Daily)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "ISU System's apology and the suspension of client companies' recruiting services were reported."
+      }
+    ],
+    "impact": [
+      "About 3,000 EcoPro job application file names were leaked (according to Seoul Economic Daily).",
+      "The file names included applicants' names and phone numbers (according to Seoul Economic Daily).",
+      "CEO Score Daily reported that dates of birth, resident registration numbers and other items are presumed to have been leaked. Seoul Economic Daily reported that no leak of sensitive information such as resident registration numbers had been identified.",
+      "The total scale of the leak has not been disclosed.",
+      "The job application services of EcoPro and HMM were temporarily suspended (according to CEO Score Daily)."
+    ],
+    "cause": [
+      "What is known is that ISU System was hit by an outside cyberattack. The attacker and the exact intrusion method have not been disclosed."
+    ],
+    "response": [
+      "ISU System said it blocked the intrusion path and the attacker's access and urgently fixed the vulnerability. It reported the incident to the Personal Information Protection Commission (PIPC) and the Korea Internet & Security Agency (KISA) and is cooperating with the investigation (according to CEO Score Daily).",
+      "ISU System said it notified affected people individually and is informing those who did not receive a notice through a public announcement (according to CEO Score Daily). It apologized to the companies and applicants concerned."
+    ],
+    "sources": [
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-10",
+        "url": "https://www.sedaily.com/article/20125307"
+      },
+      {
+        "outlet": "CEO Score Daily",
+        "date": "2026-12-10",
+        "url": "https://www.ceoscoredaily.com/page/view/2026120909050915633"
+      }
+    ]
+  },
+  "lotteon-2026-12": {
+    "overview": [
+      "Personal information of individual members was leaked from Lotte ON, the e-commerce platform of Lotte Shopping. Someone outside the company logged in without authorization through abnormal system calls (according to the company). About 7.14 million members are affected.",
+      "For about 3.36 million of them, only Connecting Information (CI), a Korean identity verification value, was leaked. For about 3.78 million, other member information was leaked along with CI (according to the company).",
+      "Items that may have been leaked include name, mobile phone number, email, ID, date of birth and gender. They also include refund account details, personal customs clearance code, Lotte Members customer number, delivery address information, building entrance passcodes and order history. The company said it is hard to pin down which items were actually leaked for each customer, so it listed every item that may have been exposed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-05",
+        "event": "Around 10 a.m., unauthorized logins occurred through abnormal system calls from outside (according to the company)."
+      },
+      {
+        "date": "2026-12-07",
+        "event": "Lotte ON became aware of the incident (according to DailySecu and Herald Business)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Lotte ON posted a notice of the data leak and an apology on its website."
+      }
+    ],
+    "impact": [
+      "About 7.14 million individual members are affected (according to the company).",
+      "Only CI was leaked for about 3.36 million members, and other member information was also leaked for about 3.78 million (according to the company).",
+      "Refund account details and building entrance passcodes are among the items that may have been leaked.",
+      "Which items were actually leaked for each customer has not been determined (according to the company)."
+    ],
+    "cause": [
+      "Lotte ON said there were unauthorized logins through abnormal system calls from outside. The exact intrusion method and the attacker have not been disclosed. The details and any further damage are under investigation."
+    ],
+    "response": [
+      "Lotte ON blocked the IP addresses and access paths used in the attack. It reported the incident to the Korea Internet & Security Agency (KISA), the Personal Information Protection Commission (PIPC) and other authorities, and asked the police to investigate. It is notifying affected customers individually.",
+      "Lotte ON asked customers to change their password, including on other sites where they use the same one. It also warned them not to click links from unknown sources. The company said it will inspect all security vulnerabilities and strengthen real-time security monitoring."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-10",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157"
+      },
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-10",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147917"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-10",
+        "url": "https://www.fnnews.com/news/202612101624190637"
+      },
+      {
+        "outlet": "Herald Business",
+        "date": "2026-12-10",
+        "url": "https://biz.heraldcorp.com/article/10965807"
+      }
+    ]
   }
 }

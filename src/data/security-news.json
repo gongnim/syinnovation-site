@@ -3,25 +3,44 @@
     "date": "2026-12-10",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "롯데온 해킹, 회원 714만 명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
+    "title": "롯데온, 외부 불법 로그인으로 회원 714만 명 개인정보 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BNjZjenNET1RYekl1dWpEeTducXdXcG53dHBGRE55TDI0ZTBacFVRWlBFb3lEZzhZVThrMVBmTDNFZGxKZzBVeTVoUWtRSmdGMkYwQXZXS21BbV93Z0dYLVVmbDl4OGgtQ1UyMA?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+    "slug": "lotteon-2026-12",
+    "org": "롯데온",
+    "aka": [
+      "롯데ON",
+      "LOTTE ON",
+      "롯데이커머스",
+      "롯데쇼핑"
+    ],
+    "summary": "롯데쇼핑의 이커머스 플랫폼 롯데온에서 외부의 불법 로그인으로 개인회원 약 714만 명의 개인정보가 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-10-e1277351.jpg",
+    "credit": {
+      "name": "Kampus Production",
+      "url": "https://www.pexels.com/photo/a-smartphone-on-a-carton-box-6682783/",
+      "id": 6682783
+    }
   },
   {
     "date": "2026-12-10",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "코웨이, 고객 7만8천명 개인정보 유출…“모든 분께 머리 숙여 사과”",
-    "source": "뉴스로드",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBaGhIY0ZLV1JRdVZ1c3lqYV9DczVvYm1pWDFIbkxmamVtcW1HcVJWcTlhS1JIdm9ON3RLeE56aTV1azVSRmU3SFd4a0dwMWNLVXozR0VCcVVuTkNtdEYwRmIzWEZVNDdoZjVn0gFvQVVfeXFMTko2cWVSc2RueHB0SGtKM2drZlNRSjJ1cXNvZWp0blVqWk53WEZTRndQUi1UTnRMMVNwenFXcUxnYUpnNWlfTWdwWXdCczBJR2ptdUlGQjRKZDhFS0Y3YmZSTHpodnIyN2k1aEdMbm93?oc=5",
-    "auto": true,
+    "title": "코웨이, 판매인용 모바일 주문서비스에서 고객 약 7만8천명 개인정보 유출",
+    "source": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026121015073324044",
     "image": "/images/security/auto/2026-12-10-91329294.jpg",
     "credit": {
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/close-up-of-network-password-entry-on-screen-41507244/",
       "id": 41507244
-    }
+    },
+    "slug": "coway-2026-12",
+    "org": "코웨이",
+    "aka": [
+      "Coway"
+    ],
+    "summary": "코웨이의 판매인용 모바일 주문서비스에 외부의 비정상 접근이 있어 고객 약 7만8천명의 개인정보가 유출됐습니다(회사 발표 기준)."
   },
   {
     "date": "2026-12-10",
@@ -36,22 +55,29 @@
       "name": "Daniil Komov",
       "url": "https://www.pexels.com/photo/focused-coding-session-with-laptop-and-coffee-34803969/",
       "id": 34803969
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-10",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "이수시스템 해킹으로 에코프로 입사지원자 3000명 개인정보 유출",
+    "title": "이수시스템 채용 서비스 해킹으로 입사지원자 개인정보 유출",
     "source": "서울경제",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnS2NmRm5XamEwZ3ZZY29XNTFPczlFV2hnbjNsXzlQM1lZOXAxcTFBRDlyN3NjOHZmcWRLaFpVeEg5akd1UnN4RzRSdGJvOTB4YzVF0gFTQVVfeXFMUGdLY2ZGbldqYTBndlljb1c1MU9zOUVXaGduM2xfOVAzWVk5cDFxMUFEOXI3c2M4dmZxZEtoWlV4SDlqR3VSc3hHNFJ0Ym85MHhjNUU?oc=5",
-    "auto": true,
+    "url": "https://www.sedaily.com/article/20125307",
     "image": "/images/security/auto/2026-12-10-6c27c6d5.jpg",
     "credit": {
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/secure-access-portal-authentication-required-41507150/",
       "id": 41507150
-    }
+    },
+    "slug": "isu-system-2026-12",
+    "org": "이수시스템",
+    "aka": [
+      "ISU System",
+      "에코프로"
+    ],
+    "summary": "채용 시스템을 위탁 운영하는 이수시스템이 사이버 공격을 받아 입사지원자의 개인정보가 유출됐고, 에코프로에서는 입사지원서 파일명 약 3,000건이 유출됐습니다(서울경제 보도 기준)."
   },
   {
     "date": "2026-12-10",
@@ -60,7 +86,8 @@
     "title": "코웨이, 개인정보 유출에 긴급 보안조치…\"고객 안내·재발 방지 최선\"",
     "source": "FETV",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlbXV0Z1pBNmhRUmVkYS1SM1lrSS1wUjZ1N05Tem1tMExaVi1MMkR1dER4Si1TQTBscmlUeUlENEtxUzRtUno4N1FJZERMZVZDWVp1SklCNXg4UXRtS0x0T0RYZFdKUXN4?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-10",
@@ -69,7 +96,8 @@
     "title": "개인정보위, 보안기업·현장 전문가와 정보유출 긴급 기술지원 가동",
     "source": "이투데이",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GYzVLdDRZODlkX3lsUVdDeUlxMUliMWFjaXNucTZPOHA0VGRLbWVLbmlTN2h4UXdmUExCSXltUmtocGRiTGtyX2JOVDRmMXhMQWt4aw?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-09",
