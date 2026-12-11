@@ -2,7 +2,7 @@
 import { bothLangs } from '../../lib/i18n';
 export const getStaticPaths = bothLangs;
 // Home: a trailer for both businesses. The hero plays night to day on one scroll; then recent incidents,
-// how one login is not enough (three proofs that play in turn) with the way on to /trust-gateway, IT consulting on one
+// how one login is not enough (three proofs) with the way on to /trust-gateway, IT consulting on one
 // sheet with the way on to /consulting, the latest news, and the call. The signal check, the leaked-account switch and the uses tabs live only on
 // /trust-gateway (user, 2026-11-13: no duplicates).
 // Each section has one moment that moves, started when it comes into view.
@@ -66,8 +66,8 @@ const ops = en
         <h2 class="h2">{en ? <>Not just once at login, <br />checked again at every moment</> : <>로그인 한 번이 아니라, <br />매 순간 다시 확인합니다</>}</h2>
         <p class="lead">{en ? <>The PC proves the device, the phone proves the user, and the gateway checks again at every moment. <br />Even if one is breached, the others still stop the attacker.</> : <>PC는 기기를, 휴대폰은 사용자를 증명하고, 게이트웨이는 매 순간 다시 확인합니다. <br />하나가 뚫려도 나머지가 막습니다.</>}</p>
       </div>
-      <div class="proofs play-on-view">
-        <article class="card proof reveal">
+      <div class="proofs">
+        <article class="card proof reveal play-on-view">
           <div class="media">
             <div class="cert">
               <p class="cert-title">{en ? <>Device certificate</> : <>기기 인증서</>}</p>
@@ -82,7 +82,7 @@ const ops = en
           <h3 class="h4">{en ? <>The PC proves the device</> : <>PC는 기기를 증명합니다</>}</h3>
           <p class="body">{en ? <>The private key is made in the PC's security chip wherever possible, and a key made in the chip can't be taken out to use the certificate on another PC.</> : <>개인키는 PC의 보안 칩을 우선 사용해 만들고, 보안 칩에서 만든 키는 꺼내서 다른 PC에서 쓸 수 없습니다.</>}</p>
         </article>
-        <article class="card proof reveal">
+        <article class="card proof reveal play-on-view">
           <div class="media">
             <div class="phone">
               <div class="fp" aria-hidden="true"><i></i></div>
@@ -97,7 +97,7 @@ const ops = en
           <h3 class="h4">{en ? <>The phone proves the user</> : <>휴대폰은 사용자를 증명합니다</>}</h3>
           <p class="body">{en ? <>When work starts, you scan the PC's QR code with your phone and pass biometric authentication, which confirms who is using this PC right now. Even on shared PCs, each person is identified separately.</> : <>업무를 시작할 때 PC의 QR을 휴대폰으로 찍고 생체 인증을 하면, 지금 이 PC를 쓰는 사람이 확인됩니다. 공용 PC도 사람 단위로 구분됩니다.</>}</p>
         </article>
-        <article class="card proof wide reveal">
+        <article class="card proof wide reveal play-on-view">
           <div class="media log">
             <ul>
               <li style="--k:0"><span class="who">{en ? <>Finance ERP</> : <>재무팀 ERP</>}</span><span class="why">{en ? <>Registered device · usual location</> : <>등록 기기 · 평소 위치</>}</span><b class="ok">{en ? <>Allow</> : <>허용</>}</b></li>
@@ -123,8 +123,8 @@ const ops = en
         <h2 class="h2">{en ? <>We don't stop at building: <br />we're with you from your workflow to operations</> : <>만들고 끝이 아니라, <br />업무부터 운영까지 함께합니다</>}</h2>
         <p class="lead">{en ? <>We analyze your work first, build quickly with AI, have developers verify it, and carry on into operations after launch. <br />From analysis to operations, SYINNOVATION is with you.</> : <>업무를 먼저 분석하고, AI로 빠르게 만들어 개발자가 검증하고, 오픈한 뒤의 운영까지 이어 갑니다. <br />분석부터 운영까지 신영이노베이션이 함께합니다.</>}</p>
       </div>
-      <div class="proofs cs play-on-view">
-        <article class="card proof reveal">
+      <div class="proofs cs">
+        <article class="card proof reveal play-on-view">
           <div class="media">
             <div class="ba">
               <div class="ba-col"><p class="ba-h">{en ? <>Now</> : <>지금</>}</p><ul>{ba.map(([a], k) => <li style={`--k:${k}`}>{a}</li>)}</ul></div>
@@ -135,7 +135,7 @@ const ops = en
           <h3 class="h4">{en ? <>We redraw the workflow first</> : <>업무부터 다시 그립니다</>}</h3>
           <p class="body">{en ? <>We look at how you work before the code. We redraw the workflow and build only the features you really need.</> : <>코드보다 일하는 방식을 먼저 봅니다. 업무 흐름을 다시 그려, 꼭 필요한 기능만 만듭니다.</>}</p>
         </article>
-        <article class="card proof reveal">
+        <article class="card proof reveal play-on-view">
           <div class="media">
             <div class="mrv" aria-hidden="true">
               <p class="mrv-f">approval.ts</p>
@@ -147,7 +147,7 @@ const ops = en
           <h3 class="h4">{en ? <>AI builds fast, developers verify</> : <>AI가 빠르게 만들고, 개발자가 검증합니다</>}</h3>
           <p class="body">{en ? <>AI development tools write repetitive code quickly, and SYINNOVATION developers verify every line of code and fix it to fit your business rules.</> : <>반복되는 코드는 AI 개발 도구가 빠르게 만들고, 신영이노베이션 개발자가 모든 코드를 검증해 업무 규칙에 맞게 고칩니다.</>}</p>
         </article>
-        <article class="card proof wide reveal">
+        <article class="card proof wide reveal play-on-view">
           <div class="media">
             <ul class="ops">{ops.map(([a, b], k) => <li style={`--k:${k}`}><span>{a}</span><b>{b}</b></li>)}</ul>
           </div>
@@ -241,7 +241,8 @@ const ops = en
   html.js .hero-lead { animation-delay: 300ms; }
   @keyframes hero-rise { from { opacity: 0; transform: translate3d(0, clamp(24px, 1.55vw + 18px, 48px), 0); } to { opacity: 1; transform: none; } }
 
-  /* proofs: the certificate fills in, the phone scans and approves, then the gateway's decisions arrive */
+  /* proofs: each card plays its own short scene as soon as it is seen. A longer chain across the cards left the lower
+     panels empty for seconds and read as lag (user, 2026-12-11): keep every scene finished in about a second and a half. */
   .proofs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   .proof { display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 30px; }
   .proof .media { border-radius: var(--r-lg); background: var(--paper-2); min-height: 300px; display: grid; place-items: center; margin-bottom: 14px; padding: 28px; }
@@ -279,14 +280,14 @@ const ops = en
   .log .step { background: var(--orange-soft); color: var(--orange-ink); }
   .log .no { background: #fdecea; color: #b23a2b; }
 
-  :global(html.js) .proofs:not(.play) .cert dl div, :global(html.js) .proofs:not(.play) .cert-ok, :global(html.js) .proofs:not(.play) .log li { opacity: 0; }
-  .proofs.play .cert dl div { animation: rise .5s var(--ease) calc(.3s + var(--k) * .25s) both; }
-  .proofs.play .cert-ok { animation: pop .5s var(--ease) 1.2s both; }
-  .proofs.play .fp i { animation: scan 1s ease-in-out 1.6s 1 both; }
-  .proofs.play .fp { border-color: #63d6b4; transition-delay: 2.5s; }
-  .proofs.play .ph-btns .go { animation: press .4s var(--ease) 2.6s both; }
-  .proofs.play .ph-done { animation: pop .45s var(--ease) 2.9s both; }
-  .proofs.play .log li { animation: slide-in .5s var(--ease) calc(3.4s + var(--k) * .4s) both; }
+  :global(html.js) .proof:not(.play) .cert dl div, :global(html.js) .proof:not(.play) .cert-ok, :global(html.js) .proof:not(.play) .log li { opacity: 0; }
+  .proof.play .cert dl div { animation: rise .4s var(--ease) calc(.1s + var(--k) * .12s) both; }
+  .proof.play .cert-ok { animation: pop .4s var(--ease) .45s both; }
+  .proof.play .fp i { animation: scan .8s ease-in-out .2s 1 both; }
+  .proof.play .fp { border-color: #63d6b4; transition-delay: .8s; }
+  .proof.play .ph-btns .go { animation: press .4s var(--ease) .85s both; }
+  .proof.play .ph-done { animation: pop .4s var(--ease) 1.05s both; }
+  .proof.play .log li { animation: slide-in .4s var(--ease) calc(.1s + var(--k) * .15s) both; }
   @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   @keyframes pop { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: none; } }
   @keyframes scan { 0% { top: 0; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { top: calc(100% - 3px); opacity: 0; } }
@@ -331,11 +332,11 @@ const ops = en
   .ops { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; gap: 10px; }
   .ops li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--r-md); background: #13233a; border: 1px solid var(--night-line); font-size: 14px; font-weight: 600; color: #e6eefc; }
   .ops b { font-size: 13px; padding: 4px 12px; border-radius: 999px; background: rgba(99, 214, 180, .14); color: #63d6b4; white-space: nowrap; }
-  :global(html.js) .cs:not(.play) .ba-col.after li, :global(html.js) .cs:not(.play) .mrv-l.add, :global(html.js) .cs:not(.play) .mrv-ok, :global(html.js) .cs:not(.play) .ops li { opacity: 0; }
-  .cs.play .ba-col.after li { animation: rise .5s var(--ease) calc(.4s + var(--k) * .3s) both; }
-  .cs.play .mrv-l.add { animation: rise .5s var(--ease) 1.6s both; }
-  .cs.play .mrv-ok { animation: pop .5s var(--ease) 2.2s both; }
-  .cs.play .ops li { animation: slide-in .5s var(--ease) calc(2.8s + var(--k) * .4s) both; }
+  :global(html.js) .cs .proof:not(.play) .ba-col.after li, :global(html.js) .cs .proof:not(.play) .mrv-l.add, :global(html.js) .cs .proof:not(.play) .mrv-ok, :global(html.js) .cs .proof:not(.play) .ops li { opacity: 0; }
+  .cs .proof.play .ba-col.after li { animation: rise .4s var(--ease) calc(.15s + var(--k) * .12s) both; }
+  .cs .proof.play .mrv-l.add { animation: rise .4s var(--ease) .3s both; }
+  .cs .proof.play .mrv-ok { animation: pop .4s var(--ease) .6s both; }
+  .cs .proof.play .ops li { animation: slide-in .4s var(--ease) calc(.1s + var(--k) * .15s) both; }
 
   /* news */
   .news-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 32px; }

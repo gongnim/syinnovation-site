@@ -687,9 +687,9 @@ const at = (n: number) => `--at:${n}`;
   .rv-checks li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #63d6b4; }
   /* revealed once, line by line, when the card comes into view */
   :global(html.js) .review .rv-code li, :global(html.js) .review .rv-note, :global(html.js) .review .rv-checks li { opacity: 0; transform: translateY(4px); transition: opacity .4s var(--ease), transform .4s var(--ease); }
-  :global(html.js) .review.is-in .rv-code li { opacity: 1; transform: none; transition-delay: calc(.2s + var(--k) * .22s); }
-  :global(html.js) .review.is-in .rv-note { opacity: 1; transform: none; transition-delay: 1.7s; }
-  :global(html.js) .review.is-in .rv-checks li { opacity: 1; transform: none; transition-delay: calc(2.2s + var(--k) * .25s); }
+  :global(html.js) .review.is-in .rv-code li { opacity: 1; transform: none; transition-delay: calc(.1s + var(--k) * .08s); }
+  :global(html.js) .review.is-in .rv-note { opacity: 1; transform: none; transition-delay: .55s; }
+  :global(html.js) .review.is-in .rv-checks li { opacity: 1; transform: none; transition-delay: calc(.8s + var(--k) * .12s); }
 
   /* 6. featured case */
   .case { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
