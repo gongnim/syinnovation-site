@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-11",
+    "region": "국내",
+    "type": "해킹",
+    "title": "AI 해킹 위협…\"방어 넘어 피해 최소화 노력 필요\"",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MOGFPWEhRYkZmdktiSGFIUnNPX0VNUWVUMFRHaDZDSU5LX3p3MUNlSEY0TGhQX0hvaHhHbEp1RW52SXNVREg5eWRrbElkdTFYbmRQTEZXUU9PQUhoUXlod9IBeEFVX3lxTE51dUZkOURha0FkcjJUTE05bUFnU1ZCdU5iZkdrQ2VuTG16dm1KaUlxdzBMRWIwc01va09EZFMybTZkdnRiRnkwa1hTY05iVngtMGpvalIwaUk3eXFnT0dKZEo2Q1A3dGpaZlhqeTJITlV4MDJwV3RqMQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-11-5a2fa132.jpg",
+    "credit": {
+      "name": "Саша Алалыкин",
+      "url": "https://www.pexels.com/photo/software-source-code-program-code-code-on-a-computer-screen-the-developer-is-working-on-program-codes-in-the-office-photo-with-source-code-16592498/",
+      "id": 16592498
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "CU도 털렸다…BGF리테일, 해킹으로 개인정보 497건 유출",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81a2lKUlp4a3BYeHdrbkE3ekVFSzVDNmZJTHREWVVVZGVQZVR6bk4waWk3YXBMRlg0LXhEUVRFSnJCUm15Z18yOV95TDNLZUFYRVdORUxB?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-11",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "알뜰폰 잇단 개인정보 유출에…과기정통부, 민관 합동점검 착수",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45RmJBTkxLbERiLWJ2Q2ZvN0RMeXJybkFaMWxqRzBqUU8zM05tY1ppa1BMRXlWcERiQWE1U3AyZnlzUHR3WGZBRTlIdmJGQQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-11",
+    "region": "해외",
+    "type": "해킹",
+    "title": "미국사이버사령부도 해킹당해...\"외국 적대세력 소행\"",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50OVJud3pBd2EtN1lMLTNmNFZfdjA1cFhGN0o2LVNSMmNfTGpucTQ1bkd4NkVUNTRDbGowMnFSQzZ3WWpPWVMzOGVqQTZJVjBDMlMtRks0MDFGckdi?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-11-abf69272.jpg",
+    "credit": {
+      "name": "Florian Holly",
+      "url": "https://www.pexels.com/photo/text-on-computer-monitor-6308163/",
+      "id": 6308163
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "region": "국내",
+    "type": "해킹",
+    "title": "[초점] 대기업 보안망도 협력사에서 뚫린다…AI 해킹에 흔들리는 제조업",
+    "source": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yYUpBUkdiclBGUFBQMkVBeVZ0RGNRRXVtTTk4NWZCR3hMWmhvRlBBajZ4eVZWLVctSmJnZXd2OXpaZ0l3Y2pIdFVoWGVkUlFQaVF0NDlEVWlYNHFKeDN2NThLZS1EX2hMNDJYSg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-09-7f83b62b.jpg",
+    "credit": {
+      "name": "Bibek ghosh",
+      "url": "https://www.pexels.com/photo/close-up-of-code-on-screen-14553705/",
+      "id": 14553705
+    }
+  },
+  {
     "date": "2026-12-10",
     "region": "국내",
     "type": "개인정보 유출",

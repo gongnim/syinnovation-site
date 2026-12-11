@@ -1,5 +1,111 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포",
+    "source": "바이라인네트워크",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44UVJNemUxVkVydUtnUGhpXzlwelBmVmVLeWVqZE5WcFBoVW01eWl5X0tWeVcwUGg5NzF6c2htOWhkcmxXa2lVbWdlSFBQYUE?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "마이크로소프트 웹서버",
+    "nameEn": "Microsoft",
+    "slug": "2026-12-11-microsoft-vulnerability"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "[긴급] MS·팔로알토·F5·지오서버 보안 취약점 발견…KISA, 보안 업데이트 권고",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTmNxd1pyX1VQckpxcXNmVFFRSTJoaU05S0MzX1huWXJLUFA2TE1yR2xEVWRaSFhnTE8ybkdhdU1pX0tfeHVkelNOMkZfbmk5amlJbGI0S0ROU09FejdhUjJid2JyNUVkWVlBQg?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "MS·팔로알토·F5·지오서버",
+    "nameEn": "MS·Palo Alto·F5·GeoServer",
+    "slug": "2026-12-11-ms-palo-alto-f5-vulnerability"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "KISA, F5 AI·APM 취약점 2건 패치 권고",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0NnJTU2tqVG9lcmxUdnN5LWcwWkdQNnVmU3dHR0JVdzNqR2M5bzFXaGtGa3diX3FrRXpudEJ4THlqa1NYOXJYLUItcUhPa01fWXgxR3Zn?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-11-kisa-vulnerability"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "[긴급] 포티넷 포티매니저 인증 우회 취약점 실제 악용…긴급 조치 필요",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZSFB5aTJka3VOWGFjai1IVU5jUVFkcjl2TlkyUVNXZHJrVW9UaktNMy01THlXU01BYllpUjBDTEx6VEpSOU1FZzRBNVhiYXl3eVd0TEV6NDh5eEktOHhtYXpiaVppWndWNDFYVQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "포티넷 포티매니저",
+    "nameEn": "Fortinet",
+    "slug": "2026-12-11-fortinet-auth-bypass"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "CVE-2026-105519 실제 공격 악용…Microsoft IIS 긴급 업데이트",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KVWdmbkExS2FMVWZmX3NlQ0hwRTVsOTQ4bGg5X0xLWlVKWHhid1NJd3Y1UVdHSlFYeldUek5SS2ljMEJCMjdBXzJOSQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "severity": "긴급",
+    "status": "악용 중",
+    "fixed": [],
+    "notice": {
+      "title": "Microsoft 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
+      "date": "2026-12-11"
+    },
+    "auto": true,
+    "slug": "2026-12-11-cve-2026-105519-vulnerability"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "[이메일 보안 비상]시스코 이메일 보안망 비상…루트 권한 탈취 취약점 악용 확인",
+    "source": "전국뉴스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fdHhEdkNJM3NBb2o3VGszS2JkMkZ2UzNUbnBiT1lWbXpxWUxiS0xoSUZNcEE1OHRvS292WHk3bENRMVU4ZmRSMTFUckdZaGhpdEdleUUzRXU2d09faUUyNGxxTGpQNE4tRkg5TFJ0YWg?oc=5",
+    "sources": [
+      {
+        "source": "디지털포커스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBTEk5cXNmdjhWZ0pKTHE1NGhSYWZpOFpodUhNb0lIOC1yNll2dGQwV0pkWm9jQ1JwclpBQUJFX0JDdFJUMF9GaEFYa3BYVVFpb0gwOUpKMnBzSndjcllvdlVvY0FPTGdLVTlmWVlvWWg?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "시스코 이메일",
+    "nameEn": "Cisco",
+    "slug": "2026-12-10-cisco-privilege-escalation"
+  },
+  {
     "date": "2026-12-10",
     "title": "SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검",
     "source": "데일리시큐",
@@ -31,11 +137,25 @@
       {
         "source": "토큰포스트",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1haktFNmtkMGhHTVpmd2FUM1dPY0tzcUZUdXE3T2EzSXBqNkI0Rk5nTk9fWmItU19RcGJqNWtFMTBCbjQxeVpSczBoV2RaSEJmd3p5VkdYWFE0aE5hU1HSAV5BVV95cUxNYWpLRTZrZDBoR01aZndhVDNXT2NLc3FGVHVxN09hM0lwajZCNEZOZ05PX1piLVNfUXBiajVrRTEwQm40MXlaUnMwaFdkWkhCZnd6eVZHWFhRNGhOYVNR?oc=5"
+      },
+      {
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkFTUDVLN0M0elJEMlJ5c3BkdkIxUmZLX3pjR3lzRGJMWTZTUXVoLVYwU3RMNXBHcHl3Zy1FUmpDeVhsOElaTG1sN1pMR09aVXhER29EbzJFeHlVWl96aVBTNFp4ZFJnOTFnNFFIRE8zazd1bFlxX1RMR1FEZm1idGQyR0lTbmN6amRlSlZ5U0FPdXlWVXhndGJzQ0lMTk1FdDd0ZmFFMFZSMW8zSmc?oc=5"
+      },
+      {
+        "source": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FQ3lyQ0pyUGdCVTItdEtHX0l4RGthX01mc1ZPVmhySExvcXNZUzljUWtMcmEzbGQxM093alFJWGpkb0hZX2VoWW40SQ?oc=5"
+      },
+      {
+        "source": "전국뉴스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSl80aHVXN0ktVVgwc2JZZVF4bmRZZzFUS0dMbnpRdFBtS1pwXzBmdFdqMU5PTU5Jd0Z6eHJRa0U1V0lJYUVRdXp6YWZUQ0dHMDBjZmhpSTd4MzN6RGY3R0E1a0g2T3doZmI1TDBGa2g?oc=5"
       }
     ],
     "products": [],
-    "cves": [],
-    "severity": "",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "severity": "치명적",
     "status": "악용 중",
     "fixed": [],
     "auto": true,
@@ -93,6 +213,10 @@
       {
         "source": "애플경제",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mY3J1dEV5V2tKa1dCYU0xTWFUQWdPQ2h5OFhMdmZ3bE1RVk5USzg5VHFyelVoaHk4YlgybmF1MUQxZGpPOWR6V2xyeWdfZi1Ma3k3ZUR3WWRlSUtiOURvUk92My1pTGR5cERGaVlhQQ?oc=5"
+      },
+      {
+        "source": "디지털포커스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RTGFjMHhROHVIMS1neEdrR2l3WWZDTlhsVzcwVVc3Ry1CaE5xT1hWNVlWeC11MDZVV205VTRMWkRsSnUtWFF4SDI3YzdmU01VYkNDVDhJR3lwOXhqSkUwR3ZsUXB3SWE3NUxUR0M5Mmg?oc=5"
       }
     ],
     "products": [
