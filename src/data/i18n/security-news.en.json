@@ -573,5 +573,20 @@
     "title": "Lotte ON: personal data of about 7.14 million members leaked after unauthorized logins",
     "summary": "Personal information of about 7.14 million individual members of Lotte ON, Lotte Shopping's e-commerce platform, was leaked through unauthorized logins from outside (according to the company).",
     "org": "Lotte ON"
+  },
+  "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211500229": {
+    "title": "BGF Retail: 497 personal records leaked after hack of CU customer service system",
+    "summary": "The customer service system of BGF Retail, operator of the CU convenience store chain, was hacked and 497 personal records were leaked (according to the company).",
+    "org": "BGF Retail"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210193": {
+    "title": "ESG reporting service Quantified ESG hacked, member names and emails leaked",
+    "summary": "Quantified ESG, which runs an ESG report-writing service, said an external attack leaked members' names, email addresses and member numbers (according to the company). The number of affected members has not been disclosed.",
+    "org": "Quantified ESG"
+  },
+  "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881": {
+    "title": "Two internal networks at US Cyber Command breached by a foreign adversary, NBC reports",
+    "summary": "A foreign adversary accessed two internal US Cyber Command networks, NBC News reported citing anonymous sources; the Pentagon has not confirmed the intrusion (according to NBC News).",
+    "org": "US Cyber Command"
   }
 }

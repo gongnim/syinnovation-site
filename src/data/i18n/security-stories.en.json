@@ -5486,5 +5486,170 @@
         "url": "https://biz.heraldcorp.com/article/10965807"
       }
     ]
+  },
+  "bgf-2026-12": {
+    "overview": [
+      "BGF Retail, which operates the CU convenience store chain, said on December 11, 2026 that personal data had leaked from its customer service system. An outside IP address had accessed the server without authorization. So far 497 records have been confirmed as leaked (according to the company).",
+      "By item, there were 330 names, 44 mobile phone numbers and 156 email addresses. Many records hold more than one item, so the item totals exceed 497. Of the records, 316 contain only a name (according to the company).",
+      "The company said CU membership data is managed separately from the customer service system and was not leaked."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "event": "The leak is estimated to have happened around this date (according to the company)."
+      },
+      {
+        "date": "2026-12-04",
+        "event": "BGF Retail found that an unidentified outside IP address had broken into its customer service system server and reported it to the Korea Internet & Security Agency (KISA) (according to Seoul Shinmun)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "A detailed investigation by an outside security firm found signs of a data leak at about 6 p.m. (according to Seoul Shinmun and Daily Secu)."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "BGF Retail announced the leak on its website and apologized."
+      }
+    ],
+    "impact": [
+      "497 records were leaked in total (according to the company).",
+      "The items were 330 names, 44 mobile phone numbers and 156 email addresses (according to the company).",
+      "316 of the records contain only a name (according to the company).",
+      "Names alone make it hard to identify those affected, so individual notification is reportedly difficult (according to Business Post).",
+      "CU membership data was not included in the leak (according to the company)."
+    ],
+    "cause": [
+      "An unidentified outside IP address reportedly accessed the customer service system server without authorization, and information left in consultation records was taken. The attack method, entry route and attacker have not been disclosed."
+    ],
+    "response": [
+      "BGF Retail blocked the intrusion path and shut down the customer service system. It reported the incident to KISA, the Personal Information Protection Commission and other authorities (according to the company).",
+      "It asked an outside security firm for a detailed investigation and said it will announce any further leak right away if one is confirmed (according to the company).",
+      "The company said it will carry out a company-wide security check, tighter access control and other measures to prevent a repeat. It also warned that the data could be used for voice phishing and smishing, and asked customers not to click links in texts or emails from unclear sources (according to MTN and Daily Secu)."
+    ],
+    "sources": [
+      {
+        "outlet": "Seoul Shinmun",
+        "date": "2026-12-11",
+        "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211500229"
+      },
+      {
+        "outlet": "Business Post",
+        "date": "2026-12-11",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454334"
+      },
+      {
+        "outlet": "Daily Secu",
+        "date": "2026-12-11",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210190"
+      },
+      {
+        "outlet": "MTN",
+        "date": "2026-12-11",
+        "url": "https://news.mtn.co.kr/article/2026121116534328777"
+      }
+    ]
+  },
+  "qesg-2026-12": {
+    "overview": [
+      "Member personal information was leaked from the ESG Reporting Tool, an ESG report-writing service run by Quantified ESG. The company said an outside attacker exploited a security vulnerability on the service server (according to the company).",
+      "The attacker first took the server's configuration data, then gained administrator privileges without authorization and viewed the member list. The company believes the personal data leaked during this step (according to the company).",
+      "The leaked items are names, email addresses and member numbers. The company said passwords, phone numbers and payment information such as card numbers were not included. The number of affected members has not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "event": "An external attacker exploited a security vulnerability on the service server and took its configuration data. The company noticed unusual activity that night and began investigating and blocking it (according to the company)."
+      },
+      {
+        "date": "2026-12-08",
+        "event": "Between about 10 a.m. and noon, the attacker gained administrator privileges without authorization and viewed the member list. The company believes the personal data leaked at this point (according to the company)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "The company posted a notice of the leak and an apology on its website. It emailed affected members individually and also posted a notice for members whose emails did not arrive."
+      }
+    ],
+    "impact": [
+      "The leaked items are names, email addresses and member numbers (according to the company).",
+      "The company said passwords, phone numbers and payment information such as card numbers were not included. It said passwords are stored with one-way encryption so the original values cannot be recovered.",
+      "The attacker is also confirmed to have obtained the server access key, the database password and external integration keys (according to DailySecu).",
+      "The number of affected members has not been disclosed. Whether customer companies' business data was exposed has not been confirmed (according to DailySecu)."
+    ],
+    "cause": [
+      "The company said an outside attacker exploited a security vulnerability on the service server. Details of the vulnerability have not been disclosed. Using it, the attacker took the server's configuration data and then gained administrator privileges.",
+      "DailySecu pointed out that the attacker obtained administrator privileges while the company was already investigating and blocking the first signs of intrusion, so the early response needs review."
+    ],
+    "response": [
+      "The company fixed the vulnerability used in the attack and blocked the account the attacker had created. It forced all members to log out. It replaced the leaked server access key, database password and external integration keys.",
+      "It reported the incident to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission, and is preserving records and cooperating with the investigation. It asked members to change their passwords and watch for phishing emails that impersonate the company. The CEO said the company will strengthen security checks and its management system."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-11",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210193"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-11",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028844"
+      }
+    ]
+  },
+  "us-cybercom-2026-12": {
+    "overview": [
+      "NBC News reported on December 10, 2026 that a foreign adversary had recently accessed two internal networks at US Cyber Command. It cited two people familiar with the incident (according to NBC News). The Defense Department and Cyber Command have not directly confirmed the intrusion.",
+      "The attacker's country or group has not been named. The method of entry, how long the intruder stayed and whether any data was taken have not been disclosed. The incident was described as one of a series of breaches at US federal agencies in recent weeks."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "event": "The Defense Department reportedly ordered software development work taken offline and isolated. This followed a warning from a commercial software supplier that its source code had been tampered with (according to NBC News)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "NBC News reported exclusively that two Cyber Command internal networks had been breached by a foreign adversary."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "A Defense Department spokesperson said the software development shutdowns were planned upgrades with no effect on critical mission capabilities or classified networks (according to The Jerusalem Post and Newsweek)."
+      }
+    ],
+    "impact": [
+      "A foreign adversary reportedly accessed two Cyber Command internal networks (according to NBC News).",
+      "It is not established whether classified information was accessed or operational capabilities were affected (according to Newsweek).",
+      "Defense Department software development work is isolated until new security requirements are issued. No timetable has been given (according to NBC News).",
+      "The department said all of its functions remain operational (according to The Jerusalem Post)."
+    ],
+    "cause": [
+      "The entry route and cause have not been disclosed. The Pentagon reportedly found the activity while scanning its own defenses (according to Tech Times). The attacker was described only as a \"foreign adversary\", with no country or group named.",
+      "The New York Times earlier reported that China-linked hackers were likely behind several recent breaches of federal agencies. Beijing rejected the claim. NBC News did not establish whether the same hackers were behind the Cyber Command intrusion."
+    ],
+    "response": [
+      "The Defense Department took software development work offline and isolated it, and plans to keep the restrictions until new cybersecurity requirements are issued (according to NBC News).",
+      "Cyber Command declined to address the intrusion directly and referred questions to the Defense Department (according to The Jerusalem Post). The department described the software development shutdowns as part of an effort to improve security on unclassified networks."
+    ],
+    "sources": [
+      {
+        "outlet": "NBC News",
+        "date": "2026-12-10",
+        "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
+      },
+      {
+        "outlet": "The Jerusalem Post",
+        "date": "2026-12-10",
+        "url": "https://www.jpost.com/international/article-917816"
+      },
+      {
+        "outlet": "Newsweek",
+        "date": "2026-12-10",
+        "url": "https://www.yahoo.com/news/us/articles/u-cyber-command-hacked-foreign-183800289.html"
+      },
+      {
+        "outlet": "Tech Times",
+        "date": "2026-12-11",
+        "url": "https://www.techtimes.com/articles/332488/20261211/cyber-command-hack-nbc-says-pentagon-took-software-offline-after-vendor-reported-code-tampering.htm"
+      }
+    ]
   }
 }

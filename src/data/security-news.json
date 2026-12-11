@@ -3,10 +3,23 @@
     "date": "2026-12-11",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+    "title": "ESG 보고서 작성 서비스 퀀티파이드이에스지 해킹, 회원 이름·이메일 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fZmZsSi10eXljUDl4MzlmN0ZmUjNJclJxU0hHTGJVbFRSbWdWSlRMWnNteVo5UkxPUkU3R2MxMjJhenJLc3FkMWNMRDZVMFBMZUl6dmhheE94dmJQOERnUnJDd2xvbk5LTzVzYg?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210193",
+    "slug": "qesg-2026-12",
+    "org": "퀀티파이드이에스지",
+    "aka": [
+      "QESG",
+      "Quantified ESG",
+      "ESG Reporting Tool"
+    ],
+    "summary": "ESG 보고서 작성 서비스를 운영하는 퀀티파이드이에스지가 외부 공격으로 회원의 이름, 이메일 주소, 회원번호가 유출됐다고 밝혔습니다(회사 발표 기준). 유출 인원은 공개되지 않았습니다.",
+    "image": "/images/security/auto/2026-12-11-qesg0001.jpg",
+    "credit": {
+      "name": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/a-person-wearing-white-long-sleeves-holding-a-piece-of-paper-on-a-wooden-table-9034223/",
+      "id": 9034223
+    }
   },
   {
     "date": "2026-12-11",
@@ -36,10 +49,23 @@
     "date": "2026-12-11",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "CU도 털렸다…BGF리테일, 해킹으로 개인정보 497건 유출",
-    "source": "지디넷코리아",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81a2lKUlp4a3BYeHdrbkE3ekVFSzVDNmZJTHREWVVVZGVQZVR6bk4waWk3YXBMRlg0LXhEUVRFSnJCUm15Z18yOV95TDNLZUFYRVdORUxB?oc=5",
-    "auto": true
+    "title": "BGF리테일, CU 고객상담 시스템 해킹으로 개인정보 497건 유출",
+    "source": "서울신문",
+    "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211500229",
+    "slug": "bgf-2026-12",
+    "org": "BGF리테일",
+    "aka": [
+      "CU",
+      "씨유",
+      "BGF Retail"
+    ],
+    "summary": "편의점 CU를 운영하는 BGF리테일의 고객상담 시스템이 해킹돼 개인정보 497건이 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-11-bgf0004.jpg",
+    "credit": {
+      "name": "Jude Ballado",
+      "url": "https://www.pexels.com/photo/various-beverages-in-a-refrigerator-4701590/",
+      "id": 4701590
+    }
   },
   {
     "date": "2026-12-11",
@@ -51,19 +77,28 @@
     "auto": true
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-10",
     "region": "해외",
     "type": "해킹",
-    "title": "미국사이버사령부도 해킹당해...\"외국 적대세력 소행\"",
-    "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50OVJud3pBd2EtN1lMLTNmNFZfdjA1cFhGN0o2LVNSMmNfTGpucTQ1bkd4NkVUNTRDbGowMnFSQzZ3WWpPWVMzOGVqQTZJVjBDMlMtRks0MDFGckdi?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-11-abf69272.jpg",
+    "title": "미 사이버사령부 내부망 2곳, 외국 적대세력에 침입당해",
+    "source": "NBC 뉴스",
+    "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+    "image": "/images/security/auto/2026-12-11-cyb00003.jpg",
     "credit": {
-      "name": "Florian Holly",
-      "url": "https://www.pexels.com/photo/text-on-computer-monitor-6308163/",
-      "id": 6308163
-    }
+      "name": "Johannes Plenio",
+      "url": "https://www.pexels.com/photo/skyline-of-a-modern-city-with-illuminated-buildings-at-night-20208915/",
+      "id": 20208915
+    },
+    "slug": "us-cybercom-2026-12",
+    "org": "미국 사이버사령부",
+    "aka": [
+      "US Cyber Command",
+      "USCYBERCOM",
+      "사이버사령부",
+      "미 국방부",
+      "펜타곤"
+    ],
+    "summary": "미국 사이버사령부의 내부망 2곳에 외국 적대세력이 접근했다고 NBC 뉴스가 익명의 소식통을 인용해 보도했으며, 국방부는 침입을 확인하지 않았습니다(NBC 뉴스 보도 기준)."
   },
   {
     "date": "2026-12-09",
