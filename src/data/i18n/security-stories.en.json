@@ -5651,5 +5651,59 @@
         "url": "https://www.techtimes.com/articles/332488/20261211/cyber-command-hack-nbc-says-pentagon-took-software-offline-after-vendor-reported-code-tampering.htm"
       }
     ]
+  },
+  "waplat-2026-12": {
+    "overview": [
+      "Personal information was leaked from the AI elder-care service run by NHN Waplat, the senior-care subsidiary of NHN. The attacker exploited an access-control weakness in some APIs of the admin system and collected administrator and user information (according to the company's notice).",
+      "Waplat supplies its AI care service to local governments and welfare institutions across the country. Staff at those bodies use the admin system to check users' well-being and health remotely (according to DailySecu).",
+      "Items that may have been leaked are name, mobile phone number, address, date of birth, gender, hashed password, member number, affiliated institution, mobile phone model and external service ID. The company said it has told each affected person individually which items were actually leaked (according to NBN TV). The total number of affected people has not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-24",
+        "event": "The attack began at about 8:57 p.m. (according to the company's notice)."
+      },
+      {
+        "date": "2026-11-25",
+        "event": "The attack continued for about six hours, until around 3:08 a.m. Waplat learned of it at about 1:27 a.m. when its security operations center contacted it. The same day it reported the incident to KISA and the Personal Information Protection Commission (according to DailySecu)."
+      },
+      {
+        "date": "2026-11-27",
+        "event": "Waplat posted a notice of the data leak on its official website."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "DailySecu reported the incident."
+      },
+      {
+        "date": "2026-12-12",
+        "event": "NBN TV reported the same details."
+      }
+    ],
+    "impact": [
+      "Ten items may have been leaked, including name, mobile phone number, address, date of birth, gender, hashed password, member number, affiliated institution, mobile phone model and external service ID (according to the company's notice).",
+      "The total number of affected people, the split between administrators and users, and the number of affected institutions have not been disclosed (according to NBN TV).",
+      "Whether health information and care records were accessed has not been confirmed (according to DailySecu). A leak of health information has not been confirmed."
+    ],
+    "cause": [
+      "The attacker exploited an access-control weakness in some APIs of the admin system to collect administrator and user information (according to the company's notice). Who carried out the attack has not been disclosed.",
+      "Both outlets noted a string of incidents at NHN affiliates, including NHN Cloud and NHN Payco. According to DailySecu, no technical link between these incidents has been confirmed so far."
+    ],
+    "response": [
+      "Waplat blocked the IP address used in the attack and the affected API, and temporarily suspended related services. It also checked APIs that can be called without authentication.",
+      "It reported the incident to KISA and the Personal Information Protection Commission on 2026-11-25, the day it learned of it (according to DailySecu). It has notified affected people individually (according to the company's notice)."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-11",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-12",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902"
+      }
+    ]
   }
 }

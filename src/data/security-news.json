@@ -16,7 +16,8 @@
     "title": "유출 정보 합쳐지면 맞춤형 사기 정교해져…전문가들 경고",
     "source": "콜뉴스24",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3QlRfcVlWSGYxbHRDQ29Ubl9SY09qYXpFSkNUWXdoWTNJVWpJWFhOLUJrNGcxd1g4aW5pTC1tQk9GNzc3aHpObnRfT3dEM0xKWDJvNjdCa1AyTVZKTDVkbVlENUdaelpadnZEbw?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-12",
@@ -31,7 +32,8 @@
       "name": "Florian Holly",
       "url": "https://www.pexels.com/photo/text-on-computer-monitor-6308163/",
       "id": 6308163
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-12",
@@ -46,7 +48,8 @@
       "name": "Daniil Komov",
       "url": "https://www.pexels.com/photo/laptop-with-coding-software-and-coffee-mug-34803973/",
       "id": 34803973
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-11",
@@ -61,7 +64,8 @@
       "name": "panumas nikhomkhai",
       "url": "https://www.pexels.com/photo/boxes-of-computers-17489152/",
       "id": 17489152
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-11",
@@ -89,10 +93,24 @@
     "date": "2026-12-11",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+    "title": "NHN 자회사 와플랫, AI 노인 돌봄 서비스 관리자 시스템 해킹으로 개인정보 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRXA0VFI0MEVmOWFzM0NxUlFtWXdrQmFWZDlkYlZQY1dMd1VuNVJzZ3lDVWJqY0Q5eENoLTNlRlAyWDRpQllYbVhxVXVtd0NSb3JVZWhVVFFfanM5V3JyQXdwc3VMX1cxSEp4LQ?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+    "slug": "waplat-2026-12",
+    "org": "엔에이치엔와플랫",
+    "aka": [
+      "와플랫",
+      "NHN와플랫",
+      "NHN Waplat",
+      "Waplat"
+    ],
+    "summary": "NHN의 시니어케어 자회사 엔에이치엔와플랫이 관리자 시스템 해킹으로 AI 돌봄 서비스 이용자 등의 개인정보가 유출됐다고 안내했습니다(회사 안내문 기준). 유출 인원은 공개되지 않았습니다.",
+    "image": "/images/security/auto/2026-12-11-waplat01.jpg",
+    "credit": {
+      "name": "Andrea Piacquadio",
+      "url": "https://www.pexels.com/photo/daughter-explaining-elderly-mother-how-using-smartphone-3791666/",
+      "id": 3791666
+    }
   },
   {
     "date": "2026-12-11",
@@ -107,7 +125,8 @@
       "name": "Саша Алалыкин",
       "url": "https://www.pexels.com/photo/software-source-code-program-code-code-on-a-computer-screen-the-developer-is-working-on-program-codes-in-the-office-photo-with-source-code-16592498/",
       "id": 16592498
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-11",
@@ -138,7 +157,8 @@
     "title": "알뜰폰 잇단 개인정보 유출에…과기정통부, 민관 합동점검 착수",
     "source": "전자신문",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45RmJBTkxLbERiLWJ2Q2ZvN0RMeXJybkFaMWxqRzBqUU8zM05tY1ppa1BMRXlWcERiQWE1U3AyZnlzUHR3WGZBRTlIdmJGQQ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-10",
@@ -177,7 +197,8 @@
       "name": "Bibek ghosh",
       "url": "https://www.pexels.com/photo/close-up-of-code-on-screen-14553705/",
       "id": 14553705
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-10",

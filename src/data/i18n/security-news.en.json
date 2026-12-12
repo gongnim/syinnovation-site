@@ -588,5 +588,10 @@
     "title": "Two internal networks at US Cyber Command breached by a foreign adversary, NBC reports",
     "summary": "A foreign adversary accessed two internal US Cyber Command networks, NBC News reported citing anonymous sources; the Pentagon has not confirmed the intrusion (according to NBC News).",
     "org": "US Cyber Command"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210166": {
+    "title": "NHN subsidiary Waplat hacked through admin system, AI senior-care users' data leaked",
+    "summary": "Waplat, NHN's senior-care subsidiary, said an attack on its admin system leaked personal information of users of its AI elder-care service (according to the company's notice). The number of affected people has not been disclosed.",
+    "org": "NHN Waplat"
   }
 }
