@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-12",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "\"실업급여 중단되고 공무원 급여까지 노출\"…AI 사이버 공격에 미국메릴랜드주 '비상사태' 선포ㅣ트럼프  \"보안 점검\" 지시 [이슈ZIP]",
+    "source": "연합뉴스TV",
+    "url": "https://www.youtube.com/watch?v=omyE-Zp00g4",
+    "youtube": "omyE-Zp00g4",
+    "auto": true
+  },
+  {
+    "date": "2026-12-12",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "유출 정보 합쳐지면 맞춤형 사기 정교해져…전문가들 경고",
+    "source": "콜뉴스24",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3QlRfcVlWSGYxbHRDQ29Ubl9SY09qYXpFSkNUWXdoWTNJVWpJWFhOLUJrNGcxd1g4aW5pTC1tQk9GNzc3aHpObnRfT3dEM0xKWDJvNjdCa1AyTVZKTDVkbVlENUdaelpadnZEbw?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-12",
+    "region": "국내",
+    "type": "해킹",
+    "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQOVNQMThyQUJSd0NCS3ZNSTRncXBTNmhBdHVWY2N6MTlvQ3NGUkxOYXQtd2pYWGFIYkEwclBUSlBzV191QWdySnNHODhXdw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-12-e949167c.jpg",
+    "credit": {
+      "name": "Florian Holly",
+      "url": "https://www.pexels.com/photo/text-on-computer-monitor-6308163/",
+      "id": 6308163
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "region": "해외",
+    "type": "해킹",
+    "title": "AI 해킹에 미국 주방위군 투입…트럼프, 전산망 대수술",
+    "source": "OBC 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtWXR2TGxPbE44S3lrZTVGTmNkVlZ4VXJJUkdTV00xWUtBLUEtZnh2dWdpa19QTXFNMzdmd2NCUnBBRUVxRjRvdGRXYkdUVGxlb2w3cW9LUFE0dW93cmNLNlB1RnEyQlc4U3c?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-12-07a5c9aa.jpg",
+    "credit": {
+      "name": "Daniil Komov",
+      "url": "https://www.pexels.com/photo/laptop-with-coding-software-and-coffee-mug-34803973/",
+      "id": 34803973
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FcHJidkV4T0hOTTZ2a05jYlBfQmpKbTVEcWxDUF9aSThEZXNGSFlhQXRuaGd0LVEyV0JielZ5U19ONW00ZzN3dlJ3SDFFVUxWZ25Wdk4wdWtOS0s1OWFpM2xSaW1BVHk5OG9TMg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-11-99895ddc.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/boxes-of-computers-17489152/",
+      "id": 17489152
+    }
+  },
+  {
     "date": "2026-12-11",
     "region": "국내",
     "type": "개인정보 유출",
