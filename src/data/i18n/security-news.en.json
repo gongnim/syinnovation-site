@@ -593,5 +593,10 @@
     "title": "NHN subsidiary Waplat hacked through admin system, AI senior-care users' data leaked",
     "summary": "Waplat, NHN's senior-care subsidiary, said an attack on its admin system leaked personal information of users of its AI elder-care service (according to the company's notice). The number of affected people has not been disclosed.",
     "org": "NHN Waplat"
+  },
+  "https://view.asiae.co.kr/article/2026121214194805532": {
+    "title": "Pulmuone: personal data of about 570,000 customers leaked, including building entry codes",
+    "summary": "Pulmuone said outside parties gained unauthorized access to its system and viewed customer data. About 570,000 customers are affected (according to the company).",
+    "org": "Pulmuone"
   }
 }

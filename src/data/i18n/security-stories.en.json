@@ -5705,5 +5705,57 @@
         "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028902"
       }
     ]
+  },
+  "pulmuone-2026-12": {
+    "overview": [
+      "On 2026-12-12 Pulmuone told customers by website notice and text message that their personal data had leaked. It said outside parties had gained unauthorized access to its system and viewed customer information (according to the company's notice).",
+      "About 570,000 customers are affected: roughly 162,000 regular members, 14,000 customers who received gifts, and 393,000 dormant members (according to the company, as reported by Shinailbo and Jaekyung Ilbo).",
+      "Reports list name, phone number, address and the building entry code as the leaked items. Jaekyung Ilbo said up to nine items may have been exposed, adding user ID, encrypted password, email, date of birth and gender, and that the actual items differ by customer (according to the company)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "event": "Around 8:32 p.m., outsiders accessed the system without authorization and viewed data (according to the company's notice)."
+      },
+      {
+        "date": "2026-12-12",
+        "event": "Pulmuone told customers of the leak by website notice and text message. It said it had blocked the intrusion path and set up new servers."
+      }
+    ],
+    "impact": [
+      "About 570,000 customers are affected (according to the company).",
+      "Dormant members account for about 393,000 of them, more than half (according to Jaekyung Ilbo).",
+      "Building entry codes are included, so addresses and access information may have been exposed together.",
+      "The full range of leaked items and any actual misuse have not been confirmed."
+    ],
+    "cause": [
+      "Only the fact that outsiders accessed the system without authorization has been disclosed. The intrusion route, method and time of discovery have not been made public, and Pulmuone said it will explain the exact cause and scope later."
+    ],
+    "response": [
+      "Pulmuone blocked the intrusion path and set up new servers. It said it is securing evidence, confirming the scope of the damage and reviewing access rights and its security setup. It reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (according to Shinailbo).",
+      "Pulmuone told customers to change their building entry codes and to be wary of impersonation texts and calls. It said affected customers can claim damages or apply to the Personal Information Dispute Mediation Committee."
+    ],
+    "sources": [
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-12",
+        "url": "https://view.asiae.co.kr/article/2026121214194805532"
+      },
+      {
+        "outlet": "Jaekyung Ilbo",
+        "date": "2026-12-12",
+        "url": "https://news.jkn.co.kr/post/1161000"
+      },
+      {
+        "outlet": "Herald Business",
+        "date": "2026-12-12",
+        "url": "https://biz.heraldcorp.com/article/10967502"
+      },
+      {
+        "outlet": "Shinailbo",
+        "date": "2026-12-13",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094401"
+      }
+    ]
   }
 }

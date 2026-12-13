@@ -13,10 +13,22 @@
     "date": "2026-12-12",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
-    "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GaTBXSW0ybjNpaklkV29neE13VUNneHBRd1pzckpFOTBwY3d1TU53UnI5cnRhZjBabHBOVy1wbXJOSzRjNjlwaHhhN0xicmtuT2staUtNQ1BvNEM2SVFXdjYzSGZHVVctVVdR?oc=5",
-    "auto": true
+    "title": "풀무원, 고객 약 57만 명 개인정보 유출… 공동현관 비밀번호 포함",
+    "source": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026121214194805532",
+    "slug": "pulmuone-2026-12",
+    "org": "풀무원",
+    "aka": [
+      "Pulmuone",
+      "샵풀무원"
+    ],
+    "summary": "풀무원은 외부 세력이 시스템에 불법 접근해 고객 정보를 조회했다고 공지했습니다. 영향을 받은 고객은 약 57만 명입니다(풀무원 발표 기준).",
+    "image": "/images/security/auto/2026-12-12-pulmuone.jpg",
+    "credit": {
+      "name": "Andrei Kotovikov",
+      "url": "https://www.pexels.com/photo/close-up-of-hands-pressing-a-keypad-on-a-wooden-door-showcasing-security-and-access-entry-9593267/",
+      "id": 9593267
+    }
   },
   {
     "date": "2026-12-11",
@@ -31,7 +43,8 @@
       "name": "Craig Adderley",
       "url": "https://www.pexels.com/photo/cars-parked-in-front-of-company-building-2449452/",
       "id": 2449452
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-12",
