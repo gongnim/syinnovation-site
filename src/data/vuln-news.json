@@ -1,6 +1,34 @@
 [
   {
     "date": "2026-12-11",
+    "title": "악성 메일 한 통에 '최고 권한' 내준다…시스코 장비 제로데이 공격 '비상'",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aQ0k0LTZnRWxadlhCYkp2QmJDNE81bVgwRTZHNXBiakkyVzh6ZGtxYUtYZVROY3RNRHRFUlRqTE1PSzNGSWJYaEVjbXRQZDRjTlJ5STFoemw4Y0VaTjQ1bG1xLURiZw?oc=5",
+    "sources": [
+      {
+        "source": "디지털포커스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBTEk5cXNmdjhWZ0pKTHE1NGhSYWZpOFpodUhNb0lIOC1yNll2dGQwV0pkWm9jQ1JwclpBQUJFX0JDdFJUMF9GaEFYa3BYVVFpb0gwOUpKMnBzSndjcllvdlVvY0FPTGdLVTlmWVlvWWg?oc=5"
+      },
+      {
+        "source": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5udGEyeXFmLWZrS2k4dkR5VVU1Yk5kRHBXRGRsTTBVM1hZLXR1M0tuMEFTbFlRWFJFYmdudGV5Z3BscVNLdWdtVHoxcFY1UHk5T1VPLUJHWHh6ekMteGtvR2J6dW9DQnNMVzZ5dmFCMG13OUE?oc=5"
+      },
+      {
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelBLTG96T3FVanZ6WGtSak1qc2tFZ29JZG9zSVFQVndhYjJOOFE2LXZRVHNSeXBhb1c3NElMdDNzdDZGU2YwTGRuN1lidDFPZkhndHloNzhIdkFXeFFadzM1X0ZPQm81Tll0X0hZaUxZZ2p2RUNORmFGaGhpblFiWTVad0xUN3Jyc3RsR3k5WE9EOG9FSlh4N1JzQVUzVEpWOUZISUZpdWJYa3pPaW9wUXpn?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "악성 메일 한",
+    "slug": "2026-12-11-zero-day"
+  },
+  {
+    "date": "2026-12-11",
     "title": "마이크로소프트 웹서버 취약점 2건 긴급 보안 업데이트 배포",
     "source": "바이라인네트워크",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44UVJNemUxVkVydUtnUGhpXzlwelBmVmVLeWVqZE5WcFBoVW01eWl5X0tWeVcwUGg5NzF6c2htOWhkcmxXa2lVbWdlSFBQYUE?oc=5",

@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-13",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "랜섬웨어 유포 후 \"매출 10% 요구\" 의료정보 빼낸 뒤 탈취 공격까지... ｜ TJB 대전·세종·충남뉴스",
+    "source": "TJB NEWS",
+    "url": "https://www.youtube.com/watch?v=LHRnKL0JYo0",
+    "youtube": "LHRnKL0JYo0",
+    "auto": true
+  },
+  {
+    "date": "2026-12-12",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GaTBXSW0ybjNpaklkV29neE13VUNneHBRd1pzckpFOTBwY3d1TU53UnI5cnRhZjBabHBOVy1wbXJOSzRjNjlwaHhhN0xicmtuT2staUtNQ1BvNEM2SVFXdjYzSGZHVVctVVdR?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-11",
+    "region": "국내",
+    "type": "해킹",
+    "title": "AI 악용한 사이버 공격 확산…자동차 해킹부터 국가 시스템까지 위협",
+    "source": "공감신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ybHZTY3hGUl9zcDNkb3l1R3BXSlBzanlhMGhYRGtwaTdiZm84QTk0TWFfNHc4OUg3U2RHT2tROU4wNjYyQk16MVZkdW1QLURrbEZOd1Roelg4blBWOXlzMFBvc0cwcEQ1?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-11-8dd5014a.jpg",
+    "credit": {
+      "name": "Craig Adderley",
+      "url": "https://www.pexels.com/photo/cars-parked-in-front-of-company-building-2449452/",
+      "id": 2449452
+    }
+  },
+  {
     "date": "2026-12-12",
     "region": "해외",
     "type": "개인정보 유출",
