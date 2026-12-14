@@ -5757,5 +5757,226 @@
         "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094401"
       }
     ]
+  },
+  "bongroup-2026-12": {
+    "overview": [
+      "Bon Group, which runs restaurant chains including Bonjuk and Bon Dosirak, was hit by a ransomware attack. The company said on Dec 14 that it had confirmed an outside ransomware attack at around 11 p.m. on Dec 12, 2026 (according to Bon Group).",
+      "The attack disrupted ordering and payments. Orders through the company's own ordering service, Bon Order, were not going through properly. Some franchise stores reportedly had problems using kiosks and point-of-sale (POS) terminals (according to news reports).",
+      "Whether personal information was leaked has not been confirmed. The scale of the damage and the exact cause are under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "event": "At around 11 p.m., Bon Group confirmed an outside ransomware attack (according to Bon Group)."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Bon IF posted an urgent notice on its website saying orders were unavailable because of a server failure and that recovery work was under way."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Bon Group disclosed the ransomware attack. It said it had shut off the affected servers and reported the incident to the authorities."
+      }
+    ],
+    "impact": [
+      "Orders through the company's own ordering service, Bon Order, were not going through properly (according to Bon IF's notice).",
+      "Some franchise stores reportedly had trouble using kiosks and POS terminals (according to news reports). The number of affected stores has not been disclosed.",
+      "The Baby Bonjuk website was also down, and customers were directed to order through Naver (according to iNews24).",
+      "Whether customers' or franchise owners' personal information was leaked has not been confirmed (according to Financial Today)."
+    ],
+    "cause": [
+      "The company said it was a ransomware attack from outside. The attacker and the intrusion route have not been disclosed. The exact cause and scope of the damage are under investigation."
+    ],
+    "response": [
+      "To prevent further damage, Bon Group shut off all affected servers and reported the incident to the authorities (according to Bon Group). It is working to restore its systems. No date for full recovery has been disclosed.",
+      "Bon Group said it takes the matter very seriously and will share the results of the investigation transparently (according to Seoul Finance)."
+    ],
+    "sources": [
+      {
+        "outlet": "Digital Daily",
+        "date": "2026-12-14",
+        "url": "https://www.ddaily.co.kr/page/view/2026121413545337671"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-14",
+        "url": "https://www.news1.kr/industry/distribution/6385860"
+      },
+      {
+        "outlet": "Seoul Finance",
+        "date": "2026-12-14",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=645762"
+      },
+      {
+        "outlet": "iNews24",
+        "date": "2026-12-14",
+        "url": "https://m.inews24.com/v/2037100"
+      }
+    ]
+  },
+  "hanmi-2026-12": {
+    "overview": [
+      "Personal information was leaked from the Hanmi Pharm group through an outside hack. The companies involved are Hanmi Pharm, the holding company Hanmi Science, and Online Pharm, a drug distribution affiliate. All three posted apologies on December 14, 2026.",
+      "An unauthorized outsider accessed the systems and took documents containing personal information (according to the companies). The data may include information on customers, shareholders, employees and job applicants.",
+      "The total number of people affected and the size of the leak have not been disclosed. The company said it would notify people again once it has checked which items were leaked for each of them (according to Global Economic)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "event": "Around 3 a.m., an unauthorized outsider gained access through abnormal system calls (according to the companies)."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "The companies confirmed that personal information had been leaked in an outside cyberattack."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Hanmi Pharm, Hanmi Science and Online Pharm each posted an apology and announced the leak."
+      }
+    ],
+    "impact": [
+      "Customer data that may have been leaked includes names, mobile numbers, email addresses, dates of birth, addresses, account numbers, resident registration numbers, license numbers and health or medical information (according to the company notice).",
+      "Shareholder data may include names, email addresses, addresses, resident registration numbers and number of shares held (according to Global Economic).",
+      "For Online Pharm customers, the items are names, mobile numbers, email addresses, dates of birth, gender, business addresses and account numbers (according to The Financial News and Global Economic).",
+      "Employee data may include resident registration numbers, passport numbers, photos and signatures (according to Global Economic). Pay and personnel records of current and former employees were also mentioned (according to NewDaily Economy).",
+      "Job applicants' education, work history, cover letters and similar details may also be included (according to eToday).",
+      "The total number of people affected and the size of the leak have not been disclosed."
+    ],
+    "cause": [
+      "An unauthorized outsider is understood to have gained access through abnormal system calls and taken the documents (according to the companies). Which system or weakness was used has not been disclosed."
+    ],
+    "response": [
+      "The company blocked the IP addresses used in the attack and the unauthorized logins. It said it reported the incident to the relevant authorities and stepped up security checks and monitoring (according to the company).",
+      "The company asked people to watch out for phishing and smishing messages that pose as the company. It advised them not to open links or attachments in emails or texts from unknown senders."
+    ],
+    "sources": [
+      {
+        "outlet": "The Financial News",
+        "date": "2026-12-14",
+        "url": "https://www.fnnews.com/news/202612142006294614"
+      },
+      {
+        "outlet": "Global Economic",
+        "date": "2026-12-14",
+        "url": "https://g-enews.com/article/Economy/2026/12/202612142011182593139bf6e4b2_1"
+      },
+      {
+        "outlet": "NewDaily Economy",
+        "date": "2026-12-14",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450372.html"
+      },
+      {
+        "outlet": "eToday",
+        "date": "2026-12-14",
+        "url": "https://www.etoday.co.kr/news/view/2660735"
+      }
+    ]
+  },
+  "jejugas-2026-12": {
+    "overview": [
+      "An unauthorized outside party illegally accessed Jeju City Gas's information system, which runs on external infrastructure. The company said it had found signs that customer personal information was leaked in a ransomware attack (according to the company's notice, as reported).",
+      "The information that may have been leaked includes names, dates of birth, gender, contact numbers, addresses, email addresses and customer numbers. For customers on automatic bank payment, it may also include the bank name, account number and account holder details.",
+      "Whether data was actually taken and how many people are affected have not been confirmed. The company said technical limits made it hard to identify which items were leaked for each customer, so it listed every item that could have been exposed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "event": "At around 10 p.m., an outside party illegally accessed Jeju City Gas's information system. The contractor that manages the server found the access and told the company (according to Jeju Maeil)."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "Jeju City Gas became aware of the abnormal server access (according to Jeju Maeil)."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Jeju City Gas told customers about the possible leak by text message and website notice, and apologized."
+      }
+    ],
+    "impact": [
+      "Names, dates of birth, gender, contact numbers, addresses, email addresses and customer numbers may have been leaked (according to the company's notice).",
+      "For customers on automatic bank payment, bank names, account numbers and account holder details may have been leaked.",
+      "Usage and payment records were also reported to be among the items that may have been exposed (according to NBN TV).",
+      "The number of affected customers has not been disclosed. No actual leak or secondary harm has been confirmed."
+    ],
+    "cause": [
+      "The company said an unauthorized outside party illegally accessed the system with ransomware. The intrusion route and the attacker have not been disclosed. The exact cause is under investigation."
+    ],
+    "response": [
+      "The company blocked the IP address used in the attack and isolated the infected systems. It reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA). It also plans to ask the police to investigate (according to the company's notice, as reported).",
+      "The company apologized to customers and said it will review and strengthen its security systems. It asked customers not to click links in unfamiliar text messages. It also advised them to change the password on any other service that uses the same password as the gas app."
+    ],
+    "sources": [
+      {
+        "outlet": "Jemin Ilbo",
+        "date": "2026-12-14",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=851846"
+      },
+      {
+        "outlet": "Jeju Maeil",
+        "date": "2026-12-14",
+        "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407735"
+      },
+      {
+        "outlet": "Ilgan Jeju",
+        "date": "2026-12-14",
+        "url": "https://www.ilganjeju.com/news/articleView.html?idxno=152936"
+      },
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-14",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028992"
+      }
+    ]
+  },
+  "keta-2026-12": {
+    "overview": [
+      "Personal information was leaked from the Korea Electronic Travel Authorization (K-ETA) website run by the Ministry of Justice. The attack exploited a security vulnerability in the website (according to the ministry). Application data of about 12,000 foreigners is believed to have been leaked.",
+      "K-ETA is a system under which nationals of 112 countries who can enter Korea without a visa obtain travel authorization online before departure. It was introduced in 2021.",
+      "The exact size of the leak and how it happened are under investigation. Attacks of the same type were also found on the Visa Portal and HiKorea websites."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "event": "Around 3:50 p.m., a leak of personal information from the K-ETA website was confirmed (according to the ministry)."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The Ministry of Justice announced the leak. Attacks of the same type were also found on the Visa Portal and HiKorea websites."
+      }
+    ],
+    "impact": [
+      "K-ETA application data of about 12,000 foreigners is believed to have been leaked (according to the ministry).",
+      "The application data includes names, passport numbers and dates of birth, among other items (according to The Korea Economic Daily).",
+      "Whether personal information was leaked from the Visa Portal and HiKorea has not yet been confirmed."
+    ],
+    "cause": [
+      "The attacker exploited a security vulnerability in the website (according to the ministry). The vulnerability and who was behind the attack have not been disclosed."
+    ],
+    "response": [
+      "The ministry formed a rapid response team led by the head of the Korea Immigration Service. It took emergency security measures and began analyzing the cause and stabilizing the system.",
+      "The ministry said it would notify affected people individually. It plans to report the leak to the Personal Information Protection Commission and ask the police to investigate."
+    ],
+    "sources": [
+      {
+        "outlet": "Herald Economy",
+        "date": "2026-12-14",
+        "url": "https://biz.heraldcorp.com/article/10969219"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-14",
+        "url": "https://view.asiae.co.kr/article/2026121420215739179"
+      },
+      {
+        "outlet": "Nocut News",
+        "date": "2026-12-14",
+        "url": "https://www.nocutnews.co.kr/news/6621609"
+      },
+      {
+        "outlet": "The Korea Economic Daily",
+        "date": "2026-12-14",
+        "url": "https://www.hankyung.com/article/2026121495891"
+      }
+    ]
   }
 }

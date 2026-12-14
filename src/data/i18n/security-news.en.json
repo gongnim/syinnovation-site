@@ -598,5 +598,25 @@
     "title": "Pulmuone: personal data of about 570,000 customers leaked, including building entry codes",
     "summary": "Pulmuone said outside parties gained unauthorized access to its system and viewed customer data. About 570,000 customers are affected (according to the company).",
     "org": "Pulmuone"
+  },
+  "https://www.ddaily.co.kr/page/view/2026121413545337671": {
+    "title": "Ransomware attack on Bon Group disrupts orders and payments at some Bonjuk and Bon Dosirak stores",
+    "summary": "Bon Group, which runs the Bonjuk and Bon Dosirak restaurant chains, was hit by ransomware that disrupted its own ordering service and operations at some stores (according to the company and news reports).",
+    "org": "Bon Group"
+  },
+  "https://www.fnnews.com/news/202612142006294614": {
+    "title": "Hanmi Pharm group hacked, data of customers, shareholders and staff leaked",
+    "summary": "Documents containing personal information were taken from Hanmi Pharm, Hanmi Science and Online Pharm after unauthorized outside access (according to the companies).",
+    "org": "Hanmi Pharm"
+  },
+  "https://www.jemin.com/news/articleView.html?idxno=851846": {
+    "title": "Ransomware attack on Jeju City Gas may have exposed customer and bank account details",
+    "summary": "Unauthorized outside access to Jeju City Gas's information system may have leaked customers' personal information (according to the company's notice).",
+    "org": "Jeju City Gas"
+  },
+  "https://biz.heraldcorp.com/article/10969219": {
+    "title": "Korea's electronic travel authorization site hacked, data of about 12,000 foreigners believed leaked",
+    "summary": "An attack on the Ministry of Justice's K-ETA website is believed to have leaked application data of about 12,000 foreigners (according to the ministry).",
+    "org": "Ministry of Justice"
   }
 }
