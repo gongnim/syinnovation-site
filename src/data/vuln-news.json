@@ -43,7 +43,9 @@
     "auto": true,
     "name": "마이크로소프트 웹서버",
     "nameEn": "Microsoft",
-    "slug": "2026-12-11-microsoft-vulnerability"
+    "slug": "2026-12-11-microsoft-vulnerability",
+    "youtube": "iD4MQHxkm98",
+    "youtubeDate": "2026-12-14"
   },
   {
     "date": "2026-12-11",
@@ -59,7 +61,9 @@
     "auto": true,
     "name": "MS·팔로알토·F5·지오서버",
     "nameEn": "MS·Palo Alto·F5·GeoServer",
-    "slug": "2026-12-11-ms-palo-alto-f5-vulnerability"
+    "slug": "2026-12-11-ms-palo-alto-f5-vulnerability",
+    "youtube": "1AfzE8yxWiE",
+    "youtubeDate": "2026-12-14"
   },
   {
     "date": "2026-12-11",
@@ -75,7 +79,9 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-11-kisa-vulnerability"
+    "slug": "2026-12-11-kisa-vulnerability",
+    "youtube": "I5irKQc_yvc",
+    "youtubeDate": "2026-12-14"
   },
   {
     "date": "2026-12-11",
@@ -231,7 +237,9 @@
     "auto": true,
     "name": "MS",
     "nameEn": "MS",
-    "slug": "2026-12-10-ms-vulnerability"
+    "slug": "2026-12-10-ms-vulnerability",
+    "youtube": "5WAkrSd5qbw",
+    "youtubeDate": "2026-12-14"
   },
   {
     "date": "2026-12-10",
