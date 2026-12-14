@@ -16,6 +16,27 @@
     "slug": "2026-12-14-java-vulnerability"
   },
   {
+    "date": "2026-12-12",
+    "title": "마이크로소프트, 수일 만에 두 번째 IIS 제로데이에 긴급 패치",
+    "source": "CEO Economy",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcUtNbHRiMHhiSVViczR5MWZMNkJoQ1FldTNtbFBaX083Z2lIUnY1cF84b056OVFxWTQwQmYxMGtOMFY5djJEMnJEOVFZVURPaWl3Uzh1Y2hZYTYzTUEzd0xlVHRPWS0yVlB2dEVvVVp3V3FuNG4xbjh6dzJYVkVIYnNFRWhkd1JpeDdxVUhqTGNlX3FvdGxDMnpoS3lIbVVGZTB0ek83ZjY2U1oyT2dtVXdB?oc=5",
+    "sources": [
+      {
+        "source": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CenFaSjA5YTBMU1RFNmVBT2pJYnYzS2V5aWRYLXNGcFFCTG5hUzZEcGd2SkF6TDN4QjNKRHhfdDFEYmhDanY3eGlkMA?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "치명적",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "마이크로소프트",
+    "nameEn": "Microsoft",
+    "slug": "2026-12-12-microsoft-zero-day"
+  },
+  {
     "date": "2026-12-11",
     "title": "악성 메일 한 통에 '최고 권한' 내준다…시스코 장비 제로데이 공격 '비상'",
     "source": "디일렉",
