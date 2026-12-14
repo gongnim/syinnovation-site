@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "\"휴면·탈퇴해도 털렸다\"...개인정보 줄줄이 유출",
+    "source": " YTN",
+    "url": "https://www.youtube.com/watch?v=7uHVw2G6tEc",
+    "youtube": "7uHVw2G6tEc",
+    "auto": true
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "한미사이언스, 사이버 공격에 개인정보 유출…주민번호·의료정보까지",
+    "source": "메디팜스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaRnl1cHYwWlJFTjRacThNN194NTlYNDVXTFVlNDEwWWFrTmlMYkJVb29JallHREVqQVZKU1A3VW1zNWNZQjBaSXVZbTZKamZWWmJNdXBXTl94eEFzOG82YTlxN1Zka0pi?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-14-29840b99.jpg",
+    "credit": {
+      "name": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/nurse-assisting-a-patient-on-a-wheelchair-6129870/",
+      "id": 6129870
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "대웅 이어 한미도… 제약업계 사이버 공격 유출 우려 잇따라",
+    "source": "아시아투데이",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SGs3ZTg4Z050V1Y0cmoxWWxhSnpLbGd0c2s2OEVRX0JuVG9XUUVVVzBDZXVEdHBhSWJXZzViSXFtM250aFNyRlZnUEM1NHoxZlFEbkpZcW9xeUFieF9qZ3ZaN09Ra2dmdG1WSUpn?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "정부, 플랫폼에 개인정보유출 예방투자 주문…기업들 \"세제 지원을\"",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42eTFpOFdzZGhZczh3X2hrTnRPeFJDSHI5U3JwLU5sZl9uSWJXeDR5VVZDemRWMzZhcUxFWkY0ZlNtd0xGZFNTZ3ViT184d3dIUGs4dXMybWJ1TlXSAWBBVV95cUxNN01MOVFReTNuRWVSQ1dCZC1DWkFUbjdlVHJ6UldYUzlrZk12WHNYMnJ2NWFFLUVsdlZSY1VoUERtMGg2dnhvelAzWW1ldEFzRVh6MEVlWjdZX1dUekxmaEs?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-14-3ee0c988.jpg",
+    "credit": {
+      "name": "Rômulo Queiroz",
+      "url": "https://www.pexels.com/photo/stock-program-on-a-screen-in-black-and-white-16594724/",
+      "id": 16594724
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "본그룹 “랜섬웨어 공격 피해…일부 매장 운영·앱 주문 차질”",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQmJnYkdfRjRTdE55b1gySndRUTZEQ21rd2lVaXI2ajNQbi1YTjRSUkpISGNLajRzdlBwd3QzLVlnVWE1bDU1a09WWjdPYnQ3R2daZ1kwaVJlMTZRdTVvcWpTVEt6UQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-14-3be0756b.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/close-up-of-computer-hardware-17489157/",
+      "id": 17489157
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "제주도시가스 해킹에 개인정보 유출 및 2차 피해 우려",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOC1tUzBGMXNLdy1vMk9kRUJselpiNXFTeHliNEtCNzBhUGlDNzRJVFBRczZOT2NHUmpJelNtbmE2WHBUTldGb005dXVLOTlERnlvSUUzY19lRTR4Z0l0bVpLdzVZZzg?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-13",
     "region": "국내",
     "type": "랜섬웨어",

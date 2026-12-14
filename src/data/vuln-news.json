@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "범용 SW 결함이 산업 설비로…CISA, 지멘스·슈나이더 Java 취약점 무더기 권고",
+    "source": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BOWtfU25Xdm80MXNIU1FLdU9jYWpZRzVXSVVMVHdFMGVZVjdXQkkzMW40TUJQbkZqcGgyRTlRc2szaGVLQjhVVTNCaVlYWVpVMnV1NzRjeUNSOWJ5NlpJSkdES1o?oc=5",
+    "sources": [],
+    "products": [
+      "java"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "조치 권고",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-14-java-vulnerability"
+  },
+  {
     "date": "2026-12-11",
     "title": "악성 메일 한 통에 '최고 권한' 내준다…시스코 장비 제로데이 공격 '비상'",
     "source": "디일렉",
