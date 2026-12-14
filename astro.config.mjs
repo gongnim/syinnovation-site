@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import csp from './csp.mjs';
 import { readFileSync } from 'node:fs';
 
 // news dates for the sitemap's lastmod (the same JSON files the pages are built from)
@@ -30,6 +31,7 @@ export default defineConfig({
   // the dev toolbar's floating badge read as a "ChatGPT mark" in the review meeting (2026-11-16); it only ever showed on the dev server
   devToolbar: { enabled: false },
   integrations: [
+    csp(),
     // sitemap-index.xml with each page's Korean and English addresses side by side; redirect stubs and 404 left out
     sitemap({
       i18n: { defaultLocale: 'ko', locales: { ko: 'ko', en: 'en' } },
