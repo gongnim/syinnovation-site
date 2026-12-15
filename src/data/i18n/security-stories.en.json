@@ -6037,5 +6037,220 @@
         "url": "https://www.sentv.co.kr/article/view/sentv202612150008"
       }
     ]
+  },
+  "artbox-2026-12": {
+    "overview": [
+      "An outside attacker broke into POOM, the online mall run by Artbox, and took member personal data. The attacker is reported to have bypassed the security filter of the web application firewall (WAF) (according to reports).",
+      "Five items were leaked: name, login ID, mobile phone number, email address and an encrypted password. The password was reportedly protected with one-way encryption that cannot be reversed.",
+      "About 46,000 members were affected (according to the company's notice). The company is investigating the exact route and whether more data was leaked."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "event": "Around 1 a.m., an abnormal outside access occurred (according to the company's notice)."
+      },
+      {
+        "date": "2026-12-15",
+        "event": "Artbox announced the leak and said it had reported it to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA). Its CEO apologized."
+      }
+    ],
+    "impact": [
+      "About 46,000 POOM members are affected (according to the company's notice).",
+      "The leaked items are name, login ID, mobile phone number, email address and an encrypted password.",
+      "Whether more data was leaked, and the risk of secondary harm, is under investigation."
+    ],
+    "cause": [
+      "An outside attacker is reported to have bypassed the WAF security filter to reach member data. The exact bypass method and details of the password encryption have not been disclosed."
+    ],
+    "response": [
+      "Artbox blocked the intrusion route and strengthened login authentication. It reported the incident to the Personal Information Protection Commission and KISA, and said it will introduce real-time security monitoring and detection (according to reports).",
+      "The company let members check on its website whether their data was leaked. It advised members to change their POOM password and the same password on other sites, and to watch for phishing emails and smishing texts impersonating Artbox."
+    ],
+    "sources": [
+      {
+        "outlet": "Daily Secu",
+        "date": "2026-12-15",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210262"
+      },
+      {
+        "outlet": "EBN",
+        "date": "2026-12-15",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734586"
+      },
+      {
+        "outlet": "Bridge Economy",
+        "date": "2026-12-15",
+        "url": "https://www.viva100.com/article/20261215500823"
+      }
+    ]
+  },
+  "icas-2026-12": {
+    "overview": [
+      "Ransomware infected the application (AP) server of the enterprise resource planning (ERP) system that Incheon International Airport Security, a subsidiary of Incheon International Airport Corporation, runs through an outside vendor (according to Geumgang Ilbo and Jaekyung Ilbo). The system is used for HR and payroll.",
+      "The database (DB) server that holds personal information was reportedly not infected. Because the two servers are linked, the company does not rule out that data left the network.",
+      "The data that may have leaked includes the names, employee numbers, resident registration numbers, contact details and emails of current and former employees. Reports also say rank, attendance and pay records, family relations, education and career history may be included (the lists differ slightly between reports). No actual leak has been confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "event": "Around 10 p.m., the ERP AP server was infected with ransomware (according to Jaekyung Ilbo and Geumgang Ilbo)."
+      },
+      {
+        "date": "2026-12-12",
+        "event": "Incheon International Airport Security told employees of a possible leak through its website and a staff notice."
+      },
+      {
+        "date": "2026-12-15",
+        "event": "The news media reported the incident. The company said it is checking the scale of damage and whether data was actually leaked, together with the vendor."
+      }
+    ],
+    "impact": [
+      "The infected server is the ERP AP server; the DB server was reportedly not infected (according to reports).",
+      "The people who may be affected are current and former employees. The number has not been disclosed.",
+      "There is no announcement yet that a leak has been confirmed. The type of ransomware, the attacker and whether a ransom was demanded have not been disclosed."
+    ],
+    "cause": [
+      "The infection route and the attacker have not been disclosed. The company is investigating the scope of damage with its vendor Douzone Bizon (according to Jaekyung Ilbo and Geumgang Ilbo)."
+    ],
+    "response": [
+      "The company isolated the infected server and blocked outbound network traffic from it with a firewall. It reported the incident in writing to the Incheon International Airport Corporation cyber security center and the Korea Internet & Security Agency (KISA) (according to reports).",
+      "The company asked employees to change passwords on other accounts that share a password with the ERP or groupware, and to watch for impersonation texts and emails. It said it will make a further announcement if a leak is confirmed."
+    ],
+    "sources": [
+      {
+        "outlet": "News1",
+        "date": "2026-12-15",
+        "url": "https://www.news1.kr/local/incheon/6388043"
+      },
+      {
+        "outlet": "Geumgang Ilbo",
+        "date": "2026-12-15",
+        "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199785"
+      },
+      {
+        "outlet": "Jaekyung Ilbo",
+        "date": "2026-12-15",
+        "url": "https://news.jkn.co.kr/post/1168283"
+      }
+    ]
+  },
+  "passport-2026-12": {
+    "overview": [
+      "US security researcher Eaton Zveare says he accessed the passport, visa and border-control systems of six countries: Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. He presented the work at Black Hat Europe in London on 10 December 2026 and published a report on his blog. The report included partly redacted passport and visa application images that appear to belong to Prince Harry and Meghan, Sam Altman and French President Macron, among others.",
+      "Nigeria was the most exposed. Its government confirmed a large-scale migration database breach on 11 December. Zveare says all the flaws he found have been fixed and no threat remains.",
+      "AFP, Al Jazeera and others could not independently verify that the celebrity images are real passports. Exposure figures also differ between reports. It is not confirmed whether other attackers took the data earlier."
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-01",
+        "event": "Zveare is reported to have found an internal Nigerian passport management system through a search and begun investigating (autumn 2025, according to Al Jazeera)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Zveare presented the report \"God Mode at the Border\" at Black Hat Europe."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "Nigeria's government acknowledged a cyberattack during system upgrades and maintenance in 2025. OpenAI said Altman's passport had already been replaced."
+      },
+      {
+        "date": "2026-12-12",
+        "event": "The UK government said it was urgently investigating a possible leak of UK nationals' data. Ghana's cyber security authority said the affected system was a former visa system that has been replaced, and Sri Lanka opened an investigation."
+      }
+    ],
+    "impact": [
+      "In Nigeria, passport and visa application data were reportedly accessible. Al Jazeera cites about 370,000 international and 2.47 million domestic passport applications, while AP and SBS cite more than 800,000 foreign passport records and more than 700,000 visa applications (all according to the researcher).",
+      "In Ethiopia, administrative access reportedly covered more than 1.3 million e-visa applications, including passport copies and itineraries (according to Al Jazeera).",
+      "In Ghana, about 1.5 million visa applications and 52,000 user accounts were reportedly affected, and approving or rejecting visas may have been possible (according to Al Jazeera).",
+      "In Sri Lanka, about 40,000 deportation and readmission files reportedly held biometric data such as fingerprints. Fiji reportedly had about 24,000 to 26,000 visa and permit applications affected, and Zambia a database that may hold more than a million records.",
+      "The published passport images are said to include Prince Harry and Meghan, Altman, Bill Gates, Tony Blair and Boris Johnson. A passport photo page carries a name, date of birth and photo."
+    ],
+    "cause": [
+      "Zveare says the flaws were basic. Some records could be viewed without logging in, and in one web app he says he could view visa applications by changing the code that decides whether a user is logged in. This is the researcher's own account.",
+      "Nigeria's government said the problem arose during system upgrades and maintenance in 2025, while contractors were running the passport data systems. Zveare says he saw signs that others had accessed some systems before him, with such evidence reported in Sri Lanka."
+    ],
+    "response": [
+      "Nigeria's government confirmed a large migration database breach and said it added security layers. The UK government is urgently investigating a possible leak of UK nationals' data from overseas databases. A UK minister described the work as that of an \"ethical hacker\".",
+      "Zveare says he spent more than a year helping governments fix the flaws and used other contacts when official channels did not respond. Some security industry figures criticised publishing celebrities' images as going too far. The UK's National Cyber Security Centre warned of phishing that exploits the publicity (according to AP)."
+    ],
+    "sources": [
+      {
+        "outlet": "Al Jazeera",
+        "date": "2026-12-12",
+        "url": "https://www.aljazeera.com/amp/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
+      },
+      {
+        "outlet": "AP (Good Morning America)",
+        "date": "2026-12-11",
+        "url": "https://www.goodmorningamerica.com/news/story/hacker-exposed-vips-passports-probing-weaknesses-immigration-database-138850629"
+      },
+      {
+        "outlet": "SBS Biz",
+        "date": "2026-12-11",
+        "url": "https://biz.sbs.co.kr/amp/article/20000352342"
+      },
+      {
+        "outlet": "Ynetnews",
+        "date": "2026-12-12",
+        "url": "https://www.ynetnews.com/article/hk4mthkexe"
+      }
+    ]
+  },
+  "usgov-ai-2026-12": {
+    "overview": [
+      "UK cybersecurity firm Infrawatch analysed an attack on 9 and 10 December 2026 in which 81 US government servers were breached in under 13 hours. The targets were government websites running Microsoft web server software. The analysis was reported by CNN and Anadolu Agency around 13 December. Outlets differ on the scale, saying either 80-plus sites or 81 servers.",
+      "According to Infrawatch, the victims include 7 federal agencies, several federal courts, 10 state agencies and 45 municipal bodies. Three of the federal agencies have national security duties. Infrawatch has not named the victims.",
+      "The account rests on a single security firm's analysis. The US government has neither confirmed nor denied it. Describing the attackers as Chinese-speaking is an inference from the analysis and the reporting."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "event": "Microsoft released a fix for the vulnerability (according to CNN)."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "The attack is believed to have started right after the fix was released. Anadolu reports it came one day after the update."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "The attack continued, and according to Infrawatch 81 servers were breached in under 13 hours."
+      },
+      {
+        "date": "2026-12-13",
+        "event": "The Infrawatch analysis was reported by CNN, Anadolu Agency and others. Infrawatch passed its findings to the US Cybersecurity and Infrastructure Security Agency (CISA)."
+      }
+    ],
+    "impact": [
+      "81 servers were breached (according to Infrawatch).",
+      "Backdoors for remote access were placed on all 81 servers. Full system-level control was gained on 31 of them.",
+      "The victims include 7 federal agencies, several federal courts, 10 state agencies and 45 municipal bodies. Three of the 7 federal agencies have national security responsibilities.",
+      "It is not confirmed whether the attackers got deep into the networks or what data they took.",
+      "CNN reported that attempts to break into many US military servers also failed."
+    ],
+    "cause": [
+      "The attackers appear to have targeted a flaw in widely used Microsoft web server software. The reports do not give the vulnerability number or product version. The attack came right after the fix was published, which suggests the servers had not yet been patched.",
+      "Infrawatch said the attackers most likely used an AI-based hacking framework called ARTEX. According to Anadolu, at least 928 tasks were logged during the attack. The attackers also reportedly left a web shell and a spare backdoor for later use. A US official told CNN the same tool appears to have been used against unclassified systems at the CIA and the Office of the Director of National Intelligence."
+    ],
+    "response": [
+      "CISA said it would not comment on third-party reports or ongoing defensive operations for operational security reasons. It said it is working with federal agencies and others to track new threats and speed up patching across government networks (according to CNN).",
+      "CNN reported that US officials are rushing to investigate. No separate statements from Microsoft or the affected agencies have been found."
+    ],
+    "sources": [
+      {
+        "outlet": "Anadolu Agency (anews)",
+        "date": "2026-12-13",
+        "url": "https://www.anews.com.tr/asia/2026/12/13/chinese-speaking-hackers-breach-81-us-government-servers-using-ai-tools-study/amp"
+      },
+      {
+        "outlet": "CNN Japan",
+        "date": "2026-12-13",
+        "url": "https://www.cnn.co.jp/tech/35256274.html"
+      },
+      {
+        "outlet": "Crypto Briefing",
+        "date": "2026-12-13",
+        "url": "https://cryptobriefing.com/chinese-speaking-hackers-ai-breach-us-government-websites"
+      }
+    ]
   }
 }

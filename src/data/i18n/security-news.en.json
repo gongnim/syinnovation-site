@@ -623,5 +623,25 @@
     "title": "Daewoong Group investigates possible data leak after unauthorised system access",
     "summary": "Daewoong Group reported a possible personal data leak after finding signs of unauthorised access to some of its systems; whether data actually left is still under investigation (according to Economy Science).",
     "org": "Daewoong Group"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210262": {
+    "title": "Artbox online mall POOM hacked; data of about 46,000 members leaked",
+    "summary": "An outside attacker broke into Artbox's online mall POOM, and personal data of about 46,000 members was leaked (according to the company's notice and Daily Secu).",
+    "org": "Artbox"
+  },
+  "https://www.news1.kr/local/incheon/6388043": {
+    "title": "Incheon International Airport Security hit by ransomware on ERP server; employee data may have leaked",
+    "summary": "Ransomware infected the ERP server of Incheon International Airport Security, a subsidiary of Incheon International Airport Corporation, and personal data of current and former employees may have leaked (according to the company's notice and News1 and Geumgang Ilbo). Whether data was actually leaked is still being checked.",
+    "org": "Incheon International Airport Security"
+  },
+  "https://www.aljazeera.com/amp/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure": {
+    "title": "Passport data exposed through flaws in six countries' immigration systems, with Prince Harry, Meghan and Sam Altman named",
+    "summary": "A US security researcher says he accessed the immigration and visa systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana and published images of celebrities' passports (according to the researcher, partly unverified). Nigeria's government confirmed a large migration data breach.",
+    "org": "Immigration systems of Nigeria and five other countries"
+  },
+  "https://www.anews.com.tr/asia/2026/12/13/chinese-speaking-hackers-breach-81-us-government-servers-using-ai-tools-study/amp": {
+    "title": "Report: AI tool used to breach 81 US government servers within hours of a Microsoft patch",
+    "summary": "UK firm Infrawatch says Chinese-speaking hackers used an AI hacking framework to breach 81 US government servers in under 13 hours (according to Infrawatch, not independently verified). The attacks came right after Microsoft released a fix for the flaw.",
+    "org": "US government agencies"
   }
 }

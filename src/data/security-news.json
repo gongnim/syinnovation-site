@@ -3,25 +3,47 @@
     "date": "2026-12-13",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "영국 해리 왕자 부부·마크롱·샘 올트먼까지 여권 정보 유출 의혹… 6개국 출입국 시스템 뚫렸나",
-    "source": "조선일보",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1A4YURFVm95cXhkS2FSR0JuLTVUY2EyTmFWLUQ1ckRpYkFmc1JRbnptcFNQUEhYSEdxdmVRLWdTa0VlR09nUU9PbTRsU3RDclMxemM2YXBSYW5INGp5djJ0UTNMWDA0dHlTSzlvVkV1WDRUdHRkamd6R1pCVkpNdkVEUzFpWFdsRGtMZkRKVnVGenhjWTQxR2pRYmJTZw?oc=5",
-    "auto": true
+    "title": "6개국 출입국·비자 시스템 허점으로 여권 정보 노출…해리 왕자 부부·올트먼 등 거론",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+    "slug": "passport-2026-12",
+    "org": "나이지리아 등 6개국 출입국 시스템",
+    "aka": [
+      "여권 정보 유출",
+      "해리 왕자",
+      "마크롱",
+      "샘 올트먼",
+      "Eaton Zveare",
+      "God Mode at the Border"
+    ],
+    "summary": "미국 보안 연구자는 나이지리아, 에티오피아, 피지, 스리랑카, 잠비아, 가나의 출입국·비자 시스템에 접근해 유명 인사의 여권 이미지를 공개했습니다(연구자 주장 기준, 일부 미확인). 나이지리아 정부는 대규모 이민 데이터 유출이 있었음을 인정했습니다.",
+    "image": "/images/security/auto/2026-12-13-passport.jpg",
+    "credit": {
+      "name": "Brian James",
+      "url": "https://www.pexels.com/photo/gates-at-the-airport-4064147/",
+      "id": 4064147
+    }
   },
   {
     "date": "2026-12-15",
     "region": "국내",
     "type": "랜섬웨어",
-    "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우려",
-    "source": "제민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QcWdKaUVvNTlwX0lfMkxmTElvamU4OVhyOGdKSW9tZ1l2NU1uZWUtQmhtek5jRFlQMEJlZjBISHplREhCcXRJTDkwVWdZTUtEY1dxTnhFeXI5YmVZY3FUV1FQVDZhRDA?oc=5",
-    "auto": true,
+    "title": "인천국제공항보안, ERP 서버 랜섬웨어 감염…전·현직 임직원 개인정보 유출 우려",
+    "source": "뉴스1",
+    "url": "https://www.news1.kr/local/incheon/6388043",
     "image": "/images/security/auto/2026-12-15-359c3aaf.jpg",
     "credit": {
       "name": "Christina Morillo",
       "url": "https://www.pexels.com/photo/engineer-holding-laptop-1181316/",
       "id": 1181316
-    }
+    },
+    "slug": "icas-2026-12",
+    "org": "인천국제공항보안",
+    "aka": [
+      "인천공항보안",
+      "Incheon International Airport Security"
+    ],
+    "summary": "인천국제공항공사 자회사 인천국제공항보안의 ERP 서버가 랜섬웨어에 감염됐고, 전·현직 임직원 개인정보가 유출됐을 가능성이 있습니다(회사 안내 및 뉴스1·금강일보 보도 기준). 실제 유출 여부는 확인 중입니다."
   },
   {
     "date": "2026-12-15",
@@ -36,7 +58,8 @@
       "name": "Marcial Comeron",
       "url": "https://www.pexels.com/photo/a-woman-shopping-online-11952304/",
       "id": 11952304
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-15",
@@ -51,7 +74,8 @@
       "name": "Christina Morillo",
       "url": "https://www.pexels.com/photo/woman-in-black-and-blue-gingham-button-up-long-sleeved-top-1181320/",
       "id": 1181320
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-15",
@@ -66,7 +90,8 @@
       "name": "Christina Morillo",
       "url": "https://www.pexels.com/photo/software-engineer-standing-beside-server-racks-1181354/",
       "id": 1181354
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-15",
@@ -74,29 +99,44 @@
     "type": "개인정보 유출",
     "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0enhKMHdaYmt3cTBVQ001R2l4cGtOa0dyYkI1ZHN2aXljaWt1UmQwVVAwM1dFTGoxT1h6RkRKUjh4SkYybUxVWnM0b3dQbHBNbTZPNkY2bHR4ZDV4aGJwUkdLdW9Wc2RmclJ5MA?oc=5",
-    "auto": true,
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
     "image": "/images/security/auto/2026-12-15-f449e36b.jpg",
     "credit": {
       "name": "Nataliya Vaitkevich",
       "url": "https://www.pexels.com/photo/smartphone-on-green-background-6214362/",
       "id": 6214362
-    }
+    },
+    "slug": "artbox-2026-12",
+    "org": "아트박스",
+    "aka": [
+      "품",
+      "POOM",
+      "Artbox"
+    ],
+    "summary": "아트박스 온라인몰 ‘품’에 외부 공격자가 침입해 회원 약 4만6천명의 개인정보가 유출됐습니다(회사 공지 및 데일리시큐 보도 기준)."
   },
   {
     "date": "2026-12-15",
     "region": "해외",
-    "type": "개인정보 유출",
-    "title": "미국 정부기관 80여곳 AI 해킹 공격…MS 보안 취약점 노출",
-    "source": "산경투데이",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QN2Q3eVZrNTJSVEwyb1V5Nk5za0h4YUFsajVoRTBjQ1pfVzdFV2paR3M5VU1tNEpWZm5kTG5zdzZVVTEtMi16NV9kU0pYMXpyUUYtaDJlVjd4NThrelhHUC1wcmZxeW9Cd0pRM0tKSnDSAXRBVV95cUxQU2pvQ0ZvXzNmS2NmN2lQUFVEcGxxaGgwcTdKRThpM2NoajVPWDdyUVRKOEo2TGtocUYzN1lZUjBzejR3NXRwV3FhRFBqWnYzVEVVUHZxSFdqY1RmaHBlTFRhdmFuTHZmUy12a3haODZiaFAzaw?oc=5",
-    "auto": true,
+    "type": "해킹",
+    "title": "미국 정부기관 서버 81대, AI 도구로 몇 시간 만에 침해 보고…MS 취약점 패치 직후 공격",
+    "source": "Anadolu Agency",
+    "url": "https://www.anews.com.tr/asia/2026/12/13/chinese-speaking-hackers-breach-81-us-government-servers-using-ai-tools-study/amp",
     "image": "/images/security/auto/2026-12-15-932997e1.jpg",
     "credit": {
       "name": "Mark Stebnicki",
       "url": "https://www.pexels.com/photo/exterior-of-department-of-agriculture-building-36984939/",
       "id": 36984939
-    }
+    },
+    "slug": "usgov-ai-2026-12",
+    "org": "미국 정부기관",
+    "aka": [
+      "미국 연방·주·지방정부",
+      "US government agencies",
+      "Infrawatch",
+      "ARTEX"
+    ],
+    "summary": "영국 보안업체 인프라워치는 중국어 사용 해커가 AI 해킹 도구로 미국 정부기관 서버 81대를 13시간 안에 침해했다고 분석했습니다(인프라워치 분석 기준, 독립 확인 전). 공격은 마이크로소프트가 취약점 수정을 내놓은 직후에 이뤄졌습니다."
   },
   {
     "date": "2026-12-14",
