@@ -618,5 +618,10 @@
     "title": "Korea's electronic travel authorization site hacked, data of about 12,000 foreigners believed leaked",
     "summary": "An attack on the Ministry of Justice's K-ETA website is believed to have leaked application data of about 12,000 foreigners (according to the ministry).",
     "org": "Ministry of Justice"
+  },
+  "https://www.e-science.co.kr/news/articleView.html?idxno=141683": {
+    "title": "Daewoong Group investigates possible data leak after unauthorised system access",
+    "summary": "Daewoong Group reported a possible personal data leak after finding signs of unauthorised access to some of its systems; whether data actually left is still under investigation (according to Economy Science).",
+    "org": "Daewoong Group"
   }
 }

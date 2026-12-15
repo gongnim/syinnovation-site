@@ -104,13 +104,25 @@
     "hidden": true
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-07",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "대웅 이어 한미도… 제약업계 사이버 공격 유출 우려 잇따라",
-    "source": "아시아투데이",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01SGs3ZTg4Z050V1Y0cmoxWWxhSnpLbGd0c2s2OEVRX0JuVG9XUUVVVzBDZXVEdHBhSWJXZzViSXFtM250aFNyRlZnUEM1NHoxZlFEbkpZcW9xeUFieF9qZ3ZaN09Ra2dmdG1WSUpn?oc=5",
-    "auto": true
+    "title": "대웅그룹 전산망 비인가 접근, 임직원·거래처 정보 유출 가능성 조사",
+    "source": "이코노미사이언스",
+    "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141683",
+    "slug": "daewoong-2026-12",
+    "org": "대웅그룹",
+    "aka": [
+      "대웅제약",
+      "Daewoong"
+    ],
+    "summary": "대웅그룹이 일부 전산 시스템에서 비인가 접근 정황을 확인하고 개인정보 유출 가능성을 신고했으며, 실제 유출 여부는 조사 중입니다(이코노미사이언스 보도 기준).",
+    "image": "/images/security/auto/2026-12-07-bdb9163c.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/monitor-and-wires-behind-17489155/",
+      "id": 17489155
+    }
   },
   {
     "date": "2026-12-14",
@@ -125,7 +137,8 @@
       "name": "Rômulo Queiroz",
       "url": "https://www.pexels.com/photo/stock-program-on-a-screen-in-black-and-white-16594724/",
       "id": 16594724
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-14",

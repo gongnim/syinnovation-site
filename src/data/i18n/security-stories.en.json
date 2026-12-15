@@ -5978,5 +5978,64 @@
         "url": "https://www.hankyung.com/article/2026121495891"
       }
     ]
+  },
+  "daewoong-2026-12": {
+    "overview": [
+      "Signs of unauthorised access by an outsider were found in some of Daewoong Group's IT systems. The company identified a possible personal data leak and reported it to the Personal Information Protection Commission (according to Economy Science).",
+      "It has not been confirmed that any data actually left the company. The scope of the damage is under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "event": "Signs of unauthorised access were found in some IT systems (according to Economy Science)."
+      },
+      {
+        "date": "2026-12-03",
+        "event": "An internal investigation identified a possible personal data leak."
+      },
+      {
+        "date": "2026-12-05",
+        "event": "The company reported the matter to the Personal Information Protection Commission."
+      },
+      {
+        "date": "2026-12-07",
+        "event": "News of the report was published."
+      }
+    ],
+    "impact": [
+      "User IDs, employee numbers, names, departments, email addresses and mobile numbers of current and former employees may be affected. For some, job title and joining or leaving details are also included (according to Economy Science).",
+      "Single sign-on IDs, system access rights and some hashed passwords have also been mentioned (according to 4th Journal).",
+      "Names and contact details of people at partner and client companies may be included.",
+      "The number of people affected has not been disclosed."
+    ],
+    "cause": [
+      "Signs of unauthorised outside access were confirmed. The method and route of intrusion have not been disclosed."
+    ],
+    "response": [
+      "The company disconnected the systems suspected of being compromised from the network. It is investigating the cause and whether data leaked with outside specialists (according to Economy Science).",
+      "It notified current and former employees and contacts at partners and clients. It said it would share further findings and measures quickly and transparently."
+    ],
+    "sources": [
+      {
+        "outlet": "Economy Science",
+        "date": "2026-12-07",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141683"
+      },
+      {
+        "outlet": "4th Journal",
+        "date": "2026-12-14",
+        "url": "http://www.4th.kr/news/articleView.html?idxno=2124162"
+      },
+      {
+        "outlet": "KorMedi",
+        "date": "2026-12-14",
+        "url": "https://kormedi.com/2924494/"
+      },
+      {
+        "outlet": "Seoul Economic TV",
+        "date": "2026-12-15",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612150008"
+      }
+    ]
   }
 }
