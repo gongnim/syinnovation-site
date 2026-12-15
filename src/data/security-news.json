@@ -1,5 +1,95 @@
 [
   {
+    "date": "2026-12-15",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우려",
+    "source": "제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QcWdKaUVvNTlwX0lfMkxmTElvamU4OVhyOGdKSW9tZ1l2NU1uZWUtQmhtek5jRFlQMEJlZjBISHplREhCcXRJTDkwVWdZTUtEY1dxTnhFeXI5YmVZY3FUV1FQVDZhRDA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-15-359c3aaf.jpg",
+    "credit": {
+      "name": "Christina Morillo",
+      "url": "https://www.pexels.com/photo/engineer-holding-laptop-1181316/",
+      "id": 1181316
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "자사몰 키웠더니 보안이 발목… 해킹·개인정보 유출에 떠는 식품업계",
+    "source": "메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPdHd4WlN5a3NhQ25jbko5ajV4ZEVMVXpOOW12emhocC1tM19BOXZ5a0UyZWtNSUdrN0t4bWhiT2JfTXZhMGdTYlRDb2RUbmo3TnlIZmRFWDAzMFAtTEFRLQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-15-5c4e0842.jpg",
+    "credit": {
+      "name": "Marcial Comeron",
+      "url": "https://www.pexels.com/photo/a-woman-shopping-online-11952304/",
+      "id": 11952304
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU0tka1kwM2psN05jTzlSOWtRU2p3MVJRV1ZpUzVPeFF5LXFFYmk1Y21HUmFyZEphTWp3SWZRRzRaMTVJdWZ3R0JUYi1Wck80ZVdfZ2RpRGJGVUh1WTJtbEdtcU1idk83aXVz?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-15-1389dbd2.jpg",
+    "credit": {
+      "name": "Christina Morillo",
+      "url": "https://www.pexels.com/photo/woman-in-black-and-blue-gingham-button-up-long-sleeved-top-1181320/",
+      "id": 1181320
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "인천국제공항보안, 랜섬웨어 감염…임직원 개인정보 유출 우려",
+    "source": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQk54aTIxUm1zR05uZTFaWHhYOHFGMkZSeGEzX2JrdDhrbk94X0JzVlFiYmI3SlhsbkJMRHhqWDJLcW9SVjJ5dFo2VXlxZ1NoSDBsTG5LUkoyMHBVcGVIU2xaSUNLNGY1d1VVV2p5emliZVBSWGZpRUZtNjc3TjJDZmNPVHA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-15-cb5dec4f.jpg",
+    "credit": {
+      "name": "Christina Morillo",
+      "url": "https://www.pexels.com/photo/software-engineer-standing-beside-server-racks-1181354/",
+      "id": 1181354
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0enhKMHdaYmt3cTBVQ001R2l4cGtOa0dyYkI1ZHN2aXljaWt1UmQwVVAwM1dFTGoxT1h6RkRKUjh4SkYybUxVWnM0b3dQbHBNbTZPNkY2bHR4ZDV4aGJwUkdLdW9Wc2RmclJ5MA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-15-f449e36b.jpg",
+    "credit": {
+      "name": "Nataliya Vaitkevich",
+      "url": "https://www.pexels.com/photo/smartphone-on-green-background-6214362/",
+      "id": 6214362
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "미국 정부기관 80여곳 AI 해킹 공격…MS 보안 취약점 노출",
+    "source": "산경투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QN2Q3eVZrNTJSVEwyb1V5Nk5za0h4YUFsajVoRTBjQ1pfVzdFV2paR3M5VU1tNEpWZm5kTG5zdzZVVTEtMi16NV9kU0pYMXpyUUYtaDJlVjd4NThrelhHUC1wcmZxeW9Cd0pRM0tKSnDSAXRBVV95cUxQU2pvQ0ZvXzNmS2NmN2lQUFVEcGxxaGgwcTdKRThpM2NoajVPWDdyUVRKOEo2TGtocUYzN1lZUjBzejR3NXRwV3FhRFBqWnYzVEVVUHZxSFdqY1RmaHBlTFRhdmFuTHZmUy12a3haODZiaFAzaw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-15-932997e1.jpg",
+    "credit": {
+      "name": "Mark Stebnicki",
+      "url": "https://www.pexels.com/photo/exterior-of-department-of-agriculture-building-36984939/",
+      "id": 36984939
+    }
+  },
+  {
     "date": "2026-12-14",
     "region": "국내",
     "type": "개인정보 유출",

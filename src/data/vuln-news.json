@@ -1,6 +1,25 @@
 [
   {
     "date": "2026-12-14",
+    "title": "\"이더스캔, MS 서버 취약점 악용한 해킹 피해…다수 서버 침해\"",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LdkNtNzRPd3d4YmlleVQyTkp2RzAtZGtnblBrbGdkNHZrV1ZsVGY2czBUbElMcXRUMGtuRVd5VUdTTVZVMzRJOGtLTWZ6UGMt?oc=5",
+    "sources": [
+      {
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEpERmZsWkllSmhmT1ltOFZNdFJOMnlFMlI3NGxuTUR1ajg4X25vOVZoM281UWl3SDhfbW9Rb0tmV3I4MFEyVlNsWFZkb1hBcmpvMkc3b1J2YkhWaHV3cDZ2cnZ6cHhmalJ1QTd5UkNIb0NHb25uOFJnQUxaNXBBLTRBRzVXY2hnMHFWZm1TNWNOS0FsblpBQnpIdm5iQnVfdHpkRHF0UHNYbEtWSS1zN3d3?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-14-vulnerability"
+  },
+  {
+    "date": "2026-12-14",
     "title": "범용 SW 결함이 산업 설비로…CISA, 지멘스·슈나이더 Java 취약점 무더기 권고",
     "source": "디지털데일리",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BOWtfU25Xdm80MXNIU1FLdU9jYWpZRzVXSVVMVHdFMGVZVjdXQkkzMW40TUJQbkZqcGgyRTlRc2szaGVLQjhVVTNCaVlYWVpVMnV1NzRjeUNSOWJ5NlpJSkdES1o?oc=5",
