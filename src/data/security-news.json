@@ -12,16 +12,30 @@
       "name": "Harold Vasquez",
       "url": "https://www.pexels.com/photo/lines-of-code-2653362/",
       "id": 2653362
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-16",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "스마일게이트 개인정보 7천 건 유출…주민번호·결제 정보 불포함",
-    "source": "KBS 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02QndFTG1VZG1ILVNkYmZNTXJvQnNRYk0xS252NWtBNEpaQmc3RTJSOWVaWHVYa01UdTl6dmZPdVFxT0o5MkNfNXZGYmxnY3pTM2dQdnc2RUVzbjA?oc=5",
-    "auto": true
+    "title": "스마일게이트 개인정보 6,953건 유출…이메일·회원번호 등",
+    "source": "전자신문",
+    "url": "https://www.etnews.com/20261216000434",
+    "slug": "smilegate-2026-12",
+    "org": "스마일게이트",
+    "aka": [
+      "Smilegate",
+      "스토브",
+      "STOVE"
+    ],
+    "summary": "스마일게이트 내부 시스템에 비인가자가 접근해 이용자 이메일 주소와 회원번호 등 개인정보 6,953건이 유출됐습니다(회사 발표·전자신문 보도 기준).",
+    "image": "/images/security/auto/2026-12-16-fbe7b2c9.jpg",
+    "credit": {
+      "name": "UMUT   🆁🅰🆆",
+      "url": "https://www.pexels.com/photo/man-typing-on-keyboard-in-dimly-lit-room-28786770/",
+      "id": 28786770
+    }
   },
   {
     "date": "2026-12-16",
@@ -30,31 +44,53 @@
     "title": "스마일게이트, 이용자 개인정보 유출…이메일·회원번호",
     "source": "연합뉴스",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZmRCdm5KRmhZdUVHMEk3QUdObFREdWwycmtfSnhjWGxERjIxZWRyYll5YjBsN3Njb3pDYllQcHktZXRQVHcwYXlFOTV4YjNkaExqZDFjVGJQTmvSAWBBVV95cUxNZXh4NjdNRlRRQWNQRUFjaXM0NUlaanQ4V293ZUdDcUE2dFpPU3VWS1JiZkhBZkpHbk56cnNIZWNrZ3VscnMwblMxaHVnZFlrRjFDWndzM0o5My1fb0hhLW8?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-16",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "보안 기업 트렌드마이크로 해킹 피해... 일본 협력사 포털 이름·이메일·비밀번호 유출",
+    "title": "트렌드마이크로 일본 파트너 포털 해킹…이름·이메일·비밀번호 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lYndTYW9YcW5Fel9UdmN4OVJ0ei01RHFzWkJ3dDNXSFZ5VGkyTXd1VzBCbDN4MFNHWnlLUnFReVBnTzlyZTFMS3dwZVNBVmw4blpDZmRsNHFfeXhpOFotLVE4LVVRUm5hZW5z?oc=5",
-    "auto": true
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148025",
+    "slug": "trendmicro-2026-12",
+    "org": "트렌드마이크로",
+    "aka": [
+      "Trend Micro",
+      "トレンドマイクロ",
+      "TrendAI"
+    ],
+    "summary": "트렌드마이크로 일본 파트너 포털이 있는 IIS 서버 관련 공격으로 이용자의 이름·이메일·로그인 비밀번호 등이 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-16-ee2a95ce.jpg",
+    "credit": {
+      "name": "Brett Sayles",
+      "url": "https://www.pexels.com/photo/patch-cables-plugged-in-patch-panel-5354506/",
+      "id": 5354506
+    }
   },
   {
     "date": "2026-12-16",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "온통대전 카드정보 1만 2259건 유출 의심... 대전시 사과",
+    "title": "온통대전 운영대행사 시스템 비정상 접근, 카드정보 1만 2,259건 유출 가능성",
     "source": "OhmyNews",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BbmFSRXhBSFVQQkhlUDFNVXVRT2E2U1AyQ0RSVno2TExtUTNfazJQeFFLVHFkNEUyWUQ4S3FrcmdyS1FpQ1p2Tk9rbVZKbG9NcFpOVzVVSXBEeTlFRnYtVGRyVDhtUktRQkw4NWQ3ckNGd05Cc1pJ0gF0QVVfeXFMTkpGVXVMN3g2UUp2QVpzOHl6MWVMSDdGeFBtSXhmNWJreWN1NFhlV1FhOURpbXhqZUhGa0VoTGEwLW5RdS15aWsyRnM3RmFseEJYRVUwaUlvcjdLUDRZUjJ5WGhoT3lJNWZrWkxCWTdjc2JSZVQ?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-16-3ea897ce.jpg",
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294933",
+    "image": "/images/security/auto/2026-12-16-b-1c646a26.jpg",
     "credit": {
-      "name": "kaboompics",
-      "url": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
-      "id": 5239818
-    }
+      "name": "Castorly Stock",
+      "url": "https://www.pexels.com/photo/black-and-white-computer-keyboard-4065748/",
+      "id": 4065748
+    },
+    "slug": "daejeon-ontong-2026-12",
+    "org": "나이스정보통신",
+    "aka": [
+      "온통대전",
+      "대전시",
+      "NICE정보통신",
+      "지역사랑상품권"
+    ],
+    "summary": "대전 지역화폐 '온통대전' 운영대행사 시스템에 비정상 접근이 발생해 카드정보 1만 2,259건이 유출됐을 가능성이 있습니다(대전시·나이스정보통신 발표 기준)."
   },
   {
     "date": "2026-12-16",
@@ -69,7 +105,8 @@
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/programming-code-on-computer-screen-for-software-development-41691718/",
       "id": 41691718
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-14",
@@ -84,7 +121,8 @@
       "name": "Ramaz Bluashvili",
       "url": "https://www.pexels.com/photo/iconic-us-capitol-building-in-washington-dc-32386662/",
       "id": 32386662
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-13",

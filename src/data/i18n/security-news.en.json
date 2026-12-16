@@ -643,5 +643,20 @@
     "title": "Report: AI tool used to breach 81 US government servers within hours of a Microsoft patch",
     "summary": "UK firm Infrawatch says Chinese-speaking hackers used an AI hacking framework to breach 81 US government servers in under 13 hours (according to Infrawatch, not independently verified). The attacks came right after Microsoft released a fix for the flaw.",
     "org": "US government agencies"
+  },
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294933": {
+    "title": "Ontong Daejeon operator system accessed abnormally; 12,259 card records may have leaked",
+    "summary": "Abnormal access to the system of the operator of Daejeon's local currency, Ontong Daejeon, may have leaked card data in 12,259 records (according to Daejeon City and NICE Information & Telecommunication).",
+    "org": "NICE Information & Telecommunication"
+  },
+  "https://www.etnews.com/20261216000434": {
+    "title": "Smilegate leak: 6,953 personal data records including emails and member numbers",
+    "summary": "An unauthorized party accessed Smilegate's internal system, leaking 6,953 personal data records including users' email addresses and member numbers (according to the company and Electronic Times).",
+    "org": "Smilegate"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148025": {
+    "title": "Trend Micro Japan partner portal breached; names, emails and passwords leaked",
+    "summary": "An attack involving an IIS server leaked names, email addresses, login passwords and other data of users of Trend Micro's Japanese partner portal (according to the company).",
+    "org": "Trend Micro"
   }
 }

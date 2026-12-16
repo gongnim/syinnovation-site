@@ -6252,5 +6252,181 @@
         "url": "https://cryptobriefing.com/chinese-speaking-hackers-ai-breach-us-government-websites"
       }
     ]
+  },
+  "daejeon-ontong-2026-12": {
+    "overview": [
+      "Abnormal access was detected on a system run by NICE Information & Telecommunication, the operator of Daejeon's local currency, Ontong Daejeon. Card data in 12,259 Ontong Daejeon records may have been leaked (according to Daejeon City and the company). No trace of the file being sent outside has been found.",
+      "A compressed file containing card data was found on an internal server. The investigation covers 13,516 card records from seven local governments served by the company (according to DailySecu). Besides Daejeon, they are Gongju, Gumi, Cheongdo, Gimje, Buan and Jeju."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "event": "Abnormal access was detected on the local currency system at around 10 p.m. The company blocked the account and access path involved."
+      },
+      {
+        "date": "2026-12-13",
+        "event": "The incident was reported to the Financial Supervisory Service, the Financial Services Commission and KISA, and first reported to Daejeon City (according to Kukinews)."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Signs of a possible leak were identified, and the Financial Supervisory Service and Daejeon City were informed again (according to Kukinews)."
+      },
+      {
+        "date": "2026-12-15",
+        "event": "328 users whose records included expiry dates were notified by text and phone and advised to have their cards reissued."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Daejeon City, NICE Information & Telecommunication, Hana Bank and Hana Card held a joint briefing. A service for checking whether a card is among those possibly leaked also opened."
+      }
+    ],
+    "impact": [
+      "12,259 Ontong Daejeon card records are under investigation (according to the city and the company).",
+      "11,931 of them contained the card number only (according to the announcement).",
+      "286 contained the card number and expiry date, and 42 also contained the card security code (CVC) (according to the announcement).",
+      "18 Samsung-affiliated prepaid cards of the Gimje local voucher were also found to have possibly exposed card numbers, expiry dates and CVCs, and were suspended (according to DailySecu).",
+      "No fraudulent card use or other financial damage had been confirmed as of the morning of December 16 (according to OhmyNews)."
+    ],
+    "cause": [
+      "NICE Information & Telecommunication presumes the attack used artificial intelligence (AI). The specific method and the attacker have not been disclosed.",
+      "A company official said card data is normally stored masked. The official said some users' card data appears to have ended up in the compressed file while transaction logs were being generated (according to the Kyunghyang Shinmun)."
+    ],
+    "response": [
+      "NICE Information & Telecommunication checked its 60 local currency servers and systems and fixed security weaknesses (according to the company). It will pay one year's premium for phishing and hacking fraud insurance for notified users who want it.",
+      "Daejeon City apologised and set up an incident response team. It said it will review whether the operator met its security duties and what contractual liability applies, and will specially inspect the city's own oversight.",
+      "Hana Card is monitoring Ontong Daejeon cards it issued for unusual transactions. Hana Bank is helping to inform and advise users (according to OhmyNews)."
+    ],
+    "sources": [
+      {
+        "outlet": "OhmyNews",
+        "date": "2026-12-16",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294933"
+      },
+      {
+        "outlet": "Kukinews",
+        "date": "2026-12-16",
+        "url": "https://www.kukinews.com/article/view/kuk202612160062"
+      },
+      {
+        "outlet": "Kyunghyang Shinmun",
+        "date": "2026-12-16",
+        "url": "https://www.khan.co.kr/article/202612161051001/"
+      },
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-16",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210272"
+      }
+    ]
+  },
+  "smilegate-2026-12": {
+    "overview": [
+      "An unauthorized party accessed an internal system of the game company Smilegate and viewed some users' personal information. The company said it confirmed this on December 13, 2026 (according to the company).",
+      "The leak covers 6,953 records (according to Electronic Times). Most are email addresses and member numbers. They mainly belong to store partners, member accounts and customer service users of the STOVE game platform.",
+      "Some users' phone numbers and addresses were also exposed. Past event winners had sent these through STOVE messages for prize delivery. The company said phone numbers and addresses in its member database were not leaked (according to Bloter)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "event": "Smilegate confirmed that an unauthorized party had accessed its internal system and viewed personal information (according to the company)."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "The leak of 6,953 records was reported. The company said it had notified affected users individually (according to Electronic Times)."
+      }
+    ],
+    "impact": [
+      "6,953 personal data records were leaked (according to Electronic Times).",
+      "The main items leaked are email addresses and member numbers (according to the company).",
+      "For some users, phone numbers and addresses were included (according to Bloter).",
+      "Payment information, resident registration numbers and passwords were not leaked (according to Bloter).",
+      "No damage had been reported at the time of publication (according to Electronic Times)."
+    ],
+    "cause": [
+      "An outside, unauthorized party reportedly accessed an internal system. The company has not disclosed the specific cause or route of the intrusion, citing the risk of misuse (according to Bloter)."
+    ],
+    "response": [
+      "Smilegate blocked the IP address used in the attack and cut off further access. It is carrying out additional security checks and hardening (according to the company).",
+      "The company said it reported the incident to the Korea Internet & Security Agency (KISA) within the legal 72-hour deadline (according to ZDNet Korea). It is taking damage reports through customer service and email, and said it will act under the relevant laws if harm is confirmed."
+    ],
+    "sources": [
+      {
+        "outlet": "Electronic Times (ETnews)",
+        "date": "2026-12-16",
+        "url": "https://www.etnews.com/20261216000434"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-16",
+        "url": "https://zdnet.co.kr/view/?no=20261216153754"
+      },
+      {
+        "outlet": "Bloter",
+        "date": "2026-12-16",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681584"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-16",
+        "url": "https://www.fnnews.com/news/202612161627252505"
+      }
+    ]
+  },
+  "trendmicro-2026-12": {
+    "overview": [
+      "On December 15, 2026, the security company Trend Micro announced that information from its partner portal had been leaked. The portal is a website that supports its business partners (according to the company).",
+      "The leaked items are names, company names, email addresses, usernames and partner portal login passwords. The company said it contacted affected people individually (according to the company).",
+      "The attackers exploited 'NemesIIS' (CVE-2026-142748), a flaw involving Microsoft's IIS web server. It allows code to be run remotely without logging in (according to The Record)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "event": "The NemesIIS vulnerability was disclosed and attacks began soon after (according to the company)."
+      },
+      {
+        "date": "2026-12-15",
+        "event": "Trend Micro posted a notice about the partner portal data leak on its Japanese website."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "The company said only its Japanese partner portal was affected (according to Help Net Security)."
+      }
+    ],
+    "impact": [
+      "Names, company names, email addresses, usernames and login passwords were leaked (according to the company).",
+      "The number of people or records affected has not been disclosed.",
+      "It has not been disclosed whether the passwords were protected by encryption or hashing (according to Help Net Security).",
+      "No unauthorized logins using the leaked data have been confirmed (according to the company).",
+      "The company said its products, services and contracts were not affected."
+    ],
+    "cause": [
+      "The company said the cause was an attack exploiting the NemesIIS vulnerability. It identified more than 50,000 potentially affected assets and applied defenses, but data was leaked from one IIS server (according to the company). The attacker has not been identified publicly."
+    ],
+    "response": [
+      "Trend Micro reset all affected passwords. It reported the incident to the relevant authorities as required by law (according to the company).",
+      "The company asked users who had reused the same password on other services to change it. It also warned them to watch for emails impersonating Trend Micro."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-16",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148025"
+      },
+      {
+        "outlet": "Trend Micro",
+        "date": "2026-12-15",
+        "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+      },
+      {
+        "outlet": "The Record",
+        "date": "2026-12-16",
+        "url": "https://therecord.media/trend-micro-nemesiis-breach"
+      },
+      {
+        "outlet": "Help Net Security",
+        "date": "2026-12-16",
+        "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
+      }
+    ]
   }
 }
