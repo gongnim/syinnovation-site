@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "티오리 ‘진트’ 팀, 오라클 DB서 24년 간 잠복한 치명적 취약점 발견",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01SE5uS092YW9EUVFuT3hiMjVfc1Bsb2pzd3NSeEtIRXdSNlA2dFdrMno1cWw0RFh4anFBTXVzQmFENVExRVlqUEZSanRZS2U0QURTLVFwZVRuMk54TWdpaE41cXNBZEd6T0Nn?oc=5",
+    "sources": [
+      {
+        "source": "바이라인네트워크",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xYmRIeE5sZG56ZDBQeWZ5YWQ3bFh1VndibnJocjVWSWNINU1pdjNMOU5JZ2Uzc2h3MmNyS2dTanhKQlFxeWpIWW8xZVRzX28?oc=5"
+      },
+      {
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uZjlBVXVHV3ZseWs1UUwtVHNGTk14dkRyUlBwTFdMVEJGdFNvVU1yRG1HSXVjdVJSZTQzM3VVaHJyNkJDSm94SXJPTlRoYWJHb1JrTlZPRC05V2vSAWBBVV95cUxNV0pWSDdPWHZ6NGxwUXE0ZFhwY09sbmsybGNOTjFkWE84QURKU3JNSGlmZ1NDOWR5Tmxfdnp2cHUwd0NPeE9SUnFXR1JPdkc2czlnY01oeldLbzNnNlBhZUU?oc=5"
+      },
+      {
+        "source": "데일리시큐",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQUNTV2xDTXBrXzZ3TlZoQVVHSHR2MXhwSmliSkhodkZ6LWxrTTIxbFhjSkN2dkpLVFVFLVZoN3NMT2tjYU5QcUNrSDk0cWtNbmxBYjRpd3JPSVJvMVBqTDRnSmI4X3p6MVVnWA?oc=5"
+      },
+      {
+        "source": "한스경제",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Kb3pvazFJdGhqNDluc3d3cWQ0VjBtUzdabXNCbFRYbktTSElocjNGNU1YM3VTUDZEZklZcVZaZkZaSUtXODFrREs0QWxXV21Edy12Yk5OMjFsZDJMZTdWTkJzTGd1RkpzTUVEWdIBb0FVX3lxTE5vaTN3UFhhRG9wdl94YUN1anFISjhJZ0ZEbW1QVG5SNVFvRmw5R1RfcV9hLXpxdTJTNEZ3Z2ZGeXctUC14RlNQUHhMbldTZEY5WmJ4VWlZZ3gwak0zY2VNaFZ0ZDh4OVA4NUcxM0xzOA?oc=5"
+      },
+      {
+        "source": "뉴스탭",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PWWVJSTF1Wms4NldxWDlSOC1kZHJaaFRuOG5iSWNqSUFBSDJJZjZZR3dTVWNIalNzSFkwaTgzc3FLdW5icVdiTHgyS2FyNkU0eWtNeFgzd2d5dG5iZjl6aWlhOWxBVVF2MWFOTg?oc=5"
+      },
+      {
+        "source": "디지털데일리",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVHd6NjdHYXl6ZWYzOUdWTEtnM3BaSHdsV3R2ZVdla1JKazhxUmtDX3NpYU0yQm9Qa1pSRnNMZThLZzRXVFo4RVVjNVY2WFdkcUFWV2I4cTBkdDJFelNCMWZGVTU?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "CVSS 9.8",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "티오리 진트 팀",
+    "slug": "2026-12-16-vulnerability"
+  },
+  {
     "date": "2026-12-14",
     "title": "\"이더스캔, MS 서버 취약점 악용한 해킹 피해…다수 서버 침해\"",
     "source": "블루밍비트",

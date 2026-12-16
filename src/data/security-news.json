@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-16",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "스마일게이트 개인정보 7천 건 유출…주민번호·결제 정보 불포함",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02QndFTG1VZG1ILVNkYmZNTXJvQnNRYk0xS252NWtBNEpaQmc3RTJSOWVaWHVYa01UdTl6dmZPdVFxT0o5MkNfNXZGYmxnY3pTM2dQdnc2RUVzbjA?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-16",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "스마일게이트, 이용자 개인정보 유출…이메일·회원번호",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vZmRCdm5KRmhZdUVHMEk3QUdObFREdWwycmtfSnhjWGxERjIxZWRyYll5YjBsN3Njb3pDYllQcHktZXRQVHcwYXlFOTV4YjNkaExqZDFjVGJQTmvSAWBBVV95cUxNZXh4NjdNRlRRQWNQRUFjaXM0NUlaanQ4V293ZUdDcUE2dFpPU3VWS1JiZkhBZkpHbk56cnNIZWNrZ3VscnMwblMxaHVnZFlrRjFDWndzM0o5My1fb0hhLW8?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-16",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "보안 기업 트렌드마이크로 해킹 피해... 일본 협력사 포털 이름·이메일·비밀번호 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lYndTYW9YcW5Fel9UdmN4OVJ0ei01RHFzWkJ3dDNXSFZ5VGkyTXd1VzBCbDN4MFNHWnlLUnFReVBnTzlyZTFMS3dwZVNBVmw4blpDZmRsNHFfeXhpOFotLVE4LVVRUm5hZW5z?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-16",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "온통대전 카드정보 1만 2259건 유출 의심... 대전시 사과",
+    "source": "OhmyNews",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BbmFSRXhBSFVQQkhlUDFNVXVRT2E2U1AyQ0RSVno2TExtUTNfazJQeFFLVHFkNEUyWUQ4S3FrcmdyS1FpQ1p2Tk9rbVZKbG9NcFpOVzVVSXBEeTlFRnYtVGRyVDhtUktRQkw4NWQ3ckNGd05Cc1pJ0gF0QVVfeXFMTkpGVXVMN3g2UUp2QVpzOHl6MWVMSDdGeFBtSXhmNWJreWN1NFhlV1FhOURpbXhqZUhGa0VoTGEwLW5RdS15aWsyRnM3RmFseEJYRVUwaUlvcjdLUDRZUjJ5WGhoT3lJNWZrWkxCWTdjc2JSZVQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-16-3ea897ce.jpg",
+    "credit": {
+      "name": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
+      "id": 5239818
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "region": "국내",
+    "type": "해킹",
+    "title": "금감원, 금융보안·민생감독 조직 확대…AI 해킹 선제 대응",
+    "source": "산경투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ndERXYkF3U01IMVVNVHM1WDd0ZVo4Ym4yMjl6WHVKSnFLLTBtNDNkQXBUQ2RWRHlNam9wY2REdXRsd3RQcmxvUDBzNWhSaUxGbFdjWXYzQk5QSXd5QWRlX25oRW4wZ2pRZkdweXc4MmrSAXRBVV95cUxNOUpkZWh5OHFuVGwyMHZMU3pKVl92MzNELVYwMWpSZGVnUnNtWVJqN2taNW1ybUJKSGQwTGdXX29VRWROcWxsTnhaVFpGUGlKUWM4bndpVzhaWkl2M3dtWThkSEV5RWkycmdsMjVTTHkyQ3FYbA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-16-a9e8b8fe.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/programming-code-on-computer-screen-for-software-development-41691718/",
+      "id": 41691718
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "AI 해킹부터 AI 안경까지…정부, 신종 산업기술 유출 위협에 대응 강화",
+    "source": "폴리타임즈",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9naGJzcmZMRVNkend0Q1ZQcS1EX2oweXlOay13NHpmWHhuelQzTkJ0NGtvVXM5UENBakZOMnBWdmFXaEUzdUNYNG56blptVzlpOHp2VW1iRE90VGVuUGJPVzBtV2tQS2JhVG8wZQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-14-ef556701.jpg",
+    "credit": {
+      "name": "Ramaz Bluashvili",
+      "url": "https://www.pexels.com/photo/iconic-us-capitol-building-in-washington-dc-32386662/",
+      "id": 32386662
+    }
+  },
+  {
     "date": "2026-12-13",
     "region": "해외",
     "type": "개인정보 유출",
