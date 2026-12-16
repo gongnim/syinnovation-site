@@ -2,6 +2,21 @@
   {
     "date": "2026-12-16",
     "region": "국내",
+    "type": "해킹",
+    "title": "지역화폐 노린 해킹 공격 잇따라...보안관리 '비상'",
+    "source": "YTN",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CSXhESFFkemNWS0RZbEhMbHYzZS1OdC0yYTRkcDVWOGhiSFhGVVplOUJaWVBkUlBMQ3ZVZWZ1MHNsUUkyaG5ZYkI5blVYTUFncXBQVVFSYUVDZUJpX0JSU2pEMFR6ZUlQd3VVMmE2TQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-16-a1704567.jpg",
+    "credit": {
+      "name": "Harold Vasquez",
+      "url": "https://www.pexels.com/photo/lines-of-code-2653362/",
+      "id": 2653362
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "region": "국내",
     "type": "개인정보 유출",
     "title": "스마일게이트 개인정보 7천 건 유출…주민번호·결제 정보 불포함",
     "source": "KBS 뉴스",
