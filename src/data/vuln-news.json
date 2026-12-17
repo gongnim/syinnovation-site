@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kd19QQTIzOHZfZFJhSFgyYlZRWGZWZVMwdW1hZTNaR1hfM3dhMDFybU5hdWNlSHRKejloRTJwWUtqbmhkOV9GRGthaVdNQkRJVHJEeHBRUlpwczFLR1l6bEpxU1ktSmx6UnFsZQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "CVSS 10.0",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "시스코 VPN",
+    "nameEn": "Cisco VPN",
+    "slug": "2026-12-17-cisco-vpn-vulnerability"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tS1pSaW1RV3R0VWZBWTRMUWZxWXVVbVVzbWJqd3JRWE1BUFBQU1hVZEY1REsybGUtQTBVckxIZlpYRGpPUmljeng3c2tFeUE2aXR0YXlEODNfTEVQMmtvNjZrR2NVdGRjVUh1TQ?oc=5",
+    "sources": [],
+    "products": [
+      "linux"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-17-linux-privilege-escalation"
+  },
+  {
     "date": "2026-12-16",
     "title": "티오리 ‘진트’ 팀, 오라클 DB서 24년 간 잠복한 치명적 취약점 발견",
     "source": "보안뉴스",

@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-17",
+    "region": "해외",
+    "type": "해킹",
+    "title": "호주 최대 마트 '울워스' 해킹 공격에 '1,500억 손실' | 이슈픽",
+    "source": "MBN News",
+    "url": "https://www.youtube.com/watch?v=SLeq-4XV_Uo",
+    "youtube": "SLeq-4XV_Uo",
+    "auto": true
+  },
+  {
+    "date": "2026-12-17",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "대규모 개인정보 유출…사이버 공격 표적 된 제약사",
+    "source": "MTN 머니투데이방송",
+    "url": "https://www.youtube.com/watch?v=qVRcko0fRww",
+    "youtube": "qVRcko0fRww",
+    "auto": true
+  },
+  {
+    "date": "2026-12-14",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVEpiYkdyMzRVT1pSWHRvV1NsTEtEdXNjbmFIb25LMGwzN0h4azBFbENVazJaZzh4TkttTkg4c3RVbUc5N3JfSjdSV2w0MWtqUFl5T2JTUnh4WFJBc2k4STAyWlNhMENPdTFF?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-14-2e1df16d.jpg",
+    "credit": {
+      "name": "Brett Sayles",
+      "url": "https://www.pexels.com/photo/high-angle-shot-of-network-switch-5050305/",
+      "id": 5050305
+    }
+  },
+  {
     "date": "2026-12-16",
     "region": "국내",
     "type": "해킹",
