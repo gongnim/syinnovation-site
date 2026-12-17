@@ -6428,5 +6428,55 @@
         "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
       }
     ]
+  },
+  "emrocloud-2026-12": {
+    "overview": [
+      "EmroCloud, a cloud service run by supply chain management software company Emro, was hacked and shows signs of a data leak (according to Boan News and The Elec). Companies use the service for procurement work. Abnormal outside access was detected and blocked on Dec 8, 2026.",
+      "The data reported as leaked includes supplier information and text message lookup records. The scale of the damage is still under investigation (according to Emro, as reported by The Elec). The service was suspended from Dec 10 until the morning of Dec 14."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "event": "Emro detected and blocked abnormal outside access. Boan News described it as a malicious outside sign-up to the operations portal, and The Elec as unauthorized access from an overseas IP to the text notification service."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Emro posted an apology notice about a possible personal information leak, then removed it, saying recovery was complete (according to Boan News)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "The EmroCloud service was fully suspended from 12 noon."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The service reopened at 9 a.m. Some users had trouble connecting (according to Boan News and The Elec)."
+      }
+    ],
+    "impact": [
+      "Supplier IDs and identification codes, company names, corporate registration numbers, business registration numbers and representatives' names are believed to have leaked (according to Boan News and The Elec).",
+      "Text message lookup records were also reported to be included, such as request IDs, sending and receiving dates, content, and sender and recipient numbers (according to Boan News and The Elec).",
+      "The number of affected companies and people has not been disclosed.",
+      "The EmroCloud service was suspended from 12 noon on Dec 10 to 9 a.m. on Dec 14 (according to Boan News and The Elec)."
+    ],
+    "cause": [
+      "What is known is that there was abnormal access from outside. The attacker has not been identified publicly. The exact route of intrusion and the cause are under investigation (according to Boan News)."
+    ],
+    "response": [
+      "Emro blocked the access and reported the incident to the Korea Internet & Security Agency (KISA). It said it also reported to the Personal Information Protection Commission (PIPC) (according to The Elec). It told client companies about a possible personal information leak through a website notice (according to The Elec).",
+      "Emro said it is tightening access control on the operations portal and security for the text service, and temporarily restricting sign-ups (according to Boan News). From Dec 14 it allows access only from pre-approved IP addresses (according to The Elec). It also warned of impersonation and phishing using the leaked information (according to Boan News).",
+      "Emro said the leaked messages were notices it had sent to client companies and did not contain sensitive information such as trade secrets. It also said the incident is unrelated to the cloud infrastructure of its parent company, Samsung SDS (according to The Elec)."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-14",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147994"
+      },
+      {
+        "outlet": "The Elec",
+        "date": "2026-12-15",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=66852"
+      }
+    ]
   }
 }

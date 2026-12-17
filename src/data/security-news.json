@@ -23,16 +23,23 @@
     "date": "2026-12-14",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+    "title": "엠로클라우드 해킹, 공급사 정보 유출 정황",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVEpiYkdyMzRVT1pSWHRvV1NsTEtEdXNjbmFIb25LMGwzN0h4azBFbENVazJaZzh4TkttTkg4c3RVbUc5N3JfSjdSV2w0MWtqUFl5T2JTUnh4WFJBc2k4STAyWlNhMENPdTFF?oc=5",
-    "auto": true,
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147994",
     "image": "/images/security/auto/2026-12-14-2e1df16d.jpg",
     "credit": {
       "name": "Brett Sayles",
       "url": "https://www.pexels.com/photo/high-angle-shot-of-network-switch-5050305/",
       "id": 5050305
-    }
+    },
+    "slug": "emrocloud-2026-12",
+    "org": "엠로",
+    "aka": [
+      "엠로클라우드",
+      "EMRO",
+      "EmroCloud"
+    ],
+    "summary": "공급망관리 소프트웨어 기업 엠로의 클라우드 서비스 '엠로클라우드'에서 외부 접근이 발생해 공급사 정보와 문자 조회 내역이 유출된 정황이 확인됐습니다(보안뉴스·디일렉 보도 기준)."
   },
   {
     "date": "2026-12-16",

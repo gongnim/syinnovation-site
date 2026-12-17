@@ -658,5 +658,10 @@
     "title": "Trend Micro Japan partner portal breached; names, emails and passwords leaked",
     "summary": "An attack involving an IIS server leaked names, email addresses, login passwords and other data of users of Trend Micro's Japanese partner portal (according to the company).",
     "org": "Trend Micro"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147994": {
+    "title": "EmroCloud hacked, supplier data believed leaked",
+    "summary": "Outside access to EmroCloud, a cloud service of supply chain software company Emro, appears to have led to a leak of supplier information and text message lookup records (according to Boan News and The Elec).",
+    "org": "Emro"
   }
 }
