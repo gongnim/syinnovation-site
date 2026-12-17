@@ -4,7 +4,12 @@
     "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kd19QQTIzOHZfZFJhSFgyYlZRWGZWZVMwdW1hZTNaR1hfM3dhMDFybU5hdWNlSHRKejloRTJwWUtqbmhkOV9GRGthaVdNQkRJVHJEeHBRUlpwczFLR1l6bEpxU1ktSmx6UnFsZQ?oc=5",
-    "sources": [],
+    "sources": [
+      {
+        "source": "하이테크정보",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KM3E1Y1JfNkg2ZEc3REI1VkF3N25SMUcxaHBKUFB3ZDdyVGgySU8xcTNINnR2Y0RtdkFhVzZaRmZEMGg0UVRuU1VoYzFRVjhTQjd3VHhVQ2Z4SmxUVTdoenRCbTRvWi14MGc?oc=5"
+      }
+    ],
     "products": [],
     "cves": [],
     "severity": "CVSS 10.0",

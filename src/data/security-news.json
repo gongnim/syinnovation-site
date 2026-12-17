@@ -1,6 +1,65 @@
 [
   {
     "date": "2026-12-17",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "우리·SC제일은행도 해킹…개인정보 유출 / KBS 2026.12.17.",
+    "source": "KBS News",
+    "url": "https://www.youtube.com/watch?v=Nkx3R9RyS4s",
+    "youtube": "Nkx3R9RyS4s",
+    "auto": true
+  },
+  {
+    "date": "2026-12-17",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "우리은행도 해킹 공격...개인정보 1만4천 건 유출 / YTN 사이언스",
+    "source": "YTN 사이언스 투데이",
+    "url": "https://www.youtube.com/watch?v=vGWTnMebp8o",
+    "youtube": "vGWTnMebp8o",
+    "auto": true
+  },
+  {
+    "date": "2026-12-17",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ta183NFlNWDFhZlZXYUprTWpLaXVyWGRXYXRMMjRpN095NTQ5NFJGU1o1VUwyY3N1b2lrYldpNzF1R1dLVzlMV0dUVEF4MnVGR2F0eXZDM3BzY2vSAWBBVV95cUxNN09qOHF5dFNtZURYNld3LWF3Q3R4VTRXTlB3bExJaUN6OGF5eUJNdGI2cl93eDJhcnRBQXNhN1cwMERZUU04SGlwY3RHVXE5T0dFRlFlQnlxa1VxcWhRenc?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-17-80a42bd7.jpg",
+    "credit": {
+      "name": "Pixabay",
+      "url": "https://www.pexels.com/photo/gray-auto-bill-counter-164688/",
+      "id": 164688
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-17-1dd753b9.jpg",
+    "credit": {
+      "name": "Uriel Pacheco",
+      "url": "https://www.pexels.com/photo/modern-santander-building-in-puebla-mexico-37869150/",
+      "id": 37869150
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWlEwdGZEVjFGTlp3U2dRMVYyTTlIeHZoc2tvNE5sZmw2OVFJT2J1V21SMEtyRVkwQUlWaTBwejFIS0luS3NKNzFUVkVlOXJjZklfMnA4R2lXeXdKeFV6UE9OSUZpN1RGS0Mtdg?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-17",
     "region": "해외",
     "type": "해킹",
     "title": "호주 최대 마트 '울워스' 해킹 공격에 '1,500억 손실' | 이슈픽",
