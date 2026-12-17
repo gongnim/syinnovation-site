@@ -13,7 +13,9 @@
     "auto": true,
     "name": "시스코 VPN",
     "nameEn": "Cisco VPN",
-    "slug": "2026-12-17-cisco-vpn-vulnerability"
+    "slug": "2026-12-17-cisco-vpn-vulnerability",
+    "youtube": "k1BmMOHFmCU",
+    "youtubeDate": "2026-12-17"
   },
   {
     "date": "2026-12-17",
@@ -29,7 +31,9 @@
     "status": "",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-17-linux-privilege-escalation"
+    "slug": "2026-12-17-linux-privilege-escalation",
+    "youtube": "iuRFB7lnKDI",
+    "youtubeDate": "2026-12-17"
   },
   {
     "date": "2026-12-16",
@@ -90,7 +94,9 @@
     "status": "",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-14-vulnerability"
+    "slug": "2026-12-14-vulnerability",
+    "youtube": "UpX7I1ztpDw",
+    "youtubeDate": "2026-12-17"
   },
   {
     "date": "2026-12-14",
