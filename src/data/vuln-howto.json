@@ -258,5 +258,28 @@
       { "label": "Red Hat 보안 업데이트", "url": "https://access.redhat.com/security/security-updates/" },
       { "label": "Debian 보안 정보", "url": "https://www.debian.org/security/" }
     ]
+  },
+  "oracle-db": {
+    "match": "오라클\\s*(?:DB|데이터베이스|디비)|Oracle\\s*(?:DB|Database)",
+    "label": "Oracle Database",
+    "who": "Oracle Database 서버를 운영하는 회사",
+    "steps": [
+      {
+        "t": "데이터베이스 버전 확인",
+        "code": "SELECT version_full FROM v$instance;"
+      },
+      {
+        "t": "적용된 패치 확인(Oracle Home마다)",
+        "code": "$ORACLE_HOME/OPatch/opatch lspatches"
+      },
+      "Oracle 월간 보안 패치(CPU·CSPU) 권고에서 쓰는 버전의 패치를 찾아 적용합니다."
+    ],
+    "note": "버전 번호만으로는 패치 여부를 알 수 없을 수 있습니다. 적용된 패치 목록까지 확인하세요.",
+    "links": [
+      {
+        "label": "Oracle 보안 패치 권고",
+        "url": "https://www.oracle.com/security-alerts/"
+      }
+    ]
   }
 }

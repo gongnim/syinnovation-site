@@ -240,5 +240,18 @@
       "Red Hat security updates",
       "Debian security information"
     ]
+  },
+  "oracle-db": {
+    "label": "Oracle Database",
+    "who": "Companies running Oracle Database servers",
+    "steps": [
+      "Check the database version",
+      "Check the applied patches (in every Oracle Home)",
+      "Find the patch for your version in Oracle's monthly security patch advisory (CPU or CSPU) and apply it."
+    ],
+    "note": "The version number alone may not show whether you are patched. Check the list of applied patches as well.",
+    "links": [
+      "Oracle security patch advisories"
+    ]
   }
 }

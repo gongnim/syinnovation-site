@@ -20,5 +20,13 @@
   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxZzVPS09XUDhlbDdIZDI1YmNUbzFkaTR2OTlDWmZSOWdBVWpsNHFaazFKWlNNMnBuMXRXSzRwQy1ZRWVjTWdkcFFkV05VclRWeExGZjVjOWIwVGpKa3BSdzFDclM0YTdZcXh1MA?oc=5": {
     "title": "\"Code runs on the server without logging in\": Theori and Xint disclose five nginx vulnerabilities",
     "note": "Five remote code execution flaws found with an AI security platform. Combined with a separate Linux kernel flaw they can hand over root on the server; no real attacks have been reported yet (Electronic Times). The fixed versions are from the official nginx security advisories."
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE01SE5uS092YW9EUVFuT3hiMjVfc1Bsb2pzd3NSeEtIRXdSNlA2dFdrMno1cWw0RFh4anFBTXVzQmFENVExRVlqUEZSanRZS2U0QURTLVFwZVRuMk54TWdpaE41cXNBZEd6T0Nn?oc=5": {
+    "title": "Theori's Xint team finds a critical flaw in Oracle Database that stayed hidden for 24 years",
+    "note": "A flaw in XML DB (XDB), a component of Oracle Database, allows remote command execution over the network without an account. It was found by Theori's Xint team. Affected: 19.3 to 19.32, 21.3 to 21.24 and 23.4.0 to 23.26.3. For 21c, apply the CSPU released on December 15, 2026 (UTC) (per Oracle's advisory and Xint's analysis).",
+    "workaround": [
+      "Allow only trusted clients to reach TCP port 1521.",
+      "Turn off or block the XDB HTTP path ((PRESENTATION=HTTP)) if you do not use it."
+    ]
   }
 }

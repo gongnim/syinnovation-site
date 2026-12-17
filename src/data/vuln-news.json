@@ -66,16 +66,26 @@
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVHd6NjdHYXl6ZWYzOUdWTEtnM3BaSHdsV3R2ZVdla1JKazhxUmtDX3NpYU0yQm9Qa1pSRnNMZThLZzRXVFo4RVVjNVY2WFdkcUFWV2I4cTBkdDJFelNCMWZGVTU?oc=5"
       }
     ],
-    "products": [],
-    "cves": [],
+    "products": [
+      "oracle-db"
+    ],
+    "cves": [
+      "CVE-2026-127507"
+    ],
     "severity": "CVSS 9.8",
     "status": "패치 나옴",
-    "fixed": [],
-    "auto": true,
-    "name": "티오리 진트 팀",
+    "fixed": [
+      "19.33 (19c)",
+      "23.26.4 (23.x)"
+    ],
     "youtube": "bGCEOKXy5xI",
     "youtubeDate": "2026-12-17",
-    "slug": "2026-12-16-vulnerability"
+    "slug": "2026-12-16-vulnerability",
+    "note": "Oracle Database에 들어 있는 XML DB(XDB)의 결함으로, 계정 없이 네트워크에서 원격 명령 실행이 가능합니다. 티오리의 Xint 팀이 발견했고, 영향 버전은 19.3~19.32, 21.3~21.24, 23.4.0~23.26.3입니다. 21c는 2026년 12월 15일(UTC)에 나온 CSPU를 적용하세요(Oracle 권고·Xint 분석 기준).",
+    "workaround": [
+      "TCP 1521 포트는 신뢰하는 클라이언트만 접속하게 제한합니다.",
+      "쓰지 않는 XDB HTTP 경로((PRESENTATION=HTTP))는 끄거나 차단합니다."
+    ]
   },
   {
     "date": "2026-12-14",
