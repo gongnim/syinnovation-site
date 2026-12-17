@@ -663,5 +663,15 @@
     "title": "EmroCloud hacked, supplier data believed leaked",
     "summary": "Outside access to EmroCloud, a cloud service of supply chain software company Emro, appears to have led to a leak of supplier information and text message lookup records (according to Boan News and The Elec).",
     "org": "Emro"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210315": {
+    "title": "Tmoney Mobility payment admin system hacked, exposing transaction, merchant and staff data",
+    "summary": "An internal payment gateway admin system at Tmoney Mobility was attacked, leaking 86,734 payment records (including duplicates) along with merchant and employee data (according to the company).",
+    "org": "Tmoney Mobility"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148067": {
+    "title": "Woori Bank: hack of partner-service application system leaks 14,175 records of staff and applicants",
+    "summary": "A hack of Woori Bank's external partner-service application system leaked 14,175 records of personal information on bank employees and service applicants (according to Woori Bank).",
+    "org": "Woori Bank"
   }
 }

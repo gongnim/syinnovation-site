@@ -6478,5 +6478,121 @@
         "url": "https://www.thelec.kr/news/articleView.html?idxno=66852"
       }
     ]
+  },
+  "tmoney-mobility-2026-12": {
+    "overview": [
+      "Tmoney Mobility, a subsidiary of Tmoney, suffered a data leak through a hack. The target was 'PG Admin Web'. It is an internal system used to look up and settle merchants' payment records. The company learned of the incident on 14 December 2026 and disclosed it on 17 December.",
+      "According to the company, 62,659 payment records were leaked, or 86,734 including duplicates. Merchant and internal employee data were leaked as well. Payment records are counted by transaction, so the figure differs from the number of people affected."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "event": "An external intrusion hit PG Admin Web (according to Money Today)."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The company detected the incident at around 7 p.m. It blocked the access path used in the attack and shut down the system."
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Tmoney Mobility disclosed the data leak and apologised."
+      }
+    ],
+    "impact": [
+      "62,659 payment records were leaked, or 86,734 including duplicates (according to the company).",
+      "The payment records included the orderer's name, card number, mobile phone number, payment amount, product name, card company, approval date and approval number.",
+      "Of 62,645 card numbers, 7,468 were encrypted physical card numbers and 55,177 were encrypted virtual card numbers (according to Dailysecu).",
+      "141 merchant records were leaked (256 including duplicates). They included settlement contacts' email addresses, account numbers and account holder names.",
+      "60 internal employee records were leaked (180 including duplicates).",
+      "The company said key data such as card and account numbers was masked or encrypted, and that the encryption keys were not leaked.",
+      "The company said no financial damage such as fraudulent payments has been confirmed so far."
+    ],
+    "cause": [
+      "An unauthorised login appears to have been made through abnormal external calls to the system (according to Dailysecu and Seoul Economic Daily). The exploited vulnerability and the exact attack method have not been disclosed. The attacker has not been identified."
+    ],
+    "response": [
+      "The company blocked the access path used in the attack and shut down the system. It reported the leak to the Financial Supervisory Service, the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission. It is notifying users individually in cooperation with merchants. It is also running a dedicated desk for leak enquiries and damage reports.",
+      "The company said consumer payment services and Seoul transport-related services are not affected. It is carrying out a technical review of whether the leaked data could be misused. It said it will check its entire information protection system and strengthen real-time security monitoring (according to Seoul Economic Daily).",
+      "Financial News reported that about 10 companies are known to have payment gateway contracts with Tmoney Mobility, so the damage could widen. Whether each of them was affected has not been confirmed."
+    ],
+    "sources": [
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-17",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210315"
+      },
+      {
+        "outlet": "Money Today",
+        "date": "2026-12-17",
+        "url": "https://www.mt.co.kr/tech/2026/12/17/2026121714434076964"
+      },
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-17",
+        "url": "https://sedaily.com/article/20128162"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-17",
+        "url": "https://www.fnnews.com/news/202612171827537825"
+      }
+    ]
+  },
+  "woori-bank-2026-12": {
+    "overview": [
+      "Woori Bank's external application system for partner services was hacked, leaking 14,175 records of personal information. Of these, 13,437 concern bank employees and 738 concern partner-service applicants (according to Woori Bank). The attack hit this external application system, not the internal banking system (according to Financial News).",
+      "The leaked items include names, user IDs, phone numbers and email addresses. The bank said resident registration numbers and financial information were not leaked. Ordinary customers' information was reportedly not affected (according to Financial News)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "event": "The attack took place at around 1 a.m. (according to Financial News and Seoul Economic Daily)."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Woori Bank became aware of the incident and reported it to the Financial Supervisory Service and other authorities (according to Financial News)."
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Woori Bank disclosed the leak. CEO Jeong Jin-wan sent employees an email apologizing (according to Financial News)."
+      }
+    ],
+    "impact": [
+      "A total of 14,175 records of personal information were leaked (according to Woori Bank).",
+      "13,437 records concern bank employees and 738 concern partner-service applicants.",
+      "Names, user IDs, phone numbers and email addresses were leaked, and employee numbers were reportedly included (according to Seoul Economic Daily).",
+      "The bank said resident registration numbers and financial information were not leaked.",
+      "No secondary damage has been confirmed so far (according to Korea Economic Daily and Seoul Economic Daily)."
+    ],
+    "cause": [
+      "Woori Bank said it believes the attack bypassed its existing two-factor authentication and abused AI technology (according to Financial News). How the authentication was bypassed and how AI was used have not been disclosed.",
+      "IP addresses in countries including Brazil, Colombia, the United Kingdom and Kuwait were reportedly used (according to Financial News and Seoul Economic Daily). The attacker has not been identified."
+    ],
+    "response": [
+      "After detecting the incident, Woori Bank blocked all external access to the affected system. It said it is tightening access controls (according to Financial News). It is also checking other externally accessible systems (according to Korea Economic Daily).",
+      "The bank said it will notify those affected individually and help them check what was leaked. It will run a damage report center and prepare relief measures (according to Financial News). It plans to compensate any damage that occurs (according to Seoul Economic Daily)."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-17",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148067"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-17",
+        "url": "https://www.fnnews.com/news/202612171738599275"
+      },
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-17",
+        "url": "https://www.sedaily.com/article/20128070"
+      },
+      {
+        "outlet": "Korea Economic Daily",
+        "date": "2026-12-17",
+        "url": "https://www.hankyung.com/article/2026121761847"
+      }
+    ]
   }
 }

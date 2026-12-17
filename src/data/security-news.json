@@ -32,31 +32,51 @@
       "name": "Pixabay",
       "url": "https://www.pexels.com/photo/gray-auto-bill-counter-164688/",
       "id": 164688
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-17",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+    "title": "우리은행, 제휴서비스 신청 시스템 해킹으로 직원·신청인 정보 1만4175건 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-17-1dd753b9.jpg",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148067",
+    "image": "/images/security/auto/2026-12-17-woori-bank.jpg",
     "credit": {
-      "name": "Uriel Pacheco",
-      "url": "https://www.pexels.com/photo/modern-santander-building-in-puebla-mexico-37869150/",
-      "id": 37869150
-    }
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/modern-building-in-austria-19166565/",
+      "id": 19166565
+    },
+    "slug": "woori-bank-2026-12",
+    "org": "우리은행",
+    "aka": [
+      "우리銀",
+      "Woori Bank"
+    ],
+    "summary": "우리은행의 외부 제휴서비스 신청 시스템이 해킹돼 은행 직원과 제휴서비스 신청인의 개인정보 1만4175건이 유출됐습니다(우리은행 발표 기준)."
   },
   {
     "date": "2026-12-17",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
+    "title": "티머니모빌리티 PG 관리자 시스템 해킹, 결제내역·가맹점·임직원 정보 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWlEwdGZEVjFGTlp3U2dRMVYyTTlIeHZoc2tvNE5sZmw2OVFJT2J1V21SMEtyRVkwQUlWaTBwejFIS0luS3NKNzFUVkVlOXJjZklfMnA4R2lXeXdKeFV6UE9OSUZpN1RGS0Mtdg?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+    "slug": "tmoney-mobility-2026-12",
+    "org": "티머니모빌리티",
+    "aka": [
+      "Tmoney Mobility",
+      "티머니 자회사",
+      "PG관리자웹"
+    ],
+    "summary": "티머니모빌리티의 내부 업무용 PG 관리자 시스템이 외부 공격을 받아 결제내역 8만6,734건(중복 포함)과 가맹점·임직원 정보가 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-17-tmoney-mobility.jpg",
+    "credit": {
+      "name": "Towfiqu barbhuiya",
+      "url": "https://www.pexels.com/photo/contactless-payment-with-credit-card-9122014/",
+      "id": 9122014
+    }
   },
   {
     "date": "2026-12-17",
