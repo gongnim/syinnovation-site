@@ -1,6 +1,75 @@
 [
   {
     "date": "2026-12-17",
+    "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92bmpIcjFuMkdyU291MHY0a3hSQjhCWEdxS3l4MzB2SW9EbXlPNGdSOFVfUEM1ZkJLRFZzQzBHNm5YeERYQnBvT28yUG1JTmttOTVJWGV4TE51R2Z4d1FOYmNKXzZFY19WWHZyOQ?oc=5",
+    "sources": [
+      {
+        "source": "하이테크정보",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KM3E1Y1JfNkg2ZEc3REI1VkF3N25SMUcxaHBKUFB3ZDdyVGgySU8xcTNINnR2Y0RtdkFhVzZaRmZEMGg0UVRuU1VoYzFRVjhTQjd3VHhVQ2Z4SmxUVTdoenRCbTRvWi14MGc?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "CVSS 10.0",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-17-kisa-vulnerability"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96T0tuaFBOWklIZEttdEVUZXZpaDJtajFRSnphaGJXZlloNGlJUE5TaXRvbVR3cVJ6Y1RkbkllQnJvWlVsNFRmVHZHdnRYTklFYkltT0hxdDg4ZWpibmFsR0tiSTIwaGhlNmE3LQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-17-kisa-auth-bypass"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdk5WZjlsYkFrRUJsUWdSR1piSHUwM3o3LUJhQWM4aUtCVEhaQTZ5ZUdRVlZZUTFiZlVuY25iS1gtdWpnYkFVZUpiQUtxYWVFcGtPMnYwZV8zeHBlRWJBUE5sV25aLWhpVEVVNA?oc=5",
+    "sources": [],
+    "products": [
+      "windows"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-17-windows-vulnerability"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKMENMNFVsM3dVSFY2OWxmWk5HcWhtc3JuLVVGNTRpVEh0RTBDeEY0emt6eE84eUZlVXJobFVwMGtDT0o3WS1sX0NlYUdYZy15NklqNFE0LWZjYkdlc3NONW1HbmZZLVRBTVloeQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "포티넷 포티웹",
+    "nameEn": "Fortinet",
+    "slug": "2026-12-17-fortinet-auth-bypass"
+  },
+  {
+    "date": "2026-12-17",
     "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kd19QQTIzOHZfZFJhSFgyYlZRWGZWZVMwdW1hZTNaR1hfM3dhMDFybU5hdWNlSHRKejloRTJwWUtqbmhkOV9GRGthaVdNQkRJVHJEeHBRUlpwczFLR1l6bEpxU1ktSmx6UnFsZQ?oc=5",
