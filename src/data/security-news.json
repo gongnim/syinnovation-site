@@ -3,16 +3,22 @@
     "date": "2026-12-18",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "상상인플러스저축은행 해킹으로 개인정보 유출‥계좌번호·비밀번호 등 포함",
+    "title": "상상인플러스저축은행, 모바일 앱 해킹으로 계좌번호·통장 비밀번호 유출",
     "source": "MBC 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yU09sMUJxdU9tZ1ZOOHczMkVVekdKRGN4eUt5SXRGOVhwaFl6VHFXd0ttMm1nYlR3WmY5TVFVd1Zkb2ZJSXNiMW8tTVNJNTRTaXVSNXFjN1NmQzZ2Y3llLXc3aGdRUEdNZm9yMjZWdVVSNnVHbGfSAXZBVV95cUxOMzZFc3RtZm84VWNEZjVsVzFhX0ZzQVpCeHhXazdNc3I3cDFaY2xaQldZTVlYUUl1Yi1uWTlReHRzRXhFbGZXY2NIbnp6bjJoTzhDMC03VW1yYmpYMVUtdGhOQkl4MnZfem9uc0EzeWF5Q3k3V2FR?oc=5",
-    "auto": true,
+    "url": "https://imnews.imbc.com/news/2026/econo/article/10001611_36932.html",
     "image": "/images/security/auto/2026-12-18-5439d59a.jpg",
     "credit": {
       "name": "Uriel Pacheco",
       "url": "https://www.pexels.com/photo/modern-santander-building-in-puebla-mexico-37869150/",
       "id": 37869150
-    }
+    },
+    "slug": "sangsangin-2026-12",
+    "org": "상상인플러스저축은행",
+    "aka": [
+      "상상인저축은행",
+      "Sangsangin Plus Savings Bank"
+    ],
+    "summary": "상상인플러스저축은행의 디지털뱅킹 앱이 외부 공격을 받아 고객 이름, 아이디, 계좌번호, 통장 비밀번호 4자리가 유출됐습니다(은행 설명 기준)."
   },
   {
     "date": "2026-12-18",
@@ -27,7 +33,8 @@
       "name": "Thuan Vo",
       "url": "https://www.pexels.com/photo/united-states-capitol-washington-d-c-united-states-8181766/",
       "id": 8181766
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-18",
@@ -42,7 +49,8 @@
       "name": "Leonardo Barucci",
       "url": "https://www.pexels.com/photo/facade-of-european-parliament-building-in-brussels-39298464/",
       "id": 39298464
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-18",
@@ -57,7 +65,8 @@
       "name": "Irakli Tskipurishvili",
       "url": "https://www.pexels.com/photo/palace-building-in-city-14608504/",
       "id": 14608504
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-16",
@@ -72,7 +81,8 @@
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/close-up-view-of-javascript-code-on-a-screen-41691693/",
       "id": 41691693
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-18",

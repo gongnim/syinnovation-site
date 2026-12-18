@@ -6594,5 +6594,56 @@
         "url": "https://www.hankyung.com/article/2026121761847"
       }
     ]
+  },
+  "sangsangin-2026-12": {
+    "overview": [
+      "An outside attack on the digital banking app of Sangsangin Plus Savings Bank leaked customers' personal information. The bank confirmed it on 2026-12-16, and it became public on 2026-12-18 (according to MBC and Seoul Economic Daily).",
+      "The leaked information is customer name, user ID, account number and the 4-digit passbook password (according to Seoul Economic Daily). Sisa Journal reported that the 4-digit password may have been leaked.",
+      "The bank explained that transfers in the app require additional authentication, such as ARS verification or a simple password, on top of the account password. It therefore says the leaked information alone cannot be used to withdraw deposits. It said the simple password was not leaked."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "event": "The bank announced that an outside hack of its mobile electronic approval system had leaked some customers' personal information. It said then that account passwords, certificates and OTPs were not leaked (according to Seoul Economic Daily)."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "The bank confirmed that an outside attack on its digital banking app had leaked customer information."
+      },
+      {
+        "date": "2026-12-18",
+        "event": "The bank disclosed the leak and notified affected customers individually by text message and email. It asked them to change their passbook passwords."
+      }
+    ],
+    "impact": [
+      "The scale of the leak has not been disclosed, and the bank is investigating with an external specialist organization (according to Seoul Economic Daily).",
+      "The leaked items are name, user ID, account number and the 4-digit passbook password.",
+      "The bank said no financial loss has been reported so far.",
+      "It is the seventh savings bank confirmed to have been hacked, after Hana, Yegaram, OK, Welcome, DB and Korea Investment (according to Sisa Journal)."
+    ],
+    "cause": [
+      "Only the fact that the bank's app was attacked from outside is known. The attacker, the intrusion method and the exact path of the leak have not been disclosed, and the investigation is ongoing."
+    ],
+    "response": [
+      "Right after learning of the incident, the bank blocked the intrusion path and replaced all access credentials of the related servers. It also strengthened monitoring with its fraud detection system (FDS).",
+      "The bank said it is pursuing measures such as stronger customer data encryption and access-rights management. Customers can check whether they were affected, and which items, on the customer center page of the bank's website after identity verification."
+    ],
+    "sources": [
+      {
+        "outlet": "MBC News",
+        "date": "2026-12-18",
+        "url": "https://imnews.imbc.com/news/2026/econo/article/10001611_36932.html"
+      },
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-18",
+        "url": "https://m.sedaily.com/article/20128419"
+      },
+      {
+        "outlet": "Sisa Journal",
+        "date": "2026-12-18",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=398121"
+      }
+    ]
   }
 }

@@ -673,5 +673,10 @@
     "title": "Woori Bank: hack of partner-service application system leaks 14,175 records of staff and applicants",
     "summary": "A hack of Woori Bank's external partner-service application system leaked 14,175 records of personal information on bank employees and service applicants (according to Woori Bank).",
     "org": "Woori Bank"
+  },
+  "https://imnews.imbc.com/news/2026/econo/article/10001611_36932.html": {
+    "title": "Sangsangin Plus Savings Bank: account numbers and passbook passwords leaked in mobile app hack",
+    "summary": "An outside attack on Sangsangin Plus Savings Bank's digital banking app leaked customers' names, user IDs, account numbers and 4-digit passbook passwords (according to the bank).",
+    "org": "Sangsangin Plus Savings Bank"
   }
 }
