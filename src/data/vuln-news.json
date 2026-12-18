@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "PHP 8.2~8.6 보안 업데이트, 치명 취약점 5건 포함 15건 수정",
+    "source": "디지털포커스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54MENBMHpNMlpleDBVUjZ6OXVGXzE3SFJURklJaFFlSmpLNHhRX1c4T1hma1hHZDRRTlNpdXA1NzNIVm1mUG93aTdtZFFwQ21KSFhYVmp2ZWdPQ1dKejZVd2RsUnU1M3Y4cnlLU3FWVGE?oc=5",
+    "sources": [
+      {
+        "source": "보드나라",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xVVN1YktSaTFuNmQtNGZyYW8yLWpGMnh5TVFRYnNOUnV1cTdfQnl3NEJTYWJlMFMyTnJpUlExZWNCcXB4azdYcElqMjAtcVZwc1B4Q3RMdFVrdWhUd1JIdDhrVQ?oc=5"
+      }
+    ],
+    "products": [
+      "php"
+    ],
+    "cves": [],
+    "severity": "치명적",
+    "status": "패치 나옴",
+    "fixed": [],
+    "notice": {
+      "title": "PHP 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73334",
+      "date": "2026-12-18"
+    },
+    "auto": true,
+    "slug": "2026-12-18-php-vulnerability"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "'Node.js 26' JSON.parse 결함으로 원격 코드 실행 가능",
+    "source": "디지털포커스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JOExEbjZDN1o5Mi1MbTNyRGZMT05Mclh6Y0J4Yk83TllRQjlZUkU3bmU1UFhTLXA1UFdIWWJpX01Hd2VYQWNvT2pWQ1A2d25JZHRsSVB5UmR0Yml0bHNKY3Vwc0s2MURLWHA3akt2YTI?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "notice": {
+      "title": "Node.js 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337",
+      "date": "2026-12-18"
+    },
+    "auto": true,
+    "name": "JSON.parse",
+    "nameEn": "JSON.parse",
+    "slug": "2026-12-18-json-parse-rce"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "미국 CISA, 취약점 22건 긴급 경보…18건에 “3일 내 막아라”",
+    "source": "아이티데일리",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51amxaOG0wTVVHT3o4Ty1yTHRVaENEUGl2c2NfYmhFUEN6LTUxWU5OcEFmMjV6MFg3M3hpM0ZyT3FMVjY4MWQzLTRkMGw5LTNlUUtxSXBwN002NEJnalZGcE02OTZuTE5t?oc=5",
+    "sources": [
+      {
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0dzOVg0ZDZaMC1yczJWNFpLUHp1WHRpRHYtSXhzYnFuRG5hNjBFVHhjcHpjWUI4Nkd5dDEzazk5Nm5KZ3lkQUxNTkZvQkZLX3kwam5WX1JROWhKQnp5bTNYbDE5RktRVFlXalU3UVFIVldQYnV6Tk9Ba0VXQVZlM2N5Y3JYVzFNbk4xQXE4Y1ZMT1ROVmZRdmM2ZXJLXzRFTUM4UFZjU1RoUkJYbklPUmR5RQ?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "미국 CISA",
+    "nameEn": "CISA",
+    "slug": "2026-12-17-cisa-vulnerability"
+  },
+  {
     "date": "2026-12-17",
     "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
     "source": "데일리시큐",
@@ -77,6 +145,10 @@
       {
         "source": "하이테크정보",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KM3E1Y1JfNkg2ZEc3REI1VkF3N25SMUcxaHBKUFB3ZDdyVGgySU8xcTNINnR2Y0RtdkFhVzZaRmZEMGg0UVRuU1VoYzFRVjhTQjd3VHhVQ2Z4SmxUVTdoenRCbTRvWi14MGc?oc=5"
+      },
+      {
+        "source": "디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKeDBsbURmWjlTMkZ3WHY2dENGUVRlVFlrS29janNWWWZjdnZqeUZwNTdpY0Q2RkdjTkYzYk43V0M1QjJZMnRJX2w4dXI5V3plLW1sQWxQR3lSc2oyY20tS0dBT2dnQQ?oc=5"
       }
     ],
     "products": [],
