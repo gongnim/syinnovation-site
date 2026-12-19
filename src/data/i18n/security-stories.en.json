@@ -6645,5 +6645,58 @@
         "url": "https://www.sisajournal.com/news/articleView.html?idxno=398121"
       }
     ]
+  },
+  "savings-bank-ad-2026-12": {
+    "overview": [
+      "Personal information leaked from the ad review system run by the Korea Federation of Savings Banks. The system is used for reviewing savings banks' advertisements. An outside attacker took over a member account, logged in, and looked up the information of registered members (according to the Federation, as reported by Edaily).",
+      "The Federation disclosed the incident on December 18. The leaked data belongs to savings bank staff who handle ad reviews, not to ordinary customers (according to Edaily). The number of people affected has not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-28",
+        "event": "An outside attacker is understood to have accessed the ad review system without authorization through a member account and looked up registered members' personal information (according to Edaily and Daily Secu)."
+      },
+      {
+        "date": "2026-12-18",
+        "event": "The Federation disclosed the leak and said it had reported it to the financial authorities and the Korea Internet & Security Agency (KISA) (according to Edaily and Ajunews). Individual notices to the staff concerned went out the same day (according to Daily Secu)."
+      }
+    ],
+    "impact": [
+      "The leaked items are the savings bank's name, the person's name, department, job title, login ID, email address, office phone number and mobile phone number (according to Edaily and Seoul Economic Daily).",
+      "Passwords were reportedly not leaked (according to Edaily and Ajunews).",
+      "Ordinary customer data and financial transaction data were reportedly not included (according to Edaily).",
+      "The number of people and savings banks affected has not been disclosed, and the Federation is checking the scale (according to Seoul Economic Daily and Daily Secu).",
+      "Because affiliations, titles and contact details were exposed together, observers pointed to a risk of impersonation and targeted phishing. No actual secondary harm has been confirmed (according to Daily Secu)."
+    ],
+    "cause": [
+      "The attacker took over a member account on the ad review system and logged in like a legitimate member (according to Ajunews). How the account was first compromised has not been disclosed (according to Daily Secu).",
+      "An external contractor has maintained the system and handled its security (according to Seoul Economic Daily and Ajunews). The contractor's name has not been disclosed."
+    ],
+    "response": [
+      "After detecting the incident, the Federation blocked the suspicious accounts and access from overseas IP addresses (according to Ajunews and Daily Secu).",
+      "It reported the incident to the financial authorities and KISA (according to Daily Secu and Ajunews). The exact route of the breach and the scale of the leak are under investigation."
+    ],
+    "sources": [
+      {
+        "outlet": "Edaily",
+        "date": "2026-12-18",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04037686645679832"
+      },
+      {
+        "outlet": "Ajunews",
+        "date": "2026-12-18",
+        "url": "https://www.ajunews.com/view/20261218192250755"
+      },
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-18",
+        "url": "https://www.sedaily.com/article/20128678"
+      },
+      {
+        "outlet": "Daily Secu",
+        "date": "2026-12-19",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356"
+      }
+    ]
   }
 }

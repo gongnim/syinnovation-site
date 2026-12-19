@@ -678,5 +678,10 @@
     "title": "Sangsangin Plus Savings Bank: account numbers and passbook passwords leaked in mobile app hack",
     "summary": "An outside attack on Sangsangin Plus Savings Bank's digital banking app leaked customers' names, user IDs, account numbers and 4-digit passbook passwords (according to the bank).",
     "org": "Sangsangin Plus Savings Bank"
+  },
+  "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04037686645679832": {
+    "title": "Korea Federation of Savings Banks ad review system hacked; staff names and contact details leaked",
+    "summary": "An outside attacker took over a member account on the Korea Federation of Savings Banks' ad review system and looked up savings bank staff names, departments and contact details (according to the Federation, as reported by Edaily). The number of people affected is under investigation.",
+    "org": "Korea Federation of Savings Banks"
   }
 }
