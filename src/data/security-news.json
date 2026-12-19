@@ -2,6 +2,58 @@
   {
     "date": "2026-12-19",
     "region": "국내",
+    "type": "개인정보 유출",
+    "title": "취준생들 엄청나게 시험 본 '텝스' 개인정보 유출 사고 발생",
+    "source": "OBS뉴스",
+    "url": "https://www.youtube.com/watch?v=Sr3bzYVFWF8",
+    "youtube": "Sr3bzYVFWF8",
+    "auto": true
+  },
+  {
+    "date": "2026-12-19",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-19",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-18",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
+    "source": "세이프타임즈",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-18",
+    "region": "국내",
+    "type": "해킹",
+    "title": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
+    "source": "AI타임스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CaC1VRDdOYUh2UThzWDJrVGF5d0MzY2xpdkhqQ3Y5bU1qbUpJM1pZUjBSdzZHeF93VlIzU1RUXzU2Z01NVW1ieWRla1phMk1DZTF5bmwzVVJjalBWZlBBeHlzWURLVHpENmc?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-18-c18bd37d.jpg",
+    "credit": {
+      "name": "Christian Wasserfallen",
+      "url": "https://www.pexels.com/photo/interior-of-the-swiss-federal-assembly-in-bern-41745436/",
+      "id": 41745436
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "region": "국내",
     "type": "해킹",
     "title": "AI로 해킹 막는다‥징역형 올리고 포상금 도입",
     "source": "MBCNEWS",
