@@ -13,28 +13,67 @@
     "date": "2026-12-19",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
-    "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yU0J5b2dfYm12cjZTbm5hUFllT1dPd1Y0RW9hb3dBdWJtZVdNNE1QVW9kSDRxeU5UNzFiTkdReWhCV09VelJwZzF1dEFJLXNGTWJxalJtRTRyTklTN2VUYVFUZ1c3Q2pCNEtV?oc=5",
-    "auto": true
+    "title": "텝스 홈페이지 회원 정보 유출, 홈페이지 일시 폐쇄",
+    "source": "뉴스핌",
+    "url": "https://newspim.com/news/view/20261219000088",
+    "slug": "teps-2026-12",
+    "org": "서울대 텝스관리위원회",
+    "aka": [
+      "텝스",
+      "TEPS",
+      "서울대 텝스"
+    ],
+    "summary": "영어시험 텝스 홈페이지가 외부의 비정상적 접근과 공격을 받아 회원의 아이디, 이름, 생년월일, 휴대전화번호 등이 유출됐습니다(텝스관리위원회 발표 기준).",
+    "image": "/images/security/auto/2026-12-20-teps-2026-12.jpg",
+    "credit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/a-pair-of-students-looking-at-a-man-i-front-using-a-laptop-9159076/",
+      "id": 9159076
+    }
   },
   {
     "date": "2026-12-19",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+    "title": "한컴위드, 홈페이지·미사용 이메일 백업 서버 침해로 개인정보 2만5천여 건 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYV9sanZTdDBxTUx1M2xWak80QjJCcWVKMGF6NjYzSHY0MGlhVFp6Qmp2Q3lNTVNzSWotT0hfTXJGQWdWVy1kTWZSTnFRUENscG9jT3FnUmpNVmlMQkdBR2hnRUZwczU5NEJJ?oc=5",
-    "auto": true
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
+    "slug": "hancomwith-2026-12",
+    "org": "한컴위드",
+    "aka": [
+      "Hancom WITH",
+      "한컴위드 해킹",
+      "한컴"
+    ],
+    "summary": "정보보안 기업 한컴위드의 홈페이지 서버와 사용하지 않던 외부 이메일 백업 서버에 외부인이 불법 접근해 개인정보가 유출됐습니다(회사 안내문, 보안뉴스·데일리시큐 보도 기준).",
+    "image": "/images/security/auto/2026-12-20-hancomwith-2026-12.jpg",
+    "credit": {
+      "name": "Brett Sayles",
+      "url": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
+      "id": 4508751
+    }
   },
   {
     "date": "2026-12-18",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
-    "source": "세이프타임즈",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5",
-    "auto": true
+    "title": "경희대, 포털·인포21 해킹으로 재학생·졸업생·유학생 개인정보 유출",
+    "source": "뉴스1",
+    "url": "https://www.news1.kr/society/incident-accident/6392156",
+    "slug": "khu-2026-12",
+    "org": "경희대학교",
+    "aka": [
+      "경희대",
+      "Kyung Hee University",
+      "인포21"
+    ],
+    "summary": "경희대 포털과 학사·행정 시스템 인포21에 외부인이 무단 접근해, 재학생·졸업생·외국인 유학생의 개인정보가 유출됐습니다(경희대 공지 보도 기준).",
+    "image": "/images/security/auto/2026-12-20-khu-2026-12.jpg",
+    "credit": {
+      "name": "George Pak",
+      "url": "https://www.pexels.com/photo/group-of-people-walking-on-a-sidewalk-7972324/",
+      "id": 7972324
+    }
   },
   {
     "date": "2026-12-18",

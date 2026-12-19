@@ -6698,5 +6698,188 @@
         "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356"
       }
     ]
+  },
+  "hancomwith-2026-12": {
+    "overview": [
+      "Outsiders gained unauthorized access to the website server and an external email backup server of information security company Hancom WITH. Personal information stored on both servers was leaked (according to the company's notice).",
+      "The email backup server was one the company no longer used. Backup data from some email accounts was leaked, and the scale grew from 831 records in the first check to 25,903 after further analysis. From the website server, 158 records of personal information related to product inquiries were leaked (according to Boannews).",
+      "The items differ from person to person and include name, date of birth, gender, mobile and landline phone numbers, email address, company name, department, job title and address. The company warned that the information could be used for voice phishing, smishing, email phishing and identity theft (according to Dailysecu)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-25",
+        "event": "Unauthorized access to the unused external email backup server began. It continued until November 27 (according to reports)."
+      },
+      {
+        "date": "2026-11-26",
+        "event": "Unauthorized access to the website server began. It continued until December 8 (according to reports)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Hancom WITH confirmed the leak. It then blocked the attack path and isolated the affected servers."
+      },
+      {
+        "date": "2026-12-18",
+        "event": "Hancom WITH sent individual notification emails and posted an apology on its website. The number of people confirmed as affected in the individual notices is 25,072 (according to Dailysecu and SR Times)."
+      },
+      {
+        "date": "2026-12-19",
+        "event": "Boannews, Dailysecu, Naeoe Economy TV and other outlets reported the leak."
+      }
+    ],
+    "impact": [
+      "25,903 records were leaked from the email backup server and 158 product-inquiry records from the website server (according to Boannews).",
+      "The number of people confirmed as affected in the individual notices is 25,072. The reason for the difference between records and people has not been explained (according to Dailysecu).",
+      "The data includes company, department and job title, so secondary harm such as spear phishing and voice phishing that impersonates business partners or agencies is a concern (according to Boannews).",
+      "Whether the leaked data has been spread outside has not been disclosed."
+    ],
+    "cause": [
+      "All that is known is that attackers gained unauthorized access to the two servers from outside. The attackers, the method of intrusion and any exploited vulnerability have not been disclosed.",
+      "It has not been confirmed whether the attacks on the website server and the email backup server are linked (according to Dailysecu)."
+    ],
+    "response": [
+      "After confirming the incident, Hancom WITH blocked the attack path and isolated the affected servers. It said it reported to the authorities and is cooperating with the investigation (according to the company's notice).",
+      "For people who could not be reached individually, because contact details were missing or had changed, it is posting the notice on its website. People can check whether they were affected, and which items, through the customer center or by email (according to Naeoe Economy TV).",
+      "The company apologized to customers and said it would review its information protection management system and strengthen security measures. It told people who suffered or fear harm to contact its reporting desk."
+    ],
+    "sources": [
+      {
+        "outlet": "Boannews",
+        "date": "2026-12-19",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148112"
+      },
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-19",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358"
+      },
+      {
+        "outlet": "Naeoe Economy TV",
+        "date": "2026-12-19",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029389"
+      },
+      {
+        "outlet": "SR Times",
+        "date": "2026-12-18",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=220834"
+      }
+    ]
+  },
+  "khu-2026-12": {
+    "overview": [
+      "An unauthorized outsider accessed the portal and the academic and administrative system INFO21 of Kyung Hee University by abnormal means, and personal data leaked (according to reports of the university's notice). The victims include graduates and international students as well as current students.",
+      "The leaked items differ from person to person. They include names, user IDs, encrypted passwords, mobile phone numbers, email addresses and affiliation details. Resident registration numbers and foreign registration numbers were also reported to be included for some people.",
+      "The university confirmed signs of the leak on 2026-12-15, four days after the intrusion. It began notifying victims by email on the evening of 2026-12-18. The notice came a week after the attack, and critics said it was late (according to Asia Economy)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "event": "Between 5:00 p.m. and 11:56 p.m., an unauthorized outsider accessed the portal and INFO21 by abnormal means (according to reports of the university's notice)."
+      },
+      {
+        "date": "2026-12-15",
+        "event": "At about 5:00 p.m., the university confirmed signs of the data leak. It then blocked the intrusion route and the attacker's IP addresses."
+      },
+      {
+        "date": "2026-12-18",
+        "event": "The university reported the incident to the Ministry of Education and the Personal Information Protection Commission, among others, and asked the Seoul Metropolitan Police Agency's cyber investigation unit to investigate. From the evening it notified victims by email and opened a lookup site to check exposure."
+      }
+    ],
+    "impact": [
+      "The number of people affected and the full scope have not been disclosed; the university is still working them out (according to reports).",
+      "The victims are current students, graduates and international students (according to News1).",
+      "The leaked items include resident registration numbers and foreign registration numbers in some cases. The items differ by person (according to Money Today).",
+      "The passwords were leaked in encrypted form (according to reports of the university's notice)."
+    ],
+    "cause": [
+      "All that is known is that an unauthorized outsider accessed the portal and INFO21 by abnormal means. The attacker and the method of intrusion have not been disclosed, and the cause and circumstances are under investigation."
+    ],
+    "response": [
+      "The university blocked the intrusion route and the attacker's IP addresses and stepped up monitoring. It reported the incident to the Ministry of Education, the ministry's cyber safety center and the Personal Information Protection Commission, and asked the Seoul Metropolitan Police Agency's cyber investigation unit to investigate (according to Money Today and Asia Economy).",
+      "The university pointed members to a lookup site in its notice where they can check whether they were affected and which items leaked. It warned of phishing, saying it never asks for account passwords or money transfers by phone, text or email.",
+      "It told victims they may claim damages or apply to the Personal Information Dispute Mediation Committee for mediation. The university apologized and said it will review its overall security system (according to reports)."
+    ],
+    "sources": [
+      {
+        "outlet": "News1",
+        "date": "2026-12-18",
+        "url": "https://www.news1.kr/society/incident-accident/6392156"
+      },
+      {
+        "outlet": "Money Today",
+        "date": "2026-12-18",
+        "url": "https://www.mt.co.kr/society/2026/12/18/2026121820321988996"
+      },
+      {
+        "outlet": "Daily SECU",
+        "date": "2026-12-18",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-18",
+        "url": "https://view.asiae.co.kr/article/2026121819421553056"
+      }
+    ]
+  },
+  "teps-2026-12": {
+    "overview": [
+      "Personal information of members was leaked from the website of the TEPS English exam, run by the Seoul National University TEPS Management Committee. The committee said the leak was caused by abnormal access and an attack from outside (according to the committee). The exact cause is under investigation.",
+      "Six items were leaked: member ID, name, date of birth, mobile phone number, sign-up date and time, and an internal management ID number. The number of members affected has not been disclosed.",
+      "The committee blocked internal and external access to the website and closed it for a security check. It also extended the registration period for the next regular exam."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "event": "At 12:17 a.m., abnormal access from outside began and member data started to leak (according to the committee)."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "The leak ended at 10:30 a.m. (according to the committee)."
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Around 3 p.m., the committee first learned of the leak, about 87 hours after it began (according to Kyunghyang Shinmun). It blocked internal and external access to the site and reported the incident to the Korea Internet & Security Agency (KISA) and other agencies."
+      },
+      {
+        "date": "2026-12-19",
+        "event": "The committee announced the leak on its official blog and apologized. It said the website would stay closed until the 20th for a security check."
+      }
+    ],
+    "impact": [
+      "The number of members affected has not been disclosed.",
+      "The leaked items are member ID, name, date of birth, mobile phone number, sign-up date and time, and an internal management ID number (according to the committee).",
+      "Because the closure could disadvantage test-takers, the committee extended the registration deadline for the 414th regular exam (2027-01-09) by one week, from 2026-12-20 to 2026-12-27 (according to Kyunghyang Shinmun)."
+    ],
+    "cause": [
+      "The committee said the leak was caused by abnormal access and an attack from outside. The attacker and the intrusion method have not been disclosed, and the exact cause and scope of the leak are under investigation."
+    ],
+    "response": [
+      "After learning of the leak, the committee blocked internal and external access to the site and reported it to KISA and other agencies. It said it blocked suspicious routes and unauthorized access and is checking related systems for security weaknesses (according to Newspim).",
+      "The committee apologized on its blog and said it would notify affected members individually. It said it would review its personal information protection and security management and announce prevention measures (according to Kyunghyang Shinmun).",
+      "The committee advised members to change passwords on other services that use the same or a similar password as TEPS. It also urged people to be careful of calls, texts and emails impersonating the committee or government agencies and asking for personal or financial information."
+    ],
+    "sources": [
+      {
+        "outlet": "Newspim",
+        "date": "2026-12-19",
+        "url": "https://newspim.com/news/view/20261219000088"
+      },
+      {
+        "outlet": "Kyunghyang Shinmun",
+        "date": "2026-12-19",
+        "url": "https://www.khan.co.kr/article/202612191418001/"
+      },
+      {
+        "outlet": "Etoday",
+        "date": "2026-12-19",
+        "url": "https://www.etoday.co.kr/news/view/2662950"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-19",
+        "url": "https://view.asiae.co.kr/article/2026121911540725705"
+      }
+    ]
   }
 }

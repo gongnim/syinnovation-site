@@ -683,5 +683,20 @@
     "title": "Korea Federation of Savings Banks ad review system hacked; staff names and contact details leaked",
     "summary": "An outside attacker took over a member account on the Korea Federation of Savings Banks' ad review system and looked up savings bank staff names, departments and contact details (according to the Federation, as reported by Edaily). The number of people affected is under investigation.",
     "org": "Korea Federation of Savings Banks"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148112": {
+    "title": "Hancom WITH: personal data of about 25,000 leaked from its website and an unused email backup server",
+    "summary": "Outsiders gained unauthorized access to the website server and an unused external email backup server of security company Hancom WITH, and personal information was leaked (according to the company's notice, as reported by Boannews and Dailysecu).",
+    "org": "Hancom WITH"
+  },
+  "https://www.news1.kr/society/incident-accident/6392156": {
+    "title": "Kyung Hee University: portal and INFO21 breach exposes data of students, graduates and international students",
+    "summary": "An outside party accessed Kyung Hee University's portal and its academic and administrative system INFO21 without authorization, exposing personal data of current students, graduates and international students (according to reports of the university's notice).",
+    "org": "Kyung Hee University"
+  },
+  "https://newspim.com/news/view/20261219000088": {
+    "title": "TEPS website member data leaked; site temporarily closed",
+    "summary": "The website of the TEPS English exam was hit by abnormal outside access and attack, leaking members' IDs, names, dates of birth and mobile phone numbers (according to the TEPS Management Committee).",
+    "org": "Seoul National University TEPS Management Committee"
   }
 }
