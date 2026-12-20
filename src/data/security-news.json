@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-20",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "한수원, 해킹으로 임직원 정보 유출…“원전 제어망은 안뚫려”",
+    "source": "강원도민일보",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfdHpnaFItVFFMZXAyYl9qektRZWl1eTBBbzI1X1JjUjlrYVhQbHkyZVpuT0JubHJqQjFSelBYRzZzU21DNmFLd0IyS21NQ29TbnpyVldvM3NobldoSWFZdVJTeE5laFk0?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-20",
+    "region": "국내",
+    "type": "해킹",
+    "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlkwQWFCeWFVejlxRWFVelRRVVJGcHljQUQ5MVRBVHJxUUI1cDYtUHVFQk15dE4wM2NBSUUwcnB4eFZQZDQ5ZXVUR3M5NWJrUlJkcXdwNFJtNHh0Mnp4TFJEaWNRNWZKYjg0?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-20-012a3db6.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-of-javascript-code-on-a-screen-41691690/",
+      "id": 41691690
+    }
+  },
+  {
     "date": "2026-12-19",
     "region": "국내",
     "type": "개인정보 유출",
