@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVlJvSHg3ZUotaWI3ODUxUUUyRzRCcFJGeS02S0VsXzFWX3A2enBWN28tQWRwaUVJR01EUkJIWlpSQ1hoa1JXTGd3NzJUUXEtTTNSRVBxRDVVR1MtSmIwelFDQlVFZmdKdGYzNg?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "소닉월",
+    "nameEn": "SonicWall",
+    "slug": "2026-12-19-sonicwall-auth-bypass"
+  },
+  {
     "date": "2026-12-18",
     "title": "PHP 8.2~8.6 보안 업데이트, 치명 취약점 5건 포함 15건 수정",
     "source": "디지털포커스",
