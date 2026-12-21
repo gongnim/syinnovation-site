@@ -110,7 +110,9 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-17-kisa-vulnerability"
+    "slug": "2026-12-17-kisa-vulnerability",
+    "youtube": "k1BmMOHFmCU",
+    "youtubeDate": "2026-12-17"
   },
   {
     "date": "2026-12-17",
@@ -142,7 +144,9 @@
     "status": "악용 중",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-17-windows-vulnerability"
+    "slug": "2026-12-17-windows-vulnerability",
+    "youtube": "UpX7I1ztpDw",
+    "youtubeDate": "2026-12-17"
   },
   {
     "date": "2026-12-17",
