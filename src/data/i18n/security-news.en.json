@@ -703,5 +703,15 @@
     "title": "KHNP web page hacked, data of about 17,000 employees leaked",
     "summary": "Outside access through an authentication flaw on a Korea Hydro & Nuclear Power web page leaked data of about 17,000 employees (according to reports of the company announcement).",
     "org": "Korea Hydro & Nuclear Power"
+  },
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150307.html": {
+    "title": "Hyundai Motor Securities mobile site hacked, data of 19,225 customers leaked",
+    "summary": "Hyundai Motor Securities’ mobile website was hacked and personal data of 19,225 customers leaked (according to the company).",
+    "org": "Hyundai Motor Securities"
+  },
+  "https://www.segye.com/newsView/20261220509878": {
+    "title": "HRDK websites breached, personal data of 80,839 people leaked",
+    "summary": "Websites run by the Human Resources Development Service of Korea were accessed from outside, leaking personal data of 80,839 people (according to the agency).",
+    "org": "HRD Korea"
   }
 }

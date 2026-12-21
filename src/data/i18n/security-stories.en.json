@@ -6936,5 +6936,112 @@
         "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248782"
       }
     ]
+  },
+  "hyundai-securities-2026-12": {
+    "overview": [
+      "Hyundai Motor Securities says personal data of 19,225 customers was leaked. The attack reportedly came through the general customer service section of its mobile website on the night of December 18, 2026. The company disclosed it on December 21."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "event": "The intrusion through the mobile website occurred at about 11 p.m. The company spotted the abnormal access 30 minutes later and blocked the IP address (according to NewDaily)."
+      },
+      {
+        "date": "2026-12-19",
+        "event": "The leak of customer data was confirmed at about 3:30 p.m. (according to NewDaily)."
+      },
+      {
+        "date": "2026-12-20",
+        "event": "The company suspended its website for an emergency inspection."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "The company disclosed the leak."
+      }
+    ],
+    "impact": [
+      "19,225 customers are affected (according to the company).",
+      "Reported items number 11: user ID, account number, Korean and English names, date of birth, mobile and home phone numbers, address, email, real-name verification number and account password. The items differ by customer.",
+      "The company says the real-name verification numbers and account passwords were encrypted.",
+      "The company says no financial loss or secondary damage has been confirmed so far."
+    ],
+    "cause": [
+      "The general customer service section of the mobile website is reported to be the route of attack. The vulnerability used and the attacker have not been disclosed. The exact cause and leak path are under investigation."
+    ],
+    "response": [
+      "The company blocked the IP address, suspended the related service and is inspecting all its systems. It reported the case to the Financial Supervisory Service and other bodies (according to NewDaily).",
+      "It is notifying customers individually and has opened a dedicated call center. Customers can check their own leaked items in the mobile trading app."
+    ],
+    "sources": [
+      {
+        "outlet": "NewDaily",
+        "date": "2026-12-21",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150307.html"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-21",
+        "url": "https://fnnews.com/news/202612211527322723"
+      },
+      {
+        "outlet": "Alpha Economy",
+        "date": "2026-12-21",
+        "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=204808"
+      },
+      {
+        "outlet": "Economy Science",
+        "date": "2026-12-21",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142801"
+      }
+    ]
+  },
+  "hrdkorea-2026-12": {
+    "overview": [
+      "The Human Resources Development Service of Korea (HRDK) says personal data of 80,839 people was leaked. The data belonged to users of its NCS (National Competency Standards) and Skills Competency Bank websites. Outside access that bypassed the normal authentication procedure was confirmed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "event": "At about 9:42 a.m., an attempt to access personal data without normal authentication was identified (according to the agency)."
+      },
+      {
+        "date": "2026-12-20",
+        "event": "The agency notified affected people individually by text message and email."
+      }
+    ],
+    "impact": [
+      "80,839 people are affected so far (according to the agency).",
+      "Nine kinds of data were leaked: ID, name, gender, date of birth, email, address, phone number, mobile number and job title. Between three and nine items were exposed per person.",
+      "The agency says resident registration numbers, other unique identifiers and sensitive information were not leaked."
+    ],
+    "cause": [
+      "The agency describes it as access that did not go through the normal authentication procedure. The vulnerability used and the attacker have not been disclosed."
+    ],
+    "response": [
+      "The agency blocked the attacker’s IP address and the abnormal access route. It set up an emergency response team and is investigating the circumstances and any secondary damage with related agencies.",
+      "It posted notices on both websites listing the leaked items and how to report damage."
+    ],
+    "sources": [
+      {
+        "outlet": "Segye Ilbo",
+        "date": "2026-12-20",
+        "url": "https://www.segye.com/newsView/20261220509878"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-20",
+        "url": "https://www.fnnews.com/news/202612202127383400"
+      },
+      {
+        "outlet": "The Public",
+        "date": "2026-12-21",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=332499"
+      },
+      {
+        "outlet": "Safe Money",
+        "date": "2026-12-21",
+        "url": "https://www.safemoney.co.kr/news/articleView.html?idxno=31856"
+      }
+    ]
   }
 }
