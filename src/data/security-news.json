@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "현대차증권도 해킹…1만9225명 개인정보 유출",
+    "source": "비즈워치",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QZ0VGa29uYTVERXl5THNrY0U5ZFdjbnZYVFpPY2dFdG95eW5VQUY5eWgyMDZBMk9IUFhTTjJJMC04N2FneXA5QWlhT1BCeV85N0trZ1pSNzdFcnc5VEJESGxPNXEycG9nc0E?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-16841e1a.jpg",
+    "credit": {
+      "name": "Jakub Zerdzicki",
+      "url": "https://www.pexels.com/photo/dynamic-cryptocurrency-market-data-on-monitor-38906370/",
+      "id": 38906370
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "개인정보 유출 신고 3.4배 '급증'…개인정보위, 공공부문 긴급점검 강화",
+    "source": "청년일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oOHRiNWtUT2hEallUS1pBWjhScXJaN0tiOW9kMmFrMVprVjlfZzZ6WkJndDBBclFVTUFndzdESHhYM1VmSEtVU2NSQVhSeWZsZGlGckhHd2pQRWp0akFiYWlsbjFzbVU?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-107d297d.jpg",
+    "credit": {
+      "name": "Cess Ibajo-Campbell",
+      "url": "https://www.pexels.com/photo/building-with-flag-of-malaysia-12753250/",
+      "id": 12753250
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "해킹",
+    "title": "'보안 점검용 AI' 아르텍스, 해킹 무기로 … 4개월 새 AI 사이버 공격 90배 폭증",
+    "source": "뉴데일리",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xTHk5ZHdlUjVOU1JhU1ZLWEtVSTJhUjVCVmRzcnFsVURqRjg0MElqUFlKNEFhUHVTcThWUXl5ZVFOcU85WUUwN2NNREQ1d1dWOU51Z2V0MFkyTEQ4LThaaXQ0ak5Ld2RhTW02U2FQbEJKVTFUWDZYNzFLUdIBgAFBVV95cUxOakpOcjdwcHROVzhkY2dGeUZZcUYxZDc5TTVaTmNTSXZhTWNmTnk1a0Y0WWZhV1liQ05mOVFuYnVkWFdTRmFwLW80cFp0ZVhIb3dnMnlkMF9tNFdBTkx3QUxOOXladEZvc2dwUTloeWx2a2VkT0NKSEdlYTJ2ZGxyUg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-092cbfce.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-view-of-computer-programming-code-41691704/",
+      "id": 41691704
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "해외",
+    "type": "해킹",
+    "title": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGZvTmVNY0tOVzdBRS1OM29FY3Njdm5UNjd2eW0yX3lBci1Pc2lCLTVhNWtuTV9iSjJEWGRyWnVNZGdod2QtMmhTQWpoTFIwMV84Wi1aVGkyLUlUSWdNRdIBeEFVX3lxTE9UUUtpN1dmMEpTbFUycEhRbjhaOVJQMGdHSlNIc1ZHcEgxRjlidzNQM19nV3J5M2NhZmRCdExfSjF0SnJhUTItSU1WdDZPckIycjVPWldfUUxqRVBIZGtDcl9lcVhBVWxpWUxUcURrMTBidVcwQUVzOA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-e3268f19.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-of-javascript-code-on-dark-screen-41691699/",
+      "id": 41691699
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "해킹",
+    "title": "메리츠증권, 'AI 해킹'대비 해외 IP 접속 일시차단…업계 선제 대응 확산",
+    "source": "KB Think",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0RjlCeE5sWEJpSG13YnFheFRUQ1lodDdHY3o3V1h1M3pNUmFpVnA0NFJ1dzVhNUF6MGZ5ZENaOW94SlBhOTJEWW1XY1FzNlhlSVNHY2ZwbkRaZDV0Z0tDY2IwaFI2ejJhZTNpcWJYU3NNZw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-4f2ff560.jpg",
+    "credit": {
+      "name": "AlphaTradeZone",
+      "url": "https://www.pexels.com/photo/pointing-on-a-graph-in-a-monitor-5833757/",
+      "id": 5833757
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "산업인력공단, 외부 공격으로 고객 8만839명 개인정보 유출",
+    "source": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQ2tBQUJLbzdlV3hLYjllRDlPYXdfY3BCM3lHS09rR1h5Z1RkTnU5XzZqWFcyM3BFWjA5dE16SnFlRlhQMlkxZHJhaUJYMWJQYkdWZ3RkTnE1OFVfRGp1M1NqdzdKcW8?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-20",
     "region": "국내",
     "type": "개인정보 유출",

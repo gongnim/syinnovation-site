@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "MS IIS 취약점 패치 공개 수시간 만에 대규모 공격…전 세계 1,000개 이상 조직 겨냥",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RaktUaG5rb200RkI0anA5bUpVclR5b3NtMDVhR3BPN1JwWmN0M1dxSk9vcU5lNmFMNlJ5ZnNzSkJLUjk5RXJMc0o5ckxJV0YwQkFqcXFJZTRDc0RMZXFPY19teVgxNGxqUFF2bQ?oc=5",
+    "sources": [
+      {
+        "source": "지티티코리아",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LbzNKZ1JHZTdfUUgyTFZUYmkzSzNHdjRWN05qbk12YUEyMjdYaUdPUERycm4wX2lzUi1UM3ZHbS1oRHFWOWhsNE9COWtwNEFGNkRmMU9obV82TGxyYm1PNWZpR19GUlUtZmc?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "MS IIS",
+    "nameEn": "MS IIS",
+    "slug": "2026-12-21-ms-iis-vulnerability"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "\"MS 보안패치 공개 후 자동화 공격 탐지…전세계 기업 대상\"",
+    "source": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhV09DS0p6WHBqU1dNc3NfbDVxc1loNlV0LTN4VUd6YzZnV1NVdVRXN2pqOURKNEdZQk5QaTZfYkNZNGJUaTNrcG0xNUM1TEQ0UnhLVTVWdm94YkQwT2t6VElkZ3M?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-21-vulnerability"
+  },
+  {
     "date": "2026-12-19",
     "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
     "source": "데일리시큐",
@@ -143,7 +178,12 @@
     "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdk5WZjlsYkFrRUJsUWdSR1piSHUwM3o3LUJhQWM4aUtCVEhaQTZ5ZUdRVlZZUTFiZlVuY25iS1gtdWpnYkFVZUpiQUtxYWVFcGtPMnYwZV8zeHBlRWJBUE5sV25aLWhpVEVVNA?oc=5",
-    "sources": [],
+    "sources": [
+      {
+        "source": "서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hN1d3cmEwMWRNMW9ubC1rTmlnNnA4SXJNRVItWUFPdXdGSVdSWXdWZnY4ODBOYjJ0YWJxdmdEZEZCZ0xxVXVXWU9Ic2twM2JJc3fSAVNBVV95cUxONTBlRVBsYVhibm04a3F2TVZKUnJ0clp0a0lUcWMtdVkyTll3LUZCUnd4a2VERm5RaVhhXzl6dTdPZmFzd1ZNTVBJeU5xbTRDdlYyOA?oc=5"
+      }
+    ],
     "products": [
       "windows"
     ],
