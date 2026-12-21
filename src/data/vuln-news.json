@@ -13,7 +13,9 @@
     "auto": true,
     "name": "소닉월",
     "nameEn": "SonicWall",
-    "slug": "2026-12-19-sonicwall-auth-bypass"
+    "slug": "2026-12-19-sonicwall-auth-bypass",
+    "youtube": "3VNk84T537k",
+    "youtubeDate": "2026-12-21"
   },
   {
     "date": "2026-12-18",
@@ -39,7 +41,9 @@
       "date": "2026-12-18"
     },
     "auto": true,
-    "slug": "2026-12-18-php-vulnerability"
+    "slug": "2026-12-18-php-vulnerability",
+    "youtube": "jjDATjDhRNI",
+    "youtubeDate": "2026-12-21"
   },
   {
     "date": "2026-12-18",
@@ -60,7 +64,9 @@
     "auto": true,
     "name": "JSON.parse",
     "nameEn": "JSON.parse",
-    "slug": "2026-12-18-json-parse-rce"
+    "slug": "2026-12-18-json-parse-rce",
+    "youtube": "hPcYZS0_WKA",
+    "youtubeDate": "2026-12-21"
   },
   {
     "date": "2026-12-17",
@@ -128,7 +134,9 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-17-kisa-auth-bypass"
+    "slug": "2026-12-17-kisa-auth-bypass",
+    "youtube": "czbypGaXPXI",
+    "youtubeDate": "2026-12-21"
   },
   {
     "date": "2026-12-17",
@@ -162,7 +170,9 @@
     "auto": true,
     "name": "포티넷 포티웹",
     "nameEn": "Fortinet",
-    "slug": "2026-12-17-fortinet-auth-bypass"
+    "slug": "2026-12-17-fortinet-auth-bypass",
+    "youtube": "XNQ8IrmGB7Y",
+    "youtubeDate": "2026-12-21"
   },
   {
     "date": "2026-12-17",
