@@ -698,5 +698,10 @@
     "title": "TEPS website member data leaked; site temporarily closed",
     "summary": "The website of the TEPS English exam was hit by abnormal outside access and attack, leaking members' IDs, names, dates of birth and mobile phone numbers (according to the TEPS Management Committee).",
     "org": "Seoul National University TEPS Management Committee"
+  },
+  "http://www.kado.net/news/articleView.html?idxno=2092651": {
+    "title": "KHNP web page hacked, data of about 17,000 employees leaked",
+    "summary": "Outside access through an authentication flaw on a Korea Hydro & Nuclear Power web page leaked data of about 17,000 employees (according to reports of the company announcement).",
+    "org": "Korea Hydro & Nuclear Power"
   }
 }

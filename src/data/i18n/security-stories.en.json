@@ -6881,5 +6881,60 @@
         "url": "https://view.asiae.co.kr/article/2026121911540725705"
       }
     ]
+  },
+  "khnp-2026-12": {
+    "overview": [
+      "Korea Hydro & Nuclear Power (KHNP) had the personal data of about 17,000 employees leaked in a hack (according to reports of the company announcement). An outside hacker reportedly used an authentication flaw on a web page to look up employee information.",
+      "The leaked data includes names, employee numbers and departments. Resident registration numbers, addresses, partner company data and key nuclear technology information are not believed to have leaked (according to Aju Business Daily).",
+      "KHNP said the nuclear plant control network is physically separated from the internet network and was not affected."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "event": "Around 8:43 a.m., employee information was looked up in the electronic procurement system (according to Aju Business Daily and SafeTimes). Some outlets dated the lookup to the 17th."
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Around 7:50 p.m., the outside access was found during an urgent security check requested by the government (according to Aju Business Daily and SafeTimes)."
+      },
+      {
+        "date": "2026-12-20",
+        "event": "The leak became public. KHNP said the control network was not affected."
+      }
+    ],
+    "impact": [
+      "Personal data of about 17,000 employees was leaked (according to reports of the company announcement).",
+      "The leaked items include names, employee numbers and departments.",
+      "Resident registration numbers, addresses and partner company data are not believed to have leaked (according to SafeTimes).",
+      "The company said the nuclear plant control network was not affected."
+    ],
+    "cause": [
+      "The process that checks a user’s identity on the web page had a flaw, which the hacker reportedly used (according to Seoul Economic Daily). The reports did not identify who carried out the attack."
+    ],
+    "response": [
+      "KHNP blocked the IP address used in the attack and suspended the related service. It reported the incident to the relevant authorities and told the affected employees. It said it would check all of its externally offered services (according to Seoul Economic Daily and SafeTimes)."
+    ],
+    "sources": [
+      {
+        "outlet": "Gangwon Domin Ilbo",
+        "date": "2026-12-20",
+        "url": "http://www.kado.net/news/articleView.html?idxno=2092651"
+      },
+      {
+        "outlet": "Aju Business Daily",
+        "date": "2026-12-20",
+        "url": "https://www.ajunews.com/view/20261220195040717"
+      },
+      {
+        "outlet": "Seoul Economic Daily",
+        "date": "2026-12-20",
+        "url": "https://m.sedaily.com/article/20128949"
+      },
+      {
+        "outlet": "SafeTimes",
+        "date": "2026-12-20",
+        "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248782"
+      }
+    ]
   }
 }
