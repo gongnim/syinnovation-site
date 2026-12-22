@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-22",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "SC제일은행 해킹 당시 '출금 시도' 있었다…유출된 개인정보 활용",
+    "source": "비즈워치",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWb25hQ2lLU2JVRHJRWWNUM0U0M3RlYzlKQXlGRjdqbU9uNF9aQUJQTVFUQUVfdDVwV0xZYjd1MlUzOWdmX1liUE5vdE9BcUlKQ3N3SEVvVUtWeXNFOHJMS0QycTBIYzBHektJ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-22-b4e390db.jpg",
+    "credit": {
+      "name": "Erik Mclean",
+      "url": "https://www.pexels.com/photo/exterior-of-modern-bank-building-with-arched-passages-7260951/",
+      "id": 7260951
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "\"올 개인정보 유출 신고 1508건\"...개보위, 기업·공공기관 CPO 40명과 간담회",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzZ3NnOE9iQmx6eWJHWl9kNG03dWFla0dVNkhTb0pqVXBQMzhQLVZHOFNRSlBXSW40c2Ixd2R2b2xtVXZmbklnZ1lCa0xxLXRMbmk2NVVn?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-22-cc5e0c37.jpg",
+    "credit": {
+      "name": "Alex Hrek",
+      "url": "https://www.pexels.com/photo/red-brick-building-2901843/",
+      "id": 2901843
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "region": "국내",
+    "type": "계정 탈취",
+    "title": "비트코인 지갑 업체 ‘카사’ 고객 정보 유출… “표적 피싱 공격 주의보”",
+    "source": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSbmpvSk9vaEpvTlBkLU9KRXFMbFJWQlk2MG1KZVhQX1hPY1NkZjk4d3Q4RVFLY1A1dXpFRGhYSXRNaDJGb0dEWmUyVVFFNl9pUkFsNnYzc3M?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-22-fb583d0d.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/secure-login-screen-with-password-entry-41507197/",
+      "id": 41507197
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91c3Zid1A2QnFXakU0azBuQk5wRld0XzI5U19BVFFob2NHS3BUTmthcnJlcWpJdGdieUEtOG1vc1JseWdlam5ieFdtVXJkdV9RQ0ZxOUxQZk9hNGc3RGNkQWlEbEF3VXRldm5v?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-d7a67315.jpg",
+    "credit": {
+      "name": "Nikolay Demirev",
+      "url": "https://www.pexels.com/photo/night-view-of-government-building-in-sofia-bulgaria-36936160/",
+      "id": 36936160
+    }
+  },
+  {
     "date": "2026-12-21",
     "region": "해외",
     "type": "해킹",

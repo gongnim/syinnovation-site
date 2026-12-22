@@ -1,6 +1,94 @@
 [
   {
     "date": "2026-12-22",
+    "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMeWs2aDZTbWxuNVRzV2N2WC1LdnRCZjJjeHExVEtBN2ZjYk1ISWpQVEktbHd4V3lMWm9zNy1PcmVBdlNvS1BITlp1SWdVenp0YkZrRjkyUjR5aG82R1lVNVpBbVltd25ucUMtSw?oc=5",
+    "sources": [
+      {
+        "source": "케이벤치",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YRWZ2U3NGcFNlZmxqTndJRDdvZkppUnMxR1JHVHdHbzBXX1E0QVZUQjBYSUhkYUhvOXJiTEZGRXlkMEtzVHFNNA?oc=5"
+      }
+    ],
+    "products": [
+      "iphone",
+      "mac"
+    ],
+    "cves": [],
+    "severity": "긴급",
+    "status": "패치 나옴",
+    "fixed": [
+      "27.3.1"
+    ],
+    "auto": true,
+    "slug": "2026-12-22-iphone-zero-day"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "KISA, F5 BIG-IP 취약점 업데이트 권고",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41Vnp1RXpwVHdqU2tQal9GZVcyTVZJRGNVc0FLRmlmSzg3bEFjNlpGbUNlVUp6Q09uc2ZNSVpOV19xZm1XLU1wU2FtdUVBME1BOVVDNFdR?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-22-kisa-vulnerability"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6MU40aWhsS3VnXy1NTGJQbGM0aVdnWE9QX1JrOHFBT3pFSTZxMUJWZU9RUG9haEUtTG1pNEVsN0Y3MXRWMnNyanc2ejV3cllDOXlsRDJWM2VuZG5LRjJ6QUotX3BtZktwdHdJdg?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "아파치 트래픽 서버",
+    "nameEn": "Apache",
+    "slug": "2026-12-22-apache-vulnerability"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "KISA, F5 BIG-IP 취약점 업데이트 권고",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41Vnp1RXpwVHdqU2tQal9GZVcyTVZJRGNVc0FLRmlmSzg3bEFjNlpGbUNlVUp6Q09uc2ZNSVpOV19xZm1XLU1wU2FtdUVBME1BOVVDNFdR?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-22-kisa-vulnerability-2"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "KISA, F5 BIG-IP 취약점 업데이트 권고",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41Vnp1RXpwVHdqU2tQal9GZVcyTVZJRGNVc0FLRmlmSzg3bEFjNlpGbUNlVUp6Q09uc2ZNSVpOV19xZm1XLU1wU2FtdUVBME1BOVVDNFdR?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "KISA",
+    "nameEn": "KISA",
+    "slug": "2026-12-22-kisa-vulnerability-3"
+  },
+  {
+    "date": "2026-12-22",
     "title": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1udVJ6dGtvdmxiLWZzeFY4WUctNVd2R2lRcjJCSWV0dkdEalhrblN5RFV2VTZ3MTFuaW1mZ2hYTzJmUVVncEFHVndxOTZ2eW9nNkc5NDN3ZHpJWDJaQl9EbW1hWnJ0THJCVnpoTQ?oc=5",
