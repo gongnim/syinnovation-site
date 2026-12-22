@@ -1,6 +1,66 @@
 [
   {
     "date": "2026-12-21",
+    "region": "해외",
+    "type": "해킹",
+    "title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"(종합)",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSXMtYzdtRjh4M2ZOVUxoSkw3R0pFeWZOeW5ha0J2WFNtRmo1Sm9SaVU2X2puREI4SzdtSFM0NzBQQ29LVWVCbkszSTBjaHZEUE9CYWZvWFo3UW_SAWBBVV95cUxQVGNvaldDanJ3c3VVbGJTUkhGMUtFQldCOTlQN2JyX3hqU2xVUU1ja3d4Q0tLNkV4dFg4b2Y5WVRRMmJwcWZOYjZOYVkwalRXOU9kLVFrNUthQnhHcVpVdkc?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-d0720e86.jpg",
+    "credit": {
+      "name": "Dalila Dalprat",
+      "url": "https://www.pexels.com/photo/grayscale-photo-of-lamp-post-and-buildings-1870932/",
+      "id": 1870932
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFc1lvNGRsRzdRRFZxYm1oN0tGSk5vNm5HVUFfSEtkVG5NQS1nRlZuTmQ0YS1jcTVJZGxmbk83c0VaMnZodEhUNWJHbm8zQWtFSzNsOVFhSTVHel9BdDBOenRPT3ZSNlNrdHJz?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-e4781cd9.jpg",
+    "credit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/woman-in-red-blazer-holding-white-paper-7820379/",
+      "id": 7820379
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tdEhmY2NZYjZMTFVvWGlPenNhWGQyY3pReGkzMHVDREY5bzhwd242eXotSWNFUmxLYkpyMEdyVEpLYV90ZHZrQmc0elZkeEpxSVN0aGRn?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-4d912315.jpg",
+    "credit": {
+      "name": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
+      "id": 5239818
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "region": "국내",
+    "type": "해킹",
+    "title": "해킹 막으려 만든 '아르텍스'의 배신…국내 은행 개인정보까지 털렸다",
+    "source": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSGRabFZOekhMOGJzdldKS2hwSDZDUVBDT1F5NzdqekhSZlJSU3c5SEpaSzl0M3lyaExRY2haU29QT2VhRVFMeUVPRmJRMUxkT2k5MkVVTi1Hb25zZXFmVtIBeEFVX3lxTE5uejlaWW9KT1M2WGhybTJVX3BjVUFBbGtQbmtOS0pmdndINnJreFRfd1FXSGVXOXJtUHN1NGJEdnlIdldISEplM3MxVl9lNjgyYVFkZWJSdTlfUlp4U2NlaHkzZTFGc0J4ekNoZkY5UUZYZ20waDhkcA?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-21-f06d799f.jpg",
+    "credit": {
+      "name": "Matheus Natan",
+      "url": "https://www.pexels.com/photo/banco-de-brasilia-building-under-clear-sky-37201917/",
+      "id": 37201917
+    }
+  },
+  {
+    "date": "2026-12-21",
     "region": "국내",
     "type": "개인정보 유출",
     "title": "현대차증권 모바일 홈페이지 해킹, 고객 1만9225명 개인정보 유출",

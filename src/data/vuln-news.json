@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1udVJ6dGtvdmxiLWZzeFY4WUctNVd2R2lRcjJCSWV0dkdEalhrblN5RFV2VTZ3MTFuaW1mZ2hYTzJmUVVncEFHVndxOTZ2eW9nNkc5NDN3ZHpJWDJaQl9EbW1hWnJ0THJCVnpoTQ?oc=5",
+    "sources": [],
+    "products": [
+      "router"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-22-router-vulnerability"
+  },
+  {
     "date": "2026-12-21",
     "title": "MS IIS 취약점 패치 공개 수시간 만에 대규모 공격…전 세계 1,000개 이상 조직 겨냥",
     "source": "데일리시큐",
