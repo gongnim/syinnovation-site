@@ -12,37 +12,51 @@
       "name": "Dalila Dalprat",
       "url": "https://www.pexels.com/photo/grayscale-photo-of-lamp-post-and-buildings-1870932/",
       "id": 1870932
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-21",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
+    "title": "여행 플랫폼 투어비스, 보안 취약점 악용 공격으로 고객 개인정보 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFc1lvNGRsRzdRRFZxYm1oN0tGSk5vNm5HVUFfSEtkVG5NQS1nRlZuTmQ0YS1jcTVJZGxmbk83c0VaMnZodEhUNWJHbm8zQWtFSzNsOVFhSTVHel9BdDBOenRPT3ZSNlNrdHJz?oc=5",
-    "auto": true,
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148132",
     "image": "/images/security/auto/2026-12-21-e4781cd9.jpg",
     "credit": {
-      "name": "Mikhail Nilov",
-      "url": "https://www.pexels.com/photo/woman-in-red-blazer-holding-white-paper-7820379/",
-      "id": 7820379
-    }
+      "name": "Magic K",
+      "url": "https://www.pexels.com/photo/busy-people-on-the-airport-terminal-6726195/",
+      "id": 6726195
+    },
+    "slug": "tourvis-2026-12",
+    "org": "투어비스",
+    "aka": [
+      "TOURVIS",
+      "Tourvis",
+      "타이드스퀘어"
+    ],
+    "summary": "타이드스퀘어가 운영하는 여행 플랫폼 투어비스에서 외부 공격자가 로그인 확인 절차를 우회해 이름·휴대전화번호·이메일 주소 등 고객 정보를 무단 조회했습니다(회사 안내 기준)."
   },
   {
     "date": "2026-12-21",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+    "title": "업스테이지 콘솔 해킹으로 고객 이메일·결제 내역·카드번호 일부 유출",
     "source": "지디넷코리아",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tdEhmY2NZYjZMTFVvWGlPenNhWGQyY3pReGkzMHVDREY5bzhwd242eXotSWNFUmxLYkpyMEdyVEpLYV90ZHZrQmc0elZkeEpxSVN0aGRn?oc=5",
-    "auto": true,
+    "url": "https://zdnet.co.kr/view/?no=20261221204251",
     "image": "/images/security/auto/2026-12-21-4d912315.jpg",
     "credit": {
-      "name": "kaboompics",
-      "url": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
-      "id": 5239818
-    }
+      "name": "Sora Shimazaki",
+      "url": "https://www.pexels.com/photo/crop-unrecognizable-person-typing-on-laptop-keyboard-5926373/",
+      "id": 5926373
+    },
+    "slug": "upstage-2026-12",
+    "org": "업스테이지",
+    "aka": [
+      "Upstage",
+      "업스테이지 콘솔"
+    ],
+    "summary": "AI 기업 업스테이지의 API 플랫폼 '콘솔'에서 일부 고객의 이메일 주소, 결제 내역, 카드번호 끝 4자리 등이 해커에게 무단 조회됐습니다(회사 발표 기준)."
   },
   {
     "date": "2026-12-21",
@@ -57,7 +71,8 @@
       "name": "Matheus Natan",
       "url": "https://www.pexels.com/photo/banco-de-brasilia-building-under-clear-sky-37201917/",
       "id": 37201917
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-21",

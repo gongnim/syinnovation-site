@@ -7043,5 +7043,106 @@
         "url": "https://www.safemoney.co.kr/news/articleView.html?idxno=31856"
       }
     ]
+  },
+  "tourvis-2026-12": {
+    "overview": [
+      "Customer data was leaked from Tourvis, a travel platform run by Tidesquare. An outside attacker used a security vulnerability in the service to bypass the login check and then viewed customer information without authorization (according to the company).",
+      "Six items were leaked: name, member number, user ID, mobile phone number, email address and membership status. The company said payment and credit card information was not leaked."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "event": "The leak of customer information began at around 11 p.m. (according to the company)."
+      },
+      {
+        "date": "2026-12-18",
+        "event": "The company confirmed the leak at 12:41 a.m. The leak continued until around 5:30 a.m. (according to the company)."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "The company posted a notice and apology and emailed affected customers (according to the company and Boan News)."
+      }
+    ],
+    "impact": [
+      "Names, member numbers, user IDs, mobile phone numbers, email addresses and membership status were leaked (according to the company).",
+      "Payment and credit card information was not leaked (according to the company).",
+      "The number of people affected has not been disclosed.",
+      "Tourvis offers services through partnerships with Kakao, Naver, SK Telecom and others, so the scope of harm could grow (according to Boan News)."
+    ],
+    "cause": [
+      "The outside attacker is understood to have exploited a security vulnerability in the service to bypass the login check (according to the company). The specific flaw and the attacker's identity have not been disclosed."
+    ],
+    "response": [
+      "The company blocked the attack path and temporarily suspended the related servers. It deleted all login credentials issued during the attack and blocked the IP addresses used. It reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA) and is cooperating with their investigations (according to the company).",
+      "The company warned customers about calls, texts and emails impersonating Tourvis. It advised them to change their Tourvis password and the same password on any other service. Customers can log in to check whether their own information was leaked."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-21",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148132"
+      },
+      {
+        "outlet": "Tourvis notice",
+        "date": "2026-12-21",
+        "url": "https://tourvis.com/pc/privacy-info"
+      }
+    ]
+  },
+  "upstage-2026-12": {
+    "overview": [
+      "Customer data was leaked from Console, the API platform of AI company Upstage. An unidentified hacker got into internal systems through an in-house operations site. The hacker then viewed customer information stored in business logs without authorization (according to ZDNet Korea and Bloter).",
+      "The data viewed includes email addresses, payment history, the last four digits of card numbers and card expiry dates. For some customers it also included their affiliation and member ID. The company said resident registration numbers, passwords and card security codes (CVC) were not leaked."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "event": "A hacker entered internal systems through an in-house operations site (according to Digital Daily)."
+      },
+      {
+        "date": "2026-12-15",
+        "event": "Upstage confirmed the intrusion and blocked the access and the entry path."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "The leak became public through news reports."
+      }
+    ],
+    "impact": [
+      "About 1% of all Console customers were affected (according to the company). The exact number has not been disclosed.",
+      "The items viewed differ by customer, and the last four card digits apply only to some customers with a payment history (according to ZDNet Korea).",
+      "Full card numbers, resident registration numbers, passwords and CVCs were not leaked (according to the company).",
+      "The company said users of its general AI services were not affected."
+    ],
+    "cause": [
+      "The hacker came in through an in-house operations site and viewed internal business logs. These logs held records left each time a user logged in (according to Digital Daily). The company is investigating the exact cause of the intrusion.",
+      "It has not been explained why partial card numbers and expiry dates were in the logs, how long they were kept, or how the hacker was able to reach the logs (according to Bloter)."
+    ],
+    "response": [
+      "Upstage blocked the unauthorized access after confirming it. It reported the incident to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission and notified affected customers individually.",
+      "The company said financial harm such as additional charges is unlikely. It said it will investigate the cause and strengthen security and authentication to prevent a recurrence."
+    ],
+    "sources": [
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-21",
+        "url": "https://zdnet.co.kr/view/?no=20261221204251"
+      },
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-22",
+        "url": "https://www.fnnews.com/news/202612220921015010"
+      },
+      {
+        "outlet": "Digital Daily",
+        "date": "2026-12-22",
+        "url": "https://www.ddaily.co.kr/page/view/2026122210275234062"
+      },
+      {
+        "outlet": "Bloter",
+        "date": "2026-12-22",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682065"
+      }
+    ]
   }
 }

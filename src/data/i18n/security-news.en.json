@@ -713,5 +713,15 @@
     "title": "HRDK websites breached, personal data of 80,839 people leaked",
     "summary": "Websites run by the Human Resources Development Service of Korea were accessed from outside, leaking personal data of 80,839 people (according to the agency).",
     "org": "HRD Korea"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148132": {
+    "title": "Travel platform Tourvis leaks customer data after attackers exploit a security flaw",
+    "summary": "An outside attacker bypassed the login check on Tourvis, a travel platform run by Tidesquare, and viewed customer data including names, phone numbers and email addresses without authorization (according to the company).",
+    "org": "Tourvis"
+  },
+  "https://zdnet.co.kr/view/?no=20261221204251": {
+    "title": "Upstage Console hack exposes customer emails, payment history and partial card numbers",
+    "summary": "A hacker viewed some customers' email addresses, payment history, the last four digits of card numbers and other data on Console, the API platform of AI company Upstage (according to the company).",
+    "org": "Upstage"
   }
 }
