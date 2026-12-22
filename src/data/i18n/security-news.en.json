@@ -723,5 +723,15 @@
     "title": "Upstage Console hack exposes customer emails, payment history and partial card numbers",
     "summary": "A hacker viewed some customers' email addresses, payment history, the last four digits of card numbers and other data on Console, the API platform of AI company Upstage (according to the company).",
     "org": "Upstage"
+  },
+  "https://blog.casa.io/december-2026-data-incident/": {
+    "title": "Bitcoin wallet firm Casa says some customer emails and subscription data were accessed",
+    "summary": "An unauthorized party accessed Casa's subscription management system and obtained email addresses and subscription details of some customers, according to the company. It said wallet balances, keys and transaction history were not included.",
+    "org": "Casa"
+  },
+  "https://news.bizwatch.co.kr/article/finance/2026/12/22/0019": {
+    "title": "SC First Bank Korea hack exposes 236 customers' account data; withdrawal attempts found",
+    "summary": "Internet banking IDs and account numbers of 236 SC First Bank Korea customers were exposed, according to reports of the bank's notice. The attacker also tried to withdraw money, but no transfer went through, according to Bizwatch.",
+    "org": "SC First Bank Korea"
   }
 }

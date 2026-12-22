@@ -3,16 +3,23 @@
     "date": "2026-12-22",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "SC제일은행 해킹 당시 '출금 시도' 있었다…유출된 개인정보 활용",
+    "title": "SC제일은행 해킹으로 고객 236명 계좌정보 유출…출금 시도까지 확인",
     "source": "비즈워치",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWb25hQ2lLU2JVRHJRWWNUM0U0M3RlYzlKQXlGRjdqbU9uNF9aQUJQTVFUQUVfdDVwV0xZYjd1MlUzOWdmX1liUE5vdE9BcUlKQ3N3SEVvVUtWeXNFOHJMS0QycTBIYzBHektJ?oc=5",
-    "auto": true,
+    "url": "https://news.bizwatch.co.kr/article/finance/2026/12/22/0019",
     "image": "/images/security/auto/2026-12-22-b4e390db.jpg",
     "credit": {
       "name": "Erik Mclean",
       "url": "https://www.pexels.com/photo/exterior-of-modern-bank-building-with-arched-passages-7260951/",
       "id": 7260951
-    }
+    },
+    "slug": "scfirstbank-2026-12",
+    "org": "SC제일은행",
+    "aka": [
+      "에스씨제일은행",
+      "SC First Bank",
+      "Standard Chartered Korea"
+    ],
+    "summary": "SC제일은행에서 고객 236명의 인터넷뱅킹 이용자번호와 계좌번호가 유출됐습니다(은행 안내 보도 기준). 공격자가 출금까지 시도했지만 실제 이체는 되지 않은 것으로 전해졌습니다(비즈워치 보도 기준)."
   },
   {
     "date": "2026-12-22",
@@ -27,22 +34,28 @@
       "name": "Alex Hrek",
       "url": "https://www.pexels.com/photo/red-brick-building-2901843/",
       "id": 2901843
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-22",
-    "region": "국내",
-    "type": "계정 탈취",
-    "title": "비트코인 지갑 업체 ‘카사’ 고객 정보 유출… “표적 피싱 공격 주의보”",
-    "source": "블록미디어",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSbmpvSk9vaEpvTlBkLU9KRXFMbFJWQlk2MG1KZVhQX1hPY1NkZjk4d3Q4RVFLY1A1dXpFRGhYSXRNaDJGb0dEWmUyVVFFNl9pUkFsNnYzc3M?oc=5",
-    "auto": true,
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "비트코인 지갑 업체 카사, 일부 고객 이메일·구독 정보 유출…피싱 주의 당부",
+    "source": "Casa",
+    "url": "https://blog.casa.io/december-2026-data-incident/",
     "image": "/images/security/auto/2026-12-22-fb583d0d.jpg",
     "credit": {
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/secure-login-screen-with-password-entry-41507197/",
       "id": 41507197
-    }
+    },
+    "slug": "casa-2026-12",
+    "org": "카사",
+    "aka": [
+      "Casa"
+    ],
+    "summary": "미국 비트코인 지갑 업체 카사의 구독 관리 시스템에 외부인이 접근해 일부 고객의 이메일과 구독 정보를 가져갔습니다(회사 발표 기준). 지갑의 잔액과 키, 거래 내역은 포함되지 않았다고 밝혔습니다."
   },
   {
     "date": "2026-12-21",
@@ -57,7 +70,8 @@
       "name": "Nikolay Demirev",
       "url": "https://www.pexels.com/photo/night-view-of-government-building-in-sofia-bulgaria-36936160/",
       "id": 36936160
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-21",

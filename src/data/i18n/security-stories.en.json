@@ -7144,5 +7144,110 @@
         "url": "https://www.bloter.net/news/articleView.html?idxno=682065"
       }
     ]
+  },
+  "casa-2026-12": {
+    "overview": [
+      "Casa, a bitcoin wallet company, says information on some customers was exposed after an unauthorized third party accessed its subscription management system.",
+      "The data included email addresses, subscription tiers, account creation dates and subscription expiry dates, plus an optional name field some users had filled in the past. Balances, keys, transaction history, legal names, addresses, phone numbers and ID documents were not included, according to the company."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "event": "An unauthorized third party accessed customer information in the subscription management system, according to the company."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "Casa CEO Nick Neuman disclosed the incident in a blog post and apologised."
+      }
+    ],
+    "impact": [
+      "A subset of subscribers was affected. The number was not disclosed.",
+      "Casa says vault balances, keys and transaction history were not exposed.",
+      "The company says all affected customers were notified by email, according to crypto.news."
+    ],
+    "cause": [
+      "How the attacker got into the subscription management system has not been disclosed, nor has the name of the software involved."
+    ],
+    "response": [
+      "Casa warned customers about phishing and impersonation calls using the data. It said it never calls customers, never asks for seed phrases or passwords, and never asks anyone to send bitcoin to a new address.",
+      "Customers can ask to change their account email after an ownership check, according to the company."
+    ],
+    "sources": [
+      {
+        "outlet": "Casa",
+        "date": "2026-12-21",
+        "url": "https://blog.casa.io/december-2026-data-incident/"
+      },
+      {
+        "outlet": "crypto.news",
+        "date": "2026-12-21",
+        "url": "https://crypto.news/casa-bitcoin-customer-data-breach"
+      },
+      {
+        "outlet": "Bitbo",
+        "date": "2026-12-22",
+        "url": "https://bitbo.io/news/casa-data-breach-phishing/"
+      },
+      {
+        "outlet": "The Cryptonomist",
+        "date": "2026-12-22",
+        "url": "https://en.cryptonomist.ch/2026/12/22/casa-data-breach/"
+      }
+    ]
+  },
+  "scfirstbank-2026-12": {
+    "overview": [
+      "SC First Bank Korea had data on 236 customers exposed. The items were internet banking user IDs and deposit account numbers, according to Jemin Ilbo and Dailian.",
+      "The attacker reportedly used resident registration numbers that had already leaked elsewhere to get into an internet banking add-on for looking up withdrawal accounts. The service is used to reset an account without visiting a branch and had no separate identity check, according to Dailian.",
+      "The attacker also tried withdrawal transactions with the data. A validation step in the bank's core system blocked them and no money moved, according to Bizwatch and Dailian."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-13",
+        "event": "Abnormal lookups took place in the evening, according to Jemin Ilbo."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The bank noticed the anomaly and suspended the service."
+      },
+      {
+        "date": "2026-12-17",
+        "event": "The bank reported to financial authorities and posted a notice about the leak on its website."
+      },
+      {
+        "date": "2026-12-22",
+        "event": "Withdrawal attempts were reported, citing data obtained by a National Assembly member's office, according to Bizwatch."
+      }
+    ],
+    "impact": [
+      "236 customers were affected.",
+      "The exposed items were internet banking user IDs and deposit account numbers.",
+      "Jemin Ilbo reported transfer attempts on two customers' accounts, all of which failed.",
+      "As of December 17, the bank said it had found no outside misuse of the data."
+    ],
+    "cause": [
+      "The attacker reportedly entered resident registration numbers obtained elsewhere to use the lookup service, which had no additional identity check, according to Dailian. The Financial Supervisory Service is looking into the incident, including the transfer attempts."
+    ],
+    "response": [
+      "The bank blocked suspicious IP addresses, added security policies, tightened fraud detection thresholds and strengthened authentication for affected customers. It is also checking other systems for similar problems, according to Jemin Ilbo and Bizwatch.",
+      "The bank apologised and notified affected customers individually. It said it would fully compensate any confirmed financial loss, according to Jemin Ilbo."
+    ],
+    "sources": [
+      {
+        "outlet": "Bizwatch",
+        "date": "2026-12-22",
+        "url": "https://news.bizwatch.co.kr/article/finance/2026/12/22/0019"
+      },
+      {
+        "outlet": "Jemin Ilbo",
+        "date": "2026-12-18",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=852625"
+      },
+      {
+        "outlet": "Dailian",
+        "date": "2026-12-22",
+        "url": "https://www.dailian.co.kr/news/view/1730728/SC%EC%A0%9C%EC%9D%BC%EC%9D%80%ED%96%89-%ED%95%B4%EC%BB%A4-%EC%9C%A0%EC%B6%9C-%EC%A3%BC%EB%AF%BC%EB%B2%88%ED%98%B8%EB%A1%9C-%EC%98%88-2026"
+      }
+    ]
   }
 }
