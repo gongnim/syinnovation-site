@@ -5,15 +5,18 @@
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1udVJ6dGtvdmxiLWZzeFY4WUctNVd2R2lRcjJCSWV0dkdEalhrblN5RFV2VTZ3MTFuaW1mZ2hYTzJmUVVncEFHVndxOTZ2eW9nNkc5NDN3ZHpJWDJaQl9EbW1hWnJ0THJCVnpoTQ?oc=5",
     "sources": [],
-    "products": [
-      "router"
+    "products": [],
+    "cves": [
+      "CVE-2023-30135",
+      "CVE-2025-9387"
     ],
-    "cves": [],
     "severity": "",
-    "status": "",
+    "status": "악용 중",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-22-router-vulnerability"
+    "slug": "2026-12-22-router-vulnerability",
+    "youtube": "Kqbmj30wZms",
+    "youtubeDate": "2026-12-22"
   },
   {
     "date": "2026-12-21",
@@ -34,7 +37,9 @@
     "auto": true,
     "name": "MS IIS",
     "nameEn": "MS IIS",
-    "slug": "2026-12-21-ms-iis-vulnerability"
+    "slug": "2026-12-21-ms-iis-vulnerability",
+    "youtube": "5WAkrSd5qbw",
+    "youtubeDate": "2026-12-22"
   },
   {
     "date": "2026-12-21",
@@ -48,7 +53,9 @@
     "status": "패치 나옴",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-21-vulnerability"
+    "slug": "2026-12-21-vulnerability",
+    "youtube": "5WAkrSd5qbw",
+    "youtubeDate": "2026-12-22"
   },
   {
     "date": "2026-12-19",
@@ -142,7 +149,9 @@
     "auto": true,
     "name": "미국 CISA",
     "nameEn": "CISA",
-    "slug": "2026-12-17-cisa-vulnerability"
+    "slug": "2026-12-17-cisa-vulnerability",
+    "youtube": "TO3VkRM50KM",
+    "youtubeDate": "2026-12-22"
   },
   {
     "date": "2026-12-17",
