@@ -7249,5 +7249,104 @@
         "url": "https://www.dailian.co.kr/news/view/1730728/SC%EC%A0%9C%EC%9D%BC%EC%9D%80%ED%96%89-%ED%95%B4%EC%BB%A4-%EC%9C%A0%EC%B6%9C-%EC%A3%BC%EB%AF%BC%EB%B2%88%ED%98%B8%EB%A1%9C-%EC%98%88-2026"
       }
     ]
+  },
+  "belgium-fps-finance-2026-12": {
+    "overview": [
+      "Belgium's Federal Public Service Finance (SPF Finances) was hit by a cyberattack and personal data was stolen. The administration said about 600,000 people are concerned (according to RTBF). That is about 5% of Belgium's population (according to Yonhap News).",
+      "The stolen data includes names and postal codes. In some cases addresses and bank account numbers were also taken (according to RTBF). The administration said the stolen data alone does not give access to bank accounts or accounts for itsme, a digital identity service."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "event": "The Federal Public Service Finance announced the cyberattack and the theft of personal data (according to RTBF and BX1)."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "The administration had said it would start notifying affected people individually from this day (according to BX1)."
+      }
+    ],
+    "impact": [
+      "Personal data of about 600,000 people was exposed (according to the administration).",
+      "For about 27,000 of the records, addresses and account numbers were also included (according to Yonhap News).",
+      "The administration warned that combining the data with information from other sources could make targeted scams more convincing (according to RTBF)."
+    ],
+    "cause": [
+      "It is described as an external cyberattack. It was detected while experts were blocking attack attempts and analyzing suspicious signals (according to BX1). The attacker and the method of intrusion have not been disclosed."
+    ],
+    "response": [
+      "The administration said it immediately stopped further data transfers. It also informed the Centre for Cybersecurity Belgium (CCB), the Data Protection Authority and the Federal Police (according to RTBF).",
+      "It urged the public to be wary of unexpected messages, calls and payment requests. It said staff cannot confirm by phone or email whether a person is affected (according to RTBF)."
+    ],
+    "sources": [
+      {
+        "outlet": "Yonhap News",
+        "date": "2026-12-21",
+        "url": "https://m.news.nate.com/view/20261221n32443"
+      },
+      {
+        "outlet": "RTBF",
+        "date": "2026-12-18",
+        "url": "https://www.rtbf.be/article/le-spf-finances-victime-d-une-cyberattaque-des-donnees-a-caractere-personnel-derobees-11832429"
+      },
+      {
+        "outlet": "BX1",
+        "date": "2026-12-18",
+        "url": "https://bx1.be/categories/news/le-spf-finances-victime-dune-cyberattaque/"
+      },
+      {
+        "outlet": "Kyunghyang Shinmun",
+        "date": "2026-12-21",
+        "url": "https://www.khan.co.kr/article/202612212226001/"
+      }
+    ]
+  },
+  "rolex-2026-12": {
+    "overview": [
+      "An outsider gained unauthorized access to IT systems of the Swiss watchmaker Rolex and took data. Rolex confirmed this in early December 2026. The affected system is one that the Swiss headquarters runs for its national subsidiaries (according to DailySecu).",
+      "For Korean customers, names, dates of birth, phone numbers, addresses and email addresses may have been exposed. The company said passwords and bank or payment information were not accessed (according to Etoday)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "event": "Rolex began notifying customers who may have been affected (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-19",
+        "event": "Rolex confirmed the incident to Swiss media (according to Ransomnews)."
+      },
+      {
+        "date": "2026-12-22",
+        "event": "Rolex Korea texted a data breach notice to customers in Korea (according to Etoday)."
+      }
+    ],
+    "impact": [
+      "The total number of people affected, in Korea or worldwide, has not been disclosed.",
+      "Notices abroad mentioned names, contact details, addresses, email addresses, social media profiles and event management information, and the items differ by country and customer (according to DailySecu).",
+      "The company said it has so far seen no sign that the data has been misused (according to DailySecu)."
+    ],
+    "cause": [
+      "It is only known that an outside party accessed the system without authorization. The attacker, the time of the initial intrusion and the vulnerability used have not been disclosed (according to DailySecu)."
+    ],
+    "response": [
+      "Rolex isolated the affected system and changed access credentials. It is investigating the cause and scope with an outside security firm. It also reported the incident to authorities including Switzerland's Federal Data Protection and Information Commissioner (FDPIC) (according to DailySecu).",
+      "Rolex Korea said in its notice that it had reported the incident to the relevant supervisory authority (according to Etoday). The company said it does not ask for passwords, bank details or money, and urged customers to be careful with emails, texts and calls of unclear origin."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-22",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210441"
+      },
+      {
+        "outlet": "Etoday",
+        "date": "2026-12-23",
+        "url": "https://www.etoday.co.kr/news/view/2664335"
+      },
+      {
+        "outlet": "Ransomnews",
+        "date": "2026-12-20",
+        "url": "https://ransomnews.com/rolex-customer-data-breach-2026/"
+      }
+    ]
   }
 }

@@ -733,5 +733,15 @@
     "title": "SC First Bank Korea hack exposes 236 customers' account data; withdrawal attempts found",
     "summary": "Internet banking IDs and account numbers of 236 SC First Bank Korea customers were exposed, according to reports of the bank's notice. The attacker also tried to withdraw money, but no transfer went through, according to Bizwatch.",
     "org": "SC First Bank Korea"
+  },
+  "https://m.news.nate.com/view/20261221n32443": {
+    "title": "Cyberattack on Belgian tax authority exposes data of about 600,000 people",
+    "summary": "A cyberattack on Belgium's finance and tax administration exposed personal data of about 600,000 people (according to the Belgian authorities, as reported by RTBF).",
+    "org": "Belgian Federal Public Service Finance"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210441": {
+    "title": "Breach at Rolex headquarters systems also exposes Korean customers' data",
+    "summary": "An outsider gained unauthorized access to IT systems run by Rolex headquarters in Switzerland, exposing personal data of customers in several countries including Korea (according to DailySecu).",
+    "org": "Rolex"
   }
 }
