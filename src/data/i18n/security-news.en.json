@@ -743,5 +743,10 @@
     "title": "Breach at Rolex headquarters systems also exposes Korean customers' data",
     "summary": "An outsider gained unauthorized access to IT systems run by Rolex headquarters in Switzerland, exposing personal data of customers in several countries including Korea (according to DailySecu).",
     "org": "Rolex"
+  },
+  "https://www.news1.kr/diplomacy/defense-diplomacy/6396885": {
+    "title": "Foreign ministry's consular call center hacked, data of about 210 staff leaked",
+    "summary": "The social media consultation system of the Ministry of Foreign Affairs' consular call center was hacked, leaking personal data of about 210 ministry staff, including current and former consultants (according to the ministry).",
+    "org": "Ministry of Foreign Affairs"
   }
 }

@@ -13,10 +13,25 @@
     "date": "2026-12-23",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "외교부 영사안전콜센터 사이버 공격으로 210명 정보 유출",
-    "source": "KBS 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkYW5qVU4xRGdrZ2ZLTjUzVU9IMzBVa1NYM2xEakcySFc5bXlfdXhYdWJyV2Q0enlGVFktaTVVT3RyUTcyajVDb3Z6STZ1YUJTQlNqdlBrbTh3cTg?oc=5",
-    "auto": true
+    "title": "외교부 영사안전콜센터 해킹, 전·현직 상담관 등 210명 정보 유출",
+    "source": "뉴스1",
+    "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6396885",
+    "slug": "mofa-consular-2026-12",
+    "org": "외교부",
+    "aka": [
+      "영사안전콜센터",
+      "영사콜센터",
+      "외교부 영사콜센터",
+      "Ministry of Foreign Affairs",
+      "MOFA"
+    ],
+    "summary": "외교부 영사안전콜센터의 SNS 상담 시스템이 해킹돼 전·현직 상담관 등 외교부 인력 약 210명의 개인정보가 유출됐습니다(외교부 발표 기준).",
+    "image": "/images/security/auto/2026-12-23-5c17db48.jpg",
+    "credit": {
+      "name": "Kampus Production",
+      "url": "https://www.pexels.com/photo/women-in-headsets-sitting-at-desk-8204372/",
+      "id": 8204372
+    }
   },
   {
     "date": "2026-12-23",
@@ -31,7 +46,8 @@
       "name": "Edouard Matte",
       "url": "https://www.pexels.com/photo/photo-of-a-wi-fi-tower-under-a-blue-sky-7862565/",
       "id": 7862565
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-22",
@@ -46,7 +62,8 @@
       "name": "Kampus Production",
       "url": "https://www.pexels.com/photo/people-working-together-in-the-office-8353769/",
       "id": 8353769
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-22",

@@ -7348,5 +7348,61 @@
         "url": "https://ransomnews.com/rolex-customer-data-breach-2026/"
       }
     ]
+  },
+  "mofa-consular-2026-12": {
+    "overview": [
+      "An outsider broke into the social media consultation system of the Ministry of Foreign Affairs' consular call center. Personal data of about 210 ministry staff, including current and former consultants, was leaked. The ministry disclosed the incident on December 23, 2026 (according to Digital Today).",
+      "The leaked items are names, IDs, encrypted passwords, phone numbers and email addresses. The ministry said consultation records and the personal data of members of the public were confirmed not to have been leaked (according to Digital Today)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "The first attack is estimated to have taken place between December 19 and 20 (according to SPN Seoul Pyongyang News)."
+      },
+      {
+        "date": "2026-12-20",
+        "event": "The ministry noticed signs of the intrusion in the afternoon and blocked it at once (according to Digital Today)."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "The ministry held an emergency meeting in the afternoon, chaired by the minister. It also carried out a joint investigation with related agencies (according to Digital Today)."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "The ministry disclosed the hack and the data leak."
+      }
+    ],
+    "impact": [
+      "Personal data of about 210 ministry staff, including current and former consultants, was leaked (according to the ministry).",
+      "The leaked items are names, IDs, encrypted passwords, phone numbers and email addresses (according to Digital Today).",
+      "Consultation records and the personal data of members of the public are kept on a separate database server and were not leaked (according to SPN Seoul Pyongyang News).",
+      "Social media consultation has been suspended for now. Consultation by landline and the free call app is running as normal (according to News1)."
+    ],
+    "cause": [
+      "The intrusion route and the attacker have not been identified. The ministry is investigating how the attacker got into the system (according to Digital Today).",
+      "This is the third leak involving the ministry to become known this year. A hack of the Korea National Diplomatic Academy's online training system became known in July, and a leak of the presidential aircraft's passenger list in November (according to SPN Seoul Pyongyang News)."
+    ],
+    "response": [
+      "The ministry blocked access as soon as it confirmed signs of the intrusion. It also suspended social media consultation for a security check (according to Digital Today).",
+      "The ministry plans to report the leak to the Personal Information Protection Commission and to notify the people affected (according to Digital Today). It asked the Korean National Police Agency to investigate (according to SPN Seoul Pyongyang News).",
+      "At the emergency meeting, the minister ordered a thorough investigation. The minister also called for measures to keep personal data leaks from recurring (according to News1)."
+    ],
+    "sources": [
+      {
+        "outlet": "News1",
+        "date": "2026-12-23",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6396885"
+      },
+      {
+        "outlet": "SPN Seoul Pyongyang News",
+        "date": "2026-12-23",
+        "url": "https://www.spnews.co.kr/news/articleView.html?idxno=113815"
+      },
+      {
+        "outlet": "Digital Today",
+        "date": "2026-12-24",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725152"
+      }
+    ]
   }
 }
