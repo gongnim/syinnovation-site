@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-23",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "한전·수자원공사, AI 해킹에 뚫렸다 / '군' 관련 자료까지 유출…각국 정부 비상/2026년 12월 23일(수)",
+    "source": "KBS News",
+    "url": "https://www.youtube.com/watch?v=rkMHOYYU-Hc",
+    "youtube": "rkMHOYYU-Hc",
+    "auto": true
+  },
+  {
+    "date": "2026-12-23",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "외교부 영사안전콜센터 사이버 공격으로 210명 정보 유출",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkYW5qVU4xRGdrZ2ZLTjUzVU9IMzBVa1NYM2xEakcySFc5bXlfdXhYdWJyV2Q0enlGVFktaTVVT3RyUTcyajVDb3Z6STZ1YUJTQlNqdlBrbTh3cTg?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-23",
+    "region": "해외",
+    "type": "해킹",
+    "title": "일본정부, 국내 통신도 공권력 감시대상 포함 추진…비밀침해 논란",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKT2ZTRWFtVVdCYm5ab28zVlRMaURZYmZnckFKVFVEd0kwLVFpTmlvejhabkhXSE13TURDbTRGajZCRzg0U2gxRmlFSGJ1Z0o5QjlRQlN6ZERETlXSAWBBVV95cUxPVEVoamZhVFlqMWxjdV96a0VScFduUGN1STFoenhTdTQzRzNabndEd01IRVgyRlktR29NUHMxNXdIcXdRNkZBRGlKTEZDSVQ2WDBBU2NLTGxvd3E4c3l2YnQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-23-b452a40b.jpg",
+    "credit": {
+      "name": "Edouard Matte",
+      "url": "https://www.pexels.com/photo/photo-of-a-wi-fi-tower-under-a-blue-sky-7862565/",
+      "id": 7862565
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "region": "해외",
+    "type": "해킹",
+    "title": "인도·프랑스·브라질 잇단 은행 해킹… 한국 금융망은 안전한가",
+    "source": "뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZMFltT1NzYkJxUzVaZVJWQTV5TXR1eFd4NVQycUpHQm1zYzBocnNmeU9BMTlrYnhtbE1KWHZEazVWTEpuTXhoX2QyU3pkcV91Z1lUN3huTzUyU05zc1E?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-22-3196b16c.jpg",
+    "credit": {
+      "name": "Kampus Production",
+      "url": "https://www.pexels.com/photo/people-working-together-in-the-office-8353769/",
+      "id": 8353769
+    }
+  },
+  {
     "date": "2026-12-22",
     "region": "해외",
     "type": "개인정보 유출",
