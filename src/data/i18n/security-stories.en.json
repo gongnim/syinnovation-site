@@ -7404,5 +7404,116 @@
         "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725152"
       }
     ]
+  },
+  "homeplus-2026-12": {
+    "overview": [
+      "An outside attacker gained unauthorized access to the internal information system of Homeplus, a Korean retailer, and took employees' personal data. The company confirmed this at around 4:30 p.m. on December 20, 2026 (according to Edaily). About 8,700 people are affected, which covers all current employees (according to Edaily and Boan News).",
+      "The leaked items are names, dates of birth, mobile phone numbers, hashed user identifiers and encrypted passwords. No sign that customers' personal data was leaked has been found so far (according to Edaily).",
+      "Homeplus told employees about the leak by text message on December 23 and apologized (according to Boan News and Asia Times). The incident became public through news reports the same day."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "event": "At around 4:30 p.m., Homeplus confirmed that an outside attacker had accessed its internal information system without authorization and taken employees' personal data (according to Edaily)."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "Homeplus blocked access from overseas IP addresses and announced the measure (according to Boan News)."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Homeplus told employees about the leak by text message (according to Boan News). News reports followed that night."
+      }
+    ],
+    "impact": [
+      "The personal data of about 8,700 current employees was leaked (according to Edaily and Boan News). Asia Times put the number at 8,600 to 8,700.",
+      "The leaked items are names, dates of birth, mobile phone numbers, hashed user identifiers and encrypted passwords (according to Edaily).",
+      "No sign that customers' personal data was leaked has been found so far (according to Edaily)."
+    ],
+    "cause": [
+      "All that is known is that an outside attacker accessed the internal information system without authorization. Who the attacker is and how they got in have not been disclosed. The company is investigating the cause, whether more data was leaked and the extent of the damage (according to Edaily)."
+    ],
+    "response": [
+      "Homeplus reported the incident to the relevant authorities. As emergency security measures, it blocked access from overseas IP addresses and required password changes (according to Edaily and News1). The reports do not name the authorities.",
+      "In a notice to employees, the company apologized as a company responsible for keeping personal data safe (according to Edaily). It is also taking reports of harm.",
+      "The company advised employees to change the password on any outside service where they use the same password as on the internal system. It also asked them to watch out for text messages, calls and emails that pretend to come from the company or the authorities (according to Asia Times)."
+    ],
+    "sources": [
+      {
+        "outlet": "Edaily",
+        "date": "2026-12-23",
+        "url": "https://www.edaily.co.kr/news/read?newsid=06182806645681472&mediaCodeNo=257"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-23",
+        "url": "https://www.news1.kr/industry/distribution/6397218"
+      },
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-24",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148221"
+      },
+      {
+        "outlet": "Asia Times",
+        "date": "2026-12-24",
+        "url": "https://www.asiatime.co.kr/article/20261224500214"
+      }
+    ]
+  },
+  "kfb-2026-12": {
+    "overview": [
+      "The loan solicitor lookup system run by the Korea Federation of Banks came under an outside attack. Personal data of about 59,000 loan solicitors was leaked (according to the federation). The federation disclosed the incident on December 24.",
+      "The leaked items are names, resident registration numbers, mobile phone numbers, loan solicitor registration numbers and the names of the financial companies they are contracted with. For some solicitors, information written in the supporting documents they submitted for registration screening was also leaked. The items differ from person to person (according to the federation).",
+      "The federation said no secondary harm has been confirmed so far. The attacker and the method of intrusion have not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "event": "In the early morning, the federation's security monitoring system picked up signs of abnormal activity (according to the federation). The federation confirmed the leak and blocked access from the IP addresses used in the attack."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "The federation disclosed the leak and apologised. It said it had reported the incident to the authorities and notified the affected people individually."
+      }
+    ],
+    "impact": [
+      "Personal data of about 59,000 loan solicitors was leaked (according to the federation).",
+      "The leaked items are names, resident registration numbers, mobile phone numbers, loan solicitor registration numbers and the names of contracted financial companies.",
+      "For some solicitors, information in the supporting documents submitted for registration screening was also leaked.",
+      "The affected system is the federation's loan solicitor lookup system.",
+      "The federation said no secondary harm has been confirmed so far."
+    ],
+    "cause": [
+      "All that is known is that the loan solicitor lookup system was breached from outside. The federation said it identified and blocked the IP addresses used in the attack. The attacker and the specific method of intrusion have not been disclosed. The federation said it will work with the authorities to establish how the incident happened."
+    ],
+    "response": [
+      "After confirming the leak, the federation blocked access from the IP addresses used in the attack. It reported the incident to the Personal Information Protection Commission and other authorities. It notified the affected loan solicitors individually (according to Financial News and Herald Business).",
+      "The federation is running a separate help centre for questions and reports of harm. People can check whether their data was leaked on the loan solicitor integrated lookup site and the federation's website. The federation said its notification texts contain no internet links and never ask for passwords, verification codes or card numbers.",
+      "For solicitors worried about identity theft, the federation pointed to the Korea Financial Telecommunications and Clearings Institute's Account Info service and the identity-theft prevention service M-Safer. It also warned about contacts that pose as loan solicitors to demand advance payments or loan repayments, or to get people to install malicious apps (according to Herald Business).",
+      "The federation's chairman apologised to loan solicitors and financial consumers. The federation said it will step up monitoring for abnormal activity and check and fix security weaknesses across its systems."
+    ],
+    "sources": [
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-24",
+        "url": "https://www.fnnews.com/news/202612241122056127"
+      },
+      {
+        "outlet": "Herald Business",
+        "date": "2026-12-24",
+        "url": "https://biz.heraldcorp.com/article/10979593"
+      },
+      {
+        "outlet": "Digital Times",
+        "date": "2026-12-24",
+        "url": "https://www.dt.co.kr/article/12102310"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-24",
+        "url": "https://www.news1.kr/finance/general-finance/6397778"
+      }
+    ]
   }
 }

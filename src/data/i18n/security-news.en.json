@@ -748,5 +748,15 @@
     "title": "Foreign ministry's consular call center hacked, data of about 210 staff leaked",
     "summary": "The social media consultation system of the Ministry of Foreign Affairs' consular call center was hacked, leaking personal data of about 210 ministry staff, including current and former consultants (according to the ministry).",
     "org": "Ministry of Foreign Affairs"
+  },
+  "https://www.edaily.co.kr/news/read?newsid=06182806645681472&mediaCodeNo=257": {
+    "title": "Homeplus internal system hacked, personal data of about 8,700 employees leaked",
+    "summary": "An outside attacker gained unauthorized access to Homeplus's internal information system, and the personal data of about 8,700 current employees was leaked (according to Edaily and Boan News).",
+    "org": "Homeplus"
+  },
+  "https://www.fnnews.com/news/202612241122056127": {
+    "title": "Korea Federation of Banks hacked: data of about 59,000 loan solicitors leaked",
+    "summary": "An outside attack on the Korea Federation of Banks' loan solicitor lookup system leaked the names, resident registration numbers, mobile phone numbers and other data of about 59,000 loan solicitors (according to the federation).",
+    "org": "Korea Federation of Banks"
   }
 }

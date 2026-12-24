@@ -3,25 +3,45 @@
     "date": "2026-12-24",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1MlRsZnpVTmxERnhpOFVGb2s4STJnSks3ZW9TSkREQXB6SXpRY0YzUy1pZG4tdktuTjBUVDVYV3JfUk5jamNDTWhQM3NERTZyRlI3N2M0TXd2QjDSAWBBVV95cUxQb3pXWk1MZjNNdTFWV3hvLWwwV2FUZ3dUSjdXaTAyZXQ5S3lMTW10Z3dIalg0N3Rvd3k2TXBieUpNNXkzOXVEMW80emNDcVdaeXlOdGFaV3lQT19JR3BKUDY?oc=5",
-    "auto": true,
-    "image": "/images/security/auto/2026-12-24-ce136238.jpg",
+    "title": "은행연합회 대출모집인 조회 시스템 해킹…대출모집인 약 5만9천 명 정보 유출",
+    "source": "파이낸셜뉴스",
+    "url": "https://www.fnnews.com/news/202612241122056127",
+    "image": "/images/security/auto/2026-12-24-05b8660f.jpg",
     "credit": {
-      "name": "Matheus Natan",
-      "url": "https://www.pexels.com/photo/modern-bank-building-entrance-in-brasilia-37201909/",
-      "id": 37201909
-    }
+      "name": "Andrea Piacquadio",
+      "url": "https://www.pexels.com/photo/crop-businessman-giving-contract-to-woman-to-sign-3760067/",
+      "id": 3760067
+    },
+    "slug": "kfb-2026-12",
+    "org": "은행연합회",
+    "aka": [
+      "전국은행연합회",
+      "은행연",
+      "KFB",
+      "Korea Federation of Banks"
+    ],
+    "summary": "은행연합회의 대출모집인 조회 시스템이 외부 공격을 받아 대출모집인 약 5만9천 명의 이름, 주민등록번호, 휴대전화번호 등이 유출됐습니다(은행연합회 발표 기준)."
   },
   {
     "date": "2026-12-23",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출…고객 피해 정황 없어",
+    "title": "홈플러스 사내 정보시스템 해킹, 임직원 약 8,700명 개인정보 유출",
     "source": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1BZUzRjUWNKUi01MElQczV6eHVPZmJrNU5zUHJlbUtvdmZRelNab3RhbDZEZFlSR2RpUW1Ya3dndmlzQ1QwS0dGVDE0N2hhNDk3ZjJZMUdWNUZpR3BiVFB2cFZnaEF3aEFRN3BVLVBpZ0F5UlVnUWRHci1UWVZ3dQ?oc=5",
-    "auto": true
+    "url": "https://www.edaily.co.kr/news/read?newsid=06182806645681472&mediaCodeNo=257",
+    "slug": "homeplus-2026-12",
+    "org": "홈플러스",
+    "aka": [
+      "Homeplus",
+      "홈플"
+    ],
+    "summary": "홈플러스 사내 정보시스템에 외부 공격자가 무단 접근해 재직 중인 임직원 약 8,700명의 개인정보가 유출됐습니다(이데일리·보안뉴스 보도 기준).",
+    "image": "/images/security/auto/2026-12-23-d44dd366.jpg",
+    "credit": {
+      "name": "Erkan Utu",
+      "url": "https://www.pexels.com/photo/selective-blur-of-black-computer-keys-222835/",
+      "id": 222835
+    }
   },
   {
     "date": "2026-12-23",
@@ -36,7 +56,8 @@
       "name": "Ann Hannes",
       "url": "https://www.pexels.com/photo/wooden-figures-symbolizing-connection-and-network-38787318/",
       "id": 38787318
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-23",
