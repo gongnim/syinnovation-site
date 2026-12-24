@@ -26,6 +26,15 @@ export const kindLabel: Record<NewsKind, string> = {
 
 export const news: NewsItem[] = [
   {
+    // our CEO took part in the KOZETA members' meeting (user, 2026-12-24); the card opens ETNews' report, no photo of it is copied
+    slug: 'kozeta-agentic-ai-forum-2026-12',
+    kind: 'own',
+    source: '전자신문',
+    title: '한국제로트러스트위원회(KOZETA) 간담회 참석, 에이전틱 AI 시대의 제로트러스트 논의',
+    date: '2026-12-23',
+    url: 'https://www.etnews.com/20261223000408',
+  },
+  {
     slug: 'hankyung-fintechlab-interview',
     kind: 'press',
     source: '한경매거진',
