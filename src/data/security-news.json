@@ -22,16 +22,29 @@
       "name": "Sergei Starostin",
       "url": "https://www.pexels.com/photo/close-up-photo-of-ethernet-cables-on-network-switch-6466143/",
       "id": 6466143
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-24",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "왓챠, 외부 공격에 개인정보 유출…회원 695명 피해",
+    "title": "왓챠, 외부 공격으로 회원 695명 개인정보 유출",
     "source": "서울경제TV",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PT2lEQU0tOFRDWjNHMkxVdUs2c0RhTDZMa0hNR21uNWE3OTdTLWk1aGVIY0wtZ2dlcWt0ZXo2SlVWem1CSFdDcHdVb3FPbUtQdHpvRGNmOU5nd3pXNDh1VU9NV04?oc=5",
-    "auto": true
+    "url": "https://www.sentv.co.kr/article/view/sentv202612240165",
+    "slug": "watcha-2026-12",
+    "org": "왓챠",
+    "aka": [
+      "Watcha",
+      "WATCHA"
+    ],
+    "summary": "OTT 서비스 왓챠가 외부 공격을 받아 회원 694명의 선물하기 정보 1,289건과 회원 1명의 계정 정보가 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-24-watcha.jpg",
+    "credit": {
+      "name": "kaboompics",
+      "url": "https://www.pexels.com/photo/person-lying-while-using-a-remote-control-5207536/",
+      "id": 5207536
+    }
   },
   {
     "date": "2026-12-24",
@@ -46,7 +59,8 @@
       "name": "panumas nikhomkhai",
       "url": "https://www.pexels.com/photo/network-rack-17323801/",
       "id": 17323801
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-24",
@@ -61,16 +75,32 @@
       "name": "Christina Morillo",
       "url": "https://www.pexels.com/photo/software-engineer-in-brown-cardigan-1181337/",
       "id": 1181337
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-23",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 해킹 공격",
+    "title": "프랑스 기자증 발급기관 CCIJP 해킹, 기자 개인정보 대량 유출",
     "source": "연합뉴스TV",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMmp0a0hZRHFGR2d5U3F1MV80N2UzTlFMZXFfYVQ0MHdZLUYyOE1lSGNsd25oVkJVUmVFUUZXbDJaT19EcnBUOW1ELWFaTjhmVEtmaWVXME5lT21nN010MHUxMnFiR1E?oc=5",
-    "auto": true
+    "url": "https://www.yonhapnewstv.co.kr/news/AKR202612231906369Sd",
+    "slug": "ccijp-2026-12",
+    "org": "프랑스 기자증위원회(CCIJP)",
+    "aka": [
+      "CCIJP",
+      "프랑스 기자증",
+      "프레스카드",
+      "carte de presse",
+      "프랑스 기자 3만5천명"
+    ],
+    "summary": "프랑스에서 기자증을 발급하는 CCIJP가 해킹당해 등록 기자 3만5천 명의 이름·사진·자택 주소·연락처 등이 유출됐습니다(AFP 보도 기준). 유출 파일에는 서로 다른 기자증 번호가 약 13만 9천 개 들어 있다는 분석도 나왔습니다(FrenchBreaches 분석 기준).",
+    "image": "/images/security/auto/2026-12-23-ccijp.jpg",
+    "credit": {
+      "name": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-pencil-and-a-notebook-4968357/",
+      "id": 4968357
+    }
   },
   {
     "date": "2026-12-24",

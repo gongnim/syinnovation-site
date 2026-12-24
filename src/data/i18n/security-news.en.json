@@ -758,5 +758,15 @@
     "title": "Korea Federation of Banks hacked: data of about 59,000 loan solicitors leaked",
     "summary": "An outside attack on the Korea Federation of Banks' loan solicitor lookup system leaked the names, resident registration numbers, mobile phone numbers and other data of about 59,000 loan solicitors (according to the federation).",
     "org": "Korea Federation of Banks"
+  },
+  "https://www.yonhapnewstv.co.kr/news/AKR202612231906369Sd": {
+    "title": "France's press-card body CCIJP hacked, journalists' personal data leaked",
+    "summary": "The CCIJP, which issues press cards in France, was hacked, and the names, photos, home addresses and contact details of 35,000 registered journalists were stolen (according to AFP). One analysis found about 139,000 distinct press-card numbers in the leaked file (according to FrenchBreaches).",
+    "org": "CCIJP (French press card commission)"
+  },
+  "https://www.sentv.co.kr/article/view/sentv202612240165": {
+    "title": "Watcha: external attack leaks personal data of 695 members",
+    "summary": "Streaming service Watcha was hit by an external attack that leaked 1,289 gift records of 694 members and the account information of one member (according to the company).",
+    "org": "Watcha"
   }
 }
