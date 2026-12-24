@@ -35,7 +35,7 @@ the Trust Gateway brochure (사내문서/브로슈어, 261116), whose English na
 | 임종세 | Jongse Lim |
 | 강민관 | Minkwan Kang |
 | 제2서울핀테크랩 | Seoul Fintech Lab 2 |
-| 서울 마포구 마포대로 78, 제2서울핀테크랩 (경찰공제회 11층) | 11F, Police Mutual Aid Association Bldg. (Seoul Fintech Lab 2), 78 Mapo-daero, Mapo-gu, Seoul |
+| 서울 마포구 마포대로 78, 제2서울핀테크랩 8층 811호 | Room 811, 8F, Seoul Fintech Lab 2, 78 Mapo-daero, Mapo-gu, Seoul |
 
 ## Product and features
 

@@ -5,7 +5,7 @@ export const company = {
   legal: '㈜신영이노베이션',
   ceo: '강형구',
   bizNo: '439-88-02733', // 사업자등록번호, as on the previous homepage footer
-  address: '서울 마포구 마포대로 78, 제2서울핀테크랩 (경찰공제회 11층)',
+  address: '서울 마포구 마포대로 78, 제2서울핀테크랩 8층 811호',
   email: 'mkt@syinnovation.net',
   slogan: 'RE:Think innovation',
   motto: 'Never Trust, Always Verify',
@@ -13,7 +13,7 @@ export const company = {
   en: {
     legal: 'SYINNOVATION Co., Ltd.',
     ceo: 'Hyungku Kang',
-    address: '11F, Police Mutual Aid Association Bldg. (Seoul Fintech Lab 2), 78 Mapo-daero, Mapo-gu, Seoul',
+    address: 'Room 811, 8F, Seoul Fintech Lab 2, 78 Mapo-daero, Mapo-gu, Seoul',
   },
 };
 
