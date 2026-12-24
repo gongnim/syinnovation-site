@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1MlRsZnpVTmxERnhpOFVGb2s4STJnSks3ZW9TSkREQXB6SXpRY0YzUy1pZG4tdktuTjBUVDVYV3JfUk5jamNDTWhQM3NERTZyRlI3N2M0TXd2QjDSAWBBVV95cUxQb3pXWk1MZjNNdTFWV3hvLWwwV2FUZ3dUSjdXaTAyZXQ5S3lMTW10Z3dIalg0N3Rvd3k2TXBieUpNNXkzOXVEMW80emNDcVdaeXlOdGFaV3lQT19JR3BKUDY?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-24-ce136238.jpg",
+    "credit": {
+      "name": "Matheus Natan",
+      "url": "https://www.pexels.com/photo/modern-bank-building-entrance-in-brasilia-37201909/",
+      "id": 37201909
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출…고객 피해 정황 없어",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1BZUzRjUWNKUi01MElQczV6eHVPZmJrNU5zUHJlbUtvdmZRelNab3RhbDZEZFlSR2RpUW1Ya3dndmlzQ1QwS0dGVDE0N2hhNDk3ZjJZMUdWNUZpR3BiVFB2cFZnaEF3aEFRN3BVLVBpZ0F5UlVnUWRHci1UWVZ3dQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-23",
+    "region": "해외",
+    "type": "공급망 공격",
+    "title": "호주 최대 유통망 덮친 사이버 공격…크리스마스 앞두고 공급망 차질",
+    "source": "동아일보",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xTkd3QUNrSFROblNNQjBORjRwclhpUWR5aU9vdzdiaEVCS0U2Q3hMOXk1T1FJSTFBcnZPRWVtWFc1dXloN0NwTHl5WDJjdGlKcDBQN2VoV21Wei04aDZ3T3p5OEowbmZWZEFkOFcxR2Y5a2_SAWZBVV95cUxOeHdMa2N5OU5YTk9YZnRoc2pPUXNJd0VJWVk2dDY0bjN4S01kYVQ1NXJ2TnZad0tfOVdtTVZ2Z2lnS2o1c3ItbUpQWjI3UGdISjBaYjYxOW9TSEgxQWZCVDU2M1pBVUE?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-23-44f18106.jpg",
+    "credit": {
+      "name": "Ann Hannes",
+      "url": "https://www.pexels.com/photo/wooden-figures-symbolizing-connection-and-network-38787318/",
+      "id": 38787318
+    }
+  },
+  {
     "date": "2026-12-23",
     "region": "국내",
     "type": "개인정보 유출",
