@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "서비스나우 제로데이 취약점 공격 포착",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TeXpyS0V2Q0U4N1BSd2V5eVh2YzVGRVRQc296ekxMQ3NFaW91QW1Qb0w1S25ObzV1Z0g0R0JKcW5Va2hOalhwbDI3OVFOM1BOdmwzbHhON1NwX2ppaG8yY3k0eVJwQQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "서비스나우",
+    "slug": "2026-12-24-zero-day"
+  },
+  {
     "date": "2026-12-22",
     "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
     "source": "데일리시큐",
@@ -8,6 +23,10 @@
       {
         "source": "케이벤치",
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YRWZ2U3NGcFNlZmxqTndJRDdvZkppUnMxR1JHVHdHbzBXX1E0QVZUQjBYSUhkYUhvOXJiTEZGRXlkMEtzVHFNNA?oc=5"
+      },
+      {
+        "source": "토큰포스트",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SYWVuVlpjQnBlSkxseFZocUZld2xjUHpqTFdIWWNPZjRHSDI4M1g3S192S0xOWUJqZGp0ZGRzVHZJVExoaVVqYlU1LWphcElGZHZrU0dia27SAV5BVV95cUxQN2dqQmZvVHlZTHNlaFVoZGdoYUNSYWRySFR6d1l6MEpObGRaTE9pOGVDcEpkLXBBSFdZcDNEelRoLTlpNFlVbXhnTmFOWjUtZ19zRUc3RXpmLWhMNjBn?oc=5"
       }
     ],
     "products": [
@@ -18,7 +37,8 @@
     "severity": "긴급",
     "status": "패치 나옴",
     "fixed": [
-      "27.3.1"
+      "27.3.1",
+      "27.4"
     ],
     "auto": true,
     "slug": "2026-12-22-iphone-zero-day"

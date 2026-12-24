@@ -3,6 +3,79 @@
     "date": "2026-12-24",
     "region": "국내",
     "type": "개인정보 유출",
+    "title": "금융권 해킹 피해 확산 5만 명 정보 유출 | 애프터마켓 (20261224)",
+    "source": "이데일리TV",
+    "url": "https://www.youtube.com/watch?v=kaK_Kmq193w",
+    "youtube": "kaK_Kmq193w",
+    "auto": true
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ISURheUVRZWQzRXB6N2JyaWR1TmZsaHhQV2VXWThTaWFqbTJ5bE1JVkVUX1V6NE80MXg3N3dac0pJUWpHQjhBNmNPT1hDVXZhdHFjeEJrY2FCVlXSAWBBVV95cUxQT3FFY2d6bk1SZ09tekRaajNMRU1mR2hwMXJGUGVLcm9sTzZIRjZTa3dhX3JSeUx2NENsdVU0MzVyWnV3a0lfN1psRHF6T21qRU5Mdng2MGJPdFgyaWZGcFk?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-24-b29f9c2f.jpg",
+    "credit": {
+      "name": "Sergei Starostin",
+      "url": "https://www.pexels.com/photo/close-up-photo-of-ethernet-cables-on-network-switch-6466143/",
+      "id": 6466143
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "왓챠, 외부 공격에 개인정보 유출…회원 695명 피해",
+    "source": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PT2lEQU0tOFRDWjNHMkxVdUs2c0RhTDZMa0hNR21uNWE3OTdTLWk1aGVIY0wtZ2dlcWt0ZXo2SlVWem1CSFdDcHdVb3FPbUtQdHpvRGNmOU5nd3pXNDh1VU9NV04?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "본그룹, 랜섬웨어 공격 관련 정밀 조사… “개인정보 유출 없어”",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnZqclZBNV9LUHpVRGx1MjlFVk9ucS1oU08yR095dGltMlJRWFVFa1hGbmV3UDR2Zm03ZzdZUlM5SndHOS1lWlJuX2RKMGQ5ZnZIVGdrMl9UdFRiUmZwVlo2VlhXSjB4N2JFRC1wbk9pUFMxd2x0enhFaWYxWFNQQzhmaWUtMHFxb29INUJoNG9wNzFfelZELU5R0gGaAUFVX3lxTE4ydmpyVkE1X0tQelVEbHUyOUVWT25xLWhTTzJHT3l0aW0yUlFYVUVrWEZuZXdQNHZmbTdnN1lSUzlKd0c5LWVaUm5fZEowZDlmdkhUZ2syX1R0VGJSZnBWWjZWWFdKMHg3YkVELXBuT2lQUzF3bHR6eEVpZjFYU1BDOGZpZS0wcXFvb0g1Qmg0b3A3MV96VkQtTlE?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-24-435d3668.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/network-rack-17323801/",
+      "id": 17323801
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "제주정보보호지원센터, 복지기관 랜섬웨어 안전망 구축 시범 지원",
+    "source": "헤드라인제주",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SbzRtQ1pwUnBBQTJjTDNqb1dmTTI5QURZdkZiUHpTdUJaMTBCaEI0TVhlb2F6VlhRTDlVNExwUW9ybEY5T3pUT1VfaDFaWFlpSW5Iem9Sb2JOZy1zU0tWei1VN3dVXzd5OTAzYnNvdFJSNDg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-24-ce93089b.jpg",
+    "credit": {
+      "name": "Christina Morillo",
+      "url": "https://www.pexels.com/photo/software-engineer-in-brown-cardigan-1181337/",
+      "id": 1181337
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 해킹 공격",
+    "source": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMmp0a0hZRHFGR2d5U3F1MV80N2UzTlFMZXFfYVQ0MHdZLUYyOE1lSGNsd25oVkJVUmVFUUZXbDJaT19EcnBUOW1ELWFaTjhmVEtmaWVXME5lT21nN010MHUxMnFiR1E?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "개인정보 유출",
     "title": "은행연합회 대출모집인 조회 시스템 해킹…대출모집인 약 5만9천 명 정보 유출",
     "source": "파이낸셜뉴스",
     "url": "https://www.fnnews.com/news/202612241122056127",
