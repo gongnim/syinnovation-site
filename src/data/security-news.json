@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-25",
+    "region": "국내",
+    "type": "해킹",
+    "title": "잇따른 해킹 사고, 기업들 사이버보험료 부담 늘었다 : 11월까지 600억 원, 전년대비 30% 늘어",
+    "source": "허프포스트코리아",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RTXZuM0RYai1MbG1kbHdiT01lZ3ZjbWtESGVUS05FNGtjQUV5TVE5LVVYNjhrZ01RZTZDempWU2ZhbDY0cHpZb1ZXeEs0RDdBUkpTTUFLbw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-25-5c7cb8c9.jpg",
+    "credit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-black-pen-7734569/",
+      "id": 7734569
+    }
+  },
+  {
     "date": "2026-12-24",
     "region": "국내",
     "type": "해킹",
