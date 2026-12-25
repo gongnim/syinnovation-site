@@ -27,6 +27,10 @@
       {
         "source": "토큰포스트",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SYWVuVlpjQnBlSkxseFZocUZld2xjUHpqTFdIWWNPZjRHSDI4M1g3S192S0xOWUJqZGp0ZGRzVHZJVExoaVVqYlU1LWphcElGZHZrU0dia27SAV5BVV95cUxQN2dqQmZvVHlZTHNlaFVoZGdoYUNSYWRySFR6d1l6MEpObGRaTE9pOGVDcEpkLXBBSFdZcDNEelRoLTlpNFlVbXhnTmFOWjUtZ19zRUc3RXpmLWhMNjBn?oc=5"
+      },
+      {
+        "source": "디지털포커스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VNUEzRE5xYmYzTkFwUl9FM3Y1RkRzTVZVS0d1ZGw4YnVPUFVHSnFJVjl2eW1FOGpNcEZjVkMzdDRXb0JFdDQ0bjNkTmU5MkRNa3N2cFU3RktkTW1CUzR1NnhPcDNkNXk4bmFTRjBTUmo?oc=5"
       }
     ],
     "products": [
@@ -35,7 +39,7 @@
     ],
     "cves": [],
     "severity": "긴급",
-    "status": "패치 나옴",
+    "status": "악용 중",
     "fixed": [
       "27.3.1",
       "27.4"

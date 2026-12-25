@@ -2,6 +2,21 @@
   {
     "date": "2026-12-24",
     "region": "국내",
+    "type": "랜섬웨어",
+    "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
+    "source": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-24-ce3dcf69.jpg",
+    "credit": {
+      "name": "Vladimir Srajber",
+      "url": "https://www.pexels.com/photo/close-up-of-a-bunch-of-cables-plugged-into-a-device-13963756/",
+      "id": 13963756
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
     "type": "개인정보 유출",
     "title": "금융권 해킹 피해 확산 5만 명 정보 유출 | 애프터마켓 (20261224)",
     "source": "이데일리TV",
