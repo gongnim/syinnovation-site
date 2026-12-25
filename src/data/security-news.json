@@ -2,17 +2,24 @@
   {
     "date": "2026-12-24",
     "region": "국내",
-    "type": "랜섬웨어",
-    "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
-    "source": "KBS 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
-    "auto": true,
+    "type": "해킹",
+    "title": "연세대, 대표 홈페이지 서버 침입 신고…경찰 랜섬웨어 여부 수사",
+    "source": "뉴시스",
+    "url": "https://www.newsis.com/view/NISX20261224_0003923818",
     "image": "/images/security/auto/2026-12-24-ce3dcf69.jpg",
     "credit": {
       "name": "Vladimir Srajber",
       "url": "https://www.pexels.com/photo/close-up-of-a-bunch-of-cables-plugged-into-a-device-13963756/",
       "id": 13963756
-    }
+    },
+    "slug": "yonsei-2026-12",
+    "org": "연세대학교",
+    "aka": [
+      "연세대",
+      "Yonsei University",
+      "Yonsei"
+    ],
+    "summary": "연세대 대표 홈페이지 서버에 외부 침입이 있어 학교가 경찰에 신고했고, 경찰은 랜섬웨어 공격인지 수사하고 있습니다(뉴시스·YTN 보도 기준)."
   },
   {
     "date": "2026-12-24",

@@ -768,5 +768,10 @@
     "title": "Watcha: external attack leaks personal data of 695 members",
     "summary": "Streaming service Watcha was hit by an external attack that leaked 1,289 gift records of 694 members and the account information of one member (according to the company).",
     "org": "Watcha"
+  },
+  "https://www.newsis.com/view/NISX20261224_0003923818": {
+    "title": "Yonsei University reports intrusion into its main website server; police probe possible ransomware",
+    "summary": "An outsider broke into the server of Yonsei University's main website, the university reported it to the police, and the police are investigating whether it was a ransomware attack (according to Newsis and YTN).",
+    "org": "Yonsei University"
   }
 }

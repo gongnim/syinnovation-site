@@ -7660,5 +7660,63 @@
         "url": "https://www.boannews.com/news/articleView.html?idxno=148226"
       }
     ]
+  },
+  "yonsei-2026-12": {
+    "overview": [
+      "Yonsei University learned on 2026-12-24 that a server had been hacked and asked the police to investigate (according to the police, as reported by Newsis). The Seoul Metropolitan Police Agency's cyber investigation unit went to the campus and is establishing what happened. Reports say the attack is suspected to be ransomware.",
+      "The intrusion was into the server of the university's main website. The university said it is checking whether database information of other systems linked to the website leaked (according to the university, as reported by YTN).",
+      "The university is also reported to have received a threatening email demanding payment (according to Newsis and YTN). Whether any data was actually encrypted or leaked has not been confirmed (according to News1).",
+      "Yonsei also suffered a hack of its portal service two months earlier. The personal data of about 15,000 people, including current students and graduates, leaked at that time (according to News1)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "At about noon, abnormal access from outside to the main website was identified (according to News1)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "In the afternoon, the university learned of the server hack and reported it to the police. The Seoul Metropolitan Police Agency's cyber investigation unit went to the scene (according to Newsis and SBS)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "The university also reported the incident to the Ministry of Education's cyber safety center and the Korea Internet & Security Agency (according to SBS)."
+      }
+    ],
+    "impact": [
+      "The intrusion was confirmed on the main website server (according to the university, as reported by YTN).",
+      "The personal data of some members may have leaked; whether it did and how far is under investigation (according to News1).",
+      "Whether data was encrypted or leaked has not been confirmed (according to News1).",
+      "A threatening email demanding payment is reported to have been received (according to Newsis and YTN)."
+    ],
+    "cause": [
+      "The attacker and the intrusion route have not been disclosed. Reports say the attack is suspected to be ransomware, but the police are still investigating whether it was. The police plan to establish the intrusion route and the scope of damage through an on-site investigation (according to Newsis and SBS)."
+    ],
+    "response": [
+      "The university reported the incident to the police, asking for an investigation. It also reported it to the Ministry of Education's cyber safety center and the Korea Internet & Security Agency (according to SBS).",
+      "The Seoul Metropolitan Police Agency's cyber investigation unit went to the scene after the report and is establishing the circumstances (according to Newsis and YTN).",
+      "The university is checking whether database information of other systems linked to the website leaked (according to the university, as reported by YTN)."
+    ],
+    "sources": [
+      {
+        "outlet": "Newsis",
+        "date": "2026-12-24",
+        "url": "https://www.newsis.com/view/NISX20261224_0003923818"
+      },
+      {
+        "outlet": "SBS",
+        "date": "2026-12-24",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909266"
+      },
+      {
+        "outlet": "YTN",
+        "date": "2026-12-24",
+        "url": "https://www.ytn.co.kr/_ln/0103_202612242324096459"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-25",
+        "url": "https://www.news1.kr/society/incident-accident/6398606"
+      }
+    ]
   }
 }
