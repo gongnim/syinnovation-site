@@ -783,5 +783,15 @@
     "title": "Naver Cloud public-sector cloud breached; admin emails and phone numbers of some customers leaked",
     "summary": "An outside attacker gained abnormal access to the managed Kubernetes service (NKS) on Naver Cloud's cloud for public institutions, and the email addresses and phone numbers of some customers' administrator accounts were leaked (according to Naver Cloud, as reported by Boan News).",
     "org": "Naver Cloud"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148240": {
+    "title": "Recruitment firm Careernet confirms leak of member data and résumés; ransomware group Gunra claims it took 50GB",
+    "summary": "Careernet, which runs the job portal Career, said that member information, résumés and job competency test results were leaked (according to the company's notice, as reported by Dailysecu). The ransomware group Gunra claims it took 50GB and published screenshots of a member list (according to Boan News).",
+    "org": "Careernet"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148249": {
+    "title": "GIST supercomputing centre AI platform accessed without authorisation; data of 329 members copied",
+    "summary": "An outsider gained unauthorised access to the AI platform of the supercomputing centre at the Gwangju Institute of Science and Technology and copied a database holding the details of 329 members, including former members (according to GIST's notice, as reported by Boan News).",
+    "org": "Gwangju Institute of Science and Technology (GIST)"
   }
 }

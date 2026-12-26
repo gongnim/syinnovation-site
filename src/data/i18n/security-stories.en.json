@@ -7848,5 +7848,122 @@
         "url": "https://www.thelec.kr/news/articleView.html?idxno=67409"
       }
     ]
+  },
+  "careernet-2026-12": {
+    "overview": [
+      "The recruitment firm Careernet posted a notice of a personal data leak on its website on 2026-12-24. The company found that information leaked from its job portal Career and from C16, its AI job competency test service (according to the company's notice, as reported by Dailysecu).",
+      "Two days earlier, the ransomware group Gunra had claimed an attack on Careernet. Gunra said it took 50GB of data. After its negotiation deadline passed, it posted screenshots of what appears to be a member list on its dark web leak site (according to Boan News).",
+      "The company has not said whether the leak is linked to Gunra's claim. The total number of people affected, the amount of data actually taken and whether ransomware was deployed have not been disclosed (according to Dailysecu).",
+      "The company is reported to be separate from CareerNet (career.go.kr), the Ministry of Education's career information service (according to Dailysecu)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "event": "Gunra listed Careernet as a victim and claimed it had stolen 50GB of data. It set a one-day negotiation deadline (according to Boan News)."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Gunra's claim was first reported in the Korean press. The company had made no official statement at that point (according to Dailysecu)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "The company became aware of the personal data leak at about 6:50 a.m. In the afternoon it posted a notice of the leak on its website (according to the company's notice, as reported by Dailysecu)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "It was reported that Gunra had posted six screenshots on its leak site after the negotiation deadline passed (according to Boan News)."
+      }
+    ],
+    "impact": [
+      "Member information, résumé information and hashed passwords leaked from the job portal Career (according to the company's notice, as reported by Dailysecu).",
+      "Member information, test results and hashed passwords leaked from the AI job competency test C16 (according to the company's notice, as reported by Dailysecu).",
+      "The company said it does not collect resident registration numbers (according to Dailysecu).",
+      "The total number of people affected has not been disclosed (according to Dailysecu).",
+      "The screenshots Gunra posted show user IDs, names, dates of birth, mobile phone numbers, email addresses and home addresses (according to Boan News).",
+      "Gunra claims it took 50GB of data, but the amount actually taken has not been confirmed (according to Dailysecu)."
+    ],
+    "cause": [
+      "The cause of the leak and the intrusion path have not been disclosed. The company is analysing system access records and security logs to establish how the breach happened and how far it went (according to Dailysecu).",
+      "Gunra is known as a group that uses double extortion, taking data and then threatening to publish it (according to Boan News). However, a direct link between Gunra's claim and the leak the company confirmed has not been established (according to Dailysecu)."
+    ],
+    "response": [
+      "The company is carrying out access controls and security checks. It is also reporting to the authorities and notifying members (according to the company's notice, as reported by Dailysecu).",
+      "The company told members to change their passwords. It also warned them to watch for suspicious text messages and emails posing as job offers (according to the company's notice, as reported by Dailysecu)."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-24",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148240"
+      },
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-25",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494"
+      },
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-23",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210452"
+      }
+    ]
+  },
+  "gist-2026-12": {
+    "overview": [
+      "The Gwangju Institute of Science and Technology (GIST) said that members' personal data leaked from the AI platform (OpenHPC) of its supercomputing centre. An outside attacker gained unauthorised access to the platform and copied the database that stores member information (according to GIST's notice, as reported by Boan News).",
+      "The data covers 329 people, including former members. It includes names, user IDs, converted password values, mobile phone numbers, email addresses and affiliations. The items may differ from user to user (according to GIST's notice, as reported by Boan News and Dailysecu).",
+      "Whether the copied data was actually taken off the platform is under investigation. The intrusion path and the vulnerability used have not been disclosed (according to Dailysecu)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "event": "For about 30 minutes, from 5:45 p.m. to 6:15 p.m., an attacker accessed the platform without authorisation and copied the member database (according to GIST's notice, as reported by Boan News)."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "GIST found signs of the breach. It blocked the suspicious connections, revoked the rights of suspicious accounts, and replaced administrator credentials and server authentication keys (according to Boan News)."
+      },
+      {
+        "date": "2026-12-22",
+        "event": "GIST cut the network for the whole affected system. It reported the incident to the Personal Information Protection Commission and other authorities (according to Boan News and Dailysecu)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "GIST posted a data leak notice and an apology on its website. It began notifying the users whose data was confirmed leaked (according to Vegan News)."
+      }
+    ],
+    "impact": [
+      "The data of 329 members, including former members, was copied (according to GIST's notice, as reported by Boan News).",
+      "The items are names, user IDs, converted password values, mobile phone numbers, email addresses and affiliations (according to GIST's notice, as reported by Boan News).",
+      "Whether the copied data left the platform is under investigation (according to Boan News).",
+      "No leak of workspace assets such as AI training data and research material has been confirmed so far (according to Dailysecu).",
+      "The platform service is suspended and no date for its return has been set (according to Boan News)."
+    ],
+    "cause": [
+      "GIST described the incident as illegal access from outside. Who the attacker was, how they got in and which vulnerability was used have not been disclosed (according to Boan News and Dailysecu). The authorities are investigating."
+    ],
+    "response": [
+      "On the day it found signs of the breach, GIST blocked the suspicious connections. It disabled suspicious accounts and revoked their rights. It also replaced administrator credentials and server authentication keys (according to Boan News).",
+      "The next day it cut the network for the whole affected system to prevent further damage. It reported the incident to the Personal Information Protection Commission and other authorities (according to Boan News and Dailysecu).",
+      "GIST posted an apology on its website and is notifying the affected users individually. Where it has no contact details, the website notice stands in for individual notification. Workspace users are told separately which items apply to them and what to do (according to Vegan News).",
+      "GIST plans to cooperate with the authorities' investigation and to resume the service after checking the system's safety. It said it will announce the date later (according to Boan News)."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-26",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148249"
+      },
+      {
+        "outlet": "Dailysecu",
+        "date": "2026-12-26",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497"
+      },
+      {
+        "outlet": "Vegan News",
+        "date": "2026-12-26",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=430767"
+      }
+    ]
   }
 }

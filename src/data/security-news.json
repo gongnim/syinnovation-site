@@ -3,25 +3,50 @@
     "date": "2026-12-26",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출",
+    "title": "GIST 슈퍼컴퓨팅센터 AI 플랫폼 무단 접근…회원 329명 정보 복사",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRjFjcmZ5NDF2MjFzVmxlQjZoXzFJRGJHTmszdlVJT1UzOXVtMy1lUVRldlB0NXdVLVF4TzRmU3ZObmxRLU8zekhqbDQtZTNuSzFOZzl5NEx5U0ctczNWUy1rNVhCbkpTdHdB?oc=5",
-    "auto": true
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148249",
+    "image": "/images/security/auto/2026-12-26-3293dbd8.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/computer-server-in-data-center-room-17489156/",
+      "id": 17489156
+    },
+    "slug": "gist-2026-12",
+    "org": "광주과학기술원(GIST)",
+    "aka": [
+      "GIST",
+      "광주과학기술원",
+      "지스트",
+      "Gwangju Institute of Science and Technology",
+      "OpenHPC"
+    ],
+    "summary": "광주과학기술원 슈퍼컴퓨팅센터 AI 플랫폼에 외부인이 무단 접근해 탈퇴 회원을 포함한 329명의 회원정보가 담긴 데이터베이스를 복사했습니다(GIST 공지, 보안뉴스 보도 기준)."
   },
   {
     "date": "2026-12-24",
     "region": "국내",
-    "type": "랜섬웨어",
-    "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+    "type": "개인정보 유출",
+    "title": "채용 전문기업 커리어넷, 회원정보·이력서 유출 확인…랜섬웨어 조직 ‘건라’는 50GB 탈취 주장",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5",
-    "auto": true,
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148240",
     "image": "/images/security/auto/2026-12-24-159c697d.jpg",
     "credit": {
       "name": "Christina Morillo",
       "url": "https://www.pexels.com/photo/female-engineer-leaning-on-glass-1181338/",
       "id": 1181338
-    }
+    },
+    "slug": "careernet-2026-12",
+    "org": "커리어넷",
+    "aka": [
+      "커리어",
+      "Careernet",
+      "Career",
+      "C16",
+      "건라",
+      "Gunra"
+    ],
+    "summary": "취업포털 ‘커리어’를 운영하는 커리어넷이 회원정보와 이력서, 직무역량검사 결과가 유출됐다고 공지했습니다(회사 공지, 데일리시큐 보도 기준). 랜섬웨어 조직 건라는 50GB를 가져갔다고 주장하며 회원 목록 캡처를 공개했습니다(보안뉴스 보도 기준)."
   },
   {
     "date": "2026-12-26",
