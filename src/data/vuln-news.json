@@ -1,6 +1,22 @@
 [
   {
     "date": "2026-12-24",
+    "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10N1V3dnZGV0NONmg1WlpkaFdVMWd4RTdYZHVoRGNUWUdPR0s2V0t1bXhwcTNwUVJtZjd2TjZLMG1DX25Jd1VoX2dXdjVVak9ZeFE4UmxPSnE1UFJjem91S0VtYWVISk1WeFNBYw?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "서비스나우 AI 플랫폼",
+    "nameEn": "AI",
+    "slug": "2026-12-24-ai-vulnerability"
+  },
+  {
+    "date": "2026-12-24",
     "title": "서비스나우 제로데이 취약점 공격 포착",
     "source": "디일렉",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TeXpyS0V2Q0U4N1BSd2V5eVh2YzVGRVRQc296ekxMQ3NFaW91QW1Qb0w1S25ObzV1Z0g0R0JKcW5Va2hOalhwbDI3OVFOM1BOdmwzbHhON1NwX2ppaG8yY3k0eVJwQQ?oc=5",

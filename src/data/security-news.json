@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-26",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRjFjcmZ5NDF2MjFzVmxlQjZoXzFJRGJHTmszdlVJT1UzOXVtMy1lUVRldlB0NXdVLVF4TzRmU3ZObmxRLU8zekhqbDQtZTNuSzFOZzl5NEx5U0ctczNWUy1rNVhCbkpTdHdB?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-24",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTmkzTGJQVWt5eGZDTlRVLVFlY3c3VjNQWWtMcTFHTnQyZXpFc2FjT1ZZU0lHNUJ0YUlvMVpDQ1BaenktRER2UF85MUd3VnNpYmhaS2FpeWlGZDB3X1FWR1lvbk9YVk9YQjVJ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-24-159c697d.jpg",
+    "credit": {
+      "name": "Christina Morillo",
+      "url": "https://www.pexels.com/photo/female-engineer-leaning-on-glass-1181338/",
+      "id": 1181338
+    }
+  },
+  {
+    "date": "2026-12-26",
     "region": "해외",
     "type": "개인정보 유출",
     "title": "일본골프협회 홈페이지 서버 해킹, 선수 약 1만2,400명 개인정보 유출",
