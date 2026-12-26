@@ -773,5 +773,15 @@
     "title": "Yonsei University reports intrusion into its main website server; police probe possible ransomware",
     "summary": "An outsider broke into the server of Yonsei University's main website, the university reported it to the police, and the police are investigating whether it was a ransomware attack (according to Newsis and YTN).",
     "org": "Yonsei University"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148247": {
+    "title": "Japan Golf Association website server hacked, personal data of about 12,400 players leaked",
+    "summary": "The Japan Golf Association (JGA) website server was accessed without authorization, and the personal information of about 12,400 professional and amateur players registered in its competition management system was leaked (according to the JGA).",
+    "org": "Japan Golf Association (JGA)"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148245": {
+    "title": "Naver Cloud public-sector cloud breached; admin emails and phone numbers of some customers leaked",
+    "summary": "An outside attacker gained abnormal access to the managed Kubernetes service (NKS) on Naver Cloud's cloud for public institutions, and the email addresses and phone numbers of some customers' administrator accounts were leaked (according to Naver Cloud, as reported by Boan News).",
+    "org": "Naver Cloud"
   }
 }

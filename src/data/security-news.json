@@ -3,25 +3,48 @@
     "date": "2026-12-26",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "일본골프협회 웹사이트 해킹당해 선수 1만2천여명 개인정보 유출",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOdzVpS3RhZkVkajBSRjJmXzg3T0NKQ2pmb3pRdlloZ0hPSGdWTGdIM1llRl8tbXJzemhvWGoxUkFGUjd3dElUeEJYcVlzU1NKLWs3ZmljMl96dVnSAWBBVV95cUxPZHRORkFyYkFkX0s2Vm9DcjdnVmNEakpvU2NoV0toMXNSSENjSENkQWl2WVFXejRfdkFtaEhKMXRKXzVpa25EZnhVamdNMUVNdkR1UmtYUW1sbGU2WjNoUzM?oc=5",
-    "auto": true
+    "title": "일본골프협회 홈페이지 서버 해킹, 선수 약 1만2,400명 개인정보 유출",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148247",
+    "slug": "jga-2026-12",
+    "org": "일본골프협회(JGA)",
+    "aka": [
+      "JGA",
+      "Japan Golf Association",
+      "日本ゴルフ協会",
+      "일본 골프협회",
+      "일본골프협회"
+    ],
+    "summary": "일본골프협회(JGA) 홈페이지 서버가 무단 접근을 당해, 경기 운영 시스템에 등록된 프로·아마추어 선수 약 1만2,400명의 개인정보가 유출됐습니다(JGA 발표 기준).",
+    "image": "/images/security/auto/2026-12-26-jga.jpg",
+    "credit": {
+      "name": "Lucie Liz",
+      "url": "https://www.pexels.com/photo/green-golf-field-during-daytime-5384079/",
+      "id": 5384079
+    }
   },
   {
     "date": "2026-12-25",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+    "title": "네이버클라우드 공공기관용 클라우드 침해, 일부 고객사 관리자 이메일·전화번호 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
-    "auto": true,
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
     "image": "/images/security/auto/2026-12-25-7e53e7fa.jpg",
     "credit": {
       "name": "panumas nikhomkhai",
       "url": "https://www.pexels.com/photo/light-on-computer-17489153/",
       "id": 17489153
-    }
+    },
+    "slug": "navercloud-2026-12",
+    "org": "네이버클라우드",
+    "aka": [
+      "네이버 클라우드",
+      "네이버클라우드플랫폼",
+      "NAVER Cloud",
+      "NCP"
+    ],
+    "summary": "네이버클라우드의 공공기관용 클라우드 관리형 쿠버네티스 서비스(NKS)에 외부 공격자가 비정상적으로 접근해, 일부 고객사 관리자 계정의 이메일 주소와 전화번호가 유출됐습니다(네이버클라우드 설명, 보안뉴스 보도 기준)."
   },
   {
     "date": "2026-12-25",

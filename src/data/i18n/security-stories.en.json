@@ -7718,5 +7718,135 @@
         "url": "https://www.news1.kr/society/incident-accident/6398606"
       }
     ]
+  },
+  "jga-2026-12": {
+    "overview": [
+      "The Japan Golf Association (JGA) announced on Dec 25, 2026 that its website server had been accessed without authorization and that players' personal information had been leaked. Those affected are about 12,400 professional and amateur players registered in its competition management system (according to the JGA).",
+      "The JGA confirmed the unauthorized access on Dec 10 after a tip from an outside security firm, and took its website offline. Its investigation then found that the player data had been taken between Dec 1 and Dec 2 (according to the JGA).",
+      "The leaked data includes names, addresses, phone numbers and email addresses. For some players it also includes the bank account details used to receive prize money. The JGA said credit card information and passwords were not included. The intrusion method and the attacker have not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "event": "Between Dec 1 and Dec 2, personal information of players registered in the competition management system was taken without authorization (according to the JGA)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "The JGA received a tip from an outside security firm and confirmed unauthorized access to its website server. It took the website offline."
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The JGA reported the incident to Japan's Personal Information Protection Commission (according to the JGA)."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "The JGA announced the leak and apologized. From this day it began notifying affected people one by one at their registered email addresses."
+      }
+    ],
+    "impact": [
+      "Personal information of about 12,400 professional and amateur players was leaked (according to the JGA).",
+      "The items that may have been leaked are name, gender, date of birth, address, phone number and email address. They differ from person to person depending on what was registered (according to the JGA).",
+      "Member ID, member card ID, GLID number, affiliated club, handicap index and competition registration status are also included (according to the JGA).",
+      "Profile details such as height, weight, blood type, birthplace, school and grade, and the names and phone numbers of managers and similar contacts, are also included (according to the JGA).",
+      "For some players, the bank account details used to receive prize money (financial institution, branch, account type, account number, account holder) were included. The number of such players has not been disclosed.",
+      "The JGA said credit card information and passwords were not included.",
+      "No leak was confirmed from the handicap management system (J-sys) or the JGA Junior member site (according to the JGA)."
+    ],
+    "cause": [
+      "The JGA said its website server was accessed without authorization. In the process, player data registered in the competition management system was taken. The intrusion method and the attacker have not been disclosed.",
+      "The JGA learned of the incident from a tip by an outside security firm, not from its own detection. About eight days passed between the data being taken and the access being confirmed (according to the JGA).",
+      "Player personal information stored on the website server may also have been leaked. The JGA is still investigating this. Whether the leaked data has been misused has not been disclosed."
+    ],
+    "response": [
+      "The JGA took its website offline and changed its authentication credentials. On Dec 14 it reported the incident to the Personal Information Protection Commission (according to the JGA).",
+      "The JGA is preparing an investigation by an outside specialist organization. It also said it will strengthen its system security measures and its personal information management. It plans to reopen the website in stages after confirming it is safe, and has not said when.",
+      "Since Dec 25 the JGA has been notifying affected people one by one at their registered email addresses. It also opened an inquiry desk. The desk is closed from Dec 29, 2026 to Jan 5, 2027, and inquiries received in that period will be answered from Jan 6.",
+      "The JGA said emails, text messages or calls impersonating the association or financial institutions may follow. It said it never asks for passwords or credit card numbers by phone or email."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-26",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148247"
+      },
+      {
+        "outlet": "Japan Golf Association (JGA) notice",
+        "date": "2026-12-25",
+        "url": "https://www.jga.or.jp/"
+      },
+      {
+        "outlet": "Jiji Press",
+        "date": "2026-12-25",
+        "url": "https://www.jiji.com/jc/article?k=2026122500471&g=spo"
+      },
+      {
+        "outlet": "Golf no News (eGolf)",
+        "date": "2026-12-25",
+        "url": "https://egolf.jp/tournews/266449/"
+      }
+    ]
+  },
+  "navercloud-2026-12": {
+    "overview": [
+      "Naver Cloud said on December 25, 2026 that its cloud for public institutions had suffered a security breach. The service hit was its managed Kubernetes service (NKS). Kubernetes is open-source technology for deploying and managing containers across many servers. The company said it had detected abnormal access attempts by an outside attacker (according to Boan News).",
+      "According to the company, the leaked information is the email addresses and phone numbers of some customers' administrator accounts needed to set up NKS. The company said the harm is limited to the administrator accounts of some customers and that people who use those public institutions' services were not affected. The number of affected customers and their names have not been disclosed.",
+      "The exact cause, the intrusion path and the scale of the leak are under investigation with the relevant agencies (according to Boan News). On the same day, Naver Cloud applied security measures to all customers of its public, private and financial clouds (according to The Elec)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "event": "MBC reported, citing an email Naver Cloud sent to customers, that the intrusion took place at 3:26 a.m. on this day. ZDNet Korea reported that the company detected abnormal access attempts against NKS on this day."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "The Elec reported that Naver Cloud detected the abnormal access attempts on this day and reported them to the Personal Information Protection Commission (PIPC) and the Korea Internet & Security Agency (KISA). Outlets differ on the detection date, giving either December 22 or 23."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "Naver Cloud emailed customers about the incident at night (according to MBC)."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "Naver Cloud disclosed the breach and the leak of administrator information. On the same day it told all cloud customers that temporary authentication keys had been deactivated and some API functions restricted (according to The Elec and ZDNet Korea)."
+      }
+    ],
+    "impact": [
+      "The email addresses and phone numbers of some customers' administrator accounts needed to set up NKS were leaked (according to Naver Cloud, as reported by Boan News).",
+      "The company said the harm is limited to the administrator accounts of some customers using NKS on the public-sector cloud, and that users of those institutions' services were not affected (according to Boan News).",
+      "The number of affected customers, their names and the number of leaked records have not been disclosed.",
+      "One customer told MBC that its operator ID, password and authentication key values were stolen. This is not in the company's statement and has not been confirmed by other reports (according to MBC).",
+      "All customers of the public, private and financial clouds have to reissue their temporary authentication keys and cannot use some account management functions through the API (according to The Elec)."
+    ],
+    "cause": [
+      "An outside attacker gained abnormal access to NKS on the cloud for public institutions. The attacker has not been identified publicly. The exact cause and intrusion path are under investigation with the relevant agencies (according to Boan News).",
+      "MBC reported Naver Cloud's explanation that the attacker appears to have stolen an API authentication key by an unknown method, then broken in and obtained some customer information. How the key was taken has not been disclosed."
+    ],
+    "response": [
+      "Naver Cloud said it blocked external access and discarded the administrator authentication credentials as soon as it became aware of the incident. It reported the breach to the Personal Information Protection Commission (PIPC), the Korea Internet & Security Agency (KISA) and other relevant agencies (according to Boan News).",
+      "On December 25 it announced measures covering all customers of its public, private and financial clouds. It deactivated every temporary authentication key (STS) already issued. It also restricted Access Key creation through the API, and the creation, modification and password reset of Sub Accounts through the API, until further notice (according to The Elec).",
+      "The restricted functions remain available in the management console. Existing Access Keys can still be used, and the company will separately notify customers whose Access Keys are subject to security measures (according to The Elec and ZDNet Korea)."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-25",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148245"
+      },
+      {
+        "outlet": "MBC",
+        "date": "2026-12-25",
+        "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-25",
+        "url": "https://zdnet.co.kr/view/?no=20261225210458"
+      },
+      {
+        "outlet": "The Elec",
+        "date": "2026-12-26",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=67409"
+      }
+    ]
   }
 }
