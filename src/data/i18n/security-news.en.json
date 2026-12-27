@@ -803,5 +803,10 @@
     "title": "Orion: outside intrusion into partner portal and some internal systems leaks 2,440 personal records",
     "summary": "Orion's partner portal (the Win-Win Cooperation Portal System) and some internal systems were intruded from outside, and 2,440 personal records, including resident registration numbers, were leaked (according to Orion).",
     "org": "Orion"
+  },
+  "https://www.fnnews.com/news/202612271527444324": {
+    "title": "Toss: data of 4,507 affiliate and partner employees leaked after its outside security vendor was hacked",
+    "summary": "An outside security vendor used by Toss was hacked and an access key was stolen; the key was used to look up an internal work tool, leaking personal data of 4,507 employees of Toss affiliates and partner companies (according to Toss's notice).",
+    "org": "Toss"
   }
 }

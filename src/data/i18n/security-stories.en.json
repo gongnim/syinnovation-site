@@ -8078,5 +8078,62 @@
         "url": "https://www.news1.kr/industry/distribution/6399280"
       }
     ]
+  },
+  "toss-2026-12": {
+    "overview": [
+      "Viva Republica, the operator of the financial platform Toss, announced that personal data of 4,507 employees of its affiliates and partner companies was leaked (according to Toss's notice). An outside security vendor that Toss used was hacked first. In the process, the attacker took the access key Toss had issued to that vendor.",
+      "The attacker used the stolen key to reach an internal work tool at Toss and look up employee information. For affiliate employees, the data covers name, company name, work email, profile photo and internal management number. For partner company employees, it covers name, company name, work email, account ID and profile photo. The items leaked may differ from person to person (according to Financial News).",
+      "Toss said it found no sign of a breach in the Toss app, where customer data is stored, or in its financial service systems (according to Etoday and Korea Economic TV). The exact scope of the leak is under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "From 4:47 a.m. to 9:30 a.m., the attacker used the stolen access key to reach an internal work tool at Toss and look up employee information (according to Toss's notice)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "Toss became aware of the incident at 5:02 p.m. It reportedly learned of it through a notice from the outside vendor (according to Financial News)."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "Toss posted a notice of the personal data leak on its website."
+      }
+    ],
+    "impact": [
+      "Personal data of 4,507 employees of affiliates and partner companies was leaked (according to Toss's notice).",
+      "Those affected include current and former affiliate employees and some partner company staff (according to Financial News and Korea Economic TV).",
+      "The leaked items are name, company name, work email, profile photo, internal management number and account ID.",
+      "No sign of a breach was found in the Toss app or financial service systems (according to Toss)."
+    ],
+    "cause": [
+      "The hacked vendor was reported to be Nightfall, a US data loss prevention company (according to Financial News and the Korea Economic Daily). It provides a service that finds sensitive information in its customers' work tools, and receives access keys from customers for that purpose. While hacking the vendor, the attacker took the access key Toss had issued.",
+      "The attacker reached Toss's internal work tool with a properly issued key. Which work tool it was and who the attacker is have not been disclosed. How the outside vendor was hacked is also not known."
+    ],
+    "response": [
+      "After learning of the incident, Toss disconnected the security solution and revoked the stolen access key. It also blocked IP addresses suspected to belong to the attacker. It reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA) (according to Toss's notice).",
+      "Toss asked people to be careful with text messages, emails and calls from unknown sources. A Toss official apologised for the inconvenience and said the company would work to prevent a recurrence (according to Financial News)."
+    ],
+    "sources": [
+      {
+        "outlet": "Financial News",
+        "date": "2026-12-27",
+        "url": "https://www.fnnews.com/news/202612271527444324"
+      },
+      {
+        "outlet": "Etoday",
+        "date": "2026-12-27",
+        "url": "https://www.etoday.co.kr/news/view/2665543"
+      },
+      {
+        "outlet": "Economic Review",
+        "date": "2026-12-27",
+        "url": "https://www.econovill.com/news/articleView.html?idxno=762334"
+      },
+      {
+        "outlet": "Korea Economic TV",
+        "date": "2026-12-27",
+        "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270070"
+      }
+    ]
   }
 }
