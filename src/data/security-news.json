@@ -3,19 +3,46 @@
     "date": "2026-12-27",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "오리온, 협력사 포털 외부 공격 받아… 개인정보 2440건 유출",
-    "source": "Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTlZMZi1RQVBLT2Vxb1UyT1h6Zld6OWZBVDUtc2d4Q2pMeklONzZMd3pTbmctd0tCeFF6MlI1WnFEVFFUUkptWnZqRDBfREIzYmdNcURhMW9LekI3ZVJxQ1dtb0NJSWtjZXpvalg2LUhuWklpU3dWX0w5MEs4dzM5aDVHdFBBQdIBmgFBVV95cUxPYnN1blZfX3FjWnlaQmMyWUZ4UHpsM1hoN0xManVUMXVKRC1tZlFRLTJ4Smppa3hhSXZ2ZFJzT2JIMUY0OHFYLXhranBhWTV4Vzd0UXVrRzNxTlFfcGYtYlJucVlSWDVBUTd2eV9OZ1otbGY4STNYbndURGFzdXp0MG9KeWd5eDk4MzY1cDJRc2t3LXVPeVJxcTZn?oc=5",
-    "auto": true
+    "title": "오리온, 협력사 포털·일부 내부 시스템 외부 침입으로 개인정보 2,440건 유출",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/2026122737087",
+    "slug": "orion-2026-12",
+    "org": "오리온",
+    "aka": [
+      "Orion",
+      "상생협력포털시스템",
+      "오리온 협력사 포털"
+    ],
+    "summary": "오리온의 협력사 소통용 상생협력포털시스템과 일부 내부 시스템에 외부 침입이 일어나, 주민등록번호를 포함한 개인정보 2,440건이 유출됐습니다(오리온 발표 기준).",
+    "image": "/images/security/auto/2026-12-27-orion.jpg",
+    "credit": {
+      "name": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/person-typing-on-laptop-in-home-office-setting-39219485/",
+      "id": 39219485
+    }
   },
   {
     "date": "2026-12-25",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "관세청 세관신고 웹사이트 해킹…86만 명 개인정보 유출 추정",
-    "source": "KBS 뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ycWdQNXlYcFl5WVA2OFRpOUI4X214SmxIOW4yY2liLWJ5V1QwSFRBVXA3NFl3SjFRaDlLVG9YbklQWmROV1IyRlkyWU9MeGR6TVF0UnI3TDdjX1E?oc=5",
-    "auto": true
+    "title": "관세청, 여행자 휴대품 세관신고 웹 해킹으로 약 86만 명 정보 유출 추정",
+    "source": "SBS",
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808",
+    "slug": "customs-2026-12",
+    "org": "관세청",
+    "aka": [
+      "Korea Customs Service",
+      "KCS",
+      "여행자 휴대품 세관신고 웹",
+      "세관신고 웹사이트"
+    ],
+    "summary": "관세청의 여행자 휴대품 세관신고 웹이 해킹돼 약 86만 명의 이름, 생년월일, 여권번호 앞 3자리 등이 유출된 것으로 추정됩니다(관세청 발표 기준).",
+    "image": "/images/security/auto/2026-12-25-customs.jpg",
+    "credit": {
+      "name": "Gustavo Fring",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-a-couple-with-luggages-7446971/",
+      "id": 7446971
+    }
   },
   {
     "date": "2026-12-25",
@@ -30,7 +57,8 @@
       "name": "Karen W",
       "url": "https://www.pexels.com/photo/grayscale-photo-of-the-new-york-state-capitol-5117228/",
       "id": 5117228
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-26",

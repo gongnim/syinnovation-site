@@ -7965,5 +7965,118 @@
         "url": "https://www.vegannews.co.kr/news/article.html?no=430767"
       }
     ]
+  },
+  "customs-2026-12": {
+    "overview": [
+      "The customs declaration website for travelers' personal goods, run by the Korea Customs Service, was hacked. The website lets travelers who bring in goods above the duty-free limit from abroad file a customs declaration on a phone or similar device instead of a paper form. The Korea Customs Service said on Dec 25, 2026 that it confirmed abnormal access on Dec 22 and blocked it as an emergency measure.",
+      "The Korea Customs Service estimated that the information of about 860,000 people has been leaked so far (according to the Korea Customs Service). The items estimated to have been leaked are name, date of birth, the first three digits of the passport number, part of the customs declaration details, the number of accompanying family members and whether the traveler is a crew member. The exact scale and how it happened are under investigation.",
+      "The Korea Customs Service said it judges this access to be hacking that used AI. How AI was used has not been disclosed. The website started in 2021, and the information accumulated over about five years is reported to be affected (according to SBS)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "event": "The Korea Customs Service confirmed abnormal access on the customs declaration website for travelers' personal goods and took security measures including an emergency block (according to the Korea Customs Service)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "The Korea Customs Service held an emergency meeting to review its response to the incident and ways to prevent further damage."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "The Korea Customs Service disclosed the incident and apologized. It sent a notice by KakaoTalk notification message to everyone whose information is suspected to have been leaked (according to Etoday)."
+      }
+    ],
+    "impact": [
+      "The information of about 860,000 people is estimated to have been leaked (according to the Korea Customs Service). The figure is not final.",
+      "The items estimated to have been leaked are name, date of birth, the first three digits of the passport number, part of the customs declaration details, the number of accompanying family members and whether the traveler is a crew member.",
+      "Only the first three of the nine digits of the passport number are affected, and the rest were masked (according to EBN).",
+      "The information accumulated over about five years since 2021 is reported to be affected (according to SBS).",
+      "The exact scale of the leak is under investigation."
+    ],
+    "cause": [
+      "The Korea Customs Service said it judges this abnormal access to be hacking that used AI. The basis for that judgment and the way AI was used have not been disclosed. The Korea Customs Service explained that it plans to analyze the hacking process and cause in detail.",
+      "The identity of the attacker and the vulnerability used in the intrusion are not known. The time of the first intrusion has not been disclosed either."
+    ],
+    "response": [
+      "Right after confirming the abnormal access, the Korea Customs Service took security measures including an emergency block. It then formed an emergency response team and put an emergency duty system into operation. It also strengthened security monitoring.",
+      "The Korea Customs Service asked the National Intelligence Service (NIS) and the Korea Internet & Security Agency (KISA) for a joint inspection of its systems. It said it is notifying everyone whose information is suspected to have been leaked. The Korea Customs Service apologized to the public and said it will work to prevent a recurrence."
+    ],
+    "sources": [
+      {
+        "outlet": "SBS",
+        "date": "2026-12-25",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808"
+      },
+      {
+        "outlet": "Etoday",
+        "date": "2026-12-25",
+        "url": "https://www.etoday.co.kr/news/view/2665363"
+      },
+      {
+        "outlet": "EBN",
+        "date": "2026-12-25",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735218"
+      },
+      {
+        "outlet": "Sejung Shinmun (taxtimes.co.kr)",
+        "date": "2026-12-26",
+        "url": "https://www.taxtimes.co.kr/news/article.html?no=278420"
+      }
+    ]
+  },
+  "orion-2026-12": {
+    "overview": [
+      "Confectionery maker Orion had an outside intrusion into the \"Win-Win Cooperation Portal System\" it uses to communicate with partner companies, and into some internal systems. The intrusion took place between Dec 23 and Dec 24, 2026 (according to Orion). Orion made this public on Dec 27.",
+      "The leak confirmed so far is 2,440 personal records (according to Orion). Most are personal information of people at partner companies, and 65 records of Orion employee contact details are also included. The leaked items include resident registration numbers.",
+      "The portal is a system Orion opened in 2018 when it introduced online open bidding (according to The Korea Economic Daily). It is used for bid notices for raw materials and equipment, new business proposals and partner registration. The intrusion path and the final scale of the leak are still under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "event": "Between Dec 23 and Dec 24, an outside intrusion occurred on the Win-Win Cooperation Portal System and some internal systems (according to Orion)."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "Orion disclosed the intrusion and the leak of 2,440 personal records, and apologized."
+      }
+    ],
+    "impact": [
+      "The leak confirmed so far is 2,440 personal records (according to Orion).",
+      "Of these, 65 records are contact details of Orion employees.",
+      "The leaked items are name, date of birth, mobile phone number, email, address and resident registration number.",
+      "The information affected was submitted during partner basic information registration, bid registration and new business proposals.",
+      "How many resident registration numbers were leaked has not been disclosed.",
+      "Which internal systems were intruded has not been disclosed."
+    ],
+    "cause": [
+      "Orion explained that an outside intruder viewed, without authorization, personal information in some attachments and posts submitted to the portal. As a response step, it said it revoked cloud access rights that had been misused. However, how those rights were misused, and whether the intrusion started there, has not been disclosed.",
+      "The identity of the attacker and the specific intrusion method are not known. Orion is investigating how the incident happened, based on access logs and related materials."
+    ],
+    "response": [
+      "After confirming the intrusion, Orion temporarily isolated the related servers. It also revoked the misused cloud access rights. It reported the breach to the relevant authorities (according to Orion). The names of the authorities were not reported.",
+      "Orion individually notified the affected partner companies and individuals of what was leaked and how to prevent secondary harm. It also posted the same notice on the portal. Orion said it will work with the relevant authorities to confirm how the incident happened and prevent a recurrence, and apologized."
+    ],
+    "sources": [
+      {
+        "outlet": "The Korea Economic Daily",
+        "date": "2026-12-27",
+        "url": "https://www.hankyung.com/article/2026122737087"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-27",
+        "url": "https://zdnet.co.kr/view/?no=20261227090927"
+      },
+      {
+        "outlet": "Sisa Journal",
+        "date": "2026-12-27",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=398839"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-27",
+        "url": "https://www.news1.kr/industry/distribution/6399280"
+      }
+    ]
   }
 }

@@ -793,5 +793,15 @@
     "title": "GIST supercomputing centre AI platform accessed without authorisation; data of 329 members copied",
     "summary": "An outsider gained unauthorised access to the AI platform of the supercomputing centre at the Gwangju Institute of Science and Technology and copied a database holding the details of 329 members, including former members (according to GIST's notice, as reported by Boan News).",
     "org": "Gwangju Institute of Science and Technology (GIST)"
+  },
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808": {
+    "title": "Korea Customs Service: traveler customs declaration website hacked, data of about 860,000 people estimated leaked",
+    "summary": "The Korea Customs Service's customs declaration website for travelers' personal goods was hacked, and the names, dates of birth, first three digits of passport numbers and other data of about 860,000 people are estimated to have been leaked (according to the Korea Customs Service).",
+    "org": "Korea Customs Service"
+  },
+  "https://www.hankyung.com/article/2026122737087": {
+    "title": "Orion: outside intrusion into partner portal and some internal systems leaks 2,440 personal records",
+    "summary": "Orion's partner portal (the Win-Win Cooperation Portal System) and some internal systems were intruded from outside, and 2,440 personal records, including resident registration numbers, were leaked (according to Orion).",
+    "org": "Orion"
   }
 }
