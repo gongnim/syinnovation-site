@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZ09oT0haYlVyUmhpTmRFNjZ0WW9EUTlaRFJuQnFKRVNZbEZFQXFVUjRUbFpwcVRiYmhkZXU3VVV1M2l4Mk92bEZHclcyRUY3N2RCaDA2alItVFBqZC1YaXpwT2oxQ0dCaHV2Xw?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "CVSS 9.8",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "DB 관리도구 어드미너",
+    "nameEn": "DB",
+    "slug": "2026-12-26-db-rce"
+  },
+  {
     "date": "2026-12-24",
     "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
     "source": "데일리시큐",
