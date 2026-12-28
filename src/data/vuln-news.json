@@ -13,7 +13,9 @@
     "auto": true,
     "name": "DB 관리도구 어드미너",
     "nameEn": "DB",
-    "slug": "2026-12-26-db-rce"
+    "slug": "2026-12-26-db-rce",
+    "youtube": "fqnT1k5BddU",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-24",
@@ -29,7 +31,9 @@
     "auto": true,
     "name": "서비스나우 AI 플랫폼",
     "nameEn": "AI",
-    "slug": "2026-12-24-ai-vulnerability"
+    "slug": "2026-12-24-ai-vulnerability",
+    "youtube": "7UHvtAvzAdQ",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-24",
@@ -44,7 +48,9 @@
     "fixed": [],
     "auto": true,
     "name": "서비스나우",
-    "slug": "2026-12-24-zero-day"
+    "slug": "2026-12-24-zero-day",
+    "youtube": "7UHvtAvzAdQ",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-22",
@@ -77,7 +83,9 @@
       "27.4"
     ],
     "auto": true,
-    "slug": "2026-12-22-iphone-zero-day"
+    "slug": "2026-12-22-iphone-zero-day",
+    "youtube": "tnOXSWGiWBk",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-22",
@@ -93,7 +101,9 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-22-kisa-vulnerability"
+    "slug": "2026-12-22-kisa-vulnerability",
+    "youtube": "RzC917E3cNI",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-22",
@@ -109,7 +119,9 @@
     "auto": true,
     "name": "아파치 트래픽 서버",
     "nameEn": "Apache",
-    "slug": "2026-12-22-apache-vulnerability"
+    "slug": "2026-12-22-apache-vulnerability",
+    "youtube": "LPBH_D7ip9w",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-22",
@@ -125,7 +137,9 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-22-kisa-vulnerability-2"
+    "slug": "2026-12-22-kisa-vulnerability-2",
+    "youtube": "RzC917E3cNI",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-22",
@@ -141,7 +155,9 @@
     "auto": true,
     "name": "KISA",
     "nameEn": "KISA",
-    "slug": "2026-12-22-kisa-vulnerability-3"
+    "slug": "2026-12-22-kisa-vulnerability-3",
+    "youtube": "RzC917E3cNI",
+    "youtubeDate": "2026-12-28"
   },
   {
     "date": "2026-12-22",
