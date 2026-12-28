@@ -808,5 +808,35 @@
     "title": "Toss: data of 4,507 affiliate and partner employees leaked after its outside security vendor was hacked",
     "summary": "An outside security vendor used by Toss was hacked and an access key was stolen; the key was used to look up an internal work tool, leaking personal data of 4,507 employees of Toss affiliates and partner companies (according to Toss's notice).",
     "org": "Toss"
+  },
+  "https://www.industrynews.co.kr/news/articleView.html?idxno=92305": {
+    "title": "Coinbase says a deposit processing bug was exploited on Christmas Day to take company funds",
+    "summary": "A deposit processing bug at the US crypto exchange Coinbase was exploited to take some of the company's own funds. Customer funds were not affected, and the amount lost has not been disclosed (according to the company).",
+    "org": "Coinbase"
+  },
+  "https://zdnet.co.kr/view/?no=20261228091219": {
+    "title": "Mistral AI confirms intruder reached Vibe sandboxes and stole credentials",
+    "summary": "Some of French company Mistral AI’s Vibe sandboxes were accessed without permission in November and system credentials were stolen (according to reports of the company’s statement).",
+    "org": "Mistral AI"
+  },
+  "https://marketin.edaily.co.kr/News/ReadE?newsId=01889286645683112": {
+    "title": "Italian payments firm Nexi says card transaction data was stolen, including some security codes",
+    "summary": "An unauthorized party accessed a system at the Italian payments company Nexi and took some payment transaction data, including card data. Card data tied to about 42,000 transactions was affected (according to the company).",
+    "org": "Nexi"
+  },
+  "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/": {
+    "title": "Canada's Rogers says an internal system was accessed, customer data possibly exposed",
+    "summary": "A third party gained unauthorized access to an internal system used by employees of the Canadian telecom Rogers, and some customers' names, addresses, account numbers and other details may have been accessed (according to the company).",
+    "org": "Rogers"
+  },
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=318634": {
+    "title": "Certificate stolen from Samsung Electronics supplier leads to leak of 1,625 records of staff and other data",
+    "summary": "A certificate taken from a supplier to Samsung Electronics' chip division was used to get into Samsung's work cloud, leaking 1,625 records of employee and other information (according to reports citing material submitted by the Personal Information Protection Commission).",
+    "org": "Samsung Electronics"
+  },
+  "https://www.hankookilbo.com/news/article/A2026122808560002234": {
+    "title": "Vodafone UK says an intruder accessed some customer information",
+    "summary": "An unauthorised third party accessed information about some customers of British operator Vodafone, with fewer than 25,000 affected (according to The Guardian).",
+    "org": "Vodafone"
   }
 }

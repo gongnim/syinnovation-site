@@ -8135,5 +8135,333 @@
         "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270070"
       }
     ]
+  },
+  "coinbase-2026-12": {
+    "overview": [
+      "A bug in deposit processing was exploited at Coinbase, a US crypto exchange. Coinbase said a small amount of its corporate cash was taken (according to the company).",
+      "Coinbase said customer funds and exchange operations were not affected. It also explained that there was no access to its systems or accounts (according to the company).",
+      "The company has not disclosed the exact loss. Reports citing on-chain analysis estimate that about USD 80 million to 86 million was withdrawn. The company has not confirmed these estimates."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "event": "Coinbase detected that a deposit processing bug had been exploited and fixed it (according to the company)."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "After an analysis posted on X reported about USD 80 million in withdrawals, Coinbase acknowledged that company funds had been taken."
+      }
+    ],
+    "impact": [
+      "Some of Coinbase's corporate funds were taken. The company described it only as a small amount.",
+      "On-chain analysis by The Block tracked 43 wallets and estimated the outflows at about USD 86.4 million, or about KRW 115.8 billion (according to Industry News). The company has not confirmed this figure.",
+      "Customer funds were not harmed (according to the company)."
+    ],
+    "cause": [
+      "Coinbase's chief security officer said a deposit processing bug was exploited. Exactly how the bug worked and who exploited it have not been disclosed."
+    ],
+    "response": [
+      "Coinbase said it has fixed the bug. It is pursuing those responsible and working to recover the funds (according to the company)."
+    ],
+    "sources": [
+      {
+        "outlet": "Industry News",
+        "date": "2026-12-27",
+        "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92305"
+      },
+      {
+        "outlet": "Cointelegraph",
+        "date": "2026-12-25",
+        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      },
+      {
+        "outlet": "Fox Business",
+        "date": "2026-12-26",
+        "url": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says"
+      },
+      {
+        "outlet": "Yahoo Finance",
+        "date": "2026-12-27",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-christmas-day-bug-151230321.html"
+      }
+    ]
+  },
+  "mistral-2026-12": {
+    "overview": [
+      "French AI company Mistral AI has confirmed that an unauthorised third party accessed some users’ Vibe sandboxes. A Vibe sandbox is an isolated cloud workspace where the AI runs code. The access took place in November 2026 but became public only in late December.",
+      "The company said some sandboxes created on November 3 and 4 were affected (according to reports of its notice). System credentials were stolen, and the company said it has revoked them. The number of affected users has not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-03",
+        "event": "Unauthorised access hit some Vibe sandboxes created on this day and the next (according to reports of the company’s notice)."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "Mistral AI emailed affected users about the incident (according to Digital Daily)."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "Mistral AI publicly confirmed the security incident (according to Startup Fortune)."
+      }
+    ],
+    "impact": [
+      "System credentials were stolen (according to reports of the company’s statement).",
+      "The sandboxes may have held GitHub source code, uploaded files and session history (according to reports of the customer email).",
+      "Secrets such as passwords, API keys and tokens may also have been exposed (according to Trending Topics).",
+      "The company said it cannot confirm which data was in each sandbox or whether anything was copied (according to reports of its notice)."
+    ],
+    "cause": [
+      "Mistral AI has not disclosed how the intruder got in, who was behind it or what they wanted. It is also not known when the company first detected the access."
+    ],
+    "response": [
+      "Mistral AI said the access was contained within hours. It said it revoked the stolen credentials and shut down all affected sandboxes. It also said it carried out an investigation with the relevant authorities (according to reports of the company’s statement).",
+      "The company notified affected users directly. It advised them to replace passwords and keys that may have been stored in the sandboxes and to check their accounts for unusual activity (according to reports of the customer email)."
+    ],
+    "sources": [
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-28",
+        "url": "https://zdnet.co.kr/view/?no=20261228091219"
+      },
+      {
+        "outlet": "Startup Fortune",
+        "date": "2026-12-28",
+        "url": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/"
+      },
+      {
+        "outlet": "Trending Topics",
+        "date": "2026-12-28",
+        "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/"
+      },
+      {
+        "outlet": "Digital Daily",
+        "date": "2026-12-28",
+        "url": "https://www.ddaily.co.kr/page/view/2026122806155239902"
+      }
+    ]
+  },
+  "nexi-2026-12": {
+    "overview": [
+      "An unauthorized party accessed one of the systems of Nexi, an Italian payments company. Nexi concluded with a high degree of confidence that some payment transaction data, including card data, was taken (according to the company).",
+      "Nexi said card security codes (CVV) were involved in a limited number of cases. Customer contact details were involved in an even smaller number. Card data tied to about 42,000 transactions was affected (according to the company).",
+      "Nexi explained that the exposed data alone is not enough to complete transactions protected by strong authentication, such as app notifications or biometrics."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "event": "Nexi detected unauthorized access to one of its systems and took containment measures (according to the company)."
+      },
+      {
+        "date": "2026-12-21",
+        "event": "Nexi published a notice saying some payment transaction data had been taken."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "Nexi issued a further statement saying about 42,000 transactions were affected."
+      }
+    ],
+    "impact": [
+      "Card data tied to about 42,000 transactions was affected, about 0.0001% of the roughly 42 billion transactions the group handles each year (according to the company).",
+      "Card security codes (CVV) were involved in a limited number of cases, and customer contact details in an even smaller number (according to the company).",
+      "The number of cards and customers affected has not been disclosed."
+    ],
+    "cause": [
+      "It is known that one Nexi system was accessed without authorization. The attacker and the method of intrusion have not been disclosed."
+    ],
+    "response": [
+      "Nexi contained the unauthorized access and stepped up fraud monitoring. It notified authorities, including Italy's data protection authority, and informed the card payment networks. It said it had also informed the affected customers (according to the company).",
+      "Nexi asked users to check their card statements regularly. It told them to contact their card issuer promptly about any payment they do not recognize. It also asked them to be wary of suspicious links and requests for personal information."
+    ],
+    "sources": [
+      {
+        "outlet": "Marketin (Edaily)",
+        "date": "2026-12-28",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01889286645683112"
+      },
+      {
+        "outlet": "Nexi",
+        "date": "2026-12-25",
+        "url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-nota-stampa.pdf"
+      },
+      {
+        "outlet": "Sky TG24",
+        "date": "2026-12-25",
+        "url": "https://tg24.sky.it/cronaca/2026/12/25/nexi-hackeraggio"
+      },
+      {
+        "outlet": "Digital Today",
+        "date": "2026-12-26",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725488"
+      }
+    ]
+  },
+  "rogers-2026-12": {
+    "overview": [
+      "A third party gained unauthorized access to an internal system at Rogers, a Canadian telecom company. The system is used by employees who serve customers in Ontario, New Brunswick, and Newfoundland and Labrador. Some internet and TV customers in those areas may be affected (according to the company).",
+      "The information that may have been accessed includes names, addresses, email addresses, phone numbers and account numbers. Rogers said the system does not contain financial information or passwords (according to the company)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "event": "Rogers identified the incident through its own monitoring (according to the company)."
+      },
+      {
+        "date": "2026-12-26",
+        "event": "Rogers disclosed that customer information may have been accessed."
+      }
+    ],
+    "impact": [
+      "Some customers' names, addresses, email addresses, phone numbers and account numbers may have been accessed (according to the company).",
+      "Financial information such as credit card numbers, dates of birth and passwords was not included (according to the company, as reported by CP24).",
+      "The number of affected customers has not been disclosed."
+    ],
+    "cause": [
+      "It is known that a third party accessed an internal employee system without authorization. Who did it and how have not been disclosed, and the company is investigating."
+    ],
+    "response": [
+      "Rogers said it immediately secured the platform and began an investigation. It also involved law enforcement (according to the company).",
+      "Rogers asked customers not to click suspicious links. It also advised them not to share sensitive information in response to unsolicited requests."
+    ],
+    "sources": [
+      {
+        "outlet": "CP24",
+        "date": "2026-12-26",
+        "url": "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/"
+      },
+      {
+        "outlet": "Global News",
+        "date": "2026-12-26",
+        "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+      },
+      {
+        "outlet": "Marketin (Edaily)",
+        "date": "2026-12-28",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01889286645683112"
+      }
+    ]
+  },
+  "samsung-electronics-2026-12": {
+    "overview": [
+      "Employee phone numbers and other information were leaked from Samsung Electronics. It began with the hacking of a supplier to the Device Solutions (DS) division, which runs the semiconductor business (according to ZDNet Korea, citing material from the Personal Information Protection Commission). The case became known on December 27, 2026, through material released by the office of lawmaker Kim Hyung-yeon of the Rebuilding Korea Party.",
+      "The hacker took a certificate for accessing Samsung's systems from the supplier's source code repository. With it, the hacker entered a document-sharing platform on Samsung's work cloud and downloaded files (according to reports). Neither the supplier nor the attacker has been identified publicly."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "event": "Unauthorised access with the stolen certificate and the leak began. The leak went on for about 51 hours, until December 8 (according to The Elec)."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Samsung Electronics became aware of the leak. The same day it put an app account monitoring service in place (according to reports)."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Samsung Electronics blocked logins from external IP addresses (according to reports)."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "Samsung Electronics reported the leak to the Personal Information Protection Commission."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "The Personal Information Protection Commission opened an investigation."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "The incident became public as material the commission gave to lawmaker Kim's office was reported."
+      }
+    ],
+    "impact": [
+      "A total of 1,625 records were leaked (according to ZDNet Korea).",
+      "In 145 records, names were exposed together with mobile phone numbers (according to reports).",
+      "830 mobile phone numbers were exposed without names (according to reports).",
+      "642 company phone numbers were exposed (according to reports).",
+      "The rest were seven names of staff who handle inquiries and one account ID (according to ZDNet Korea). Some reports put the number of such names at one."
+    ],
+    "cause": [
+      "The starting point was the hacking of the supplier's source code repository. A certificate that allowed access to Samsung Electronics' systems was taken from it. The hacker used that certificate to get into the document-sharing platform (according to reports).",
+      "How the repository was breached has not been disclosed. The Personal Information Protection Commission is checking how the leak happened, its scale, and whether Samsung Electronics met its duty to take safety measures."
+    ],
+    "response": [
+      "Samsung Electronics replaced the certificate of the abused account and deleted the old one. It also put in place a service that watches for abnormal access in real time and blocked logins from external IP addresses (according to reports).",
+      "Samsung Electronics tightened its rules so that operational private keys are generated and stored inside its own controlled environment. It carried out a security audit and training for the affected supplier. The company said it found no sign of further leaks (according to Insight).",
+      "The Personal Information Protection Commission is investigating through requests for documents, on-site inspection and other means. No findings have been announced yet.",
+      "Lawmaker Kim Hyung-yeon said concrete standards are needed for how companies should supervise contractors. Kim said a forum on the subject would be held at the National Assembly on December 28 (according to Straight News)."
+    ],
+    "sources": [
+      {
+        "outlet": "Straight News",
+        "date": "2026-12-28",
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318634"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-27",
+        "url": "https://zdnet.co.kr/view/?no=20261227220133"
+      },
+      {
+        "outlet": "The Elec",
+        "date": "2026-12-27",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=67414"
+      },
+      {
+        "outlet": "Insight",
+        "date": "2026-12-28",
+        "url": "https://www.insight.co.kr/news/587623"
+      }
+    ]
+  },
+  "vodafone-uk-2026-12": {
+    "overview": [
+      "British mobile operator Vodafone said on December 27, 2026 (local time) that a cyberattack led to unauthorised access to some customer information. The company said it identified unauthorised access to limited parts of its digital environment on December 22. According to the company, its investigation confirmed that an unauthorised third party accessed limited information about some customers.",
+      "Fewer than 25,000 customers were affected (according to The Guardian). The company said its communication services were not affected."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "event": "Vodafone identified unauthorised access to limited parts of its digital environment (according to the company)."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "Vodafone emailed affected customers and publicly confirmed the incident (according to The Next Web)."
+      }
+    ],
+    "impact": [
+      "Fewer than 25,000 customers were affected (according to The Guardian).",
+      "Email addresses, contact details and recent device purchases were reportedly among the information accessed (according to a customer notification seen by BleepingComputer).",
+      "For some customers, bank account numbers, sort codes and partial payment card details were reportedly included (according to BleepingComputer).",
+      "Passwords, PINs and online banking logins were reportedly not exposed (according to BleepingComputer).",
+      "Voice, text and data services were not affected (according to the company)."
+    ],
+    "cause": [
+      "Vodafone has not disclosed how the intruder got in. The attacker has not been identified. It is also not known whether any data was copied."
+    ],
+    "response": [
+      "Vodafone said it immediately took the affected systems offline to restrict the access. It said it directly told affected customers what information may have been accessed and how they can protect themselves.",
+      "The company also notified UK authorities and regulators (according to the company). It added that it has detected no further suspicious activity since the incident."
+    ],
+    "sources": [
+      {
+        "outlet": "Hankook Ilbo",
+        "date": "2026-12-28",
+        "url": "https://www.hankookilbo.com/news/article/A2026122808560002234"
+      },
+      {
+        "outlet": "The Next Web",
+        "date": "2026-12-27",
+        "url": "https://thenextweb.com/news/vodafone-uk-data-breach-bank-details-customers"
+      },
+      {
+        "outlet": "Security Affairs",
+        "date": "2026-12-27",
+        "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html"
+      },
+      {
+        "outlet": "Global Economic News",
+        "date": "2026-12-28",
+        "url": "https://www.g-enews.com/article/World/2026/12/2026122810212553218c1ed9d56c_1"
+      }
+    ]
   }
 }

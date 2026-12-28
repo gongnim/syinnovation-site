@@ -2,71 +2,132 @@
   {
     "date": "2026-12-28",
     "region": "해외",
-    "type": "해킹",
-    "title": "\"매주 해킹 100건 발생\" 영국… 이번엔 통신업체 '보다폰' 털렸다",
+    "type": "개인정보 유출",
+    "title": "영국 보다폰, 사이버 공격으로 일부 고객 정보 무단 접근",
     "source": "한국일보",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZU1Z0RWhJbHBhcEFVemt2NFhiaGxlSnU4bHYwamRMY21CaDhRQ1pqSUVWWWZ0Ulc2YU9kT1h4andnNEduSVFlTGxGZ1R0bnFuaDBHX25hR3VzT1gtR1hfSU45MjE1a0FGZjFLRFhB0gFzQVVfeXFMT2QxVEhCeFRXVDBUcmZYSnZwUzRMcjV2Y29nM2huZ3c0VVRCdEZGcldEOWJSUU56dlJTMFdndzBZMHhHNmFQYW0tRWFFT0ZkMkxLTnFZR2tGOGhkeVcyTkcyR21aU0hsQ0FlajhBMXZzUVRjWQ?oc=5",
-    "auto": true,
+    "url": "https://www.hankookilbo.com/news/article/A2026122808560002234",
     "image": "/images/security/auto/2026-12-28-1bb27bb2.jpg",
     "credit": {
       "name": "Wallace Chuck",
       "url": "https://www.pexels.com/photo/tower-with-antennae-15104403/",
       "id": 15104403
-    }
+    },
+    "slug": "vodafone-uk-2026-12",
+    "org": "보다폰",
+    "aka": [
+      "Vodafone",
+      "Vodafone UK",
+      "VodafoneThree",
+      "보다폰 영국"
+    ],
+    "summary": "영국 통신업체 보다폰에서 제3자가 일부 고객 정보에 무단 접근했으며, 영향 고객은 2만5000명 미만입니다(가디언 보도 기준)."
   },
   {
     "date": "2026-12-28",
     "region": "해외",
     "type": "해킹",
-    "title": "프랑스 미스트랄AI 해킹당해...일부 인증정보 탈취",
+    "title": "프랑스 미스트랄AI, 바이브 샌드박스 무단 접근 확인…인증정보 탈취",
     "source": "지디넷코리아",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZ3AzVlNuS2ZkOUdNLTl3NS1nN0xYRkk0dmtLSzE3cEplUVVkRGdwZU1kR2x3NTI4THgwd2pzR24yV0RLeVVkNVhETFVFQlY3WFJpS2RB?oc=5",
-    "auto": true,
+    "url": "https://zdnet.co.kr/view/?no=20261228091219",
     "image": "/images/security/auto/2026-12-28-0f6dc708.jpg",
     "credit": {
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/close-up-of-computer-code-on-a-screen-41691708/",
       "id": 41691708
-    }
+    },
+    "slug": "mistral-2026-12",
+    "org": "미스트랄AI",
+    "aka": [
+      "Mistral AI",
+      "Mistral",
+      "미스트랄"
+    ],
+    "summary": "프랑스 미스트랄AI의 일부 바이브 샌드박스가 11월 무단 접근을 받아 시스템 인증정보가 탈취됐습니다(회사 발표 보도 기준)."
   },
   {
     "date": "2026-12-28",
-    "region": "국내",
-    "type": "해킹",
-    "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "이탈리아 결제기업 넥시, 카드 거래정보 유출…일부 보안코드 포함",
     "source": "마켓인",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jU29HcDlwQk0zVDVCYWdnU21qR2FDRHZnel9Ea2o1bm4ta3dIc1VvSFMzWjVPLUJMRk9nMDNTMWxrRWJFbEUyamFVeVZGUFJmMXdPWkR3VnROM1lIak9LRjA4NlNwRTZEb3RwOVY5THVJT2c?oc=5",
-    "auto": true,
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01889286645683112",
     "image": "/images/security/auto/2026-12-28-88690cc0.jpg",
     "credit": {
       "name": "kaboompics",
       "url": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
       "id": 5239818
+    },
+    "slug": "nexi-2026-12",
+    "org": "넥시",
+    "aka": [
+      "Nexi",
+      "Nexi Group"
+    ],
+    "summary": "이탈리아 결제기업 넥시의 시스템에 무단 접근이 일어나 카드 정보를 포함한 결제 거래 데이터 일부가 빠져나갔습니다. 약 4만2천 건의 거래와 관련된 카드 데이터가 영향을 받았습니다(회사 발표 기준)."
+  },
+  {
+    "date": "2026-12-28",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "캐나다 통신사 로저스, 직원용 시스템 무단 접근…고객정보 노출 가능성",
+    "source": "CP24",
+    "url": "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed/",
+    "slug": "rogers-2026-12",
+    "org": "로저스",
+    "aka": [
+      "Rogers",
+      "Rogers Communications",
+      "로저스 커뮤니케이션스"
+    ],
+    "summary": "캐나다 통신사 로저스의 직원용 내부 시스템에 제3자가 무단 접근해 일부 고객의 이름, 주소, 계정번호 등이 노출됐을 수 있습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-28-rogers-2026-12.jpg",
+    "credit": {
+      "name": "Sami Aksu",
+      "url": "https://www.pexels.com/photo/view-of-a-telecommunication-tower-14356121/",
+      "id": 14356121
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "region": "해외",
+    "type": "해킹",
+    "title": "코인베이스, 성탄절에 입금 처리 버그 악용돼 회사 자금 탈취",
+    "source": "인더스트리뉴스",
+    "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92305",
+    "slug": "coinbase-2026-12",
+    "org": "코인베이스",
+    "aka": [
+      "Coinbase"
+    ],
+    "summary": "미국 가상자산 거래소 코인베이스에서 입금 처리 버그가 악용돼 회사 자금 일부가 빠져나갔습니다. 고객 자금에는 영향이 없으며, 피해액은 공개되지 않았습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-27-coinbase-2026-12.jpg",
+    "credit": {
+      "name": "Simão Moreira",
+      "url": "https://www.pexels.com/photo/gold-round-coins-on-black-textile-10885433/",
+      "id": 10885433
     }
   },
   {
     "date": "2026-12-27",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "코인베이스, 성탄절 해킹 피해…1158억원 규모 유출 추정",
-    "source": "인더스트리뉴스",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15dnRmY3ZQQVNkX1JpSm56Z3Q2aFp1aGFuUlEwT2JmWUNONEMzZldDVlJpNVdDZnI3T1pQZjJlSFBoR05VeDVQdjVSM1VKZnB3ZVhGcHBFanNKbXU2VnVVNnRhRWM4NklBOGdTMkl4RmM4QQ?oc=5",
-    "auto": true
-  },
-  {
-    "date": "2026-12-26",
-    "region": "국내",
-    "type": "해킹",
-    "title": "삼성전자 해킹, 협력사 '뒷문' 공격에 뚫렸다…위탁업체 감독 기준 마련 시급",
+    "title": "삼성전자 협력사 인증서 탈취로 임직원 정보 등 1,625건 유출",
     "source": "스트레이트뉴스",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pakJWdDUtODFyNUQzTzVvcndFVzlCaXRES0FhZURpU2RlSEEzNUE4TnlORTdoVUNOY2RfaUx6WU1WWnJMUERHNWdaN0o4X2hJRmFZVG9zaU0ydVdoQ2dpLXJCOHBPZ2ZzdGpvOG90eXk2LWPSAXdBVV95cUxNQWU5SWFMRnFzVFdUYV9xZzZUY0Z4R1ZpQVBvMWpzSk1pRUVUazAwcFNDakRjMjZ3YWtwRWdqTVF3UWoxTl9CSlZ6WVNQUW54MmJiUjl5dzZmS2EtZ2xFN0NDaWRPUWhLNGhhbmxXbnZIME80UzJkaw?oc=5",
-    "auto": true,
+    "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318634",
     "image": "/images/security/auto/2026-12-26-62326d2f.jpg",
     "credit": {
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/javascript-programming-code-on-dark-screen-41691674/",
       "id": 41691674
-    }
+    },
+    "slug": "samsung-electronics-2026-12",
+    "org": "삼성전자",
+    "aka": [
+      "Samsung Electronics",
+      "삼성전자 DS부문",
+      "삼성 반도체"
+    ],
+    "summary": "삼성전자 반도체 부문 협력사에서 빠져나간 인증서로 삼성전자 업무용 클라우드에 무단 접속이 일어나 임직원 정보 등 1,625건이 유출됐습니다(개인정보보호위원회 제출 자료를 인용한 보도 기준)."
   },
   {
     "date": "2026-12-27",
