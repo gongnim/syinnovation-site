@@ -12,41 +12,68 @@
   {
     "date": "2026-12-28",
     "region": "국내",
-    "type": "개인정보 유출",
-    "title": "GC녹십자, 해킹으로 내부 문서 유출…“핵심 기술 유출 정황 없어”",
-    "source": "팜이데일리",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BcTVrVEpHNGFXTW1aajA5M3lMUUprUDhQTDhjRnpiam0wQzdnTDFLZkJPZzU4a0VfN016VHVZT2Jya0p4ckoySmJybjRBSDVsYlFtdWcxOXJLUDNtLWZ2eGVnZ2xYTWJGUHR2WFJB?oc=5",
-    "auto": true
+    "type": "해킹",
+    "title": "GC녹십자, 사이버 공격으로 내부 업무 문서 일부 유출",
+    "source": "서울경제TV",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612280143",
+    "slug": "greencross-2026-12",
+    "org": "GC녹십자",
+    "aka": [
+      "녹십자",
+      "GC Biopharma",
+      "GC Green Cross"
+    ],
+    "summary": "GC녹십자가 외부 사이버 공격으로 내부 업무 문서 일부가 유출됐다고 밝혔으며, 개인정보와 핵심 기술정보의 유출 정황은 확인되지 않았다고 설명했습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-28-f818f3d1.jpg",
+    "credit": {
+      "name": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/close-up-photo-of-tray-of-test-tubes-6129894/",
+      "id": 6129894
+    }
   },
   {
     "date": "2026-12-28",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "카카오클라우드도 뚫렸다…개인정보 접근 인증키도 유출",
+    "title": "카카오클라우드 관리자 계정 탈취, 개인정보와 접근 인증키 유출",
     "source": "서울경제TV",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyNl91OEVSbEZQS1hqNmZxN0JrRUI1MjNfNGZjVWRKUzBtbjkwakprYTdfUFRsLS0xNW9GRkthZUNEX3JoZzB4bDA5ci1hSTlzR2lpaVpKb0ExbFVqU3FTUXhaZlQ?oc=5",
-    "auto": true,
+    "url": "https://www.sentv.co.kr/article/view/sentv202612280178",
     "image": "/images/security/auto/2026-12-28-453ad827.jpg",
     "credit": {
       "name": "panumas nikhomkhai",
       "url": "https://www.pexels.com/photo/close-up-photo-of-mining-rig-1148820/",
       "id": 1148820
-    }
+    },
+    "slug": "kakaocloud-2026-12",
+    "org": "카카오클라우드",
+    "aka": [
+      "카카오 클라우드",
+      "Kakao Cloud",
+      "카카오엔터프라이즈",
+      "Kakao Enterprise"
+    ],
+    "summary": "카카오클라우드의 관리자 계정이 탈취돼 이용자의 이메일 주소와 사용자명, 비밀번호가 유출됐고 클라우드 접근 인증키도 유출된 정황이 확인됐습니다(카카오엔터프라이즈 공지를 인용한 보도 기준)."
   },
   {
     "date": "2026-12-28",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "교보증권도 해킹 공격…고객·임직원 992명 정보 유출",
+    "title": "교보증권 해킹, 고객·임직원 992명 정보 유출",
     "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40b0ZyNFpfSHhOYWFrb243eHhhaXRXNFBoU3Jtdk15WVlvX01zMkZnMHk0WlFRbFNqVEVlQkxTdHBnZmJKcmczQnJFaG40U1M3eGo0a1BKZnVYZXZV?oc=5",
-    "auto": true,
+    "url": "https://www.newspim.com/news/view/20261228000920",
     "image": "/images/security/auto/2026-12-28-30d38a71.jpg",
     "credit": {
       "name": "Alesia Kozik",
       "url": "https://www.pexels.com/photo/black-screen-with-graph-6781273/",
       "id": 6781273
-    }
+    },
+    "slug": "kyobo-securities-2026-12",
+    "org": "교보증권",
+    "aka": [
+      "Kyobo Securities",
+      "교보證"
+    ],
+    "summary": "교보증권 홈페이지의 비로그인 조회 서비스에 외부에서 반복 접근이 발생해 고객 857명과 임직원 135명의 개인정보가 유출됐습니다(회사 발표 기준)."
   },
   {
     "date": "2026-12-28",
@@ -55,25 +82,52 @@
     "title": "성탄연휴 노린 AI 사이버공격···아시아 곳곳 무단송금·정보유출",
     "source": "경향신문",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aLU83WnVzN0tPUnZHUUZGbEFFUEQwWTVVY1M5OHFlSlJuR2g5MW4zWEg1UXFqS3RueWgwaTNLcU1kTlNBdDBXcFVILVYxYWxSV0g1ZDk0Smp0Z9IBX0FVX3lxTFBSX2d4aUlzSjVLeDdOWnJGU09nalRfU3lwRkF0VG03ZHNLM3IycUsyLUVNaVNVY1VTYkZLOFhsNzFfZEFOT19fcTFZNlc1YU8yMWR1Z3RuS2hGT045eDhZ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-28",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "'회원 14만명' 의협 털렸다…의사 개인정보 유출",
-    "source": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MQW80RG1KOWxqdGVhMWNyQU1KQkVsd0VycHpFY09pSU1TMk5GRWJoSDg1bnR4eXlxLVZxLUV0RmE5VHhpMS1tSmw2d1NOM1g0b2dhZUJfOUgyVnN0LWhkMtIBeEFVX3lxTFBES29tU2kzbWFHZVRqdUFGUjVsbjhQTmVBYXJ4bHdyS0VOVmlxcHZ6Ni1ja0VwTnVJbGtsM3V1SDhIVzl0Qjg1SzdDc2FwTGhXVGZLYWJEdkYzSGdZazl0aUdNeV96MlFlMEE0bTZRNVYwbWduNWJLQQ?oc=5",
-    "auto": true
+    "title": "대한의사협회 홈페이지 해킹, 의사 회원 개인정보 유출",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/2026122869957",
+    "slug": "kma-2026-12",
+    "org": "대한의사협회",
+    "aka": [
+      "의협",
+      "KMA",
+      "Korean Medical Association"
+    ],
+    "summary": "대한의사협회 홈페이지에 해커가 침입해 관리자 계정을 무단으로 만들고 회원정보를 내려받았습니다(의협 공지를 인용한 보도 기준).",
+    "image": "/images/security/auto/2026-12-28-52f65ddf.jpg",
+    "credit": {
+      "name": "Tara Winstead",
+      "url": "https://www.pexels.com/photo/a-blank-white-paper-beside-ball-pen-and-stethoscope-7723686/",
+      "id": 7723686
+    }
   },
   {
     "date": "2026-12-28",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "동원F&B, 위탁사 해킹 공격받아 고객 연락처 '5168건' 유출",
-    "source": "오피니언뉴스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42SGc4M0p6QklZdmpzZHJhc1QxcmtYRG5xLXo1a1lmVFY2dXB2M012UFEtNjlKbDFrYzJUOXdRMkpVMlBvNDBiZnVQMTR5Tk9vbzNISEFqVkFQdVhfd3c2M1M0a2F1dXdsSWxleTVRelQ?oc=5",
-    "auto": true
+    "title": "동원F&B 콜센터 위탁업체 해킹, 고객 전화번호 5168개 유출",
+    "source": "데일리시큐",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+    "slug": "dongwon-fnb-2026-12",
+    "org": "동원F&B",
+    "aka": [
+      "동원",
+      "Dongwon F&B",
+      "매트릭스클라우드"
+    ],
+    "summary": "동원F&B의 콜센터 위탁업체 서버에 외부 공격자가 침입해 고객 전화번호 5168개가 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-28-04ac2d6d.jpg",
+    "credit": {
+      "name": "MART PRODUCTION",
+      "url": "https://www.pexels.com/photo/laptops-and-headsets-on-a-table-7709166/",
+      "id": 7709166
+    }
   },
   {
     "date": "2026-12-28",

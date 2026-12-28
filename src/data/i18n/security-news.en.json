@@ -838,5 +838,30 @@
     "title": "Vodafone UK says an intruder accessed some customer information",
     "summary": "An unauthorised third party accessed information about some customers of British operator Vodafone, with fewer than 25,000 affected (according to The Guardian).",
     "org": "Vodafone"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210564": {
+    "title": "Dongwon F&B call centre contractor hacked, 5,168 customer phone numbers leaked",
+    "summary": "An outside attacker broke into a server at Dongwon F&B's call centre contractor and 5,168 customer phone numbers were leaked (according to the company).",
+    "org": "Dongwon F&B"
+  },
+  "https://www.sentv.co.kr/article/view/sentv202612280143": {
+    "title": "GC Biopharma says some internal work documents leaked in cyberattack",
+    "summary": "GC Biopharma said some internal work documents were leaked in an external cyberattack, and that it has found no sign that personal information or core technology was leaked (according to the company).",
+    "org": "GC Biopharma"
+  },
+  "https://www.sentv.co.kr/article/view/sentv202612280178": {
+    "title": "Kakao Cloud admin account hijacked; personal data and access keys leaked",
+    "summary": "An attacker took over a Kakao Cloud administrator account, leaking users' email addresses, usernames and passwords, and cloud access keys also appear to have leaked (according to reports citing Kakao Enterprise's notice).",
+    "org": "Kakao Cloud"
+  },
+  "https://www.hankyung.com/article/2026122869957": {
+    "title": "Korean Medical Association website hacked, doctors' personal data leaked",
+    "summary": "A hacker broke into the Korean Medical Association website, created an unauthorised administrator account and downloaded member data (according to reports citing the association's notice).",
+    "org": "Korean Medical Association"
+  },
+  "https://www.newspim.com/news/view/20261228000920": {
+    "title": "Kyobo Securities hacked; data of 992 customers and employees leaked",
+    "summary": "Repeated external access to a no-login lookup service on the Kyobo Securities website exposed personal data of 857 customers and 135 employees (according to the company).",
+    "org": "Kyobo Securities"
   }
 }

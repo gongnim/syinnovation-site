@@ -8463,5 +8463,271 @@
         "url": "https://www.g-enews.com/article/World/2026/12/2026122810212553218c1ed9d56c_1"
       }
     ]
+  },
+  "dongwon-fnb-2026-12": {
+    "overview": [
+      "An outside attacker broke into a server of Matrix Cloud, the contractor that runs Dongwon F&B's call centre service. The incident leaked 5,168 customer phone numbers (according to the company).",
+      "The leaked data consists of phone numbers, call dates and call ID numbers. The investigation found that customer names, addresses, consultation contents and voice recordings were not leaked (according to the company)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "event": "At around 11:36 a.m., an outside attacker gained unauthorised access to the Matrix Cloud server."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "Dongwon F&B confirmed the leak after being notified by the contractor (according to DailySecu)."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "Dongwon F&B announced the leak and apologised."
+      }
+    ],
+    "impact": [
+      "5,168 customer phone numbers were leaked (according to the company).",
+      "Call dates and call ID numbers were leaked along with them.",
+      "No leak of customer names, addresses, consultation contents or voice recordings has been found."
+    ],
+    "cause": [
+      "An outside attacker gained unauthorised access to the contractor's server. The attacker is understood to have viewed records generated while converting speech to text (according to Dailian). The specific vulnerability and attack method have not been disclosed."
+    ],
+    "response": [
+      "Matrix Cloud blocked the intrusion route and reported the incident to the Korea Internet & Security Agency (KISA) (according to the company). Dongwon F&B is checking whether anything else was leaked. It plans to notify affected customers individually by text message or other means.",
+      "Dongwon F&B apologised to customers. It asked them to watch out for smishing and impersonation calls using the leaked numbers. Customers can check whether they are affected through the customer satisfaction team on 080-589-3224 (according to DailySecu)."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-28",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210564"
+      },
+      {
+        "outlet": "Dailian",
+        "date": "2026-12-28",
+        "url": "https://www.dailian.co.kr/news/view/1732819/%EB%8F%99%EC%9B%90FampB-%ED%95%B4%ED%82%B9-%EA%B3%B5%EA%B2%A9-%EB%B0%9B%EC%95%84%EA%B3%A0%EA%B0%9D-%EC%97%B0-2026"
+      },
+      {
+        "outlet": "Newsway",
+        "date": "2026-12-28",
+        "url": "https://newsway.co.kr/news/view?ud=2026122820173447531"
+      }
+    ]
+  },
+  "greencross-2026-12": {
+    "overview": [
+      "On December 28, 2026, GC Biopharma (GC Green Cross) said it had confirmed that some internal work documents were leaked in an external cyberattack. According to the company, the files confirmed as leaked are ordinary internal work documents.",
+      "The company said it has so far found no sign that personal information or core manufacturing process technology was leaked. It also said no leak of confidential material belonging to co-development partners has been confirmed (according to the company).",
+      "The ransomware group INC Ransom claimed on the dark web that it had taken a large volume of GC Biopharma data. The company disputed this, saying the claim differs considerably from what it has confirmed. The claimed volume has not been objectively verified."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "event": "INC Ransom listed GC Biopharma as a victim on its dark web leak site (according to NewDaily)."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "GC Biopharma said it had confirmed the leak of some internal work documents."
+      }
+    ],
+    "impact": [
+      "Some internal work documents were leaked, and the exact scope and volume are under investigation (according to the company).",
+      "No sign of a leak of personal information or core manufacturing process technology has been found (according to the company).",
+      "INC Ransom claims it took about 2.39 million files totaling 1.72 TB (attacker's claim, unverified).",
+      "INC Ransom claims the data includes Common Technical Documents (CTD) used for drug approval, manufacturing and quality control documents, and clinical data (attacker's claim, unverified)."
+    ],
+    "cause": [
+      "The company said it was an external cyberattack. When and how the attacker got in has not been disclosed. The details are under investigation."
+    ],
+    "response": [
+      "GC Biopharma said it finished fixing the vulnerable security area soon after learning of the incident. It is working with security specialists to determine the scope and volume of the leak. It is also taking steps to prevent further damage (according to the company).",
+      "INC Ransom set a negotiation window of about two weeks and said it would publish all the data if there was no negotiation (according to Business Post)."
+    ],
+    "sources": [
+      {
+        "outlet": "SEN (Seoul Economic TV)",
+        "date": "2026-12-28",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612280143"
+      },
+      {
+        "outlet": "NewDaily",
+        "date": "2026-12-28",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850258.html"
+      },
+      {
+        "outlet": "Business Post",
+        "date": "2026-12-28",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455453"
+      },
+      {
+        "outlet": "Shinailbo",
+        "date": "2026-12-28",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100142"
+      }
+    ]
+  },
+  "kakaocloud-2026-12": {
+    "overview": [
+      "An outside attacker accessed Kakao Cloud, the cloud service run by Kakao Enterprise, and took over an administrator account. Further analysis found that internal systems had also been accessed without authorization (according to Edaily, citing Kakao Enterprise's notice).",
+      "Email addresses used as IDs, usernames and passwords were leaked. The passwords were stored with one-way encryption, but some were reportedly decrypted (according to Edaily).",
+      "Access keys and secret keys used to reach cloud resources also appear to have leaked. With these credentials, someone could access cloud servers and storage within the permissions given to the account (according to SEN)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "At about 8:16 p.m., there were signs that a Kakao Cloud administrator account had been taken over through abnormal outside access (according to Edaily)."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "Kakao Enterprise posted a notice on its website about the intrusion and the personal data leak (according to DailySecu)."
+      }
+    ],
+    "impact": [
+      "Email addresses, usernames and passwords were leaked (according to Edaily).",
+      "Some of the encrypted passwords were reportedly decrypted (according to Edaily).",
+      "Cloud credentials such as access keys and secret keys appear to have leaked (according to SEN).",
+      "The scale of the leak and the number of affected customers have not been disclosed and are under investigation."
+    ],
+    "cause": [
+      "An outside attacker reportedly took over an administrator account. How the account was taken over has not been disclosed. It is also not confirmed whether the credentials were misused or caused further damage."
+    ],
+    "response": [
+      "Kakao Enterprise said it blocked the IP address used in the attack and changed the password of the affected account. It is revoking and replacing credentials that may have been exposed. It also reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA) (according to SEN).",
+      "The company told customers to replace existing credentials and to change passwords on other services where they used the same one. It also asked them to check for unfamiliar accounts or cloud resources and to watch for phishing that impersonates the company (according to Edaily)."
+    ],
+    "sources": [
+      {
+        "outlet": "SEN (Seoul Economic TV)",
+        "date": "2026-12-28",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612280178"
+      },
+      {
+        "outlet": "Edaily",
+        "date": "2026-12-28",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03998326645683112"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-28",
+        "url": "https://www.news1.kr/it-science/security-hacking/6400814"
+      },
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-29",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210575"
+      }
+    ]
+  },
+  "kma-2026-12": {
+    "overview": [
+      "The website of the Korean Medical Association (KMA) was hacked and personal data of its doctor members was leaked. The attacker is understood to have created an unauthorised administrator account on the site and then downloaded member records (according to reports citing the association's notice).",
+      "The leaked items reportedly include names, gender, dates of birth, medical licence numbers, phone numbers, email addresses and home addresses. Licence dates, licence registration status, specialties, medical schools and workplace details were also included. Membership records such as dues payments and disciplinary status were affected too (according to Nursenews).",
+      "The association said passwords were not leaked. The number of people actually affected has not been disclosed. The figure of about 143,000 is the association's total membership (according to the Korea Economic Daily)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "In the afternoon, a hacker broke into the KMA website, created an administrator account and downloaded member data (according to reports citing the association's notice)."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "The association learned of the leak after being contacted by the company that built its website."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "The association reported the incident to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission (according to Jeonguk News)."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "The association notified members of the leak and apologised."
+      }
+    ],
+    "impact": [
+      "The number of members affected has not been disclosed and is under investigation.",
+      "Personal details such as licence numbers, home addresses and workplaces, along with licence and employment information, were among the exposed data (according to reports).",
+      "The association said passwords were not leaked."
+    ],
+    "cause": [
+      "A hacker is understood to have broken into the website, created an unauthorised administrator account and downloaded member data. The vulnerability used to get in has not been disclosed."
+    ],
+    "response": [
+      "The association blocked the hacker's account and related access. It restricted the creation of administrator accounts and the downloading of member data. It plans to ask investigators to look into the case (according to Nursenews and Jeonguk News).",
+      "The association advised members to change their passwords. It asked them to beware of calls and text messages impersonating the association. It said it does not send messages containing web links or ask for financial details such as account numbers."
+    ],
+    "sources": [
+      {
+        "outlet": "Korea Economic Daily",
+        "date": "2026-12-28",
+        "url": "https://www.hankyung.com/article/2026122869957"
+      },
+      {
+        "outlet": "Nursenews",
+        "date": "2026-12-28",
+        "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=49552"
+      },
+      {
+        "outlet": "Jeonguk News",
+        "date": "2026-12-28",
+        "url": "https://www.jeonguknews.co.kr/news/articleView.html?idxno=89021"
+      }
+    ]
+  },
+  "kyobo-securities-2026-12": {
+    "overview": [
+      "Kyobo Securities suffered a personal data leak caused by hacking. It affects 857 customers and 135 employees, 992 people in total (according to the company). The company made the incident public on 2026-12-28.",
+      "The route was a lookup service on the company website that could be used without logging in. External IP addresses were found to have accessed the service repeatedly (according to the company).",
+      "A series of hacking incidents has recently hit South Korean securities firms and financial bodies. It has not been confirmed whether AI was used in this attack (according to Dailian)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "event": "The incident occurred at around 1:54 a.m. The company became aware of it at around 4:23 p.m. the same day (according to Newspim)."
+      },
+      {
+        "date": "2026-12-26",
+        "event": "Kyobo Securities reported the incident to authorities including the Financial Services Commission, the Financial Supervisory Service, the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA) (according to Newspim)."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "Kyobo Securities disclosed the leak and posted a notice and an apology on its website (according to NBNTV)."
+      }
+    ],
+    "impact": [
+      "Personal data of 857 customers was leaked (according to the company).",
+      "Personal data of 135 employees was leaked (according to the company).",
+      "The leaked customer fields are IDs, phone numbers, encrypted unique identification numbers, customer names, account names, addresses and email addresses (according to Newspim). The fields may differ from customer to customer. NBNTV reported that items other than IDs and phone numbers apply to only some customers.",
+      "The leaked employee fields are names, department names, employee numbers and email addresses (according to Newspim).",
+      "No secondary harm has been reported so far (according to the company)."
+    ],
+    "cause": [
+      "A no-login lookup service on the website was the point of access. Personal data was leaked through repeated access from external IP addresses (according to the company).",
+      "The attacker and the specific vulnerability have not been disclosed. It has also not been confirmed whether AI technology was used."
+    ],
+    "response": [
+      "Kyobo Securities blocked the threatening IP addresses and suspended the no-login lookup service. Newspim reported that it also blocked web access to its remote access system, internet mail and website.",
+      "The company reported the incident to the authorities and finished notifying affected customers individually. It is also running a dedicated center for damage reports (according to the company).",
+      "The company apologized to customers for the inconvenience and concern. It said it would work to prevent further harm and a recurrence (according to FinancialToday)."
+    ],
+    "sources": [
+      {
+        "outlet": "Newspim",
+        "date": "2026-12-28",
+        "url": "https://www.newspim.com/news/view/20261228000920"
+      },
+      {
+        "outlet": "Dailian",
+        "date": "2026-12-28",
+        "url": "https://www.dailian.co.kr/news/view/1732832/"
+      },
+      {
+        "outlet": "FinancialToday",
+        "date": "2026-12-28",
+        "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=373023"
+      },
+      {
+        "outlet": "NBNTV",
+        "date": "2026-12-28",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029831"
+      }
+    ]
   }
 }
