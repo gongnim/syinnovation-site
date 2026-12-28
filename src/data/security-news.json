@@ -1,5 +1,74 @@
 [
   {
+    "date": "2026-12-28",
+    "region": "해외",
+    "type": "해킹",
+    "title": "\"매주 해킹 100건 발생\" 영국… 이번엔 통신업체 '보다폰' 털렸다",
+    "source": "한국일보",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZU1Z0RWhJbHBhcEFVemt2NFhiaGxlSnU4bHYwamRMY21CaDhRQ1pqSUVWWWZ0Ulc2YU9kT1h4andnNEduSVFlTGxGZ1R0bnFuaDBHX25hR3VzT1gtR1hfSU45MjE1a0FGZjFLRFhB0gFzQVVfeXFMT2QxVEhCeFRXVDBUcmZYSnZwUzRMcjV2Y29nM2huZ3c0VVRCdEZGcldEOWJSUU56dlJTMFdndzBZMHhHNmFQYW0tRWFFT0ZkMkxLTnFZR2tGOGhkeVcyTkcyR21aU0hsQ0FlajhBMXZzUVRjWQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-28-1bb27bb2.jpg",
+    "credit": {
+      "name": "Wallace Chuck",
+      "url": "https://www.pexels.com/photo/tower-with-antennae-15104403/",
+      "id": 15104403
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "region": "해외",
+    "type": "해킹",
+    "title": "프랑스 미스트랄AI 해킹당해...일부 인증정보 탈취",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hZ3AzVlNuS2ZkOUdNLTl3NS1nN0xYRkk0dmtLSzE3cEplUVVkRGdwZU1kR2x3NTI4THgwd2pzR24yV0RLeVVkNVhETFVFQlY3WFJpS2RB?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-28-0f6dc708.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-of-computer-code-on-a-screen-41691708/",
+      "id": 41691708
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "region": "국내",
+    "type": "해킹",
+    "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+    "source": "마켓인",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jU29HcDlwQk0zVDVCYWdnU21qR2FDRHZnel9Ea2o1bm4ta3dIc1VvSFMzWjVPLUJMRk9nMDNTMWxrRWJFbEUyamFVeVZGUFJmMXdPWkR3VnROM1lIak9LRjA4NlNwRTZEb3RwOVY5THVJT2c?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-28-88690cc0.jpg",
+    "credit": {
+      "name": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-person-paying-cashless-using-credit-card-5239818/",
+      "id": 5239818
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "코인베이스, 성탄절 해킹 피해…1158억원 규모 유출 추정",
+    "source": "인더스트리뉴스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15dnRmY3ZQQVNkX1JpSm56Z3Q2aFp1aGFuUlEwT2JmWUNONEMzZldDVlJpNVdDZnI3T1pQZjJlSFBoR05VeDVQdjVSM1VKZnB3ZVhGcHBFanNKbXU2VnVVNnRhRWM4NklBOGdTMkl4RmM4QQ?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-26",
+    "region": "국내",
+    "type": "해킹",
+    "title": "삼성전자 해킹, 협력사 '뒷문' 공격에 뚫렸다…위탁업체 감독 기준 마련 시급",
+    "source": "스트레이트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pakJWdDUtODFyNUQzTzVvcndFVzlCaXRES0FhZURpU2RlSEEzNUE4TnlORTdoVUNOY2RfaUx6WU1WWnJMUERHNWdaN0o4X2hJRmFZVG9zaU0ydVdoQ2dpLXJCOHBPZ2ZzdGpvOG90eXk2LWPSAXdBVV95cUxNQWU5SWFMRnFzVFdUYV9xZzZUY0Z4R1ZpQVBvMWpzSk1pRUVUazAwcFNDakRjMjZ3YWtwRWdqTVF3UWoxTl9CSlZ6WVNQUW54MmJiUjl5dzZmS2EtZ2xFN0NDaWRPUWhLNGhhbmxXbnZIME80UzJkaw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-26-62326d2f.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/javascript-programming-code-on-dark-screen-41691674/",
+      "id": 41691674
+    }
+  },
+  {
     "date": "2026-12-27",
     "region": "국내",
     "type": "개인정보 유출",
