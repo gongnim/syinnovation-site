@@ -13,10 +13,23 @@
     "date": "2026-12-29",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출(종합)",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiX3JrNWdBV0U3ZXplT0tVM1g0ZTJGeFd1SWtSTmpkN2s4Yk5QeW03YU9NVEM3ejZPR0ZwOVN3dXBnQ0I1VDBLNjNiVE9oSnFrZGNZY3NjOVlSQXplaDV3etIBYEFVX3lxTFBiX3JrNWdBV0U3ZXplT0tVM1g0ZTJGeFd1SWtSTmpkN2s4Yk5QeW03YU9NVEM3ejZPR0ZwOVN3dXBnQ0I1VDBLNjNiVE9oSnFrZGNZY3NjOVlSQXplaDV3eg?oc=5",
-    "auto": true
+    "title": "학술연구정보서비스(RISS) 해킹, 회원 개인정보 유출",
+    "source": "노컷뉴스",
+    "url": "https://www.nocutnews.co.kr/news/6628515",
+    "slug": "riss-2026-12",
+    "org": "RISS",
+    "aka": [
+      "학술연구정보서비스",
+      "한국교육학술정보원",
+      "KERIS"
+    ],
+    "summary": "학술연구정보서비스(RISS)가 해킹돼 회원 정보와 소셜 로그인 정보가 유출됐습니다. 활성 계정은 약 55만 개로 전해졌고 정확한 피해 규모는 파악 중입니다(교육부 관계자 발언 보도 기준).",
+    "image": "/images/security/auto/2026-12-29-d08e2b9b.jpg",
+    "credit": {
+      "name": "Mark Stebnicki",
+      "url": "https://www.pexels.com/photo/sunlit-library-aisle-with-bookshelves-39586601/",
+      "id": 39586601
+    }
   },
   {
     "date": "2026-12-29",
@@ -25,7 +38,8 @@
     "title": "법무부 출입국 홈페이지 잇단 해킹…외국인 개인정보 약 40만건 유출 추정",
     "source": "www.hidomin.com",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcWhyUzZmUXVpc0xXODZ6MzJQS0JuTElMOFhKX3lzQklzdU1aTHRGNWtKSGlvcmhJYTNqWS11Zkx5TlRZSlRoc1lMUHZTeEduVW40X2lzN0ZucG5OUUdFdkVJV25XbTBSaXc?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-29",
@@ -40,7 +54,8 @@
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/close-up-of-code-editor-screen-with-javascript-41691691/",
       "id": 41691691
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-29",
@@ -1884,7 +1899,7 @@
     "date": "2026-12-14",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "법무부 전자여행허가 홈페이지 해킹, 외국인 약 1만2000명 정보 유출 추정",
+    "title": "법무부 출입국 홈페이지 3곳 해킹, 외국인 정보 약 39만8000건 유출 추정",
     "source": "헤럴드경제",
     "url": "https://biz.heraldcorp.com/article/10969219",
     "image": "/images/security/auto/2026-12-14-1a4e76d2.jpg",
@@ -1902,7 +1917,7 @@
       "하이코리아",
       "비자포털"
     ],
-    "summary": "법무부 전자여행허가(K-ETA) 홈페이지가 공격을 받아 외국인 약 1만2000명의 신청 정보가 유출된 것으로 추정됩니다(법무부 발표 기준)."
+    "summary": "법무부의 K-ETA, 비자포털, 하이코리아 홈페이지가 공격을 받아 외국인 개인정보 약 39만8000건이 유출된 것으로 추정됩니다(법무부 발표 기준)."
   },
   {
     "date": "2026-12-14",

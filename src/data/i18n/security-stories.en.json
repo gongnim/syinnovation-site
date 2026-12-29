@@ -5949,9 +5949,9 @@
   },
   "keta-2026-12": {
     "overview": [
-      "Personal information was leaked from the Korea Electronic Travel Authorization (K-ETA) website run by the Ministry of Justice. The attack exploited a security vulnerability in the website (according to the ministry). Application data of about 12,000 foreigners is believed to have been leaked.",
+      "Three immigration websites of the Ministry of Justice were attacked, and about 398,000 records on foreign nationals are estimated to have leaked (according to the ministry on December 29). The sites are K-ETA, the Visa Portal and HiKorea.",
       "K-ETA is a system under which nationals of 112 countries who can enter Korea without a visa obtain travel authorization online before departure. It was introduced in 2021.",
-      "The exact size of the leak and how it happened are under investigation. Attacks of the same type were also found on the Visa Portal and HiKorea websites."
+      "The figure of 398,000 is a provisional count based on the analysis so far. The exact scale is to be confirmed through an investigation by the Personal Information Protection Commission (according to the ministry)."
     ],
     "timeline": [
       {
@@ -5961,19 +5961,32 @@
       {
         "date": "2026-12-14",
         "event": "The Ministry of Justice announced the leak. Attacks of the same type were also found on the Visa Portal and HiKorea websites."
+      },
+      {
+        "date": "2026-12-19",
+        "event": "The HiKorea website was attacked again, and about 24,000 more records leaked (according to the Kyunghyang Shinmun)."
+      },
+      {
+        "date": "2026-12-22",
+        "event": "The ministry began notifying affected people whose contact details it had (according to the Kyunghyang Shinmun)."
+      },
+      {
+        "date": "2026-12-29",
+        "event": "The ministry announced that about 398,000 records are estimated to have leaked from the three websites."
       }
     ],
     "impact": [
-      "K-ETA application data of about 12,000 foreigners is believed to have been leaked (according to the ministry).",
-      "The application data includes names, passport numbers and dates of birth, among other items (according to The Korea Economic Daily).",
-      "Whether personal information was leaked from the Visa Portal and HiKorea has not yet been confirmed."
+      "The estimates are about 352,000 visa application records from the Visa Portal, about 34,000 stay records from HiKorea and about 12,000 K-ETA application records (according to the ministry, as reported by Hansbiz).",
+      "Application data includes names, dates of birth, nationalities, passport numbers and contact details (according to the ministry).",
+      "Stay data includes visa status and the expiry date of stay. The leaked items differ from person to person (according to the ministry)."
     ],
     "cause": [
       "The attacker exploited a security vulnerability in the website (according to the ministry). The vulnerability and who was behind the attack have not been disclosed."
     ],
     "response": [
       "The ministry formed a rapid response team led by the head of the Korea Immigration Service. It took emergency security measures and began analyzing the cause and stabilizing the system.",
-      "The ministry said it would notify affected people individually. It plans to report the leak to the Personal Information Protection Commission and ask the police to investigate."
+      "The ministry reported the incident to the Personal Information Protection Commission and asked the police to investigate. It is notifying people whose data may have leaked and has suspended the related lookup services (according to the ministry).",
+      "A migrant support professional and a lawyer said that leaking passport numbers together with visa status could endanger people such as refugee applicants. The ministry said detailed classification codes did not leak, so the data alone cannot show whether someone applied for refugee status (according to the Kyunghyang Shinmun)."
     ],
     "sources": [
       {
@@ -5982,19 +5995,19 @@
         "url": "https://biz.heraldcorp.com/article/10969219"
       },
       {
-        "outlet": "Asia Economy",
-        "date": "2026-12-14",
-        "url": "https://view.asiae.co.kr/article/2026121420215739179"
+        "outlet": "Hansbiz",
+        "date": "2026-12-29",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899529"
       },
       {
-        "outlet": "Nocut News",
-        "date": "2026-12-14",
-        "url": "https://www.nocutnews.co.kr/news/6621609"
+        "outlet": "Segye Ilbo",
+        "date": "2026-12-29",
+        "url": "https://segye.com/newsView/20261229517576"
       },
       {
-        "outlet": "The Korea Economic Daily",
-        "date": "2026-12-14",
-        "url": "https://www.hankyung.com/article/2026121495891"
+        "outlet": "Kyunghyang Shinmun",
+        "date": "2026-12-29",
+        "url": "https://www.khan.co.kr/article/202612291800001/"
       }
     ]
   },
@@ -8777,6 +8790,67 @@
         "outlet": "News1",
         "date": "2026-12-29",
         "url": "https://www.news1.kr/industry/distribution/6401508"
+      }
+    ]
+  },
+  "riss-2026-12": {
+    "overview": [
+      "The Research Information Sharing Service (RISS), run by the Korea Education and Research Information Service (KERIS), was hacked. Member information and social login information leaked (according to the KERIS notice).",
+      "RISS is a service for searching Korean and overseas academic material. It reportedly has about 550,000 active accounts. The exact number affected is still being checked (according to JKN, citing an Education Ministry official)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "At about 00:09, an outside attacker planted malicious code on the RISS website. Data was taken from 21:39 that day until 00:18 the next day (according to reports on the KERIS announcement)."
+      },
+      {
+        "date": "2026-12-26",
+        "event": "At about 19:38, the Education Ministry’s cyber security centre detected the intrusion."
+      },
+      {
+        "date": "2026-12-27",
+        "event": "At about 01:00, the personal data leak was first confirmed."
+      },
+      {
+        "date": "2026-12-29",
+        "event": "RISS posted a notice about the leak on its website."
+      }
+    ],
+    "impact": [
+      "The leaked items include names, IDs, addresses, mobile numbers, email addresses and dates of birth (according to reports on the KERIS notice).",
+      "Passwords leaked in one-way encrypted form.",
+      "Items such as institution addresses and phone numbers and disability registration status were also included (according to Boan News).",
+      "Names, IDs and email addresses of social login users also leaked."
+    ],
+    "cause": [
+      "The attacker reportedly used a security flaw to upload a web shell, a malicious file for remote control, and then took member data (according to Nocut News, citing an Education Ministry official).",
+      "Based on the IP address, the attack is believed to have come from China. China may also have been used only as a relay (according to Nocut News, citing an Education Ministry official)."
+    ],
+    "response": [
+      "KERIS blocked the attacker’s IP address and deleted the malicious code. It closed the upload path and is monitoring around the clock (according to the KERIS notice).",
+      "RISS asked members to change their passwords to prevent further harm such as identity theft and voice phishing.",
+      "The Education Ministry advised about 380 universities to restrict system access from overseas IP addresses (according to JKN)."
+    ],
+    "sources": [
+      {
+        "outlet": "Nocut News",
+        "date": "2026-12-29",
+        "url": "https://www.nocutnews.co.kr/news/6628515"
+      },
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-29",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148324"
+      },
+      {
+        "outlet": "JKN",
+        "date": "2026-12-29",
+        "url": "https://news.jkn.co.kr/post/1207152"
+      },
+      {
+        "outlet": "Special Times",
+        "date": "2026-12-29",
+        "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503557"
       }
     ]
   }
