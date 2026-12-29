@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "해킹",
+    "title": "금융사 한곳서 탐지한 해킹정보, 전 금융권 실시간 공유",
+    "source": "연합뉴스 한민족센터",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DSGtaWVU2bDM0aXZkY0NMSVRMVENDOWdka3cyb28yeFRPWDRRZkhpS0FzZ2w1MTcwVlk0WmRBSnZIV1dxMWtla2o1b05vbWRObjlfa3FUTkdxVHZKR25ZVFh1NExrWFZHa2IyQkZQOEVuZWNN?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-29-38526e3d.jpg",
+    "credit": {
+      "name": "Rahul Pandit",
+      "url": "https://www.pexels.com/photo/blue-and-red-light-from-computer-1933900/",
+      "id": 1933900
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "오뚜기도 콜센터 업체 해킹 피해…고객 개인정보 1621건 유출",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jbHRudHdIS01fT1VpTm5zLURKV2lBZjNiZzlNVThGR3JhN3lvZW44TUF3YkJpV1oyRjYwUVJYSXpyaDdtLUZpU2FNSkwtaF9KQU9FWFpB?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "계정 탈취",
+    "title": "생성형 AI에 더 정교해진 피싱…연말연시 사이버 공격 주의보",
+    "source": "더테크",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yTUVhN0J6b1NWLTh1enVzVnlfX1pNa1g4dTV6U0dpWnlpSFE0RnRSTWdJcTJ2Qlo3LTh2ajl2UVhkRHRWT1RrSWJIZXNSNVZHZXRxTTI3am4zMkhaUzJJcWhZaw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-29-32984b66.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-of-online-authentication-screen-41507173/",
+      "id": 41507173
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "region": "해외",
+    "type": "해킹",
+    "title": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인프라 침투 경고",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5bHJMSC1lZGhNZnk2eW1YZTVwOGY3aTd4WjVRcGNiWXZ2UXkwVGdFRHZHTWphdUFORE1qaEQtX0hCUzc5OHcyOFBEN1hJZ1NMQ0h3VllyX1JBQXBHRGxIRXV5QXNRaHk5b19pcg?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-26-aa832fd8.jpg",
+    "credit": {
+      "name": "Ehaan Dewa",
+      "url": "https://www.pexels.com/photo/government-building-with-flag-in-kazakhstan-32358146/",
+      "id": 32358146
+    }
+  },
+  {
     "date": "2026-12-28",
     "region": "국내",
     "type": "개인정보 유출",
