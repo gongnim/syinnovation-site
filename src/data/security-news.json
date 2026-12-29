@@ -2,6 +2,49 @@
   {
     "date": "2026-12-29",
     "region": "국내",
+    "type": "개인정보 유출",
+    "title": "국회 과방위 전체회의...개인정보 유출 등 대규모 사이버 침해사고 관련 현안 보고 (26.12.29)",
+    "source": "JTBC News",
+    "url": "https://www.youtube.com/watch?v=Bes-AFb__Js",
+    "youtube": "Bes-AFb__Js",
+    "auto": true
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출(종합)",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiX3JrNWdBV0U3ZXplT0tVM1g0ZTJGeFd1SWtSTmpkN2s4Yk5QeW03YU9NVEM3ejZPR0ZwOVN3dXBnQ0I1VDBLNjNiVE9oSnFrZGNZY3NjOVlSQXplaDV3etIBYEFVX3lxTFBiX3JrNWdBV0U3ZXplT0tVM1g0ZTJGeFd1SWtSTmpkN2s4Yk5QeW03YU9NVEM3ejZPR0ZwOVN3dXBnQ0I1VDBLNjNiVE9oSnFrZGNZY3NjOVlSQXplaDV3eg?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "법무부 출입국 홈페이지 잇단 해킹…외국인 개인정보 약 40만건 유출 추정",
+    "source": "www.hidomin.com",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcWhyUzZmUXVpc0xXODZ6MzJQS0JuTElMOFhKX3lzQklzdU1aTHRGNWtKSGlvcmhJYTNqWS11Zkx5TlRZSlRoc1lMUHZTeEduVW40X2lzN0ZucG5OUUdFdkVJV25XbTBSaXc?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "해킹",
+    "title": "국정원 “내년 자율 해킹 AI 확산…생활가전까지 공격 표적”",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPakM3cHBldFV3YUpZMkt2TWxQVHpaRUpCQlJSdnNDQ2hRNk5kUFF4S0thRjFUMmJhVGNQU3JlMWtmdE1pQlZHamNHWnh1YXBhTHptUmxHaDJiUl94VDFrdWY5THNOQkVLVWp4OUFLcVNkX3kybUVIMVBnREx1S1UzUzVVUXBTTTktLTdNRWxqeVBseW9QV3fSAZYBQVVfeXFMT2pDN3BwZXRVd2FKWTJLdk1sUFR6WkVKQkJSUnZzQ0NoUTZOZFBReEtLYUYxVDJiYVRjUFNyZTFrZnRNaUJWR2pjR1p4dWFwYUx6bVJsR2gyYlJfeFQxa3VmOUxzTkJFS1VqeDlBS3FTZF95Mm1FSDFQZ0RMdUtVM1M1VVFwU005LS03TUVsanlQbHlvUFd3?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-29-74ffe555.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-of-code-editor-screen-with-javascript-41691691/",
+      "id": 41691691
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
     "type": "해킹",
     "title": "금융사 한곳서 탐지한 해킹정보, 전 금융권 실시간 공유",
     "source": "연합뉴스 한민족센터",

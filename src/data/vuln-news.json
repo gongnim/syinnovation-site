@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "보안 패치 배포와 현장 적용 간 시차…“공공 보안 패치 기준 개선해야”",
+    "source": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uRm5idHhVcWxIZUV0aTVIUmRKcm9abFZaaVdBdG9FY3VSN0dqTE9pVjFZN285bWhXd3lUdXB6YVlnbm1TLUFwb0xuNl85Zw?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-29-vulnerability"
+  },
+  {
     "date": "2026-12-26",
     "title": "DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8",
     "source": "데일리시큐",
