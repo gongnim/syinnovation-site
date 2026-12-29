@@ -12,16 +12,29 @@
       "name": "Rahul Pandit",
       "url": "https://www.pexels.com/photo/blue-and-red-light-from-computer-1933900/",
       "id": 1933900
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-29",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "오뚜기도 콜센터 업체 해킹 피해…고객 개인정보 1621건 유출",
+    "title": "오뚜기 콜센터 업체 서버 해킹, 고객 개인정보 1,621건 유출",
     "source": "지디넷코리아",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jbHRudHdIS01fT1VpTm5zLURKV2lBZjNiZzlNVThGR3JhN3lvZW44TUF3YkJpV1oyRjYwUVJYSXpyaDdtLUZpU2FNSkwtaF9KQU9FWFpB?oc=5",
-    "auto": true
+    "url": "https://zdnet.co.kr/view/?no=20261229112605",
+    "slug": "ottogi-2026-12",
+    "org": "오뚜기",
+    "aka": [
+      "오뚜기라면",
+      "Ottogi"
+    ],
+    "summary": "오뚜기와 오뚜기라면이 이용하는 콜센터 솔루션 업체의 서버가 해킹돼 고객 개인정보 1,621건이 유출됐습니다(회사 발표 기준).",
+    "image": "/images/security/auto/2026-12-29-ottogi.jpg",
+    "credit": {
+      "name": "MART PRODUCTION",
+      "url": "https://www.pexels.com/photo/a-headset-on-a-laptop-7709176/",
+      "id": 7709176
+    }
   },
   {
     "date": "2026-12-29",
@@ -36,7 +49,8 @@
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/close-up-of-online-authentication-screen-41507173/",
       "id": 41507173
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-26",
@@ -51,7 +65,8 @@
       "name": "Ehaan Dewa",
       "url": "https://www.pexels.com/photo/government-building-with-flag-in-kazakhstan-32358146/",
       "id": 32358146
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-28",

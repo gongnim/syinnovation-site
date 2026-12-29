@@ -8729,5 +8729,55 @@
         "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029831"
       }
     ]
+  },
+  "ottogi-2026-12": {
+    "overview": [
+      "An outside attacker accessed a server of Matrix Cloud, the outside company that provides Ottogi's call-centre solution. The incident leaked 1,621 customer records (according to the company).",
+      "The leaked items are phone numbers, call identification numbers and call dates. Customer names, addresses, consultation details and call recordings were confirmed not to have leaked (according to the company). Dongwon F&B, which uses the same vendor, had announced a leak earlier (according to ZDNet Korea)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "event": "At around 11:36 a.m., an outside attacker gained unauthorised access to the Matrix Cloud server (according to ZDNet Korea)."
+      },
+      {
+        "date": "2026-12-29",
+        "event": "Ottogi announced that customer information had leaked."
+      }
+    ],
+    "impact": [
+      "The leak covers 1,023 records for Ottogi and 598 for Ottogi Ramyon, 1,621 in total (confirmed so far).",
+      "Phone numbers, call identification numbers and call dates were leaked.",
+      "No leak of customer names, addresses, consultation details or voice recordings has been found."
+    ],
+    "cause": [
+      "The incident resulted from unauthorised outside access to the call-centre solution vendor's server. The specific vulnerability and attack method have not been disclosed."
+    ],
+    "response": [
+      "Matrix Cloud blocked the intrusion route, fixed the related vulnerabilities and changed the passwords for its internal database. Ottogi, Ottogi Ramyon and Matrix Cloud reported the incident to the Korea Internet & Security Agency (KISA) (according to the company).",
+      "Ottogi is notifying affected customers individually by text message and watching for further leaks. It asked customers to watch out for smishing and impersonation calls using the leaked information."
+    ],
+    "sources": [
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-29",
+        "url": "https://zdnet.co.kr/view/?no=20261229112605"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2026-12-29",
+        "url": "https://view.asiae.co.kr/article/2026122911324664272"
+      },
+      {
+        "outlet": "Seoul Economic TV",
+        "date": "2026-12-29",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612290074"
+      },
+      {
+        "outlet": "News1",
+        "date": "2026-12-29",
+        "url": "https://www.news1.kr/industry/distribution/6401508"
+      }
+    ]
   }
 }

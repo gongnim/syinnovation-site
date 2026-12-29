@@ -863,5 +863,10 @@
     "title": "Kyobo Securities hacked; data of 992 customers and employees leaked",
     "summary": "Repeated external access to a no-login lookup service on the Kyobo Securities website exposed personal data of 857 customers and 135 employees (according to the company).",
     "org": "Kyobo Securities"
+  },
+  "https://zdnet.co.kr/view/?no=20261229112605": {
+    "title": "Ottogi call-centre vendor hacked, 1,621 customer records leaked",
+    "org": "Ottogi",
+    "summary": "A server of the call-centre solution vendor used by Ottogi and Ottogi Ramyon was hacked, leaking 1,621 customer records (according to the company)."
   }
 }
