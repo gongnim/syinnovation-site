@@ -2,6 +2,55 @@
   {
     "date": "2026-12-29",
     "region": "국내",
+    "type": "해킹",
+    "title": "‘열쇠 하나로 수백 곳’…클라우드 연쇄 해킹, 정부 긴급 점검 [9시 뉴스] / KBS 2026.12.29.",
+    "source": "KBS News",
+    "url": "https://www.youtube.com/watch?v=ZbMaH0kXY3M",
+    "youtube": "ZbMaH0kXY3M",
+    "auto": true
+  },
+  {
+    "date": "2026-12-30",
+    "region": "국내",
+    "type": "해킹",
+    "title": "내 계좌서 돈 사라지고 서비스 중단까지…해킹에 몸살 앓는 동남아 은행권",
+    "source": "더구루",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12aEttNzVDcUE2X1U2ZUxjVzZsdjRmUUlTS3BqYjdFVV9ZVnNKbVNQbmlRbHlKUm95VnRRTW1fZDhXNjNIQzU5ZzlrYmI2Sk1rMVpkVlhDUTR1LW1VZE00bzUtdw?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-30-93d16b80.jpg",
+    "credit": {
+      "name": "Matheus Natan",
+      "url": "https://www.pexels.com/photo/modern-bank-building-entrance-in-brasilia-37201909/",
+      "id": 37201909
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "구글 제미나이 시험 환경에 공격자 침입... 하이드로젠·카본 모델 2종 코드 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hY0k3ZUxIN3lJdTg4VnlpU0NLTGZ5Qjkwb096Q1ZEOXRmc0ozSm9IelhKS0lIY24tcllENU9uOEduZVl3MExFLW1pREV2SzVRR01iOTItRm5pdlhkd3pTaXFoaENTS1hzeC1R?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-29-e63534ab.jpg",
+    "credit": {
+      "name": "panumas nikhomkhai",
+      "url": "https://www.pexels.com/photo/server-rack-in-modern-data-center-37605910/",
+      "id": 37605910
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "region": "국내",
     "type": "개인정보 유출",
     "title": "국회 과방위 전체회의...개인정보 유출 등 대규모 사이버 침해사고 관련 현안 보고 (26.12.29)",
     "source": "JTBC News",

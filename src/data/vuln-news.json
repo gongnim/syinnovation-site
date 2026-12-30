@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Cd0tZV1J4T3U5OVFPU2p6VERfTEtqLTBmSUpySTFaTGNvMTZlV0R0bmtMSno1UndaallSZGlreTBxdVpnZmg3RHRWLWsxWTRlQkdUdWJ3?oc=5",
+    "sources": [],
+    "products": [
+      "openssh"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "",
+    "fixed": [],
+    "auto": true,
+    "slug": "2026-12-30-openssh-auth-bypass"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "PaperCut NG/MF Java 역직렬화 RCE, 26.0.8에서 수정됨 (CVE-2026-160619)",
+    "source": "OrcaRouter",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoM1haSmg5M0NpWFFaN1RYYmRUc1c2MHhOeGdvOEJfaTFSTzBuVVh0RmEtT2R1R3U0U1F4dVRkbm5nWVd3WllJV1Z2UFRQN2k0OVFFRVRaYzJZclc0NWNOTHBrZngxdw?oc=5",
+    "sources": [
+      {
+        "source": "뉴스통",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSS1fcjRvTlExU3BNUDVyYXZsMVVQRlBGX0NYazNtV0E2REtCRnJuWE0ybGxTYlNucTlYVTFzeXE2Vk45YnUyRUNybGJFeFJvN2FXT21TamdtZVRYbzF5bnJxM0lLTFJEeDhsTTVsdDcwUU9nRTdJYm1zOGFaVmRyd2VSTTlZMjFvMFk1Mm11RHB0d204b1NaMUsxOVpjTm1RVm5WSHFVX1lLRDRfU25fNmhhbU1zRFhhTW1va2lhcGJtWlFKUVFn?oc=5"
+      }
+    ],
+    "products": [
+      "java"
+    ],
+    "cves": [
+      "CVE-2026-160619"
+    ],
+    "severity": "긴급",
+    "status": "",
+    "fixed": [
+      "26.0.8"
+    ],
+    "auto": true,
+    "slug": "2026-12-29-java-rce"
+  },
+  {
     "date": "2026-12-29",
     "title": "보안 패치 배포와 현장 적용 간 시차…“공공 보안 패치 기준 개선해야”",
     "source": "전자신문",
