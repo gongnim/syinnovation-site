@@ -12,7 +12,9 @@
     "fixed": [],
     "auto": true,
     "name": "페이퍼컷 인쇄관리 서버",
-    "slug": "2026-12-30-vulnerability"
+    "slug": "2026-12-30-vulnerability",
+    "youtube": "93m0rtHXOHQ",
+    "youtubeDate": "2026-12-30"
   },
   {
     "date": "2026-12-30",
@@ -28,7 +30,9 @@
     "auto": true,
     "name": "소닉월",
     "nameEn": "SonicWall",
-    "slug": "2026-12-30-sonicwall-vulnerability"
+    "slug": "2026-12-30-sonicwall-vulnerability",
+    "youtube": "3VNk84T537k",
+    "youtubeDate": "2026-12-21"
   },
   {
     "date": "2026-12-30",
@@ -44,7 +48,9 @@
     "status": "",
     "fixed": [],
     "auto": true,
-    "slug": "2026-12-30-openssh-auth-bypass"
+    "slug": "2026-12-30-openssh-auth-bypass",
+    "youtube": "hZEBpdC_t1E",
+    "youtubeDate": "2026-12-30"
   },
   {
     "date": "2026-12-29",
@@ -69,7 +75,9 @@
       "26.0.8"
     ],
     "auto": true,
-    "slug": "2026-12-29-java-rce"
+    "slug": "2026-12-29-java-rce",
+    "youtube": "93m0rtHXOHQ",
+    "youtubeDate": "2026-12-30"
   },
   {
     "date": "2026-12-29",
