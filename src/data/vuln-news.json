@@ -1,6 +1,37 @@
 [
   {
     "date": "2026-12-30",
+    "title": "페이퍼컷 인쇄관리 서버서 취약점 연계 공격 확인…보안 결함 7건 긴급 수정",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jOThQMzdKNnMtaldxajM2Y1JTMVhCMVplVUdSSkRpOHY5dXRUVmh6RlhScTRHcThfWHBLNy1pVHo1bFRZdzluV2ZmQVA0LUNKWkc2c0FaMU1hRVB5SXN2SDNMaHFXMDAyZG41VA?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "긴급",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "페이퍼컷 인쇄관리 서버",
+    "slug": "2026-12-30-vulnerability"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "소닉월 보안 게이트웨이 취약점 악용 확인…미 CISA, 정부기관에 조치 통보",
+    "source": "디일렉",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yMWlvTEJJcE5JOEdvRXc5WklDYUp2OXV6eXI5c1R2cEY3dlpjYUZEVXdiejdTZWlBMzVmQ0g0bWNEMzhKem9wWGt0RnQza1k3SmxtWm9tZllfUUdZemtlLWFuZWRoUQ?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "소닉월",
+    "nameEn": "SonicWall",
+    "slug": "2026-12-30-sonicwall-vulnerability"
+  },
+  {
+    "date": "2026-12-30",
     "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
     "source": "지디넷코리아",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Cd0tZV1J4T3U5OVFPU2p6VERfTEtqLTBmSUpySTFaTGNvMTZlV0R0bmtMSno1UndaallSZGlreTBxdVpnZmg3RHRWLWsxWTRlQkdUdWJ3?oc=5",
