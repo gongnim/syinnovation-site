@@ -8853,5 +8853,105 @@
         "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503557"
       }
     ]
+  },
+  "google-gemini-2026-12": {
+    "overview": [
+      "An outside attacker broke into a standalone cloud environment that Google uses to test AI models. The attacker took copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon (according to Google).",
+      "Google said it found no sign that the models were tampered with or that an insider was involved. It also found no sign of unauthorized access to customer, user or training data."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "On December 24 and 25, an outside attacker got into the testing environment and copied model code (according to Google)."
+      },
+      {
+        "date": "2026-12-29",
+        "event": "Google disclosed the intrusion on its blog."
+      }
+    ],
+    "impact": [
+      "Copies of code from two models, Gemini 4 Hydrogen and Carbon, were taken (according to Google).",
+      "How much code was taken, and whether model weights (the core values produced by training) were included, has not been disclosed.",
+      "Google said it found no sign that other models, including unreleased ones, were accessed."
+    ],
+    "cause": [
+      "Google said the attacker exploited a vulnerability involving an employee credential. It did not say how the credential was obtained."
+    ],
+    "response": [
+      "Google blocked the attacker’s access. It is working with law enforcement to establish what happened and who was behind it (according to Google).",
+      "Google said it sees repeated attempts to take AI model code. It described measures to detect model copying and act against the accounts involved."
+    ],
+    "sources": [
+      {
+        "outlet": "Boannews",
+        "date": "2026-12-30",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148340"
+      },
+      {
+        "outlet": "Google",
+        "date": "2026-12-29",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "outlet": "ZDNet Korea",
+        "date": "2026-12-30",
+        "url": "https://zdnet.co.kr/view/?no=20261230083041"
+      }
+    ]
+  },
+  "neowiz-2026-12": {
+    "overview": [
+      "Member data leaked from Pmang, a game service run by Neowiz. An outside attacker used a cloud service access key to send some stored files out (according to reports of the company’s announcement).",
+      "The leak reportedly affects 56,926 people (Neowiz figure, as reported by SBS and Edaily). It may include current members, past members and withdrawn accounts."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "event": "Around this date, an outside attacker used a cloud access key to reach the storage and sent some files out (according to reports of the company’s announcement)."
+      },
+      {
+        "date": "2026-12-11",
+        "event": "Neowiz blocked all cloud access keys and replaced or discarded key access credentials."
+      },
+      {
+        "date": "2026-12-29",
+        "event": "Neowiz announced the leak on the Pmang website and apologized."
+      }
+    ],
+    "impact": [
+      "The leaked items are member numbers, Connecting Information (CI) and Duplication Information (DI), both used for identity checks in Korea (according to the company).",
+      "The company said names, birth dates, phone numbers, email addresses, passwords, payment data and resident registration numbers were not leaked.",
+      "Data from past accounts, including withdrawn ones, may be among the files."
+    ],
+    "cause": [
+      "The attacker reportedly took the files using a cloud service access key. How the key was obtained has not been disclosed (according to reports)."
+    ],
+    "response": [
+      "After blocking the keys, Neowiz reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency (KISA). It is running further checks (according to reports of the company’s announcement).",
+      "Users with known contact details were told by email and text message. The company also opened a page where people, including former members, can check whether they were affected.",
+      "The notice came 18 days after the key was blocked. A company spokesperson said checking the scope and facts took time (according to SBS)."
+    ],
+    "sources": [
+      {
+        "outlet": "Boannews",
+        "date": "2026-12-29",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148333"
+      },
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-30",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210594"
+      },
+      {
+        "outlet": "SBS",
+        "date": "2026-12-30",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916177"
+      },
+      {
+        "outlet": "Edaily",
+        "date": "2026-12-30",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03270166645683768"
+      }
+    ]
   }
 }

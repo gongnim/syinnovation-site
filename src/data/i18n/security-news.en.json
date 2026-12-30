@@ -873,5 +873,15 @@
     "title": "RISS academic research service hacked, member data leaked",
     "summary": "RISS, a Korean academic research service, was hacked and member and social login data leaked. About 550,000 active accounts were reported, and the exact scale is still being checked (according to reports citing the Education Ministry).",
     "org": "RISS"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148340": {
+    "title": "Attacker takes code of two Gemini 4 models from Google test environment",
+    "org": "Google",
+    "summary": "An outside attacker broke into a Google cloud environment used to test AI models and took copies of code from two Gemini 4 models (according to Google)."
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148333": {
+    "title": "Neowiz Pmang member data leaked through misused cloud access key",
+    "org": "Neowiz",
+    "summary": "An outside attacker used a cloud access key to take member numbers and identity-check values from Neowiz’s game service Pmang (according to reports of the company’s announcement)."
   }
 }

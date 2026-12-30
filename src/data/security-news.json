@@ -22,31 +22,52 @@
       "name": "Matheus Natan",
       "url": "https://www.pexels.com/photo/modern-bank-building-entrance-in-brasilia-37201909/",
       "id": 37201909
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-30",
-    "region": "국내",
-    "type": "개인정보 유출",
-    "title": "구글 제미나이 시험 환경에 공격자 침입... 하이드로젠·카본 모델 2종 코드 유출",
+    "region": "해외",
+    "type": "해킹",
+    "title": "구글 AI 시험 환경 침입, 제미나이 4 모델 2종 코드 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hY0k3ZUxIN3lJdTg4VnlpU0NLTGZ5Qjkwb096Q1ZEOXRmc0ozSm9IelhKS0lIY24tcllENU9uOEduZVl3MExFLW1pREV2SzVRR01iOTItRm5pdlhkd3pTaXFoaENTS1hzeC1R?oc=5",
-    "auto": true
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148340",
+    "slug": "google-gemini-2026-12",
+    "org": "구글",
+    "aka": [
+      "Google",
+      "제미나이",
+      "Gemini"
+    ],
+    "summary": "구글의 AI 모델 시험용 클라우드 환경에 외부 공격자가 침입해 제미나이 4 모델 두 종의 코드 사본을 가져갔습니다(구글 발표 기준).",
+    "image": "/images/security/auto/2026-12-30-google-gemini.jpg",
+    "credit": {
+      "name": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/a-person-using-a-computer-5473299/",
+      "id": 5473299
+    }
   },
   {
     "date": "2026-12-29",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+    "title": "네오위즈 피망, 클라우드 접근 키 악용으로 회원정보 유출",
     "source": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5",
-    "auto": true,
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148333",
     "image": "/images/security/auto/2026-12-29-e63534ab.jpg",
     "credit": {
       "name": "panumas nikhomkhai",
       "url": "https://www.pexels.com/photo/server-rack-in-modern-data-center-37605910/",
       "id": 37605910
-    }
+    },
+    "slug": "neowiz-2026-12",
+    "org": "네오위즈",
+    "aka": [
+      "피망",
+      "Neowiz",
+      "Pmang"
+    ],
+    "summary": "네오위즈의 게임 서비스 피망에서 외부 공격자가 클라우드 접근 키를 이용해 회원번호와 본인 확인용 식별값을 빼낸 사실이 알려졌습니다(회사 발표 보도 기준)."
   },
   {
     "date": "2026-12-29",
