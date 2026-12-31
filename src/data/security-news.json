@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-31",
+    "region": "국내",
+    "type": "해킹",
+    "title": "AI발 해킹 경보 속 AI 기술 도둑질도 속출… 글로벌 사이버 안보 비상",
+    "source": "한국일보",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XT2xxdnVuOEtDMWUxNWFHdnU2LWhsZWY4YmthT2VFb25fa0NUcGxjcHJtdnVvbTJGS3RrR2xKZ3JmeDVINHR0T0x3RnFmOW9GaFJzXzJ5SzFBZDN3MVJqUUFSYWpYZUNGb1JaYXpB0gFzQVVfeXFMTjdXeEJlcUxMSFQ0Z0NBZEdqTG8yeUMtVWhrbUFVVGFUSGw3U2hZNmpyX3dXbUV2NExmNVhzRXdobzRBMnQydnhjYzBoSTduMnk0RjFSdTF4UmxmVnA3allKdHFiLVZPMFJ1alQxVjd1T25SRQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-31-eba728bf.jpg",
+    "credit": {
+      "name": "Nemuel Sereti",
+      "url": "https://www.pexels.com/photo/computer-program-on-the-monitor-6424588/",
+      "id": 6424588
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMDZUd2o2X195V2dva2dFUS13ZzBmR19Ed1MwMDFqWE5iQXo4dG5EQUtZeGZ1WXVHTWl4aDFJUTFMUTNneWk0X1RQWDFDY2JOME1xOWs1cWVKUXdBdm1vYlNNb050YWpXajNF?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-30",
     "region": "국내",
     "type": "개인정보 유출",
