@@ -52,12 +52,10 @@ const people = [
 ];
 // Advisor (user, 2026-12-31): not on the team slider, one card of its own right under it. Careers are copied from the
 // business card (no phone or email here). The portrait is the advisor's own small photo restored with an image model
-// (2026-12-31); hi is a draft in the advisor's voice, to be confirmed by the advisor.
+// (2026-12-31).
 // The career is one line of history with no 현/전 marks (user, 2026-12-31: the card's 現 may be out of date).
 const advisor = {
-  n: '배종균', nEn: 'Jong-gyun Bae', p: 'bae-jonggyun', dot: '#6d5fb0',
-  hi: ['은행과 카드, 협회까지 금융의 여러 현장에서 일해 왔습니다.', '보안은 결국 고객의 신뢰를 지키는 일이라고 생각합니다.', '신영이노베이션의 기술이\n금융 현장에서 믿고 쓰이도록 함께 만들어 가겠습니다.'],
-  hiEn: ['I have worked across finance, from banking and cards to industry associations.', 'To me, security is ultimately about keeping the trust of customers.', 'I will work with the team to make SYINNOVATION\'s technology something the financial industry can rely on.'],
+  n: '배종균', nEn: 'Jong-gyun Bae', p: 'bae-jonggyun', dot: '#6d5fb0', // dot: the org chart light
   c: [
     '신용회복위원회 융자위원',
     '신용카드 사회공헌재단 감사실장',
@@ -264,10 +262,9 @@ const ciKinds = [
         </div>
       </div>
 
-      <!-- the advisor: the team card on its own (same portrait and pencil sketch), right under the team -->
+      <!-- the advisor: a small light-blue card of its own under the team, unlike the team slides; hover (tap) sketches the portrait -->
       <div class="adv reveal">
-        <h3 class="h2 sm">{en ? <>Advisor</> : <>자문위원</>}</h3>
-        <article class="slide adv-card" style={`--dot:${advisor.dot}`}>
+        <article class="slide adv-card">
           <div class="ph">
             <img class="photo" src={`/images/team/${advisor.p}.webp`} alt={en ? `${advisor.nEn}, Advisor` : `${advisor.n} 자문위원`} width="1000" height="1000" loading="lazy" />
             <svg class="sketch" viewBox="0 0 100 100" aria-hidden="true">
@@ -283,17 +280,12 @@ const ciKinds = [
               <image href={`/images/team/sketch/${advisor.p}.webp`} width="100" height="100" mask="url(#sk-adv)" />
             </svg>
           </div>
-          <div class="txt">
-            {[false, true].map((drawn) => (
-              <div class={drawn ? 'copy drawn' : 'copy typed'} aria-hidden={drawn ? 'true' : undefined}>
-                <p class="who">{en ? 'Advisor' : '자문위원'}</p>
-                {drawn ? <p class="nm">{en ? advisor.nEn : advisor.n}</p> : <h4 class="nm">{en ? advisor.nEn : advisor.n}</h4>}
-                <p class="hi adv-hi">{(en ? advisor.hiEn : advisor.hi).map((x) => <span>{x} </span>)}</p>
-                <ul class="career adv-career">
-                  {(en ? advisor.cEn : advisor.c).map((x) => <li>{x}</li>)}
-                </ul>
-              </div>
-            ))}
+          <div>
+            <p class="adv-k">{en ? 'Advisor' : '자문위원'}</p>
+            <h3 class="adv-nm">{en ? advisor.nEn : advisor.n}</h3>
+            <ul class="adv-career">
+              {(en ? advisor.cEn : advisor.c).map((x) => <li>{x}</li>)}
+            </ul>
           </div>
         </article>
       </div>
@@ -505,19 +497,26 @@ const ciKinds = [
   @media (prefers-reduced-motion: reduce) {
     .link { stroke-dashoffset: 0; transition: stroke .25s; }
   }
-  /* advisor: the team card outside the slider */
-  .adv { margin-top: clamp(56px, 7vw, 88px); }
-  .adv-card { margin-top: 28px; border-radius: 28px; background: #fff; }
-  .adv-hi span { display: block; white-space: pre-line; text-wrap: balance; }
-  /* the career as one line with a dot for each post */
-  .career.adv-career { gap: 0; }
-  .adv-career li { position: relative; padding: 3px 0 3px 24px; }
-  .adv-career li::before { content: ''; position: absolute; z-index: 1; left: 0; top: calc(3px + .8em - 4px); width: 8px; height: 8px; border: 2px solid var(--blue); border-radius: 50%; background: #fff; }
-  .adv-career li::after { content: ''; position: absolute; left: 3.5px; top: 0; bottom: 0; width: 1px; background: #c6cfdb; }
-  .adv-career li:first-child::after { top: calc(3px + .8em); }
-  .adv-career li:last-child::after { bottom: auto; height: calc(3px + .8em); }
-  .drawn .adv-career li::before { border-color: #5a564e; }
-  .drawn .adv-career li::after { background: rgba(47, 45, 41, .4); }
+  /* advisor: a small light-blue card, round colour portrait centred beside the name and career.
+     The portrait is zoomed a little so the face sits nearer the middle of the circle. */
+  .adv { margin-top: clamp(40px, 5vw, 64px); }
+  .slide.adv-card {
+    display: flex; flex: none; align-items: center; justify-content: center; gap: clamp(36px, 4.4vw, 56px);
+    width: min(100%, 660px); margin-inline: auto; padding: 32px 36px; border-radius: 22px; background: #e4eefb; box-shadow: 0 8px 24px rgb(19 42 71 / .08);
+  }
+  .adv-card .ph { flex: 0 0 180px; width: 180px; margin: 0; }
+  .adv-card .ph img { filter: none; }
+  .adv-card .ph img, .adv-card .ph .sketch { transform: scale(1.25); transform-origin: 50% 0; }
+  .adv-k { font-size: 13px; font-weight: 700; color: #2f66a8; }
+  .adv-nm { margin-top: 2px; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+  .adv-career { list-style: none; margin: 10px 0 0; padding: 0; }
+  .adv-career li { font-size: 13.5px; line-height: 1.75; color: #475467; }
+  @media (max-width: 559px) {
+    .slide.adv-card { flex-direction: column; gap: 20px; padding: 28px 20px; }
+    .adv-card .ph { flex-basis: auto; width: 160px; }
+    .adv-k, .adv-nm { text-align: center; }
+    .adv-career { margin-top: 14px; }
+  }
   /* CI: a big stage with a fine grid (brand blue for the white logo) and small previews on top of it */
   .ci { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 5vw, 80px); }
   .ci-view { position: relative; }
