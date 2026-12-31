@@ -54,29 +54,32 @@ const people = [
 // business card (no phone or email here). The portrait is the advisor's own small photo restored with an image model
 // (2026-12-31).
 // The career is one line of history with no 현/전 marks (user, 2026-12-31: the card's 現 may be out of date).
-const advisor = {
-  n: '배종균', nEn: 'Jong-gyun Bae', p: 'bae-jonggyun', dot: '#6d5fb0', // dot: the org chart light
-  c: [
-    '신용회복위원회 융자위원',
-    '신용카드 사회공헌재단 감사실장',
-    '여신금융협회 카드/기획 본부장',
-    '애큐온캐피탈 지원그룹장',
-    'KB국민카드 CSO 및 CFO',
-    'KB국민카드 경영관리 부장 / 회원영업 부장',
-    'KB금융지주 카드사 설립기획단 사무국장',
-    'KB국민은행 법조타운 지점장',
-  ],
-  cEn: [
-    'Loan committee member, Credit Counseling and Recovery Service',
-    'Head of audit, Credit Card Social Contribution Foundation',
-    'Head of card and planning, Credit Finance Association of Korea',
-    'Head of support group, Acuon Capital',
-    'CSO and CFO, KB Kookmin Card',
-    'General manager of business management and of member sales, KB Kookmin Card',
-    'Secretary general, card company planning team, KB Financial Group',
-    'Branch manager, KB Kookmin Bank',
-  ],
-};
+const advisorDot = '#6d5fb0'; // the org chart light
+const advisors = [
+  {
+    n: '배종균', nEn: 'Jong-gyun Bae', p: 'bae-jonggyun',
+    c: [
+      '신용회복위원회 융자위원',
+      '신용카드 사회공헌재단 감사실장',
+      '여신금융협회 카드/기획 본부장',
+      '애큐온캐피탈 지원그룹장',
+      'KB국민카드 CSO 및 CFO',
+      'KB국민카드 경영관리 부장 / 회원영업 부장',
+      'KB금융지주 카드사 설립기획단 사무국장',
+      'KB국민은행 법조타운 지점장',
+    ],
+    cEn: [
+      'Loan committee member, Credit Counseling and Recovery Service',
+      'Head of audit, Credit Card Social Contribution Foundation',
+      'Head of card and planning, Credit Finance Association of Korea',
+      'Head of support group, Acuon Capital',
+      'CSO and CFO, KB Kookmin Card',
+      'General manager of business management and of member sales, KB Kookmin Card',
+      'Secretary general, card company planning team, KB Financial Group',
+      'Branch manager, KB Kookmin Bank',
+    ],
+  },
+];
 // dot: team colour (slides, org chart status lights); tint: the team hub's soft background
 const teams = [
   { t: '경영지원', d: '운영 · 사업 관리', dot: '#d9772b', tint: '#fdf3ea', tEn: 'Management support', dEn: 'Operations · business management' },
@@ -262,32 +265,40 @@ const ciKinds = [
         </div>
       </div>
 
-      <!-- the advisor: a small white card of its own under the team, unlike the team slides; hover (tap) sketches the portrait -->
+      <!-- advisors: their own heading under the team, then one small white card each, from the left -->
       <div class="adv reveal">
-        <article class="slide adv-card">
-          <div class="ph">
-            <img class="photo" src={`/images/team/${advisor.p}.webp`} alt={en ? `${advisor.nEn}, Advisor` : `${advisor.n} 자문위원`} width="1000" height="1000" loading="lazy" />
-            <svg class="sketch" viewBox="0 0 100 100" aria-hidden="true">
-              <defs>
-                <filter id="rough-adv" x="-10%" y="-10%" width="120%" height="120%">
-                  <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="11" />
-                  <feDisplacementMap in="SourceGraphic" scale="4" />
-                </filter>
-                <mask id="sk-adv" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
-                  <path class="stroke" d={scribble} pathLength="1" filter="url(#rough-adv)" />
-                </mask>
-              </defs>
-              <image href={`/images/team/sketch/${advisor.p}.webp`} width="100" height="100" mask="url(#sk-adv)" />
-            </svg>
-          </div>
-          <div>
-            <p class="adv-k">{en ? 'Advisor' : '자문위원'}</p>
-            <h3 class="adv-nm">{en ? advisor.nEn : advisor.n}</h3>
-            <ul class="adv-career">
-              {(en ? advisor.cEn : advisor.c).map((x) => <li>{x}</li>)}
-            </ul>
-          </div>
-        </article>
+        <div class="head-left">
+          <h2 class="h2 sm">{en ? <>Advisors who add experience</> : <>경험을 더하는 자문위원</>}</h2>
+          <p class="lead">{en ? <>Our advisors bring long experience from their own fields. They help us keep the technology useful to customers.</> : <>각 분야의 현장에서 오래 쌓은 경험을 더합니다. 기술이 고객에게 제대로 쓰이도록 방향을 함께 살핍니다.</>}</p>
+        </div>
+        <div class="adv-list">
+          {advisors.map((v) => (
+            <article class="slide adv-card">
+              <div class="ph">
+                <img class="photo" src={`/images/team/${v.p}.webp`} alt={en ? `${v.nEn}, Advisor` : `${v.n} 자문위원`} width="1000" height="1000" loading="lazy" />
+                <svg class="sketch" viewBox="0 0 100 100" aria-hidden="true">
+                  <defs>
+                    <filter id={`rough-${v.p}`} x="-10%" y="-10%" width="120%" height="120%">
+                      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="11" />
+                      <feDisplacementMap in="SourceGraphic" scale="4" />
+                    </filter>
+                    <mask id={`sk-${v.p}`} maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+                      <path class="stroke" d={scribble} pathLength="1" filter={`url(#rough-${v.p})`} />
+                    </mask>
+                  </defs>
+                  <image href={`/images/team/sketch/${v.p}.webp`} width="100" height="100" mask={`url(#sk-${v.p})`} />
+                </svg>
+              </div>
+              <div>
+                <p class="adv-k">{en ? 'Advisor' : '자문위원'}</p>
+                <h3 class="adv-nm">{en ? v.nEn : v.n}</h3>
+                <ul class="adv-career">
+                  {(en ? v.cEn : v.c).map((x) => <li>{x}</li>)}
+                </ul>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
 
       <div class="org reveal">
@@ -296,11 +307,11 @@ const ciKinds = [
           {(['desk', 'mob'] as const).map((k) => (
             <svg class={`links ${k}`} viewBox={`0 0 ${net[k].w} ${net[k].h}`} aria-hidden="true">
               {net[k].links.map(([a, b, d], i) => (
-                <path class="link" data-a={a} data-b={b} d={d} pathLength="1" style={`--c:${teamOf(b)?.dot ?? advisor.dot};--d:${(0.1 + i * 0.1).toFixed(2)}s`} />
+                <path class="link" data-a={a} data-b={b} d={d} pathLength="1" style={`--c:${teamOf(b)?.dot ?? advisorDot};--d:${(0.1 + i * 0.1).toFixed(2)}s`} />
               ))}
             </svg>
           ))}
-          <div class="node" data-id="자문위원" style={`${posStyle('자문위원')};--c:${advisor.dot}`}><b>{en ? 'Advisor' : '자문위원'}</b></div>
+          <div class="node" data-id="자문위원" style={`${posStyle('자문위원')};--c:${advisorDot}`}><b>{en ? 'Advisor' : '자문위원'}</b></div>
           {teams.map((t) => (
             <p class="hub" style={`${posStyle(t.t)};--c:${t.dot};--tint:${t.tint}`}><b>{en ? t.tEn : t.t}</b><span>{en ? t.dEn : t.d}</span></p>
           ))}
@@ -493,13 +504,14 @@ const ciKinds = [
   @media (prefers-reduced-motion: reduce) {
     .link { stroke-dashoffset: 0; transition: stroke .25s; }
   }
-  /* advisor: a small raised white card, round portrait (grey, sketched in colour on hover) beside the name and career.
+  /* advisors: a small raised white card each, round portrait (grey, sketched in colour on hover) beside the name and career.
      The portrait is zoomed a little so the face sits nearer the middle of the circle. */
-  .adv { margin-top: clamp(40px, 5vw, 64px); }
+  .adv { margin-top: clamp(64px, 8vw, 112px); }
+  .adv-list { display: flex; flex-wrap: wrap; gap: 24px; margin-top: clamp(28px, 3vw, 40px); }
   .slide.adv-card {
     display: flex; flex: none; align-items: center; justify-content: flex-start; gap: 28px;
     width: fit-content; max-width: 100%; margin: 0; padding: 28px 36px 28px 28px; border-radius: 22px;
-    /* white, lifted off the page: light from above, a harder lower edge and two soft shadows */
+    /* lifted off the page: light from above, a harder lower edge and two soft shadows */
     background: linear-gradient(180deg, #fff 62%, #f5f8fd); border: 1px solid #e8edf6; border-bottom-color: #d3dceb;
     box-shadow: inset 0 1px 0 #fff, 0 2px 3px rgb(19 42 71 / .07), 0 10px 20px rgb(19 42 71 / .09), 0 28px 52px rgb(19 42 71 / .13);
   }
