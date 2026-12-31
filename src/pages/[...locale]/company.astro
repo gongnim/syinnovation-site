@@ -262,7 +262,7 @@ const ciKinds = [
         </div>
       </div>
 
-      <!-- the advisor: a small light-blue card of its own under the team, unlike the team slides; hover (tap) sketches the portrait -->
+      <!-- the advisor: a small white card of its own under the team, unlike the team slides; hover (tap) sketches the portrait -->
       <div class="adv reveal">
         <article class="slide adv-card">
           <div class="ph">
@@ -296,10 +296,7 @@ const ciKinds = [
           {(['desk', 'mob'] as const).map((k) => (
             <svg class={`links ${k}`} viewBox={`0 0 ${net[k].w} ${net[k].h}`} aria-hidden="true">
               {net[k].links.map(([a, b, d], i) => (
-                // the advisor's line is dashed (advice, not a reporting line), so it takes no draw-in
-                b === '자문위원'
-                  ? <path class="link adv-link" data-a={a} data-b={b} d={d} style={`--c:${advisor.dot}`} />
-                  : <path class="link" data-a={a} data-b={b} d={d} pathLength="1" style={`--c:${teamOf(b)?.dot};--d:${(0.1 + i * 0.1).toFixed(2)}s`} />
+                <path class="link" data-a={a} data-b={b} d={d} pathLength="1" style={`--c:${teamOf(b)?.dot ?? advisor.dot};--d:${(0.1 + i * 0.1).toFixed(2)}s`} />
               ))}
             </svg>
           ))}
@@ -474,7 +471,6 @@ const ciKinds = [
   }
   .org.is-in .link { stroke-dashoffset: 0; }
   .link.is-lit { stroke: var(--c); stroke-width: 2.2; }
-  .adv-link { stroke-dasharray: 5 5; stroke-dashoffset: 0; }
   .hub, .node { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; white-space: nowrap; }
   .hub { display: grid; justify-items: center; gap: 2px; margin: 0; padding: 9px 18px; border-radius: 12px; background: var(--tint); border: 1px solid color-mix(in srgb, var(--c) 28%, transparent); }
   .hub b { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 800; color: var(--ink); }
@@ -497,22 +493,29 @@ const ciKinds = [
   @media (prefers-reduced-motion: reduce) {
     .link { stroke-dashoffset: 0; transition: stroke .25s; }
   }
-  /* advisor: a small light-blue card, round colour portrait centred beside the name and career.
+  /* advisor: a small raised white card, round portrait (grey, sketched in colour on hover) beside the name and career.
      The portrait is zoomed a little so the face sits nearer the middle of the circle. */
   .adv { margin-top: clamp(40px, 5vw, 64px); }
   .slide.adv-card {
-    display: flex; flex: none; align-items: center; justify-content: center; gap: clamp(36px, 4.4vw, 56px);
-    width: min(100%, 660px); margin-inline: auto; padding: 32px 36px; border-radius: 22px; background: #e4eefb; box-shadow: 0 8px 24px rgb(19 42 71 / .08);
+    display: flex; flex: none; align-items: center; justify-content: flex-start; gap: 28px;
+    width: fit-content; max-width: 100%; margin: 0; padding: 28px 36px 28px 28px; border-radius: 22px;
+    /* white, lifted off the page: light from above, a harder lower edge and two soft shadows */
+    background: linear-gradient(180deg, #fff 62%, #f5f8fd); border: 1px solid #e8edf6; border-bottom-color: #d3dceb;
+    box-shadow: inset 0 1px 0 #fff, 0 2px 3px rgb(19 42 71 / .07), 0 10px 20px rgb(19 42 71 / .09), 0 28px 52px rgb(19 42 71 / .13);
   }
-  .adv-card .ph { flex: 0 0 180px; width: 180px; margin: 0; }
-  .adv-card .ph img { filter: none; }
+  .adv-card .ph { flex: 0 0 180px; width: 180px; margin: 0; box-shadow: 0 8px 20px rgb(19 42 71 / .2); }
   .adv-card .ph img, .adv-card .ph .sketch { transform: scale(1.25); transform-origin: 50% 0; }
   .adv-k { font-size: 13px; font-weight: 700; color: #2f66a8; }
   .adv-nm { margin-top: 2px; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
   .adv-career { list-style: none; margin: 10px 0 0; padding: 0; }
-  .adv-career li { font-size: 13.5px; line-height: 1.75; color: #475467; }
+  /* the career is strung on one line, a dot for each post */
+  .adv-career li { position: relative; padding-left: 20px; font-size: 13.5px; line-height: 1.75; color: #475467; }
+  .adv-career li::before { content: ''; position: absolute; z-index: 1; left: 0; top: calc(.875em - 4px); width: 8px; height: 8px; border: 2px solid #2f66a8; border-radius: 50%; background: #fff; }
+  .adv-career li::after { content: ''; position: absolute; left: 3.5px; top: 0; bottom: 0; width: 1px; background: #c3d1e6; }
+  .adv-career li:first-child::after { top: .875em; }
+  .adv-career li:last-child::after { bottom: auto; height: .875em; }
   @media (max-width: 559px) {
-    .slide.adv-card { flex-direction: column; gap: 20px; padding: 28px 20px; }
+    .slide.adv-card { flex-direction: column; gap: 20px; width: 100%; padding: 28px 16px; }
     .adv-card .ph { flex-basis: auto; width: 160px; }
     .adv-k, .adv-nm { text-align: center; }
     .adv-career { margin-top: 14px; }
