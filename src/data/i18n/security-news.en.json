@@ -888,5 +888,10 @@
     "title": "Samjin Pharm warns of possible personal data leak after web attack",
     "summary": "Samjin Pharm said an outside attacker accessed its database and warned that personal data may have leaked (according to the company). Whether data actually left, and how much, is under investigation.",
     "org": "Samjin Pharm"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148383": {
+    "title": "KFC Korea groupware accessed without authorisation; staff pay and bank details leaked",
+    "summary": "An outsider accessed KFC Korea's internal groupware and personal data of current and former staff and partner contacts was leaked (according to the company).",
+    "org": "KFC Korea"
   }
 }

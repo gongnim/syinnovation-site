@@ -9002,5 +9002,55 @@
         "url": "https://www.sentv.co.kr/article/view/sentv202612310022"
       }
     ]
+  },
+  "kfc-korea-2026-12": {
+    "overview": [
+      "On 31 December 2026, KFC Korea said its internal groupware had been accessed without authorisation and some personal data had been leaked (according to the company). The access took place between 26 and 28 December. An outsider is understood to have logged in using account credentials and downloaded documents.",
+      "The people affected include current and former employees as well as contacts at suppliers and partner firms. The number of people has not been disclosed. The company said some downloaded documents have not yet been reviewed, so the scope of the leak may grow."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-26",
+        "event": "An outsider began accessing the internal groupware with account credentials. The access is understood to have continued until 28 December (according to the company)."
+      },
+      {
+        "date": "2026-12-31",
+        "event": "KFC Korea posted a notice on its website about the leak and possible leak of personal data."
+      }
+    ],
+    "impact": [
+      "Employee data includes names, parts of resident registration numbers, job titles, workplaces, joining and leaving dates and personnel changes (according to the company).",
+      "Employee salary and retirement pay records, tax and deduction details, bank names and account numbers are also included (according to the company).",
+      "For supplier and partner contacts, the leaked items are names, phone numbers and email addresses (according to Boan News and others)."
+    ],
+    "cause": [
+      "The company said the outsider used account credentials to access the groupware. It has not said how those credentials were obtained. The exact cause is under investigation."
+    ],
+    "response": [
+      "The company said it blocked the account used for the access and blocked outside access to the groupware administrator page. It reported the intrusion to the Korea Internet & Security Agency (KISA). It is investigating the cause and full scope with the authorities.",
+      "The company said it will notify affected people individually once it confirms whether their data was leaked."
+    ],
+    "sources": [
+      {
+        "outlet": "Boan News",
+        "date": "2026-12-31",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148383"
+      },
+      {
+        "outlet": "Digital Today",
+        "date": "2026-12-31",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726823"
+      },
+      {
+        "outlet": "EBN",
+        "date": "2026-12-31",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735575"
+      },
+      {
+        "outlet": "Korea Economic TV",
+        "date": "2026-12-31",
+        "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310082"
+      }
+    ]
   }
 }
