@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-31",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "삼진제약, 사이버 공격에 개인정보 유출 정황…피해 범위 조사",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbmt1cW42NUtuWkc3d0o3MWZRZjhQM1NFZFd4MHpsVjlTSFo2NFNhaVdFOUgwMnYwMFMxSDl0LVdjcHVhbGpxYl9IelpMRkl2VXRacWlkZ0YwSXRk?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-31",
+    "region": "해외",
+    "type": "해킹",
+    "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQlVXWGxhRURRYi1oRjd0Z1hmdHhZaWhrNEJ4bTg0cDZUcFFOZ3UzRlFQeXduaDUxQjJGN094T3RiQUE0YTZGZEVzdFluWFBvaktxZGp4dmVlWWPSAWBBVV95cUxPZFg0Zk5tdkluSXRBRzdRMEhERkZScDIzVnFadXlSV1lIY1ZwbXdFRlhsc3h0YUFYd2tjNEg4czlnZWphaU9ITmlxVEZMSHpoNzBfaXFvelFOdE5laXNxYjI?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-31-5fc79d51.jpg",
+    "credit": {
+      "name": "Pixabay",
+      "url": "https://www.pexels.com/photo/computer-screen-turned-on-159299/",
+      "id": 159299
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "region": "국내",
+    "type": "해킹",
+    "title": "삼진제약도 뚫렸다 … 한 달 새 주요 제약사 4곳 해킹 피해",
+    "source": "뉴데일리 경제",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51YVpuWXhIZm5tSDZQQmVLNzVHSkxZLV9SWGZjRUgzZkxua0hXM0JLbnhuMXZueVFhdnExWGQ3WGVZdnBqWXBCcHRuTjltWWZvRGpFcjFBOWZHMnlma1VUMXBFRGlWdnVmeDF2dTJLTkN1MmxQVC04TEpSY9IBgAFBVV95cUxPZG1EWTEtV0VMaVBEMHBGR0VwZU95R3NURnNUeFptNkpJX2tIMFMtQnkzYkJYU1ZWRk1zVFdVaFRwa2tzRms1R1VmdlRBR041bXZ5dlJISzVheVRiVHlYWDRRSndnYXZpRFBkNXNudy1jUTBzM2RjU1EzQ18tTGoySQ?oc=5",
+    "auto": true
+  },
+  {
     "date": "2026-12-30",
     "region": "국내",
     "type": "개인정보 유출",

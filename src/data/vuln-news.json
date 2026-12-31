@@ -1,10 +1,35 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "에이수스, 구형 노트북 239개 터치패드 취약점에 패치 대신 “사용 중단” 권고",
+    "source": "위키트리",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUkM3MzdJMW5paGh5d1VVLV9DWmJ6SDd2aWUzcVRLMnNZdWw5UDNreG1tTnlrdExNTXE1U2dQV2Jua3pDc0tFbURzUHlCd0VhMGxodklB?oc=5",
+    "sources": [
+      {
+        "source": "보드나라",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWnh4Vi0xVmtwS0hjeTJRUkpUX2M2TEdablJYTkt0LWhXcnAwRVBGaHVtai1iXzZjWVd5cW1vbnVfTkpJaDVLMXBDbDBubzJXZXlBOUJWZGpjVzlDaWdCTDh1OA?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "패치 나옴",
+    "fixed": [],
+    "auto": true,
+    "name": "에이수스",
+    "slug": "2026-12-31-vulnerability"
+  },
+  {
     "date": "2026-12-30",
     "title": "페이퍼컷 인쇄관리 서버서 취약점 연계 공격 확인…보안 결함 7건 긴급 수정",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jOThQMzdKNnMtaldxajM2Y1JTMVhCMVplVUdSSkRpOHY5dXRUVmh6RlhScTRHcThfWHBLNy1pVHo1bFRZdzluV2ZmQVA0LUNKWkc2c0FaMU1hRVB5SXN2SDNMaHFXMDAyZG41VA?oc=5",
-    "sources": [],
+    "sources": [
+      {
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1JuNzdHUThnNU4tZ0piRkVObGRaY2E0YTdaVm4wdGVSdFp3SVZsVWp4OVRMQm9mV3FLU3dIbmRoM3VoQ0R2d3dPZTFPQVFuYU45ekVKalNYNlpHekx4QkxtUVJzcWxMUmd3Unp6eFlMRGF6TG85ejhaTTU5UFVCYUhCRUxLRHZCNUFiZ0NOZThRZVdCa2ZwU1c0RVFRTXdCWmZ6bVhyc3hyLU9DSEVkbA?oc=5"
+      }
+    ],
     "products": [],
     "cves": [],
     "severity": "긴급",
@@ -51,6 +76,27 @@
     "slug": "2026-12-30-openssh-auth-bypass",
     "youtube": "hZEBpdC_t1E",
     "youtubeDate": "2026-12-30"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "[제로데이 경계]HaloPSA 제로데이 공격 현실화…미패치 서버 비상",
+    "source": "전국뉴스",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrYW9MamF1Z0lReW4xUmdydmpQMTZYcEZnbGhzYzFSUjN0Uk5UQ2gzSEFQc2JlYzlJREFaWGdfZ2cwUmEtRWhsLWFjSHNIRjJWMjZONzFUa3BaejA3Sjh1NE10bm1jTXlnblRZMG9XMGQ?oc=5",
+    "sources": [
+      {
+        "source": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWltXzZvZG1hRm1femhQUFNlZV9mdXpsOVFBZF95X2djLWJhSmcxSzN3TkRVeTZvQVQ1SlBhd2lObWJwcDRVellySmR1TDMtS1BCNlpjLUlZZWlRbWNrelYwWTl2S3FTUmxsOHB4d3RySldEeFJqVGZqbEhuZ3U5bDV5aUJrOW0tWEphZ01fRGZZYzRtUTJKLVZvYmJickpTa2JKMkszWTYtdDg?oc=5"
+      }
+    ],
+    "products": [],
+    "cves": [],
+    "severity": "",
+    "status": "조치 권고",
+    "fixed": [],
+    "auto": true,
+    "name": "HaloPSA",
+    "nameEn": "HaloPSA",
+    "slug": "2026-12-29-halopsa-zero-day"
   },
   {
     "date": "2026-12-29",
