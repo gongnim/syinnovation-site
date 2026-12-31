@@ -1,12 +1,25 @@
 [
   {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "삼진제약, 사이버 공격에 개인정보 유출 정황…피해 범위 조사",
+    "title": "삼진제약, 웹서비스 취약점 공격으로 개인정보 유출 가능성 안내",
     "source": "뉴스핌",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbmt1cW42NUtuWkc3d0o3MWZRZjhQM1NFZFd4MHpsVjlTSFo2NFNhaVdFOUgwMnYwMFMxSDl0LVdjcHVhbGpxYl9IelpMRkl2VXRacWlkZ0YwSXRk?oc=5",
-    "auto": true
+    "url": "https://www.newspim.com/news/view/20261231000148",
+    "slug": "samjinpharm-2026-12",
+    "org": "삼진제약",
+    "aka": [
+      "Samjin Pharm",
+      "Samjin Pharmaceutical",
+      "게보린"
+    ],
+    "summary": "삼진제약이 외부 공격자의 데이터베이스 무단 접근을 확인하고 개인정보 유출 가능성을 알렸습니다(회사 발표 기준). 실제 유출 여부와 규모는 조사 중입니다.",
+    "image": "/images/security/auto/2026-12-30-samjin01.jpg",
+    "credit": {
+      "name": "Diamond Rehab Thailand",
+      "url": "https://www.pexels.com/photo/choice-of-tablets-12672359/",
+      "id": 12672359
+    }
   },
   {
     "date": "2026-12-31",
@@ -21,7 +34,8 @@
       "name": "Pixabay",
       "url": "https://www.pexels.com/photo/computer-screen-turned-on-159299/",
       "id": 159299
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-30",
@@ -30,7 +44,8 @@
     "title": "삼진제약도 뚫렸다 … 한 달 새 주요 제약사 4곳 해킹 피해",
     "source": "뉴데일리 경제",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51YVpuWXhIZm5tSDZQQmVLNzVHSkxZLV9SWGZjRUgzZkxua0hXM0JLbnhuMXZueVFhdnExWGQ3WGVZdnBqWXBCcHRuTjltWWZvRGpFcjFBOWZHMnlma1VUMXBFRGlWdnVmeDF2dTJLTkN1MmxQVC04TEpSY9IBgAFBVV95cUxPZG1EWTEtV0VMaVBEMHBGR0VwZU95R3NURnNUeFptNkpJX2tIMFMtQnkzYkJYU1ZWRk1zVFdVaFRwa2tzRms1R1VmdlRBR041bXZ5dlJISzVheVRiVHlYWDRRSndnYXZpRFBkNXNudy1jUTBzM2RjU1EzQ18tTGoySQ?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-30",

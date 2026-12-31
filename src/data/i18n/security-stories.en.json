@@ -8953,5 +8953,54 @@
         "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03270166645683768"
       }
     ]
+  },
+  "samjinpharm-2026-12": {
+    "overview": [
+      "Samjin Pharm has warned of a possible personal data leak. An outside attacker used a flaw in the company's web service to access its database, according to the company. An actual leak has not been confirmed.",
+      "The items the company listed as possibly leaked are email names and email addresses, according to Medipana News. Newspim reported that employee email addresses and phone numbers are suspected. The number of people affected has not been disclosed."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "event": "At around 2 p.m., an outside attacker accessed the database through an SQL injection flaw in the web service, according to the company's notice."
+      },
+      {
+        "date": "2026-12-30",
+        "event": "Samjin Pharm issued a notice about a possible personal data leak."
+      }
+    ],
+    "impact": [
+      "Email names and email addresses may have leaked, according to the company. Newspim also reported phone numbers.",
+      "Whether data actually left the company and how many people are affected have not been confirmed."
+    ],
+    "cause": [
+      "The company says the attacker exploited an SQL injection vulnerability in its web service. It has not said how long the vulnerability had existed."
+    ],
+    "response": [
+      "Samjin Pharm blocked the attacking IP address and reported the incident to the relevant authorities, according to the company. It is investigating what happened, the extent of the damage and whether data actually leaked.",
+      "The company asked recipients to delete unknown or suspicious emails without opening them. It also set up a channel for damage reports and questions. It said it will give further notice if the investigation confirms a leak."
+    ],
+    "sources": [
+      {
+        "outlet": "Newspim",
+        "date": "2026-12-31",
+        "url": "https://www.newspim.com/news/view/20261231000148"
+      },
+      {
+        "outlet": "Medipana News",
+        "date": "2026-12-30",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425514"
+      },
+      {
+        "outlet": "NewDaily",
+        "date": "2026-12-30",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html"
+      },
+      {
+        "outlet": "SEN",
+        "date": "2026-12-31",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612310022"
+      }
+    ]
   }
 }
