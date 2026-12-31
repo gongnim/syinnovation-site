@@ -50,6 +50,35 @@ const people = [
     hiEn: 'Good technology has a bigger impact when it is properly made known. I will explain complex security in words anyone can understand and make Trust Gateway known in more places.',
     cEn: ['Head of marketing, KB Securities Vietnam', 'Online marketing · content strategy', 'IT planning · customer communication'] },
 ];
+// Advisor (user, 2026-12-31): not on the team slider, one card of its own right under it. Careers are copied from the
+// business card (no phone or email here). The portrait is the advisor's own small photo restored with an image model
+// (2026-12-31); hi is a draft in the advisor's voice, to be confirmed by the advisor.
+// The career is one line of history with no 현/전 marks (user, 2026-12-31: the card's 現 may be out of date).
+const advisor = {
+  n: '배종균', nEn: 'Jong-gyun Bae', p: 'bae-jonggyun', dot: '#6d5fb0',
+  hi: ['은행과 카드, 협회까지 금융의 여러 현장에서 일해 왔습니다.', '보안은 결국 고객의 신뢰를 지키는 일이라고 생각합니다.', '신영이노베이션의 기술이\n금융 현장에서 믿고 쓰이도록 직접 뛰겠습니다.'],
+  hiEn: ['I have worked across finance, from banking and cards to industry associations.', 'To me, security is ultimately about keeping the trust of customers.', 'I will work hands-on to make SYINNOVATION\'s technology something the financial industry can rely on.'],
+  c: [
+    '신용회복위원회 융자위원',
+    '신용카드 사회공헌재단 감사실장',
+    '여신금융협회 카드/기획 본부장',
+    '애큐온캐피탈 지원그룹장',
+    'KB국민카드 CSO 및 CFO',
+    'KB국민카드 경영관리 부장 / 회원영업 부장',
+    'KB금융지주 카드사 설립기획단 사무국장',
+    'KB국민은행 법조타운 지점장',
+  ],
+  cEn: [
+    'Loan committee member, Credit Counseling and Recovery Service',
+    'Head of audit, Credit Card Social Contribution Foundation',
+    'Head of card and planning, Credit Finance Association of Korea',
+    'Head of support group, Acuon Capital',
+    'CSO and CFO, KB Kookmin Card',
+    'General manager of business management and of member sales, KB Kookmin Card',
+    'Secretary general, card company planning team, KB Financial Group',
+    'Branch manager, KB Kookmin Bank',
+  ],
+};
 // dot: team colour (slides, org chart status lights); tint: the team hub's soft background
 const teams = [
   { t: '경영지원', d: '운영 · 사업 관리', dot: '#d9772b', tint: '#fdf3ea', tEn: 'Management support', dEn: 'Operations · business management' },
@@ -60,23 +89,25 @@ const teams = [
 // The org chart as a network diagram: CEO -> team hubs -> people, joined by right-angle links. Points are box centres in a 1000x460 canvas on desktop and a 400x790 canvas on phones; each link
 // is [from, to, path] and runs centre to centre, so the boxes hide its ends.
 const net = {
-  desk: { w: 1000, h: 460,
-    at: { 강형구: [500, 62], 경영지원: [170, 192], 연구개발: [500, 192], 비즈니스: [830, 192],
-      박희준: [170, 300], 공동현: [500, 292], 임종세: [418, 402], 강민관: [582, 402], 김재원: [830, 292] },
+  desk: { w: 1000, h: 520,
+    at: { 강형구: [500, 62], 자문위원: [668, 130], 경영지원: [170, 252], 연구개발: [500, 252], 비즈니스: [830, 252],
+      박희준: [170, 360], 공동현: [500, 352], 임종세: [418, 462], 강민관: [582, 462], 김재원: [830, 352] },
     links: [
-      ['강형구', '경영지원', 'M500 62 V128 H170 V192'], ['강형구', '연구개발', 'M500 62 V192'], ['강형구', '비즈니스', 'M500 62 V128 H830 V192'],
-      ['경영지원', '박희준', 'M170 192 V300'], ['연구개발', '공동현', 'M500 192 V292'],
-      ['공동현', '임종세', 'M500 292 V348 H418 V402'], ['공동현', '강민관', 'M500 292 V348 H582 V402'],
-      ['비즈니스', '김재원', 'M830 192 V292'],
+      ['강형구', '자문위원', 'M500 62 V130 H668'],
+      ['강형구', '경영지원', 'M500 62 V188 H170 V252'], ['강형구', '연구개발', 'M500 62 V252'], ['강형구', '비즈니스', 'M500 62 V188 H830 V252'],
+      ['경영지원', '박희준', 'M170 252 V360'], ['연구개발', '공동현', 'M500 252 V352'],
+      ['공동현', '임종세', 'M500 352 V408 H418 V462'], ['공동현', '강민관', 'M500 352 V408 H582 V462'],
+      ['비즈니스', '김재원', 'M830 252 V352'],
     ] },
-  mob: { w: 400, h: 722,
-    at: { 강형구: [200, 44], 경영지원: [128, 150], 연구개발: [128, 332], 비즈니스: [128, 626],
-      박희준: [252, 216], 공동현: [252, 398], 임종세: [282, 472], 강민관: [282, 544], 김재원: [252, 692] },
+  mob: { w: 400, h: 786,
+    at: { 강형구: [200, 44], 자문위원: [304, 110], 경영지원: [128, 214], 연구개발: [128, 396], 비즈니스: [128, 690],
+      박희준: [252, 280], 공동현: [252, 462], 임종세: [282, 536], 강민관: [282, 608], 김재원: [252, 756] },
     links: [
-      ['강형구', '경영지원', 'M200 44 V94 H22 V150 H128'], ['강형구', '연구개발', 'M200 44 V94 H22 V332 H128'], ['강형구', '비즈니스', 'M200 44 V94 H22 V626 H128'],
-      ['경영지원', '박희준', 'M128 150 V216 H252'], ['연구개발', '공동현', 'M128 332 V398 H252'],
-      ['공동현', '임종세', 'M210 398 H170 V472 H282'], ['공동현', '강민관', 'M210 398 H170 V544 H282'],
-      ['비즈니스', '김재원', 'M128 626 V692 H252'],
+      ['강형구', '자문위원', 'M200 44 V110 H304'],
+      ['강형구', '경영지원', 'M200 44 V158 H22 V214 H128'], ['강형구', '연구개발', 'M200 44 V158 H22 V396 H128'], ['강형구', '비즈니스', 'M200 44 V158 H22 V690 H128'],
+      ['경영지원', '박희준', 'M128 214 V280 H252'], ['연구개발', '공동현', 'M128 396 V462 H252'],
+      ['공동현', '임종세', 'M210 462 H170 V536 H282'], ['공동현', '강민관', 'M210 462 H170 V608 H282'],
+      ['비즈니스', '김재원', 'M128 690 V756 H252'],
     ] },
 } as const;
 type Net = keyof typeof net;
@@ -233,16 +264,54 @@ const ciKinds = [
         </div>
       </div>
 
+      <!-- the advisor: the team card on its own (same portrait and pencil sketch), right under the team -->
+      <div class="adv reveal">
+        <h3 class="h2 sm">{en ? <>Advisor</> : <>자문위원</>}</h3>
+        <article class="slide adv-card" style={`--dot:${advisor.dot}`}>
+          <div class="ph">
+            <img class="photo" src={`/images/team/${advisor.p}.webp`} alt={en ? `${advisor.nEn}, Advisor` : `${advisor.n} 자문위원`} width="1000" height="1000" loading="lazy" />
+            <svg class="sketch" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <filter id="rough-adv" x="-10%" y="-10%" width="120%" height="120%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="11" />
+                  <feDisplacementMap in="SourceGraphic" scale="4" />
+                </filter>
+                <mask id="sk-adv" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+                  <path class="stroke" d={scribble} pathLength="1" filter="url(#rough-adv)" />
+                </mask>
+              </defs>
+              <image href={`/images/team/sketch/${advisor.p}.webp`} width="100" height="100" mask="url(#sk-adv)" />
+            </svg>
+          </div>
+          <div class="txt">
+            {[false, true].map((drawn) => (
+              <div class={drawn ? 'copy drawn' : 'copy typed'} aria-hidden={drawn ? 'true' : undefined}>
+                <p class="who">{en ? 'Advisor' : '자문위원'}</p>
+                {drawn ? <p class="nm">{en ? advisor.nEn : advisor.n}</p> : <h4 class="nm">{en ? advisor.nEn : advisor.n}</h4>}
+                <p class="hi adv-hi">{(en ? advisor.hiEn : advisor.hi).map((x) => <span>{x} </span>)}</p>
+                <ul class="career adv-career">
+                  {(en ? advisor.cEn : advisor.c).map((x) => <li>{x}</li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </article>
+      </div>
+
       <div class="org reveal">
         <div class="net">
           <h3 class="org-h">{en ? <>Organization</> : <>조직</>}</h3>
           {(['desk', 'mob'] as const).map((k) => (
             <svg class={`links ${k}`} viewBox={`0 0 ${net[k].w} ${net[k].h}`} aria-hidden="true">
               {net[k].links.map(([a, b, d], i) => (
-                <path class="link" data-a={a} data-b={b} d={d} pathLength="1" style={`--c:${teamOf(b)?.dot};--d:${(0.1 + i * 0.1).toFixed(2)}s`} />
+                // the advisor's line is dashed (advice, not a reporting line), so it takes no draw-in
+                b === '자문위원'
+                  ? <path class="link adv-link" data-a={a} data-b={b} d={d} style={`--c:${advisor.dot}`} />
+                  : <path class="link" data-a={a} data-b={b} d={d} pathLength="1" style={`--c:${teamOf(b)?.dot};--d:${(0.1 + i * 0.1).toFixed(2)}s`} />
               ))}
             </svg>
           ))}
+          <div class="node" data-id="자문위원" style={`${posStyle('자문위원')};--c:${advisor.dot}`}><b>{en ? 'Advisor' : '자문위원'}</b></div>
           {teams.map((t) => (
             <p class="hub" style={`${posStyle(t.t)};--c:${t.dot};--tint:${t.tint}`}><b>{en ? t.tEn : t.t}</b><span>{en ? t.dEn : t.d}</span></p>
           ))}
@@ -401,7 +470,7 @@ const ciKinds = [
      lights its links, and the person on the slider is outlined in their team colour. */
   .org { margin-top: clamp(64px, 8vw, 104px); }
   .net {
-    position: relative; aspect-ratio: 1000 / 460; border: 1px solid var(--line); border-radius: 24px; overflow: hidden;
+    position: relative; aspect-ratio: 1000 / 520; border: 1px solid var(--line); border-radius: 24px; overflow: hidden;
     background: #fff radial-gradient(circle, #dfe5ee 1px, transparent 1.2px) 0 0 / 22px 22px;
   }
   .org-h { position: absolute; left: clamp(20px, 2.6vw, 32px); top: clamp(16px, 2.2vw, 26px); font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
@@ -413,6 +482,7 @@ const ciKinds = [
   }
   .org.is-in .link { stroke-dashoffset: 0; }
   .link.is-lit { stroke: var(--c); stroke-width: 2.2; }
+  .adv-link { stroke-dasharray: 5 5; stroke-dashoffset: 0; }
   .hub, .node { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; white-space: nowrap; }
   .hub { display: grid; justify-items: center; gap: 2px; margin: 0; padding: 9px 18px; border-radius: 12px; background: var(--tint); border: 1px solid color-mix(in srgb, var(--c) 28%, transparent); }
   .hub b { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 800; color: var(--ink); }
@@ -435,6 +505,19 @@ const ciKinds = [
   @media (prefers-reduced-motion: reduce) {
     .link { stroke-dashoffset: 0; transition: stroke .25s; }
   }
+  /* advisor: the team card outside the slider */
+  .adv { margin-top: clamp(56px, 7vw, 88px); }
+  .adv-card { margin-top: 28px; border-radius: 28px; background: #fff; }
+  .adv-hi span { display: block; white-space: pre-line; text-wrap: balance; }
+  /* the career as one line with a dot for each post */
+  .career.adv-career { gap: 0; }
+  .adv-career li { position: relative; padding: 3px 0 3px 24px; }
+  .adv-career li::before { content: ''; position: absolute; z-index: 1; left: 0; top: calc(3px + .8em - 4px); width: 8px; height: 8px; border: 2px solid var(--blue); border-radius: 50%; background: #fff; }
+  .adv-career li::after { content: ''; position: absolute; left: 3.5px; top: 0; bottom: 0; width: 1px; background: #c6cfdb; }
+  .adv-career li:first-child::after { top: calc(3px + .8em); }
+  .adv-career li:last-child::after { bottom: auto; height: calc(3px + .8em); }
+  .drawn .adv-career li::before { border-color: #5a564e; }
+  .drawn .adv-career li::after { background: rgba(47, 45, 41, .4); }
   /* CI: a big stage with a fine grid (brand blue for the white logo) and small previews on top of it */
   .ci { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 5vw, 80px); }
   .ci-view { position: relative; }
@@ -514,7 +597,7 @@ const ciKinds = [
     .txt { padding: 0 10px; }
     .hi { margin-top: 16px; }
     .career { margin-top: 20px; padding-top: 16px; }
-    .net { aspect-ratio: 400 / 722; border-radius: 20px; }
+    .net { aspect-ratio: 400 / 786; border-radius: 20px; }
     .links.desk { display: none; }
     .links.mob { display: block; }
     .hub, .node { left: var(--mx); top: var(--my); }
@@ -613,7 +696,7 @@ const ciKinds = [
       go(Math.max(0, Math.min(n - 1, to)));
     });
     // touch screens have no hover: a tap on the portrait switches the photo and the words between typed and sketched
-    crew.querySelectorAll<HTMLElement>('.ph').forEach((ph) => ph.addEventListener('click', () => ph.closest('.slide')!.classList.toggle('is-sketch')));
+    document.querySelectorAll<HTMLElement>('.slide .ph').forEach((ph) => ph.addEventListener('click', () => ph.closest('.slide')!.classList.toggle('is-sketch')));
     show(0);
   }
 
