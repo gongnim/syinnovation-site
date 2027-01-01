@@ -1,5 +1,38 @@
 [
   {
+    "date": "2027-01-01",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "프랑스, 사이버 공격에 국가 신분증 발급 사이트 운영 중단…개인정보 유출 우려",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YbDgyUThoNFVndHRsT3JqNVAtTFozTjN4SVRaZThpS3lBY3ZsUEFkeElyNUM3MXFvWlVzSGlKQnFVUWxXTnlwNzFBb0hxcEF2?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-30",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "제약사 해킹 잇따르는데…기술유출 대응 논의서 빠진 제약·바이오",
+    "source": "청년의사",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwQzQyM0hhS3RzWEdNallxMTBLaVp2V3dQOWxDenFuQTBoSnNkcFlVTjFwX1JDMERYLVRuTnpleFlSMnJXb2gzZW5RMzJuSzJoMFFlMUczcEsycWE4a0dpTEdSaE1QQ2tUQkdHVmdBYkbSAXRBVV95cUxPX2NGai0tTlQyS1BXdEREWVFUUGxGREZlVlg1YlU3QjBDemowb1ExRl9CZEJnZHR3SUNNNlpaWnhGMUp4cEg0Ui16dkJjSkNQY0dXLTBtdzFZUTNHUHBOeW1jQnpqN2JXaW85ZHJ2MjJGdXdFVg?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-30",
+    "region": "국내",
+    "type": "해킹",
+    "title": "해킹도 방어도 AI가...국내외 기관이 전망한 2027년 사이버 공격 양상",
+    "source": "이코리아",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94eGx3RFhtN2RWdElHYktfaDctWTBUb3BMclRkTFB4SXZuMUtSSndEYlFEMWxlUUxvZFREYVozdGVwN1RsS3RQVXpGN3E2NnpaeVhubjhIVDFKNG5IeVlvd2x1N0NxZ0NtMTMxZkxBSQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-30-7ce01a0e.jpg",
+    "credit": {
+      "name": "Dan Davison",
+      "url": "https://www.pexels.com/photo/close-up-of-code-on-computer-screen-41691712/",
+      "id": 41691712
+    }
+  },
+  {
     "date": "2026-12-31",
     "region": "국내",
     "type": "해킹",

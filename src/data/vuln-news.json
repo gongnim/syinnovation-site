@@ -1,5 +1,20 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "트렐릭스 보안관제 장비 치명적 취약점 3건 실제 악용…인증 없이 장비 통제권 탈취",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJS0U4WEYxdE1GSUt2dDMxVkF4OU9HWmRidzFHY295NUlaR1dVVkdZT1R4M1RzYWxtSndUZTM2TEhfMUJFbFJFc3ZSekVNcm4zbVFrMGh2Uk5SenphSzdSVWJRNElQU3lraDNoWg?oc=5",
+    "sources": [],
+    "products": [],
+    "cves": [],
+    "severity": "치명적",
+    "status": "악용 중",
+    "fixed": [],
+    "auto": true,
+    "name": "트렐릭스",
+    "slug": "2027-01-01-vulnerability"
+  },
+  {
     "date": "2026-12-31",
     "title": "에이수스, 구형 노트북 239개 터치패드 취약점에 패치 대신 “사용 중단” 권고",
     "source": "위키트리",
