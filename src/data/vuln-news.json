@@ -12,7 +12,9 @@
     "fixed": [],
     "auto": true,
     "name": "트렐릭스",
-    "slug": "2027-01-01-vulnerability"
+    "slug": "2027-01-01-vulnerability",
+    "youtube": "2GyYlFcCvlc",
+    "youtubeDate": "2027-01-01"
   },
   {
     "date": "2026-12-31",
@@ -32,7 +34,9 @@
     "fixed": [],
     "auto": true,
     "name": "에이수스",
-    "slug": "2026-12-31-vulnerability"
+    "slug": "2026-12-31-vulnerability",
+    "youtube": "u1xqxdHbSpM",
+    "youtubeDate": "2027-01-01"
   },
   {
     "date": "2026-12-30",
@@ -111,7 +115,9 @@
     "auto": true,
     "name": "HaloPSA",
     "nameEn": "HaloPSA",
-    "slug": "2026-12-29-halopsa-zero-day"
+    "slug": "2026-12-29-halopsa-zero-day",
+    "youtube": "YU8g5G5ajG4",
+    "youtubeDate": "2027-01-01"
   },
   {
     "date": "2026-12-29",
