@@ -893,5 +893,10 @@
     "title": "KFC Korea groupware accessed without authorisation; staff pay and bank details leaked",
     "summary": "An outsider accessed KFC Korea's internal groupware and personal data of current and former staff and partner contacts was leaked (according to the company).",
     "org": "KFC Korea"
+  },
+  "https://en.bloomingbit.io/feed/news/127777": {
+    "title": "French ID and passport agency suspends online services after data breach",
+    "summary": "Online services of France Titres (ANTS), which issues ID cards, passports and driving licences, were suspended after personal data appeared to be compromised (according to reports of the French interior ministry statement).",
+    "org": "France Titres (ANTS)"
   }
 }

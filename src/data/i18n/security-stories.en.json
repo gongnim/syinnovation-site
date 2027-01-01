@@ -9052,5 +9052,54 @@
         "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310082"
       }
     ]
+  },
+  "france-titres-2026-12": {
+    "overview": [
+      "France Titres (ANTS), the French agency that issues ID cards, passports and driving licences, suspended its online services on 31 December 2026. The interior ministry said personal data from the agency’s online services appeared to have been compromised (according to France 24). The scope and the route are under investigation."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "event": "France Titres reportedly learned of the incident and closed the driving-licence application service that evening (according to The Next Web, as cited in reports)."
+      },
+      {
+        "date": "2026-12-31",
+        "event": "The interior ministry said a data breach was confirmed, and the France Titres website and services were suspended as a precaution (according to France 24)."
+      }
+    ],
+    "impact": [
+      "Online services for ID cards, passports and driving licences were suspended.",
+      "The types of data and the number of people affected have not been disclosed.",
+      "A hacker claims to have taken 120.4 million rows from the driving licence management system and 70,000 scans of ID cards and passports. The claim is unverified (according to reports citing FrenchBreaches)."
+    ],
+    "cause": [
+      "The route of entry has not been disclosed and is under investigation. France Titres was also hacked in April 2026, and a 15-year-old suspect was arrested (according to France 24). No link between the two incidents has been established."
+    ],
+    "response": [
+      "The site was reported to stay offline until Monday, citing the interior minister (according to France 24). Other reports said no reopening date had been set.",
+      "France Titres told users to be wary of suspicious messages that appear to come from the agency (according to Geo News)."
+    ],
+    "sources": [
+      {
+        "outlet": "Bloomingbit",
+        "date": "2027-01-01",
+        "url": "https://en.bloomingbit.io/feed/news/127777"
+      },
+      {
+        "outlet": "France 24",
+        "date": "2026-12-31",
+        "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach"
+      },
+      {
+        "outlet": "Geo News",
+        "date": "2027-01-01",
+        "url": "https://www.geo.tv/latest/697255-frances-ants-id-agency-hit-by-cyberattack-services-suspended"
+      },
+      {
+        "outlet": "The Hack Academy",
+        "date": "2027-01-01",
+        "url": "https://thehackacademy.com/france-titres-id-passport-portal-suspended-data-breach.htm"
+      }
+    ]
   }
 }

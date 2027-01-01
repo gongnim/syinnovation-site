@@ -3,10 +3,22 @@
     "date": "2027-01-01",
     "region": "해외",
     "type": "개인정보 유출",
-    "title": "프랑스, 사이버 공격에 국가 신분증 발급 사이트 운영 중단…개인정보 유출 우려",
+    "title": "프랑스 신분증·여권 발급 기관, 개인정보 유출로 온라인 서비스 중단",
     "source": "블루밍비트",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YbDgyUThoNFVndHRsT3JqNVAtTFozTjN4SVRaZThpS3lBY3ZsUEFkeElyNUM3MXFvWlVzSGlKQnFVUWxXTnlwNzFBb0hxcEF2?oc=5",
-    "auto": true
+    "url": "https://en.bloomingbit.io/feed/news/127777",
+    "slug": "france-titres-2026-12",
+    "org": "프랑스 신분증 발급기관(France Titres)",
+    "aka": [
+      "France Titres",
+      "ANTS"
+    ],
+    "summary": "프랑스의 신분증·여권·운전면허 발급 기관 France Titres(ANTS)에서 개인정보가 유출된 것으로 보여 온라인 서비스가 중단됐습니다(프랑스 내무부 발표 보도 기준).",
+    "image": "/images/security/auto/2027-01-01-france-titres-2026-12.jpg",
+    "credit": {
+      "name": "EVG Kowalievska",
+      "url": "https://www.pexels.com/photo/person-working-on-black-laptop-1174768/",
+      "id": 1174768
+    }
   },
   {
     "date": "2026-12-30",
@@ -15,7 +27,8 @@
     "title": "제약사 해킹 잇따르는데…기술유출 대응 논의서 빠진 제약·바이오",
     "source": "청년의사",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwQzQyM0hhS3RzWEdNallxMTBLaVp2V3dQOWxDenFuQTBoSnNkcFlVTjFwX1JDMERYLVRuTnpleFlSMnJXb2gzZW5RMzJuSzJoMFFlMUczcEsycWE4a0dpTEdSaE1QQ2tUQkdHVmdBYkbSAXRBVV95cUxPX2NGai0tTlQyS1BXdEREWVFUUGxGREZlVlg1YlU3QjBDemowb1ExRl9CZEJnZHR3SUNNNlpaWnhGMUp4cEg0Ui16dkJjSkNQY0dXLTBtdzFZUTNHUHBOeW1jQnpqN2JXaW85ZHJ2MjJGdXdFVg?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-30",
@@ -30,7 +43,8 @@
       "name": "Dan Davison",
       "url": "https://www.pexels.com/photo/close-up-of-code-on-computer-screen-41691712/",
       "id": 41691712
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2026-12-31",

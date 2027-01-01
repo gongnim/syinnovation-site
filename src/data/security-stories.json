@@ -9052,5 +9052,54 @@
         "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310082"
       }
     ]
+  },
+  "france-titres-2026-12": {
+    "overview": [
+      "프랑스의 신분증·여권·운전면허 발급 기관인 France Titres(ANTS)가 2026년 12월 31일 온라인 서비스를 중단했습니다. 프랑스 내무부는 이 기관의 온라인 서비스에 있던 개인정보가 유출된 것으로 보인다고 밝혔습니다(France 24 보도 기준). 유출 범위와 경로는 조사 중입니다."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "event": "France Titres가 사고를 인지하고 이날 저녁 운전면허 신청 서비스를 닫았다고 알려졌습니다(The Next Web 인용 보도 기준)."
+      },
+      {
+        "date": "2026-12-31",
+        "event": "내무부가 개인정보 유출이 확인됐다고 밝혔고, France Titres 사이트와 서비스가 예방 조치로 중단됐습니다(France 24 보도 기준)."
+      }
+    ],
+    "impact": [
+      "신분증·여권·운전면허 관련 온라인 서비스가 중단됐습니다.",
+      "유출된 개인정보의 항목과 인원은 공개되지 않았습니다.",
+      "한 해커는 운전면허 관리 시스템에서 1억 2,040만 행의 데이터와 신분증·여권 스캔 7만 건을 빼냈다고 주장합니다. 이 주장은 검증되지 않았습니다(FrenchBreaches 인용 보도 기준)."
+    ],
+    "cause": [
+      "침입 경로는 공개되지 않았고 조사 중입니다. France Titres는 2026년 4월에도 해킹을 당해 15세 용의자가 체포된 적이 있습니다(France 24 보도 기준). 두 사고의 연관성은 확인되지 않았습니다."
+    ],
+    "response": [
+      "사이트는 월요일까지 중단한다고 내무장관 발언을 인용해 보도됐습니다(France 24 보도 기준). 다만 재개일이 정해지지 않았다는 보도도 있습니다.",
+      "France Titres는 기관을 사칭한 것처럼 보이는 수상한 메시지에 주의하라고 이용자에게 안내했습니다(Geo News 보도 기준)."
+    ],
+    "sources": [
+      {
+        "outlet": "블루밍비트",
+        "date": "2027-01-01",
+        "url": "https://en.bloomingbit.io/feed/news/127777"
+      },
+      {
+        "outlet": "France 24",
+        "date": "2026-12-31",
+        "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach"
+      },
+      {
+        "outlet": "Geo News",
+        "date": "2027-01-01",
+        "url": "https://www.geo.tv/latest/697255-frances-ants-id-agency-hit-by-cyberattack-services-suspended"
+      },
+      {
+        "outlet": "The Hack Academy",
+        "date": "2027-01-01",
+        "url": "https://thehackacademy.com/france-titres-id-passport-portal-suspended-data-breach.htm"
+      }
+    ]
   }
 }
