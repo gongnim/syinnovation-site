@@ -2,6 +2,49 @@
   {
     "date": "2027-01-01",
     "region": "해외",
+    "type": "해킹",
+    "title": "일본 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
+    "source": "연합뉴스경제TV",
+    "url": "https://www.youtube.com/watch?v=BeA-LwkfB7E",
+    "youtube": "BeA-LwkfB7E",
+    "auto": true
+  },
+  {
+    "date": "2027-01-01",
+    "region": "해외",
+    "type": "해킹",
+    "title": "\"해킹 못 막으면 개인정보 안 갖겠다\"…일본 3대 은행의 역발상",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81Tzl0LVp2ZHMtYkdLQ3hJZXowRHJmYlExcVkzYllqM19ZZmdLdzJvUUNWX1pRYnFiNllUYjNvRFdjRTdKalRtU0hBby1ubHg1TUhOcmh6enVvUQ?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2027-01-01-1881614b.jpg",
+    "credit": {
+      "name": "Adrinil Dennis",
+      "url": "https://www.pexels.com/photo/chase-building-in-downtown-detroit-architecture-41466122/",
+      "id": 41466122
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "region": "해외",
+    "type": "개인정보 유출",
+    "title": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVW5ONGoxNnFCOXhIeU5oSlVHbnNQTWdfd2R1NlpZclFrQjNwa1BGZHlJT0ZSN0tvdWtXTm90MWRHdUt0bkFiV0kybTdhVFA3c0dvcFBR?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2027-01-01",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xVHpESExrSmNYTlU5VVBRZDJXUldZM1hPQkNueDJlTDhpbGcyMDdxSFdENVRCaXhBdWxLRHZUNEZPRzNIaG5NUWM0aE52WG1EMTU3eHliS3pjUWvSAWBBVV95cUxOcTd4a0RzUi1zR1dnVjltUXBjWjVXMlI5SjUxTDZXa0pzYjc2dFZ0NWpyZzRSM0NtMzlESW1MNFRRUG9QMUFZQUhvWG5PanBJdjVGQkRwWE9ieERxckFPdEs?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2027-01-01",
+    "region": "해외",
     "type": "개인정보 유출",
     "title": "프랑스 신분증·여권 발급 기관, 개인정보 유출로 온라인 서비스 중단",
     "source": "블루밍비트",
