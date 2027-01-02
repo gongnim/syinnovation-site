@@ -1,5 +1,20 @@
 [
   {
+    "date": "2027-01-01",
+    "region": "국내",
+    "type": "랜섬웨어",
+    "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+    "source": "보안뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQy1aREdzcE5KcFJSdFBYVDdxT2dXRnhBRjVSVGdyZU00bU1WN2ZRMXd4azBZOGZJcDcwYWdjaGJiOFBxRjFRYWRfTkFqMXpYeGdWWERBSzVobms0cG0zX0NNZk01YWVDck1j?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2027-01-01-aafd32c7.jpg",
+    "credit": {
+      "name": "Christina Morillo",
+      "url": "https://www.pexels.com/photo/software-engineer-looking-at-an-ipad-1181335/",
+      "id": 1181335
+    }
+  },
+  {
     "date": "2026-12-31",
     "region": "국내",
     "type": "개인정보 유출",
