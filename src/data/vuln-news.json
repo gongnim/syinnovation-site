@@ -1,5 +1,21 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그인 세션 노려",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VRUdldDVhMHRhQVhqaHpBbjU1VWlMb3g4TldLYnBhdkV6UG0waG9PNXdxTUc0RDFzUVFvbzFGLTBsVm15RVAwRE9xUTE2YmhpajRrcWoteW9xMzlIdGtTX202U0Y0eVhiTG9OVQ?oc=5",
+    "sources": [],
+    "products": [
+      "iphone"
+    ],
+    "cves": [],
+    "severity": "",
+    "status": "",
+    "fixed": [],
+    "auto": true,
+    "slug": "2027-01-02-iphone-vulnerability"
+  },
+  {
     "date": "2027-01-01",
     "title": "트렐릭스 보안관제 장비 치명적 취약점 3건 실제 악용…인증 없이 장비 통제권 탈취",
     "source": "데일리시큐",

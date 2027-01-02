@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-31",
+    "region": "국내",
+    "type": "개인정보 유출",
+    "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-31",
+    "region": "국내",
+    "type": "해킹",
+    "title": "대학 연쇄 해킹에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교직원 모두 적용",
+    "source": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWVpyTTVkQ2NGS2tabEVVS0ZoSXVubkRaNlVQMTl6LWwwa0ozRW93Ql9CeEhKaHYzSjJWdkh1V3ZBeUpBdGxkd0VCNm9vNWlvMVQ5czUyakg0ZnliclljUjEzcFExb1FTeExUSA?oc=5",
+    "auto": true
+  },
+  {
+    "date": "2026-12-30",
+    "region": "국내",
+    "type": "해킹",
+    "title": "[진단] AI 해킹 시대, 국정원의 경고… “해킹하는 AI 현실화”",
+    "source": "이코노미톡뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MMF9Tc1lTRGx4Zzl4aWhZdk1nM0tjaVdaUVZNRlp2czlUQnYtcG5sWlBla2JDb1Z2dzZVV2JDV2dmakt2NEw3UUZqNExBNlg4MzVCNmQyUzdlVVN6dWJYc0plck11WVVudjdQaEF3?oc=5",
+    "auto": true,
+    "image": "/images/security/auto/2026-12-30-3599723c.jpg",
+    "credit": {
+      "name": "Markus Spiske",
+      "url": "https://www.pexels.com/photo/text-on-computer-monitor-6190327/",
+      "id": 6190327
+    }
+  },
+  {
     "date": "2027-01-01",
     "region": "해외",
     "type": "해킹",
