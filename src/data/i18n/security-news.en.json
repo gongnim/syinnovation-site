@@ -898,5 +898,15 @@
     "title": "French ID and passport agency suspends online services after data breach",
     "summary": "Online services of France Titres (ANTS), which issues ID cards, passports and driving licences, were suspended after personal data appeared to be compromised (according to reports of the French interior ministry statement).",
     "org": "France Titres (ANTS)"
+  },
+  "https://www.nbntv.co.kr/news/articleView.html?idxno=4030069": {
+    "title": "Personal data of more than 15,000 participants in Gyeonggi disability income program leaked",
+    "summary": "A cyber intrusion at a contractor supporting Gyeonggi Province's Disability Opportunity Income program leaked the personal data of 15,888 participants (according to Korea NGO News and other reports on the province's announcements).",
+    "org": "Gyeonggi Province"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210633": {
+    "title": "SeAH Group security portal and groupware breached, exposing data of current and former affiliate employees",
+    "summary": "A security portal and groupware run by VNTG, SeAH Group's IT affiliate, were accessed from outside, leaking some personal information of current and former affiliate employees (according to VNTG's notice).",
+    "org": "SeAH Group"
   }
 }

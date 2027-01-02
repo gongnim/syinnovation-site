@@ -9101,5 +9101,130 @@
         "url": "https://thehackacademy.com/france-titres-id-passport-portal-suspended-data-breach.htm"
       }
     ]
+  },
+  "gyeonggi-disability-2027-01": {
+    "overview": [
+      "Personal data of participants in Gyeonggi Province's Disability Opportunity Income program has been leaked. A cyber intrusion occurred at a contractor that supports the program's operation. The contractor was using Naver Cloud (according to the province, as reported by Asia Economy and Electronic Times).",
+      "The leak affects 15,888 people (according to Korea NGO News). The leaked data includes bank account numbers, bankbook copies, health measurement records and disability type.",
+      "The program pays people with severe disabilities up to 100,000 won a month when they log activity with devices such as smartwatches (according to Electronic Times)."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "Abnormal external access occurred on December 19, 20 and 27 (according to NBN TV)."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "The Nurim Center began an emergency security check and found records of an outsider viewing members' personal data. It blocked external access to the files from the 28th to the 29th (according to NBN TV)."
+      },
+      {
+        "date": "2026-12-30",
+        "event": "At about 9:46 a.m., the Nurim Center reported a possible leak to the province. The leak was confirmed at about 7 p.m."
+      },
+      {
+        "date": "2026-12-31",
+        "event": "Around noon, the province notified participants by text message and announced the incident in a written briefing."
+      }
+    ],
+    "impact": [
+      "The personal data of 15,888 participants was leaked (according to Korea NGO News).",
+      "Names, user IDs, dates of birth, gender, mobile numbers, emergency contacts, height and weight, and disability type and details were leaked (according to NBN TV).",
+      "Bank names, account numbers, account holders, bankbook copies, application and payment data, health measurement records, counseling notes, and call and text records were also leaked (according to NBN TV).",
+      "Photos and attachments, encrypted passwords and access logs may have been leaked and are still being checked (according to NBN TV).",
+      "Resident registration numbers were not leaked because they are not stored as registration data (according to the Nurim Center, as reported by NBN TV).",
+      "No cases of harm had been reported so far (according to the province, as reported by Korea NGO News)."
+    ],
+    "cause": [
+      "A cyber intrusion occurred while the contractor supporting the program was using Naver Cloud (according to the province). The attacker and the exact method of intrusion have not been disclosed.",
+      "The Nurim Center found that some service files had been accessible from outside. It is still checking whether this is connected to the Naver Cloud incident (according to NBN TV)."
+    ],
+    "response": [
+      "The province had the leak reported to the Personal Information Protection Commission and ordered emergency security measures against financial fraud and other secondary harm. It also formed a joint response team led by the head of its welfare bureau.",
+      "Governor Choo Mi-ae ordered that guardians also be actively informed. The governor also ordered an emergency check of personal data security at all organizations carrying out provincial work under contract (according to Electronic Times and Asia Economy).",
+      "The Nurim Center opened an emergency help line (1644-2122). It asked users to change passwords on other sites where they use the same one, and to beware of contacts posing as agencies, banks or family members (according to NBN TV)."
+    ],
+    "sources": [
+      {
+        "outlet": "NBN TV",
+        "date": "2026-12-31",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030069"
+      },
+      {
+        "outlet": "Electronic Times",
+        "date": "2026-12-31",
+        "url": "https://www.etnews.com/20261231000172"
+      },
+      {
+        "outlet": "Asia Economy",
+        "date": "2027-01-01",
+        "url": "https://view.asiae.co.kr/article/2027010110274962891"
+      },
+      {
+        "outlet": "Korea NGO News",
+        "date": "2027-01-01",
+        "url": "https://www.ngonews.kr/news/articleView.html?idxno=247757"
+      }
+    ]
+  },
+  "seah-2026-12": {
+    "overview": [
+      "SecuCenter, an internal security portal, and SeAH Works, a groupware system, both run by SeAH Group's IT affiliate VNTG, were accessed illegally from outside. Some personal information of current and former employees of group affiliates was leaked (according to VNTG's notice).",
+      "From SecuCenter, current employees' company name, department, name, email address and phishing drill results were leaked. For former employees, the leaked items were company name, department, name, email address, PC IP address, last login time and unused USB status (according to VNTG's notice).",
+      "From SeAH Works, information in some approval documents of SeAH Steel, SeAH Special Steel and SeAH Networks was leaked. It includes the names, user IDs and affiliations on approval lines, approval comments and document contents (PDF and image files, etc.), and the scope differs by document (according to VNTG's notice).",
+      "VNTG said the items leaked from the two systems did not include passwords, resident registration numbers, financial information or email bodies."
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "Between 18:37 and 09:21 the next day, the attacker used administrator privileges to view and take employee information from SecuCenter (according to VNTG's notice)."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "Records showed that information in some SeAH Works approval documents was viewed and leaked from outside through Dec 26 (according to VNTG's notice)."
+      },
+      {
+        "date": "2026-12-28",
+        "event": "At around 14:00, VNTG spotted an external attack in its monitoring system, and its investigation then confirmed the SecuCenter breach."
+      },
+      {
+        "date": "2026-12-30",
+        "event": "VNTG first posted a notice of the personal information leak on its website."
+      },
+      {
+        "date": "2027-01-01",
+        "event": "VNTG posted an updated version of the leak notice."
+      }
+    ],
+    "impact": [
+      "Some current and former employees of group affiliates are affected, and the total number has not been disclosed.",
+      "The affiliates affected by the SeAH Works leak are SeAH Steel, SeAH Special Steel and SeAH Networks (according to VNTG's notice).",
+      "The items leaked from SecuCenter included phishing drill results.",
+      "No secondary damage has been confirmed (according to Newsspace)."
+    ],
+    "cause": [
+      "Authentication information issued by a development server exposed to the outside was used on the production server. With it, the attacker used administrator privileges to view and take employee information (according to VNTG's analysis).",
+      "The attacker has not been identified publicly. VNTG said it is analyzing access logs to determine the scope of the leak and the intrusion path."
+    ],
+    "response": [
+      "VNTG stopped the development server and blocked external access to the production server. It blocked the external access path to SeAH Works, completed security patches and replaced authentication keys and database passwords. It reported the incident to the Korea Internet & Security Agency (KISA) and the Personal Information Protection Commission (according to VNTG's notice).",
+      "VNTG said it is separating the development and production environments and conducting security checks. It told people not to open links or attachments in emails or texts impersonating employees or business partners."
+    ],
+    "sources": [
+      {
+        "outlet": "DailySecu",
+        "date": "2026-12-31",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210633"
+      },
+      {
+        "outlet": "VNTG notice",
+        "date": "2027-01-01",
+        "url": "https://www.vntgcorp.com/"
+      },
+      {
+        "outlet": "Newsspace",
+        "date": "2027-01-01",
+        "url": "https://www.newsspace.kr/news/article.html?no=18000"
+      }
+    ]
   }
 }

@@ -3,10 +3,26 @@
     "date": "2026-12-31",
     "region": "국내",
     "type": "개인정보 유출",
-    "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+    "title": "세아그룹 보안 포털·그룹웨어 침입, 계열사 임직원·퇴직자 개인정보 유출",
     "source": "데일리시큐",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNmJoMDNmbDh5WDFuU1hiYWZ6VWk1RGVYcksxc2FJSzFPN01icmFuRHRqRF85MTc3ZGZRSzAwcEdUTkZBZGdhLTQ4aTJBaGxFbWlMajZ5VUE0Y2ZoTk44Q0Q3QzJDZU8wT1oweg?oc=5",
-    "auto": true
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210633",
+    "slug": "seah-2026-12",
+    "org": "세아그룹",
+    "aka": [
+      "SeAH",
+      "세아",
+      "브이엔티지",
+      "VNTG",
+      "시큐센터",
+      "세아웍스"
+    ],
+    "summary": "세아그룹 계열 IT기업 브이엔티지가 운영하는 보안 포털과 그룹웨어에 외부 접근이 발생해 계열사 임직원과 퇴직자의 일부 개인정보가 유출됐습니다(브이엔티지 안내문 기준).",
+    "image": "/images/security/auto/2026-12-31-77dae2a7.jpg",
+    "credit": {
+      "name": "Brett Sayles",
+      "url": "https://www.pexels.com/photo/optical-switch-connector-with-similar-cables-in-building-4864249/",
+      "id": 4864249
+    }
   },
   {
     "date": "2026-12-31",
@@ -15,7 +31,8 @@
     "title": "대학 연쇄 해킹에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교직원 모두 적용",
     "source": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UWVpyTTVkQ2NGS2tabEVVS0ZoSXVubkRaNlVQMTl6LWwwa0ozRW93Ql9CeEhKaHYzSjJWdkh1V3ZBeUpBdGxkd0VCNm9vNWlvMVQ5czUyakg0ZnliclljUjEzcFExb1FTeExUSA?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2026-12-30",
@@ -30,7 +47,8 @@
       "name": "Markus Spiske",
       "url": "https://www.pexels.com/photo/text-on-computer-monitor-6190327/",
       "id": 6190327
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2027-01-01",
@@ -55,7 +73,8 @@
       "name": "Adrinil Dennis",
       "url": "https://www.pexels.com/photo/chase-building-in-downtown-detroit-architecture-41466122/",
       "id": 41466122
-    }
+    },
+    "hidden": true
   },
   {
     "date": "2027-01-01",
@@ -64,16 +83,31 @@
     "title": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
     "source": "지디넷코리아",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVW5ONGoxNnFCOXhIeU5oSlVHbnNQTWdfd2R1NlpZclFrQjNwa1BGZHlJT0ZSN0tvdWtXTm90MWRHdUt0bkFiV0kybTdhVFA3c0dvcFBR?oc=5",
-    "auto": true
+    "auto": true,
+    "hidden": true
   },
   {
     "date": "2027-01-01",
     "region": "국내",
     "type": "개인정보 유출",
     "title": "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
-    "source": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xVHpESExrSmNYTlU5VVBRZDJXUldZM1hPQkNueDJlTDhpbGcyMDdxSFdENVRCaXhBdWxLRHZUNEZPRzNIaG5NUWM0aE52WG1EMTU3eHliS3pjUWvSAWBBVV95cUxOcTd4a0RzUi1zR1dnVjltUXBjWjVXMlI5SjUxTDZXa0pzYjc2dFZ0NWpyZzRSM0NtMzlESW1MNFRRUG9QMUFZQUhvWG5PanBJdjVGQkRwWE9ieERxckFPdEs?oc=5",
-    "auto": true
+    "source": "내외경제TV",
+    "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030069",
+    "slug": "gyeonggi-disability-2027-01",
+    "org": "경기도",
+    "aka": [
+      "장애인기회소득",
+      "누림센터",
+      "경기도장애인복지종합지원센터",
+      "Gyeonggi Province"
+    ],
+    "summary": "경기도 장애인기회소득 사업의 운영을 지원하는 용역업체에서 사이버 침해가 발생해 참여자 1만5,888명의 개인정보가 유출됐습니다(경기도 발표 관련 한국NGO신문 등 보도 기준).",
+    "image": "/images/security/auto/2027-01-01-f31756b6.jpg",
+    "credit": {
+      "name": "Gustavo Fring",
+      "url": "https://www.pexels.com/photo/smiling-woman-sitting-on-a-couch-and-using-laptop-and-a-wheelchair-standing-next-to-the-couch-7446782/",
+      "id": 7446782
+    }
   },
   {
     "date": "2027-01-01",
